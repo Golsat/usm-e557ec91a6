@@ -1,1 +1,1 @@
-window.COLLEGAMENTI = Object.assign(window.COLLEGAMENTI||{}, {});
+window.COLLEGAMENTI = Object.assign(window.COLLEGAMENTI||{}, {"zc4a1750a":[["2026-11-19-sera","z46708917","19 nov","Germania: l'AfD candida Siegmund alla guida della Sassonia-Anhalt prima del previsto"]]});
