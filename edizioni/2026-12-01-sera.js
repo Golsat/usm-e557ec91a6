@@ -224,84 +224,6 @@ window.EDIZIONI["2026-12-01-sera"] = {
    "uscita": "17"
   },
   {
-   "id": "zf80ca6a5",
-   "sez": "tech",
-   "titolo": "Anthropic individua potenziali falle teoriche nella crittografia attuale",
-   "orig": "Anthropic says it has found potential flaws in encryption technology",
-   "lead": "L'azienda di intelligenza artificiale Anthropic ha annunciato di aver trovato, tramite la propria AI, possibili vie teoriche per attaccare i sistemi di crittografia che proteggono i dati, in quello che viene descritto come un risultato matematico significativo. L'azienda precisa che la scoperta non ha conseguenze sugli attuali sistemi di sicurezza, ma pone interrogativi sul futuro della sicurezza online. Secondo esperti citati da più testate, le implicazioni pratiche restano ancora lontane nel tempo, anche se la ricerca ha suscitato grande attesa nel settore della cybersicurezza.",
-   "more": [
-    "La crittografia moderna protegge comunicazioni, pagamenti online e dati sensibili basandosi su problemi matematici considerati troppo complessi da risolvere con i computer attuali. Progressi nell'intelligenza artificiale o nell'informatica quantistica potrebbero in futuro rendere più vulnerabili alcuni di questi sistemi, spingendo ricercatori e aziende a studiare nuovi metodi di protezione."
-   ],
-   "fonti": [
-    {
-     "n": "BBC News",
-     "p": "UK",
-     "c": "Londra",
-     "u": "https://www.bbc.co.uk/news/articles/c6y80vl349zko",
-     "angolo": "",
-     "atlas": "United Kingdom",
-     "t": "2026-12-01T08:40+00:00"
-    },
-    {
-     "n": "ERR News",
-     "p": "XX",
-     "c": "Tallinn",
-     "u": "https://news.err.ee/1610212204/critical-threat-test-proves-system-works-but-volume-issues-need-fixing",
-     "angolo": "",
-     "atlas": "Estonia",
-     "t": "2026-12-01T17:14+02:00"
-    },
-    {
-     "n": "Egypt Independent",
-     "p": "XX",
-     "c": "Il Cairo",
-     "u": "https://www.egyptindependent.com/anthropics-ai-finds-theoretical-ways-to-attack-data-protecting-encryption/",
-     "angolo": "",
-     "atlas": "Egypt",
-     "t": "2026-12-01T13:15+00:00"
-    },
-    {
-     "n": "MIT Technology Review",
-     "p": "US",
-     "c": "Cambridge",
-     "u": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-     "angolo": "",
-     "atlas": "United States of America",
-     "t": "2026-11-30T16:40+00:00"
-    },
-    {
-     "n": "Naharnet",
-     "p": "XX",
-     "c": "Beirut",
-     "u": "https://mobile.naharnet.com/stories/en/324127-all-you-need-to-know-about-today-s-cabinet-session",
-     "angolo": "",
-     "atlas": "Lebanon",
-     "t": "2026-12-01T13:15+02:00"
-    },
-    {
-     "n": "la Repubblica – Tecnologia",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.repubblica.it/tecnologia/2026/12/01/news/crittografia_post_quantistica_claude_standard-425762898/?rss",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-01T11:17+01:00"
-    },
-    {
-     "n": "Geopop",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.geopop.it/perche-la-crittografia-post-quantum-puo-essere-messa-a-rischio-lanalisi-dellai-di-anthropic-e-del-cirg/",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-01T13:30+00:00"
-    }
-   ],
-   "data": "1 dic",
-   "ora": "17:06",
-   "uscita": "17"
-  },
-  {
    "id": "z6b2c9045",
    "sez": "mondo",
    "titolo": "Attacchi russi di giorno su Kyiv uccidono quattro persone",
@@ -1129,7 +1051,7 @@ window.EDIZIONI["2026-12-01-sera"] = {
   },
   {
    "id": "zf9122c0e",
-   "sez": "ingegneria",
+   "sez": "cultura",
    "titolo": "A Miami Beach una sfera a specchi gigante mossa dal vento",
    "orig": "7,000 flickering mirrors set a giant disco ball in motion on miami beach",
    "lead": "Sulla spiaggia di Miami è stata installata un'opera cinetica composta da settemila piccoli specchi che, mossi dalla brezza oceanica, fanno ruotare una enorme sfera simile a una palla da discoteca. L'installazione, firmata dall'artista Christopher Joshua Benton, vuole raccontare come la musica viaggi e si trasformi seguendo i movimenti delle persone nel mondo. L'opera fa parte delle iniziative artistiche che accompagnano la settimana di Art Basel Miami Beach, l'importante fiera d'arte che riunisce gallerie internazionali e un'attenzione crescente verso l'arte digitale. Lo riferisce Designboom.",
@@ -4414,7 +4336,6 @@ window.EDIZIONI["2026-12-01-sera"] = {
   "z4a3be837": "ANSA sottolinea l'assenza del marito Jacques all'interrogatorio di domani.",
   "z4673197b": "ANSA riprende la descrizione ufficiale del colore come tonalità ristoratrice.",
   "zf4b6058d": "Deutsche Welle segnala che il bilancio delle vittime potrebbe ancora aggravarsi.",
-  "zf80ca6a5": "BBC News precisa che il risultato non ha conseguenze sui sistemi di sicurezza attuali.",
   "z6b2c9045": "Al Jazeera collega gli attacchi all'allerta elevata ordinata da Zelensky nelle città ucraine.",
   "zfcffaec6": "The Standard (Kenya) collega l'esonero a ritardi nei pagamenti allo staff tecnico.",
   "z10361b44": "BBC News definisce l'avanzata la più significativa da quando Kabila guida l'alleanza ribelle.",
@@ -4469,7 +4390,6 @@ window.EDIZIONI["2026-12-01-sera"] = {
   "zf3c4b17f": "Da anni la Cisgiordania registra un aumento della violenza dei coloni israeliani contro comunità palestinesi cristiane e musulmane, con attacchi a proprietà, uliveti e luoghi di culto spesso impuniti. Le tensioni si sono intensificate dopo il 7 ottobre 2023, con organizzazioni per i diritti umani che denunciano un clima di impunità crescente nonostante le promesse israeliane di contrastare il fenomeno degli attacchi dei coloni estremisti.",
   "z600d194c": "Le relazioni commerciali tra Washington e Pechino restano segnate da tensioni nonostante i toni distensivi tra Trump e Xi Jinping. Negli ultimi mesi sono emerse controversie su controlli export di semiconduttori, con Nvidia al centro di indagini cinesi per presunte violazioni antitrust. Le autorità americane hanno già espresso preoccupazioni su detenzioni arbitrarie e restrizioni di viaggio imposte a cittadini stranieri in Cina.",
   "z715844d0": "L'amministrazione Trump ha avviato dal gennaio 2025 una delle campagne di deportazione più aggressive della storia recente americana, intensificando i raid dell'ICE in settori come agricoltura, edilizia e ristorazione. Economisti e organizzazioni imprenditoriali hanno progressivamente segnalato carenze di manodopera, chiusure di attività e rallentamenti della crescita in diversi stati, man mano che si accumulavano dati su migliaia di espulsioni mensili.",
-  "zf80ca6a5": "Negli ultimi anni le aziende di intelligenza artificiale hanno intensificato la ricerca su applicazioni dell'AI alla matematica e alla sicurezza informatica, mentre cresce il dibattito su possibili rischi futuri legati a sistemi sempre più avanzati capaci di affrontare problemi complessi come quelli alla base della crittografia.",
   "z6b2c9045": "Negli ultimi mesi gli attacchi russi contro Kyiv e altre città ucraine sono continuati con regolarità, colpendo spesso infrastrutture civili ed energetiche, mentre l'Ucraina ha intensificato le proprie operazioni contro obiettivi militari russi, inclusi i territori occupati, in un conflitto che dura dal 2022.",
   "z10361b44": "Negli ultimi mesi i gruppi ribelli attivi nell'est della Repubblica Democratica del Congo, sostenuti secondo diverse fonti dal Ruanda, hanno guadagnato terreno contro l'esercito governativo, provocando spostamenti di popolazione verso i paesi vicini e crescenti tensioni diplomatiche nella regione dei Grandi Laghi africani.",
   "z9aab8696": "Negli ultimi turni di Premier League le decisioni arbitrali assistite dal VAR sono state più volte al centro di polemiche tra i club di vertice, con allenatori che hanno chiesto maggiore trasparenza nelle valutazioni degli episodi dubbi in area di rigore.",
@@ -5288,13 +5208,6 @@ window.EDIZIONI["2026-12-01-sera"] = {
    ],
    "pt": []
   },
-  "zf80ca6a5": {
-   "n": "San Francisco",
-   "p": [
-    "United States of America"
-   ],
-   "pt": []
-  },
   "z6b2c9045": {
    "n": "Kyiv",
    "p": [
@@ -5674,7 +5587,6 @@ window.EDIZIONI["2026-12-01-sera"] = {
   "z4a3be837": 1,
   "z4673197b": 1,
   "zf4b6058d": 2,
-  "zf80ca6a5": 2,
   "z6b2c9045": 1,
   "zfcffaec6": 2,
   "z10361b44": 1,
