@@ -1155,7 +1155,7 @@ window.EDIZIONI["2026-12-01-sera"] = {
   },
   {
    "id": "zf324e2b0",
-   "sez": "mondo",
+   "sez": "salute",
    "titolo": "Come il cancro mi ha cambiato dopo aver fatto milioni e perso la fortuna, racconta l'imprenditore nigeriano Farooq Oreagba",
    "orig": "How cancer changed me after I made millions, lost my fortune — Farooq Oreagba",
    "lead": "Farooq Oreagba, soprannominato \"King of Steeze\", ha raccontato come sia diventato milionario in dollari a 30 anni, abbia perso la fortuna cinque anni dopo e abbia poi affrontato un cancro che ha cambiato il suo modo di intendere il successo. L'imprenditore nigeriano ha ripercorso la sua storia spiegando come l'esperienza della malattia lo abbia portato a rivedere le priorità della sua vita dopo gli anni di ricchezza e il successivo crollo finanziario. Lo riferisce Premium Times.",
