@@ -1,1 +1,1 @@
-window.COLLEGAMENTI = Object.assign(window.COLLEGAMENTI||{}, {"z726a78f8":[["2026-11-19-sera","z5c482e74","19 nov","Cliff Booth torna al cinema: David Fincher dirige la sceneggiatura di Tarantino"],["2026-11-02-sera","zd9850681","2 nov","Trent Reznor e Atticus Ross di nuovo al lavoro con David Fincher"]]});
+window.COLLEGAMENTI = Object.assign(window.COLLEGAMENTI||{}, {});
