@@ -3013,7 +3013,7 @@ window.EDIZIONI["2026-12-01"] = {
   },
   {
    "id": "z0ee158a9",
-   "sez": "mondo",
+   "sez": "sport",
    "titolo": "Cricket: serie Nuova Zelanda-India si chiude con pareggio per pioggia",
    "orig": "New Zealand-India series drawn as rain washes out second Test",
    "lead": "La serie di test cricket tra Nuova Zelanda e India a Christchurch si conclude in parità per la pioggia. L'India aveva bisogno di 303 punti e la Nuova Zelanda di nove wicket per vincere la partita e la serie, ma il meteo ha interrotto il match.",
