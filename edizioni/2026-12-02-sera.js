@@ -67,39 +67,6 @@ window.EDIZIONI["2026-12-02-sera"] = {
    "uscita": "17"
   },
   {
-   "id": "z83f7d8af",
-   "sez": "italia",
-   "titolo": "Manovra, verso l'intesa in maggioranza sul condono edilizio",
-   "orig": "Manovra, verso l'intesa in maggioranza sul condono",
-   "lead": "Roma – Nella maggioranza di governo si sta delineando un accordo sul condono edilizio previsto dalla manovra, basato sul silenzio-assenso e su una proroga dei termini per i Comuni fino al 2028. Restano da limare alcuni dettagli sulla proposta avanzata dal ministero delle Infrastrutture e dei Trasporti, ma secondo fonti parlamentari c'è un sostanziale via libera. Lo riferiscono ANSA e Rai News.",
-   "more": [
-    "Il condono edilizio è uno strumento che consente di sanare abusi edilizi minori attraverso il pagamento di sanzioni, spesso oggetto di dibattito politico tra chi lo considera necessario per regolarizzare situazioni pregresse e chi teme incentivi a nuovi abusi."
-   ],
-   "fonti": [
-    {
-     "n": "ANSA",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.ansa.it/sito/notizie/politica/2026/12/02/manovra-verso-lintesa-in-maggioranza-sul-condono_b87587e7-c57b-4fb2-bb83-a61dee427ef9.html",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-02T14:40+01:00"
-    },
-    {
-     "n": "Rai News",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.rainews.it/articoli/ultimora/verso-intesa-in-maggioranza-sul-condono-7e5eb5f4-b59c-4636-bdcb-2b45a063adee.html",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-02T15:00+00:00"
-    }
-   ],
-   "data": "2 dic",
-   "ora": "17:05",
-   "uscita": "17"
-  },
-  {
    "id": "zf4675e10",
    "sez": "mondo",
    "titolo": "Elezioni in Victoria, spoglio complicato dalla fine del bipartitismo",
@@ -189,39 +156,6 @@ window.EDIZIONI["2026-12-02-sera"] = {
      "angolo": "",
      "atlas": "Qatar",
      "t": "2026-12-02T14:11+00:00"
-    }
-   ],
-   "data": "2 dic",
-   "ora": "17:05",
-   "uscita": "17"
-  },
-  {
-   "id": "z01ac9c58",
-   "sez": "mondo",
-   "titolo": "Nuove alluvioni colpiscono le famiglie sfollate a Gaza",
-   "orig": "Displaced families seek shelter from another storm as flooding hits Gaza",
-   "lead": "Doha – Le famiglie sfollate a Gaza cercano riparo da un'altra tempesta, temendo una nuova notte di allagamenti dopo che le piogge intense hanno esposto i pericoli della vita nelle tende. Lo riferisce Al Jazeera.",
-   "more": [
-    "Le condizioni climatiche invernali aggravano la situazione umanitaria nella Striscia di Gaza, dove le infrastrutture di drenaggio sono danneggiate e la popolazione sfollata non dispone di ripari adeguati."
-   ],
-   "fonti": [
-    {
-     "n": "Al Jazeera",
-     "p": "QA",
-     "c": "Doha",
-     "u": "https://www.aljazeera.com/features/2026/12/2/displaced-families-seek-shelter-from-another-storm-as-flooding-hits-gaza",
-     "angolo": "",
-     "atlas": "Qatar",
-     "t": "2026-12-02T12:47+00:00"
-    },
-    {
-     "n": "Al Jazeera",
-     "p": "QA",
-     "c": "Doha",
-     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/2/floods-in-gaza-leave-families-facing-harsh-tent-conditions",
-     "angolo": "",
-     "atlas": "Qatar",
-     "t": "2026-12-02T13:00+00:00"
     }
    ],
    "data": "2 dic",
@@ -2206,7 +2140,7 @@ window.EDIZIONI["2026-12-02-sera"] = {
   },
   {
    "id": "zc97696e7",
-   "sez": "mondo",
+   "sez": "economia",
    "titolo": "Senegal, Diomaye Faye chiede di trasformare gli idrocarburi in ricchezza produttiva",
    "orig": "Le Président Diomaye Faye appelle à transformer les découvertes hydrocarbures en richesse productive",
    "lead": "Il presidente senegalese Bassirou Diomaye Faye, aprendo il vertice MSGBC Oil, Gas & Power 2026, ha chiesto di andare oltre la semplice estrazione delle risorse di petrolio e gas per farne un motore di sovranità economica, industrializzazione e prosperità collettiva. Faye ha anche dedicato parte del discorso al recente naufragio di una piroga partita da Bargny, vicino Dakar, con migranti diretti verso le Canarie, parlando di \"lutto nazionale\" e respingendo ogni \"fatalità\" sulla tragedia migratoria. Lo riferisce Le Soleil.",
@@ -2339,7 +2273,7 @@ window.EDIZIONI["2026-12-02-sera"] = {
   },
   {
    "id": "zf238d382",
-   "sez": "mondo",
+   "sez": "economia",
    "titolo": "BAD investe 10 milioni di euro in Scanning Systems per mercato africano",
    "orig": "Marché unique africain : Avec la BAD à son capital, Scanning Systems redouble d'ambitions pour doper le commerce transfrontalier",
    "lead": "La Banca africana di sviluppo approva un investimento di 10 milioni di euro in Scanning Systems, società ivoriana specializzata in posticontrollo affiancati, per facilitare gli scambi commerciali transfrontalieri in Africa. L'operazione mira a fluidificare il commercio nel mercato unico africano. Lo riferisce Lefaso.net.",
@@ -2436,7 +2370,7 @@ window.EDIZIONI["2026-12-02-sera"] = {
   },
   {
    "id": "zceea91b5",
-   "sez": "mondo",
+   "sez": "sport",
    "titolo": "Cerimonia di premiazione CAF Awards 2026 a Lagos",
    "orig": "CAF Awards 2026 live: Winners, reactions and latest news",
    "lead": "La Confederazione africana di calcio assegna i suoi premi 2026 a Lagos, Nigeria. La cerimonia di premiazione riconosce i migliori calciatori e allenatori del continente nella stagione appena conclusa, con l'annuncio dei vincitori e le relative reazioni. Lo riferisce Al Jazeera.",
@@ -4532,6 +4466,24 @@ window.EDIZIONI["2026-12-02-sera"] = {
      "angolo": "",
      "atlas": "Qatar",
      "t": "2026-12-02T10:10+00:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/features/2026/12/2/displaced-families-seek-shelter-from-another-storm-as-flooding-hits-gaza",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-02T12:47+00:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/2/floods-in-gaza-leave-families-facing-harsh-tent-conditions",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-02T13:00+00:00"
     }
    ],
    "data": "2 dic",
@@ -4762,12 +4714,10 @@ window.EDIZIONI["2026-12-02-sera"] = {
   "z7af045ad": "Le Soleil comunica i dati ufficiali sulla massa salariale del settore moderno senegalese.",
   "z8964d593": "ANSA e Rai News riportano lo scontro diretto tra i feriti e la proprietaria durante l'interrogatorio.",
   "zed55ae98": "ANSA e Rai News segnalano la richiesta della Guardia Civil di indagare sui rapporti del premier con due ex esponenti socialisti.",
-  "z83f7d8af": "ANSA e Rai News indicano un accordo di maggioranza quasi definito sul condono previsto dalla manovra.",
   "zf4675e10": "The Guardian sottolinea come l'erosione del bipartitismo stia complicando il conteggio dei voti in Victoria.",
   "z30995343": "The Guardian riporta i risultati della simulazione IISS sulle capacità difensive dell'Estonia.",
   "z9aa048be": "Al Jazeera segnala l'appello di Netanyahu per proteste contro i suoi oppositori politici.",
   "z4339a25a": "Al Jazeera documenta l'uso di drone israeliani da parte della polizia albanese contro i manifestanti.",
-  "z01ac9c58": "Al Jazeera segnala la paura delle famiglie sfollate per una nuova tempesta a Gaza.",
   "z9f53bba4": "Al Jazeera e altre testate riportano l'allarme di Rubio sui rischi di un conflitto più ampio.",
   "zd395c090": "BBC News e Haaretz osservano la crescita di Vox come segnale di un cambiamento nell'atteggiamento europeo verso l'estrema destra.",
   "zf115b06a": "Bhutan Broadcasting Service riporta le critiche dei membri del Consiglio nazionale sulla norma degli affitti.",
@@ -5564,13 +5514,6 @@ window.EDIZIONI["2026-12-02-sera"] = {
    ],
    "pt": []
   },
-  "z83f7d8af": {
-   "n": "Roma",
-   "p": [
-    "Italy"
-   ],
-   "pt": []
-  },
   "zf4675e10": {
    "n": "Victoria",
    "p": [
@@ -5596,13 +5539,6 @@ window.EDIZIONI["2026-12-02-sera"] = {
    "n": "Tirana",
    "p": [
     "Albania"
-   ],
-   "pt": []
-  },
-  "z01ac9c58": {
-   "n": "Striscia di Gaza",
-   "p": [
-    "Palestine"
    ],
    "pt": []
   },
@@ -6096,12 +6032,10 @@ window.EDIZIONI["2026-12-02-sera"] = {
   "z7af045ad": 1,
   "z8964d593": 2,
   "zed55ae98": 2,
-  "z83f7d8af": 2,
   "zf4675e10": 1,
   "z30995343": 1,
   "z9aa048be": 1,
   "z4339a25a": 1,
-  "z01ac9c58": 1,
   "z9f53bba4": 3,
   "zd395c090": 3,
   "zf115b06a": 1,
