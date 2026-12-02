@@ -1,1 +1,1 @@
-window.COLLEGAMENTI = Object.assign(window.COLLEGAMENTI||{}, {});
+window.COLLEGAMENTI = Object.assign(window.COLLEGAMENTI||{}, {"ze603191f":[["2026-12-01","z39e0d95c","1 dic","Garlasco: la Procura generale chiede la revisione del processo contro Stasi"]],"z07cc7171":[["2026-11-14-sera","z38f9f5f1","14 nov","Kazakistan, il presidente Tokayev interviene contro la corruzione dopo gli arresti nei vertici statali"]]});
