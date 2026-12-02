@@ -565,7 +565,7 @@ window.EDIZIONI["2026-12-02-sera"] = {
   },
   {
    "id": "z8717f588",
-   "sez": "ingegneria",
+   "sez": "economia",
    "titolo": "Prada cambia nome in 1913 Group",
    "orig": "Prada Group changes name to 1913 Group to \"reflect the evolution of the group\"",
    "lead": "Il gruppo italiano del lusso Prada ha annunciato di aver cambiato nome in \"1913 Group\", con effetto immediato, prendendo il nome dall'anno di fondazione dell'azienda. La società ha spiegato che il cambiamento riflette l'evoluzione del gruppo, nel quadro di una strategia orientata all'espansione multimarca globale e a un ridimensionamento delle attività in Cina.",
