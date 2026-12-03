@@ -3,6 +3,322 @@ window.EDIZIONI["2026-12-03-sera"] = {
  "tipo": "sera",
  "news": [
   {
+   "id": "z382e2f2e",
+   "sez": "tech",
+   "titolo": "Jensen Huang ammette smuggling di chip Nvidia verso la Cina",
+   "orig": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain",
+   "lead": "Il fondatore e amministratore delegato di Nvidia, Jensen Huang, ha testimoniato per la prima volta pubblicamente davanti al Senato statunitense dopo la sua reintegrazione, ammettendo che ritiene probabile il contrabbando di computer con chip Nvidia verso la Cina attraverso «falle» nella catena di fornitura. Huang non aveva informato il consiglio di amministrazione di una relazione extraconiugale con una presunta spia cinese. L'audizione arriva in un momento di forte scrutinio sulla sicurezza nazionale e sui controlli alle esportazioni di tecnologia avanzata verso Pechino.",
+   "more": [
+    "Gli Stati Uniti limitano da anni l'esportazione verso la Cina dei chip più avanzati per intelligenza artificiale, temendo un loro uso in ambito militare o di sorveglianza. Le accuse di contrabbando riguardano reti che eludono questi controlli facendo transitare l'hardware attraverso paesi terzi prima di farlo arrivare in territorio cinese."
+   ],
+   "fonti": [
+    {
+     "n": "Deutsche Welle",
+     "p": "DE",
+     "c": "Bonn",
+     "u": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-03T14:57+00:00"
+    },
+    {
+     "n": "PBS NewsHour",
+     "p": "US",
+     "c": "Arlington",
+     "u": "https://www.pbs.org/newshour/politics/watch-jensen-huang-admits-he-now-believes-computers-with-nvidia-chips-are-being-smuggled",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-03T13:13-05:00"
+    },
+    {
+     "n": "CBC News",
+     "p": "XX",
+     "c": "Toronto",
+     "u": "https://www.cbc.ca/news/world/livestory/nvidia-jensen-huang-us-senate-committee-testimony-alice-spy-9.7444733?cmp=rss",
+     "angolo": "",
+     "atlas": "Canada",
+     "t": "2026-12-03T09:00-05:00"
+    },
+    {
+     "n": "The Globe and Mail",
+     "p": "XX",
+     "c": "Toronto",
+     "u": "https://www.theglobeandmail.com/business/article-nvidia-jensen-huang-testify-ai-chip-exports/",
+     "angolo": "",
+     "atlas": "Canada",
+     "t": "2026-12-03T11:36+00:00"
+    },
+    {
+     "n": "Dawn",
+     "p": "XX",
+     "c": "Karachi",
+     "u": "https://www.dawn.com/news/2048797/nvidia-boss-concedes-in-us-senate-grilling-that-top-chips-were-smuggled",
+     "angolo": "",
+     "atlas": "Pakistan",
+     "t": "2026-12-03T21:53+05:00"
+    },
+    {
+     "n": "Stuff NZ",
+     "p": "XX",
+     "c": "Wellington",
+     "u": "https://www.stuff.co.nz/world-news/361067097/jensen-huang-concedes-nvidia-chips-have-been-smuggled",
+     "angolo": "",
+     "atlas": "New Zealand",
+     "t": "2026-12-03T17:22+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "20:42",
+   "uscita": "sera"
+  },
+  {
+   "id": "zefe8a638",
+   "sez": "prima",
+   "titolo": "Trump nega di voler licenziare il segretario alla Difesa Hegseth",
+   "orig": "Trump denies planning to fire ‘smart’ and ‘tough’ defence secretary Hegseth",
+   "lead": "Il presidente statunitense Donald Trump ha smentito indiscrezioni secondo cui starebbe considerando di licenziare il segretario alla Difesa Pete Hegseth, definendo la notizia «falsa e completamente infondata». Trump ha detto di essere «molto contento» dell'ex ufficiale della Guardia Nazionale ed ex conduttore di Fox News, descrivendolo come «intelligente» e «tosto». La vicenda arriva mentre un deputato repubblicano ha tentato, senza successo, di avviare una procedura di impeachment nei confronti di Hegseth, che resta sotto forte pressione politica a Washington.",
+   "more": [
+    "Pete Hegseth, ex conduttore televisivo diventato capo del Pentagono nell'amministrazione Trump, è stato spesso al centro di controversie per le sue scelte e dichiarazioni, suscitando critiche bipartisan negli Stati Uniti e dubbi sulla sua permanenza nell'incarico."
+   ],
+   "fonti": [
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2026/12/3/trump-denies-planning-to-fire-smart-and-tough-defence-secretary-hegseth",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-03T15:42+00:00"
+    },
+    {
+     "n": "NZZ",
+     "p": "XX",
+     "c": "Zurigo",
+     "u": "https://www.nzz.ch/international/die-usa-nach-den-midterms-gericht-erlaubt-militaerhinrichtung-in-texas-wieder-erschiessung-fuer-donnerstag-geplant-ld.10056111",
+     "angolo": "",
+     "atlas": "Switzerland",
+     "t": "2026-12-03T17:35+00:00"
+    },
+    {
+     "n": "Der Standard",
+     "p": "XX",
+     "c": "Vienna",
+     "u": "https://www.derstandard.at/story/3000000352437/24-jaehrige-wollte-sich-nach-konzert-auf-k-o-tropfen-testen-lassen-spital-wies-sie-ab?ref=rss",
+     "angolo": "",
+     "atlas": "Austria",
+     "t": "2026-12-03T13:37+00:00"
+    },
+    {
+     "n": "South China Morning Post",
+     "p": "XX",
+     "c": "Hong Kong",
+     "u": "https://www.scmp.com/news/world/united-states-canada/article/3376777/trump-denies-planning-sack-bad-ass-defence-chief-hegseth",
+     "angolo": "",
+     "atlas": "China",
+     "t": "2026-12-03T15:35+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "20:42",
+   "uscita": "sera",
+   "sez_prima": "mondo",
+   "riempimento": true
+  },
+  {
+   "id": "z2cd41271",
+   "sez": "economia",
+   "titolo": "San Marino, ASDICO chiede un incontro su tariffe sociali respinte e importi oltre soglia",
+   "orig": "Tariffe sociali, ASDICO chiede un incontro sulle domande respinte e sugli importi oltre soglia",
+   "lead": "L'associazione sanmarinese ASDICO ha chiesto un incontro alle autorità competenti per discutere delle domande di tariffe sociali respinte e dei casi in cui gli importi superano la soglia prevista. La richiesta riguarda famiglie e utenti che si sono visti negare l'accesso a questi sconti o si trovano in situazioni economiche sopra i limiti stabiliti dalle norme vigenti. Lo riferisce San Marino RTV.",
+   "more": [
+    "Le tariffe sociali sono riduzioni applicate a servizi come energia o acqua per famiglie con reddito basso, calcolate in base a soglie economiche. Le domande respinte avvengono spesso quando il nucleo familiare supera i parametri previsti o presenta documentazione incompleta, generando contestazioni da parte di associazioni di consumatori."
+   ],
+   "fonti": [
+    {
+     "n": "San Marino RTV",
+     "p": "XX",
+     "c": "San Marino",
+     "u": "https://www.sanmarinortv.sm/news/comunicati-c9/tariffe-sociali-asdico-chiede-un-incontro-sulle-domande-respinte-e-sugli-importi-oltre-soglia-a299399",
+     "angolo": "",
+     "atlas": "San Marino",
+     "t": "2026-12-03T05:55+01:00"
+    },
+    {
+     "n": "Orizzonte Scuola",
+     "p": "IT",
+     "c": "Italia",
+     "u": "https://www.orizzontescuola.it/alunno-scivola-nel-cortile-bagnato-a-scuola-chiede-22mila-euro-di-danni-ma-perde-la-causa-e-paga-oltre-3mila-euro-di-spese/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T18:59+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "20:42",
+   "uscita": "sera"
+  },
+  {
+   "id": "zf62040d0",
+   "sez": "italia",
+   "titolo": "Futuro Nazionale candida Giannini a sindaco di Roma, sottraendolo alla Lega",
+   "orig": "Futuro Nazionale candida Daniele Giannini a sindaco di Roma: scippo di Vannacci alla Lega",
+   "lead": "Il movimento Futuro Nazionale, guidato da Roberto Vannacci, ha annunciato la candidatura di Daniele Giannini a sindaco di Roma, sottraendo di fatto un nome alla Lega. Giannini, ex consigliere del Carroccio in Regione Lazio, è attualmente capo segreteria dell'assessore leghista Pasquale Ciacciarelli nella giunta guidata da Francesco Rocca, e non si è ancora dimesso dall'incarico. Vannacci ha confermato la scelta lasciando intendere che avrebbe partecipato ad Atreju, la kermesse organizzata da Fratelli d'Italia, definendo l'invito «nella logica» degli eventi politici in corso.",
+   "more": [
+    "Futuro Nazionale è il movimento politico fondato dal generale Roberto Vannacci dopo la sua elezione al Parlamento europeo. La vicenda si inserisce nelle tensioni tra i partiti della coalizione di centrodestra sulla scelta dei candidati sindaco nelle principali città italiane, in vista delle prossime elezioni amministrative a Roma."
+   ],
+   "fonti": [
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://roma.repubblica.it/cronaca/2026/12/03/news/futuro_nazionale_vannacci_daniele_giannini_candidato_sindaco_roma-425769973/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T18:11+00:00"
+    },
+    {
+     "n": "Il Messaggero – Roma",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ilmessaggero.it/roma/politica/elezioni_roma_candidato_sindaco_vannacci_chi_e-9929614.html",
+     "angolo": "",
+     "atlas": "Italy"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "20:42",
+   "uscita": "sera"
+  },
+  {
+   "id": "z93275c8c",
+   "sez": "spazio",
+   "titolo": "Artemis II: come Patricia Ortiz ha lavorato sulla sicurezza dello scudo termico di Orion",
+   "orig": "I Am Artemis: Patricia Ortiz",
+   "lead": "Patricia Ortiz, oggi a capo dei progetti spaziali e delle partnership presso il Centro di volo Armstrong della NASA, ha guidato il team che ha progettato un sistema per raccogliere dati sulle radiazioni durante il rientro nell'atmosfera terrestre della capsula Orion, nel corso del test storico della missione Artemis II. Il suo lavoro è stato dedicato in particolare al monitoraggio dello scudo termico durante il rientro, con l'obiettivo di migliorare la sicurezza degli astronauti nelle future missioni lunari previste dal programma Artemis. Lo riferisce la NASA.",
+   "more": [
+    "Artemis II è la missione del programma spaziale statunitense volta a riportare astronauti in orbita lunare dopo decenni, in preparazione a un futuro allunaggio con equipaggio. Lo scudo termico della capsula Orion deve resistere a temperature estreme durante il rientro nell'atmosfera, rendendo cruciale la raccolta di dati per migliorare la sicurezza dei viaggi spaziali umani."
+   ],
+   "fonti": [
+    {
+     "n": "Nasa",
+     "p": "US",
+     "c": "Washington",
+     "u": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-03T17:00+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "20:42",
+   "uscita": "sera"
+  },
+  {
+   "id": "z232647f2",
+   "sez": "cultura",
+   "titolo": "All'asta le lettere che svelano l'amore di Jackie Kennedy per gli abiti Chanel",
+   "orig": "L'amore di Jackie Kennedy per gli abiti Chanel, le lettere che lo provano all'asta",
+   "lead": "Un lotto di lettere messe all'asta rivela la passione di Jacqueline Kennedy per gli abiti firmati Chanel, un'inclinazione che l'ex first lady statunitense teneva nascosta al pubblico americano grazie alla complicità di un'amica italiana. Per le apparizioni ufficiali negli Stati Uniti, infatti, Jackie Kennedy scelse di indossare abiti «made in Usa», per motivi di immagine politica, pur mantenendo un legame personale con la moda francese. Lo riferisce ANSA.",
+   "more": [
+    "Jacqueline Kennedy, moglie del presidente statunitense John F. Kennedy, è stata un'icona di stile negli anni Sessanta. La sua scelta di indossare abiti americani in pubblico, nonostante il gusto per la moda europea, rispondeva anche a esigenze diplomatiche e di immagine durante la Guerra Fredda, quando promuovere l'industria tessile nazionale aveva un valore anche politico."
+   ],
+   "fonti": [
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/canale_lifestyle/notizie/moda/2026/12/02/lamore-di-jackie-kennedy-per-gli-abiti-chanel-le-lettere-che-lo-provano_0386355f-7d84-48af-94ab-788bd785dff4.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T19:29+01:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "20:42",
+   "uscita": "sera"
+  },
+  {
+   "id": "zf7c0984e",
+   "sez": "adolescenti",
+   "titolo": "Assegno di inclusione, assegno unico e Carta Dedicata a te: il calendario dei pagamenti INPS di dicembre",
+   "orig": "Assegno di inclusione, Assegno unico e Carta “Dedicata a te”: pagamenti anticipati a dicembre e scadenze. Il calendario INPS",
+   "lead": "L'INPS ha diffuso il calendario dei pagamenti di dicembre 2026 per le famiglie beneficiarie di misure di sostegno al reddito, tra cui l'assegno di inclusione, l'assegno unico e la Carta «Dedicata a te». In vista delle festività natalizie, alcuni pagamenti saranno anticipati rispetto alle scadenze abituali, mentre per la Carta «Dedicata a te» è fissata una scadenza da rispettare per non perdere il contributo di 500 euro destinato alle famiglie con reddito basso. Lo riferisce Orizzonte Scuola.",
+   "more": [
+    "L'assegno di inclusione e l'assegno unico sono misure italiane di sostegno al reddito per famiglie in difficoltà economica o con figli a carico, mentre la Carta «Dedicata a te» è un contributo una tantum pensato per l'acquisto di beni alimentari di prima necessità, erogato dai Comuni alle famiglie con determinati requisiti ISEE."
+   ],
+   "fonti": [
+    {
+     "n": "Orizzonte Scuola",
+     "p": "IT",
+     "c": "Italia",
+     "u": "https://www.orizzontescuola.it/assegno-di-inclusione-assegno-unico-e-carta-dedicata-a-te-pagamenti-anticipati-a-dicembre-e-scadenze-il-calendario-inps/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T18:24+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "20:42",
+   "uscita": "sera",
+   "sub": "giochi"
+  },
+  {
+   "id": "zff17a7c7",
+   "sez": "economia",
+   "titolo": "La Banca centrale ucraina passerà dal dollaro all'euro come valuta di riferimento",
+   "orig": "Ukraine's National Bank to switch from dollar to euro as reference currency amid EU push",
+   "lead": "La Banca nazionale dell'Ucraina ha annunciato l'intenzione di sostituire il dollaro statunitense con l'euro come valuta di riferimento, in linea con il percorso di integrazione europea del paese. Secondo la banca centrale, l'euro rifletterebbe meglio la struttura dell'economia ucraina, sempre più legata ai rapporti commerciali con l'Unione Europea. La decisione segna un passo simbolico nel percorso di avvicinamento di Kiev a Bruxelles, mentre il paese continua a cercare sostegno economico internazionale nel contesto della guerra con la Russia. Lo riferisce The Kyiv Independent.",
+   "more": [
+    "La valuta di riferimento usata da una banca centrale serve a calcolare tassi di cambio e riserve. Il passaggio dal dollaro all'euro riflette il crescente peso dell'Unione Europea come principale partner commerciale e finanziario dell'Ucraina, paese candidato all'adesione all'UE dal 2022."
+   ],
+   "fonti": [
+    {
+     "n": "The Kyiv Independent",
+     "p": "XX",
+     "c": "Kyiv",
+     "u": "https://kyivindependent.com/ukraines-national-bank-to-switch-from-dollar-to-euro-as-reference-currency-amid-eu-push/",
+     "angolo": "",
+     "atlas": "Ukraine",
+     "t": "2026-12-03T17:31+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "20:42",
+   "uscita": "sera"
+  },
+  {
+   "id": "ze3546f5e",
+   "sez": "dibattito",
+   "titolo": "Tredici paesi UE chiedono che le aziende di intelligenza artificiale paghino gli autori",
+   "orig": "13 EU countries call for AI companies to pay creators",
+   "lead": "Tredici paesi dell'Unione Europea, guidati dalla Germania, chiedono una revisione delle norme sul diritto d'autore per obbligare le aziende di intelligenza artificiale a pagare i creatori di contenuti usati per addestrare i loro modelli. La richiesta nasce dalla preoccupazione che testi, immagini e altre opere protette vengano impiegati senza compenso dalle aziende tecnologiche per sviluppare sistemi di intelligenza artificiale sempre più sofisticati. L'Unione Europea ha già adottato nel 2024 una legge pionieristica sull'intelligenza artificiale, che impone ai sistemi di rispettare la normativa sul diritto d'autore.",
+   "more": [
+    "Le aziende di intelligenza artificiale generativa addestrano i loro sistemi analizzando enormi quantità di testi, immagini e altri contenuti disponibili online, spesso senza il consenso esplicito o un compenso per chi li ha creati. Il tema del diritto d'autore applicato all'IA è oggetto di dibattito e contenziosi legali in diversi paesi, con editori, scrittori e artisti che chiedono tutele più forti."
+   ],
+   "fonti": [
+    {
+     "n": "The Punch",
+     "p": "XX",
+     "c": "Lagos",
+     "u": "https://punchng.com/13-eu-countries-call-for-ai-companies-to-pay-creators/?utm_source=rss.punchng.com&utm_medium=web",
+     "angolo": "",
+     "atlas": "Nigeria"
+    },
+    {
+     "n": "Citizen Digital",
+     "p": "XX",
+     "c": "Nairobi",
+     "u": "https://citizen.digital/article/13-eu-countries-call-for-ai-companies-to-pay-creators-n395041",
+     "angolo": "",
+     "atlas": "Kenya",
+     "t": "2026-12-03T17:34+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "20:42",
+   "uscita": "sera"
+  },
+  {
    "id": "z9bcb3269",
    "sez": "mondo",
    "titolo": "Senegal, Fatoumata Ly nominata alla guida della Divisione contro l'Aids e le IST",
@@ -306,7 +622,7 @@ window.EDIZIONI["2026-12-03-sera"] = {
   },
   {
    "id": "zf5948ac7",
-   "sez": "prima",
+   "sez": "mondo",
    "titolo": "Australia, un lavoratore su tre subisce abusi informatici o spionaggio sul posto di lavoro",
    "orig": "Fake nudes and spying: a third of workers experienced tech-facilitated abuse in past three years, eSafety finds",
    "lead": "Secondo un'indagine della commissione australiana per la sicurezza online, un lavoratore su tre ha subito abusi mediante tecnologie o spionaggio aziendale negli ultimi tre anni.",
@@ -333,9 +649,7 @@ window.EDIZIONI["2026-12-03-sera"] = {
    ],
    "data": "3 dic",
    "ora": "20:28",
-   "uscita": "sera",
-   "sez_prima": "mondo",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "z47f604fa",
@@ -574,7 +888,7 @@ window.EDIZIONI["2026-12-03-sera"] = {
   },
   {
    "id": "z645ceb9c",
-   "sez": "prima",
+   "sez": "mondo",
    "titolo": "Francia, Le Pen promette di revocare il riconoscimento dello Stato palestinese",
    "orig": "Le Pen vows to revoke France’s recognition of Palestinian state if elected",
    "lead": "La leader dell'estrema destra francese Marine Le Pen ha dichiarato che, in caso di vittoria alle elezioni presidenziali del 2027, revocherà l'eventuale riconoscimento dello Stato di Palestina da parte della Francia. I sondaggi la indicano come favorita nella corsa alla presidenza dell'Eliseo.",
@@ -601,9 +915,7 @@ window.EDIZIONI["2026-12-03-sera"] = {
    ],
    "data": "3 dic",
    "ora": "20:28",
-   "uscita": "sera",
-   "sez_prima": "mondo",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "za9cd6b45",
@@ -1360,28 +1672,6 @@ window.EDIZIONI["2026-12-03-sera"] = {
    "uscita": "sera"
   },
   {
-   "id": "z16da264d",
-   "sez": "mondo",
-   "titolo": "L'UE valuta una stretta sui visti per i cittadini russi",
-   "orig": "Russians got more EU visas in 2025 than the year before. Now Europe wants to reverse that.",
-   "lead": "I ministri dell'Interno dell'Unione Europea hanno concordato di rafforzare i controlli sulle domande di visto dei cittadini russi e di imporre restrizioni più severe sui viaggi non essenziali, inclusi turismo e spostamenti di atleti, dopo un aumento dei visti rilasciati nel 2025. Lo riferisce Meduza.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "Meduza",
-     "p": "XX",
-     "c": "Riga (in esilio)",
-     "u": "https://meduza.io/en/news/2026/12/03/russians-got-more-eu-visas-in-2025-than-the-year-before-now-europe-wants-to-reverse-that",
-     "angolo": "",
-     "atlas": "Russia",
-     "t": "2026-12-03T20:50+03:00"
-    }
-   ],
-   "data": "3 dic",
-   "ora": "20:28",
-   "uscita": "sera"
-  },
-  {
    "id": "z7ffdab88",
    "sez": "mondo",
    "titolo": "Serbia, arrestati due russi per riciclaggio di criptovalute",
@@ -1556,39 +1846,6 @@ window.EDIZIONI["2026-12-03-sera"] = {
    "uscita": "sera"
   },
   {
-   "id": "zfb620359",
-   "sez": "salute",
-   "titolo": "Tumore al pancreas, via libera di Aifa al nuovo farmaco",
-   "orig": "Angelica, negli Usa per il tumore al pancreas: “Col farmaco in Italia potrei tornare da mio figlio”",
-   "lead": "L'Agenzia italiana del farmaco ha autorizzato la rimborsabilità a carico del Servizio sanitario nazionale di una nuova terapia contro il tumore al pancreas per i pazienti eleggibili. La decisione riguarda il daraxonrasib, un medicinale per il quale diversi pazienti si erano trasferiti all'estero, come il caso di una donna italiana recatasi a New York grazie a una raccolta fondi per accedere alle cure.",
-   "more": [
-    "L'accesso a farmaci oncologici innovativi dipende dall'approvazione degli enti regolatori, che ne valutano efficacia clinica e sicurezza prima di consentirne la prescrizione e la copertura da parte della sanità pubblica."
-   ],
-   "fonti": [
-    {
-     "n": "la Repubblica",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.repubblica.it/cronaca/2026/12/03/news/tumore_al_pancreas_farmaco_angelica_pasculli_intervista-425769868/",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-03T17:30+00:00"
-    },
-    {
-     "n": "Rai News",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.rainews.it/articoli/ultimora/tumore-pancreas-ok-aifa-a-nuovo-farmaco-47bca4b8-7b52-4574-93bc-dad9675384ea.html",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-03T11:58+00:00"
-    }
-   ],
-   "data": "3 dic",
-   "ora": "20:17",
-   "uscita": "sera"
-  },
-  {
    "id": "z1e5cb31f",
    "sez": "prima",
    "titolo": "Alluvione a Gaza, allagate ventimila tende e muore un bambino",
@@ -1642,6 +1899,15 @@ window.EDIZIONI["2026-12-03-sera"] = {
      "angolo": "",
      "atlas": "Italy",
      "t": "2026-12-03T19:20+01:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-03T09:21+00:00"
     }
    ],
    "data": "3 dic",
@@ -1693,13 +1959,38 @@ window.EDIZIONI["2026-12-03-sera"] = {
      "angolo": "",
      "atlas": "France",
      "t": "2026-12-03T19:04+01:00"
+    },
+    {
+     "n": "The Kyiv Independent",
+     "p": "XX",
+     "c": "Kyiv",
+     "u": "https://kyivindependent.com/fact-check-russia-turns-fake-macron-burnham-call-into-kaliningrad-war-scare/",
+     "angolo": "",
+     "atlas": "Ukraine",
+     "t": "2026-12-03T15:42+00:00"
+    },
+    {
+     "n": "TASS",
+     "p": "XX",
+     "c": "Mosca",
+     "u": "https://tass.com/politics/2229197",
+     "angolo": "",
+     "atlas": "Russia",
+     "t": "2026-12-03T18:31+03:00"
+    },
+    {
+     "n": "TASS",
+     "p": "XX",
+     "c": "Mosca",
+     "u": "https://tass.com/politics/2229183",
+     "angolo": "",
+     "atlas": "Russia",
+     "t": "2026-12-03T18:19+03:00"
     }
    ],
    "data": "3 dic",
    "ora": "20:17",
-   "uscita": "sera",
-   "sez_prima": "mondo",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "z70816938",
@@ -2024,7 +2315,7 @@ window.EDIZIONI["2026-12-03-sera"] = {
   },
   {
    "id": "zad9c5385",
-   "sez": "prima",
+   "sez": "italia",
    "titolo": "Lega, Salvini nomina la nuova segreteria politica e tre vicesegretari",
    "orig": "Salvini ha nominato la nuova “segreteria politica” e i nuovi vicesegretari della Lega",
    "lead": "Il segretario della Lega Matteo Salvini ha formalizzato la composizione della nuova segreteria politica durante il consiglio federale riunito a Milano. L'organigramma conferma un vertice fedele alla linea del leader, con tre vicesegretari rappresentati da Claudio Durigon, Silvia Sardone e Anna Maria Cisint. All'interno della segreteria politica entra a far parte anche il ministro dell'Economia Giancarlo Giorgetti assieme ad altri dirigenti di primo piano.",
@@ -2062,9 +2353,7 @@ window.EDIZIONI["2026-12-03-sera"] = {
    ],
    "data": "3 dic",
    "ora": "20:17",
-   "uscita": "sera",
-   "sez_prima": "italia",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "zb923c437",
@@ -2187,30 +2476,6 @@ window.EDIZIONI["2026-12-03-sera"] = {
    "uscita": "sera"
   },
   {
-   "id": "z50d6893f",
-   "sez": "musica",
-   "titolo": "Classifiche Amazon Music 2026: Olly è l'artista più ascoltato, Samurai Jay in vetta ai singoli",
-   "orig": "Classifiche Amazon Music 2026: domina Olly, ma la canzone più ascoltata è di Samurai Jay",
-   "lead": "Amazon Music ha reso note le classifiche relative al 2026 per l'Italia e a livello internazionale. Nel nostro Paese, il cantante Olly risulta l'artista più riprodotto sulla piattaforma, mentre la canzone più ascoltata in assoluto è \"Ossessione\", brano realizzato da Samurai Jay insieme a Vito Salamanca. La graduatoria dedicata agli album vede invece al primo posto \"Tutto è possibile\" del rapper Geolier. A livello globale la classifica registra il primato della cantautrice statunitense Taylor Swift, affiancata dai riscontri ottenuti dall'artista country Ella Langley. Lo riferisce OndaRock.",
-   "more": [
-    "Le piattaforme di streaming musicale tracciano annualmente le preferenze d'ascolto degli utenti, fornendo indicatori significativi sulle tendenze di consumo e sulla popolarità dei brani del panorama discografico contemporaneo. Le classifiche annuali riflettono l'impatto dei generi urbani e pop sia sul mercato nazionale sia su quello globale."
-   ],
-   "fonti": [
-    {
-     "n": "OndaRock",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.ondarock.it/news/classifiche-amazon-music-2026-olly-canzone-piu-ascoltata-samurai-jay/",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-03T16:22+00:00"
-    }
-   ],
-   "data": "3 dic",
-   "ora": "20:17",
-   "uscita": "sera"
-  },
-  {
    "id": "zc4c46c4b",
    "sez": "cultura",
    "titolo": "Prime reazioni positive per \"Dune: Part Three\" di Denis Villeneuve",
@@ -2228,30 +2493,6 @@ window.EDIZIONI["2026-12-03-sera"] = {
      "angolo": "",
      "atlas": "Romania",
      "t": "2026-12-03T19:00+00:00"
-    }
-   ],
-   "data": "3 dic",
-   "ora": "20:17",
-   "uscita": "sera"
-  },
-  {
-   "id": "z3e262642",
-   "sez": "italia",
-   "titolo": "Mattarella celebra la Fondazione Cariplo per il contributo al progresso del Paese",
-   "orig": "Mattarella alla celebrazione Cariplo: 'Ha contribuito al progresso dell'Italia'",
-   "lead": "Durante la cerimonia celebrativa della Fondazione Cariplo, il Presidente della Repubblica Sergio Mattarella ha sottolineato l'importanza dell'ente, affermando che la struttura ha fornito un apporto fondamentale al progresso civile ed economico dell'Italia. Nel corso del medesimo evento, il presidente della fondazione Azzone ha richiamato l'attenzione sulle numerose emergenze sociali attuali, evidenziando come l'istituzione sia costantemente impegnata in interventi mirati a contrastare i rischi che minacciano la coesione e la stabilità della comunità nazionale. Lo riferisce ANSA.",
-   "more": [
-    "Le fondazioni di origine bancaria in Italia svolgono un ruolo rilevante nel sostegno al terzo settore, al patrimonio culturale, alla ricerca scientifica e all'inclusione sociale. Fondazione Cariplo opera principalmente in Lombardia e nelle province piemontesi di Novara e Verbano-Cusio-Ossola, erogando risorse per progetti di utilità collettiva."
-   ],
-   "fonti": [
-    {
-     "n": "ANSA",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.ansa.it/sito/notizie/speciali/fondazione-cariplo/2026/12/03/mattarella-alla-celebrazione-cariplo-ha-contribuito-al-progresso-dellitalia-_cd5a6baa-bb4f-4d1a-b129-b3b9bd0327e7.html",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-03T17:50+01:00"
     }
    ],
    "data": "3 dic",
@@ -2387,6 +2628,24 @@ window.EDIZIONI["2026-12-03-sera"] = {
      "u": "https://www.dailymaverick.co.za/article/2026-12-03-when-ai-comes-for-encryption-even-the-maths-phobic-should-recalculate/",
      "angolo": "",
      "atlas": "South Africa"
+    },
+    {
+     "n": "PBS NewsHour",
+     "p": "US",
+     "c": "Arlington",
+     "u": "https://www.pbs.org/newshour/science/why-the-digital-locks-protecting-modern-life-may-not-hold-forever",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-03T13:24-05:00"
+    },
+    {
+     "n": "Stuff NZ",
+     "p": "XX",
+     "c": "Wellington",
+     "u": "https://www.stuff.co.nz/world-news/361067090/why-digital-locks-protecting-modern-life-may-not-hold-fo",
+     "angolo": "",
+     "atlas": "New Zealand",
+     "t": "2026-12-03T17:21+00:00"
     }
    ],
    "data": "3 dic",
@@ -3647,6 +3906,15 @@ window.EDIZIONI["2026-12-03-sera"] = {
      "u": "http://www.baltictimes.com/eu_member_states_agree_to_restrict_tourist_visas_for_russian_citizens/",
      "angolo": "",
      "atlas": "Lithuania"
+    },
+    {
+     "n": "Meduza",
+     "p": "XX",
+     "c": "Riga (in esilio)",
+     "u": "https://meduza.io/en/news/2026/12/03/russians-got-more-eu-visas-in-2025-than-the-year-before-now-europe-wants-to-reverse-that",
+     "angolo": "",
+     "atlas": "Russia",
+     "t": "2026-12-03T20:50+03:00"
     }
    ],
    "data": "3 dic",
@@ -3746,6 +4014,15 @@ window.EDIZIONI["2026-12-03-sera"] = {
      "angolo": "",
      "atlas": "Italy",
      "t": "2026-12-03T09:10+00:00"
+    },
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/sito/notizie/speciali/fondazione-cariplo/2026/12/03/mattarella-alla-celebrazione-cariplo-ha-contribuito-al-progresso-dellitalia-_cd5a6baa-bb4f-4d1a-b129-b3b9bd0327e7.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T17:50+01:00"
     }
    ],
    "data": "3 dic",
@@ -4493,7 +4770,7 @@ window.EDIZIONI["2026-12-03-sera"] = {
   },
   {
    "id": "z104fd2fc",
-   "sez": "economia",
+   "sez": "prima",
    "titolo": "Manovra, Leo apre a ritocchi per le piccole banche e dietrofront sul Superbonus",
    "orig": "Leo: ipotesi ritocchi per piccole banche",
    "lead": "Il viceministro dell'Economia Maurizio Leo ha annunciato che il governo sta valutando correzioni alla legge di Bilancio riguardanti la tassazione delle piccole banche, forse attraverso modifiche all'Irap, e un possibile ripensamento sullo spalma-crediti del Superbonus. Le dichiarazioni arrivano dopo un Consiglio dei ministri lampo in cui sarebbero state sostanzialmente definite le misure della manovra. L'esecutivo ha già depositato un primo pacchetto di 20 emendamenti, che toccano temi come la scuola e le minacce ibride. Lo riferisce Rai News.",
@@ -4531,7 +4808,9 @@ window.EDIZIONI["2026-12-03-sera"] = {
    ],
    "data": "3 dic",
    "ora": "17:05",
-   "uscita": "17"
+   "uscita": "17",
+   "sez_prima": "economia",
+   "riempimento": true
   },
   {
    "id": "zc954b8d2",
@@ -5143,48 +5422,6 @@ window.EDIZIONI["2026-12-03-sera"] = {
    "uscita": "17"
   },
   {
-   "id": "z747cf501",
-   "sez": "mondo",
-   "titolo": "La Russia diffonde una falsa telefonata Macron-Burnham sulla guerra in Ucraina",
-   "orig": "Fact check: Russia turns fake Macron-Burnham call into Kaliningrad war scare",
-   "lead": "Funzionari russi e media filo-Cremlino stanno diffondendo una registrazione fabbricata di una telefonata tra i leader francese e britannico, in cui si afferma falsamente che i due avrebbero discusso di prolungare la guerra in Ucraina e di minacce all'exclave russa di Kaliningrad. Il portavoce del Cremlino ha insistito sull'autenticità della registrazione, mentre un deputato russo ha chiesto che il Consiglio di sicurezza dell'Onu valuti la conversazione. Lo riferisce The Kyiv Independent.",
-   "more": [
-    "Kaliningrad è un'exclave russa sul Baltico, incastonata tra Polonia e Lituania, considerata dalla Russia un punto sensibile per la propria sicurezza militare. La diffusione di registrazioni o notizie fabbricate attribuite a leader occidentali è una tattica di disinformazione più volte documentata nel contesto del conflitto russo-ucraino."
-   ],
-   "fonti": [
-    {
-     "n": "The Kyiv Independent",
-     "p": "XX",
-     "c": "Kyiv",
-     "u": "https://kyivindependent.com/fact-check-russia-turns-fake-macron-burnham-call-into-kaliningrad-war-scare/",
-     "angolo": "",
-     "atlas": "Ukraine",
-     "t": "2026-12-03T15:42+00:00"
-    },
-    {
-     "n": "TASS",
-     "p": "XX",
-     "c": "Mosca",
-     "u": "https://tass.com/politics/2229197",
-     "angolo": "",
-     "atlas": "Russia",
-     "t": "2026-12-03T18:31+03:00"
-    },
-    {
-     "n": "TASS",
-     "p": "XX",
-     "c": "Mosca",
-     "u": "https://tass.com/politics/2229183",
-     "angolo": "",
-     "atlas": "Russia",
-     "t": "2026-12-03T18:19+03:00"
-    }
-   ],
-   "data": "3 dic",
-   "ora": "17:05",
-   "uscita": "17"
-  },
-  {
    "id": "z0ab164f6",
    "sez": "mondo",
    "titolo": "Tbilisi, il sindaco Kaladze afferra per la giacca un attivista durante una discussione",
@@ -5737,30 +5974,6 @@ window.EDIZIONI["2026-12-03-sera"] = {
    "uscita": "13"
   },
   {
-   "id": "zd3db6406",
-   "sez": "mondo",
-   "titolo": "Gaza, un bambino di cinque anni muore annegato per le alluvioni invernali",
-   "orig": "Five-year-old boy drowns in Gaza as winter storm floods worsen",
-   "lead": "Un bambino di cinque anni è morto annegato a Gaza mentre una tempesta invernale provoca inondazioni crescenti nella Striscia. Migliaia di tende sono state sommerse dall'acqua, costringendo numerose famiglie a fuggire dai propri rifugi nel pieno delle condizioni meteorologiche avverse. Lo riferisce Al Jazeera.",
-   "more": [
-    "Gran parte della popolazione di Gaza vive da mesi in tende o alloggi di fortuna a causa della distruzione causata dal conflitto, condizione che rende la popolazione particolarmente vulnerabile alle piogge e al freddo invernale, con rischi concreti per la salute e la sicurezza, soprattutto dei più piccoli."
-   ],
-   "fonti": [
-    {
-     "n": "Al Jazeera",
-     "p": "QA",
-     "c": "Doha",
-     "u": "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen",
-     "angolo": "",
-     "atlas": "Qatar",
-     "t": "2026-12-03T09:21+00:00"
-    }
-   ],
-   "data": "3 dic",
-   "ora": "12:33",
-   "uscita": "13"
-  },
-  {
    "id": "z520a1abb",
    "sez": "sport",
    "titolo": "Nuoto, record mondiale per Sara Curtis",
@@ -5971,6 +6184,15 @@ window.EDIZIONI["2026-12-03-sera"] = {
      "angolo": "",
      "atlas": "Iraq",
      "t": "2026-12-03T00:42+00:00"
+    },
+    {
+     "n": "OndaRock",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ondarock.it/news/classifiche-amazon-music-2026-olly-canzone-piu-ascoltata-samurai-jay/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T16:22+00:00"
     }
    ],
    "data": "3 dic",
@@ -6412,11 +6634,30 @@ window.EDIZIONI["2026-12-03-sera"] = {
      "u": "https://www.ilmessaggero.it/salute/focus/tumore_pancreas_nuovo_farmaco_daraxonrasib_approvato_aifa_come_funziona-9929134.html",
      "angolo": "",
      "atlas": "Italy"
+    },
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/cronaca/2026/12/03/news/tumore_al_pancreas_farmaco_angelica_pasculli_intervista-425769868/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T17:30+00:00"
+    },
+    {
+     "n": "Rai News",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.rainews.it/articoli/ultimora/tumore-pancreas-ok-aifa-a-nuovo-farmaco-47bca4b8-7b52-4574-93bc-dad9675384ea.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T11:58+00:00"
     }
    ],
    "data": "3 dic",
    "ora": "12:33",
-   "uscita": "13"
+   "uscita": "13",
+   "top": true
   },
   {
    "id": "z057b6933",
@@ -7367,7 +7608,6 @@ window.EDIZIONI["2026-12-03-sera"] = {
  "quiz": [],
  "sguardi": {
   "za5443cc1": "La Repubblica riporta la rivelazione personale fatta dallo scrittore durante la presentazione del libro.",
-  "zd3db6406": "Al Jazeera documenta le conseguenze del maltempo sulle famiglie sfollate che vivono nelle tende.",
   "z520a1abb": "Rai News riporta il commento del presidente della Fin sull'impresa dell'atleta.",
   "z25168e3e": "Deutsche Welle sottolinea gli ostacoli normativi e la probabile opposizione degli azionisti.",
   "zec422553": "Le testate citano l'allarme dell'Organizzazione Meteorologica Mondiale sulla portata eccezionale del fenomeno.",
@@ -7476,7 +7716,6 @@ window.EDIZIONI["2026-12-03-sera"] = {
   "ze5546329": "La testata riporta la denuncia dell'organizzazione religiosa regionale",
   "zc22c6dcd": "La testata vaticana riporta il messaggio del Papa alle comunità ebraiche",
   "z5beab667": "La testata vaticana presenta le conclusioni del rapporto annuale",
-  "z747cf501": "La testata ucraina smentisce l'autenticità della registrazione diffusa dalla Russia",
   "z0ab164f6": "Le testate georgiane documentano l'episodio con un video diffuso sui social",
   "zc5cf4f2d": "Le testate nordafricane seguono la disputa sulla paternità della tecnica",
   "z35f839e1": "La testata francese documenta l'intensità degli scambi di attacchi aerei",
@@ -7492,7 +7731,6 @@ window.EDIZIONI["2026-12-03-sera"] = {
   "zabed86f5": "Il quotidiano argentino illustra i dettagli tecnici del nuovo protocollo amministrativo per l'accesso ai farmaci sussidiati.",
   "z0c0558e1": "Il quotidiano argentino catalizza l'allerta climatica sul fenomeno El Niño enfatizzando i rischi immediati per il territorio nazionale.",
   "z3ed35b45": "Al Jazeera evidenzia la tempistica di dispiegamento della forza internazionale e l'obiettivo dichiarato di smilitarizzare la Striscia.",
-  "zfb620359": "la Repubblica mette l'accento sulla vicenda personale della paziente negli Stati Uniti, mentre Rai News riporta il via libera ufficiale dell'Aifa.",
   "z1e5cb31f": "la Repubblica sottolinea l'impatto letale delle piogge sugli accampamenti dei civili, mentre ANSA evidenzia l'imminente arrivo del contingente internazionale.",
   "z334ec04b": "BBC News pone l'attenzione sulla reazione piccata del Cremlino a un presunto colloquio respinto come falso dai governi occidentali.",
   "z3d93982c": "BBC News analizza le caratteristiche pratiche dell'azione sindacale avviata dagli infermieri nordirlandesi sul fronte retributivo.",
@@ -7508,9 +7746,7 @@ window.EDIZIONI["2026-12-03-sera"] = {
   "z03b633a5": "Engineering News-Record mette in guardia i costruttori dall'illusione che l'IA possa sanare automaticamente errori metodologici.",
   "z19a17bca": "Gambero Rosso raccoglie le testimonianze dei manager concordi nel definire il 2027 un anno chiave per ripensare le strategie.",
   "z1c3f9f91": "The New York Times evidenzia l'impatto positivo dell'apertura dei nuovi uffici sui tempi di attesa per i viaggiatori in partenza.",
-  "z50d6893f": "OndaRock evidenzia il successo di Olly e Samurai Jay nelle graduatorie italiane di Amazon Music.",
   "zc4c46c4b": "HotNews mette in risalto le entusiastiche reazioni della critica americana all'anteprima del film.",
-  "z3e262642": "ANSA evidenzia le parole del capo dello Stato e il monito sulla coesione sociale sollevato da Azzone.",
   "z71273fdc": "The Kathmandu Post pone l'accento sulla superiorità agonistica mostrata dal team APF nella competizione.",
   "z7fadbdf5": "Wallpaper* mette in evidenza la relazione tra design strutturale, materiali lignei ed esperienza sonora.",
   "z58fef62c": "Orizzonte Scuola evidenzia i confini normativi del CCNL relativi alla contrattazione d'istituto durante le assemblee.",
@@ -7580,13 +7816,21 @@ window.EDIZIONI["2026-12-03-sera"] = {
   "z402b7451": "Il media locale copre le manovre politiche in vista delle consultazioni elettorali nel Paese.",
   "zb7508e1d": "La testata figiana rileva l'inasprimento della vigilanza del governo sui settori finora privi di supervisione bancaria.",
   "z6a4f567a": "Il quotidiano tanzaniano sottolinea gli sforzi delle autorità statali per diversificare le risorse finanziarie pubbliche.",
-  "z16da264d": "Il quotidiano indipendente analizza le mosse delle istituzioni europee per limitare gli ingressi dalla Russia.",
   "z7ffdab88": "Il giornale in esilio monitora i reati finanziari transnazionali compiuti da cittadini russi all'estero.",
   "z753676a1": "Il media indipendente osserva le pressioni del Congresso americano sull'orientamento della diplomazia di Washington.",
   "z3188ff3a": "La testata in esilio offre spazio alle testimonianze dei dissidenti usciti dall'apparato mediatico ufficiale russo.",
   "zff2506bc": "Il giornale evidenzia come la repressione giudiziaria in Russia colpisca persino figure vicine ad ambienti governativi.",
   "z86ce88f9": "Il quotidiano ucraino riferisce delle tensioni diplomatiche e mediatiche sull'asse Washington-Mosca.",
-  "z4fe6e378": "La testata di Kyiv analizza criticamente le restrizioni all'informazione varate dal governo ucraino in tempo di guerra."
+  "z4fe6e378": "La testata di Kyiv analizza criticamente le restrizioni all'informazione varate dal governo ucraino in tempo di guerra.",
+  "z382e2f2e": "Diverse testate internazionali sottolineano l'ammissione di Huang sul contrabbando di chip, mentre lo scandalo legato alla sua vita privata resta sullo sfondo dell'audizione.",
+  "zefe8a638": "Al Jazeera e South China Morning Post riportano la smentita di Trump come difesa pubblica del suo ministro, nonostante le pressioni politiche interne.",
+  "z2cd41271": "San Marino RTV riporta la richiesta di dialogo dell'associazione ASDICO sulle criticità riscontrate nelle tariffe sociali.",
+  "zf62040d0": "la Repubblica descrive la mossa come uno «scippo» politico alla Lega da parte del movimento di Vannacci.",
+  "z93275c8c": "La NASA racconta il contributo tecnico di Ortiz come esempio del lavoro dietro la sicurezza delle missioni Artemis.",
+  "z232647f2": "ANSA mette in luce il doppio volto stilistico di Jackie Kennedy, svelato dalle lettere messe in vendita.",
+  "zf7c0984e": "Orizzonte Scuola riepiloga le scadenze INPS utili alle famiglie in vista del Natale.",
+  "zff17a7c7": "The Kyiv Independent sottolinea il legame tra la scelta valutaria e il percorso di integrazione europea dell'Ucraina.",
+  "ze3546f5e": "The Punch riporta la richiesta di tredici governi europei, guidati dalla Germania, di rafforzare le tutele sul diritto d'autore nell'IA."
  },
  "contesti": {
   "z619fcc28": "Il DisFestival è nato a Torino alcuni anni fa come iniziativa per sensibilizzare sul tema della disabilità e promuovere l'inclusione sociale attraverso sport, cultura e spettacolo. Le edizioni precedenti hanno coinvolto istituzioni, associazioni e cittadini, affermandosi come appuntamento fisso del panorama cittadino dedicato all'accessibilità e alla partecipazione delle persone con disabilità alla vita pubblica.",
@@ -7602,7 +7846,10 @@ window.EDIZIONI["2026-12-03-sera"] = {
   "zad9c5385": "Dopo le recenti scadenze elettorali europee e regionali, all'interno della Lega si è aperto un confronto sugli assetti organizzativi del partito e sull'equilibrio tra l'ala governativa e la base territoriale. Il segretario Matteo Salvini ha annunciato a più riprese l'intenzione di rinnovare i vertici del movimento per rafforzarne l'azione politica. Negli ultimi giorni le consultazioni interne si sono intensificate, arrivando alla definizione della nuova squadra dirigente in vista delle sfide future.",
   "zf5948ac7": "Negli ultimi anni, l'aumento del lavoro da remoto e la digitalizzazione dei processi aziendali in Australia hanno incrementato l'uso di strumenti di monitoraggio informatico. La Commissione australiana per la sicurezza online (eSafety Commissioner) ha avviato indagini approfondite sull'impatto delle nuove tecnologie sui lavoratori, rilevando un crescente fenomeno di molestie digitali e sorveglianza invasiva da parte dei datori di lavoro o di colleghi, culminato nell'ultimo rapporto ufficiale.",
   "z645ceb9c": "Negli ultimi mesi, il dibattito politico in Francia si è acceso sull'ipotesi di un futuro riconoscimento dello Stato palestinese da parte di Parigi, opzione non esclusa dal presidente Emmanuel Macron. Diverse nazioni europee hanno già compiuto questo passo formale nel corso del 2024. In risposta alle pressioni diplomatiche e al mutato contesto mediorientale, le forze di opposizione hanno assunto posizioni nette in vista delle future elezioni presidenziali.",
-  "z334ec04b": "Nelle ultime settimane, le tensioni diplomatiche tra la Russia e le potenze occidentali sono state alimentate dalla diffusione in rete di documenti riservati e presunte fughe di notizie. In questo clima di guerra d'informazione, è apparsa online la trascrizione di un colloquio diplomatico tra vertici europei. Nonostante la smentita immediata da parte dei governi di Londra e Parigi, che hanno definito il testo un falso, il Cremlino ha aperto una dura polemica."
+  "z334ec04b": "Nelle ultime settimane, le tensioni diplomatiche tra la Russia e le potenze occidentali sono state alimentate dalla diffusione in rete di documenti riservati e presunte fughe di notizie. In questo clima di guerra d'informazione, è apparsa online la trascrizione di un colloquio diplomatico tra vertici europei. Nonostante la smentita immediata da parte dei governi di Londra e Parigi, che hanno definito il testo un falso, il Cremlino ha aperto una dura polemica.",
+  "zefe8a638": "Pete Hegseth, segretario alla Difesa dal gennaio 2025, è da mesi al centro di polemiche per la gestione del Pentagono, controversie su spese personali e la condivisione di informazioni militari sensibili in chat private. Le voci su un suo possibile licenziamento si sono intensificate nelle ultime settimane, alimentate da tensioni interne all'amministrazione e critiche bipartisan, fino al tentativo, respinto, di un deputato repubblicano di avviarne l'impeachment.",
+  "z104fd2fc": "Il governo Meloni ha presentato nelle scorse settimane la legge di Bilancio 2026, contenente misure fiscali contestate, tra cui l'inasprimento della tassazione sulle banche e la rimodulazione dei crediti d'imposta legati al Superbonus edilizio. Le associazioni di categoria del settore bancario minore e gli operatori dell'edilizia hanno espresso forti critiche, spingendo l'esecutivo a riaprire il confronto parlamentare con l'obiettivo di correggere il testo in sede di emendamenti.",
+  "z77ccd30a": "Il daraxonrasib, molecola sviluppata per colpire specifiche mutazioni del gene RAS, ha mostrato risultati promettenti negli studi clinici per il trattamento del tumore al pancreas metastatico, patologia a prognosi particolarmente severa. Dopo la valutazione positiva degli enti regolatori, la Commissione europea ne ha autorizzato l'immissione in commercio nei mesi scorsi, aprendo la strada alla successiva valutazione di rimborsabilità da parte delle autorità sanitarie nazionali, tra cui l'Aifa in Italia."
  },
  "cronologie": {
   "z619fcc28": [
@@ -7799,6 +8046,56 @@ window.EDIZIONI["2026-12-03-sera"] = {
    [
     "Oggi",
     "Mosca contesta duramente i contenuti del documento nonostante la smentita occidentale."
+   ]
+  ],
+  "zefe8a638": [
+   [
+    "Gennaio 2025",
+    "Hegseth confermato segretario alla Difesa dal Senato tra forti polemiche"
+   ],
+   [
+    "Primavera 2025",
+    "Scandalo 'Signalgate' sulla condivisione di informazioni militari sensibili"
+   ],
+   [
+    "Novembre 2025",
+    "Crescono le voci su tensioni con Trump e possibile sostituzione"
+   ],
+   [
+    "Dicembre 2025",
+    "Tentativo fallito di impeachment e smentita pubblica di Trump"
+   ]
+  ],
+  "z104fd2fc": [
+   [
+    "Ottobre 2025",
+    "Approvazione in Cdm del disegno di legge di Bilancio"
+   ],
+   [
+    "Novembre 2025",
+    "Critiche di banche minori e settore edilizio alle misure fiscali"
+   ],
+   [
+    "Inizio dicembre 2025",
+    "Consiglio dei ministri lampo e deposito di 20 emendamenti"
+   ],
+   [
+    "3 dicembre 2025",
+    "Leo apre a correzioni su Irap e Superbonus"
+   ]
+  ],
+  "z77ccd30a": [
+   [
+    "2024-2025",
+    "Studi clinici internazionali sul daraxonrasib per tumore al pancreas"
+   ],
+   [
+    "Autunno 2025",
+    "Approvazione della Commissione europea per la commercializzazione"
+   ],
+   [
+    "Dicembre 2025",
+    "Aifa approva la rimborsabilità a carico del SSN"
    ]
   ]
  },
@@ -8045,6 +8342,105 @@ window.EDIZIONI["2026-12-03-sera"] = {
     }
    ],
    "divergono": "BBC News e Meduza identificano l'origine del falso in un post anonimo su una piattaforma giapponese o in un'operazione di disinformazione della russa Social Design Agency. Mentre le testate occidentali e Meduza sottolineano l'inattendibilità del testo per errori grammaticali e contenuti inverosimili, la voce di Russia (Peskov, citato da BBC e Meduza) ne sostiene l'autenticità basandosi sulla conoscenza della \"mentalità\" europea. Le Monde e BBC News pongono l'accento sulla convocazione diplomatica degli ambasciatori, mentre Le Figaro omette completamente la vicenda."
+  },
+  "zefe8a638": {
+   "voci": [
+    {
+     "n": "Al Jazeera",
+     "c": "Doha",
+     "p": "QA",
+     "t": "Riporta la smentita di Trump via Truth Social a un articolo del Washington Post, citando nomi di possibili successori (Ratcliffe, DeSantis, Sullivan) e le pressioni democratiche, con la citazione di Stansbury su possibile impeachment.",
+     "b": "a"
+    },
+    {
+     "n": "NZZ",
+     "c": "Zurigo",
+     "p": "XX",
+     "t": "In un live-ticker generale sugli USA, dedica poche righe al tema: Trump si schiera con Hegseth descrivendolo con parole positive, nel contesto di molte altre notizie (Putin, Grönland, cyberattacco FBI) senza approfondire la vicenda.",
+     "b": "a"
+    },
+    {
+     "n": "Der Standard",
+     "c": "Vienna",
+     "p": "XX",
+     "t": "Articolo non pertinente alla notizia su Hegseth: tratta un caso di presunta violenza con droga dello stupro dopo un concerto, giudizio non applicabile.",
+     "b": "a"
+    },
+    {
+     "n": "South China Morning Post",
+     "c": "Hong Kong",
+     "p": "XX",
+     "t": "Riporta la smentita di Trump, citando il fallito tentativo di impeachment e le future pressioni dei democratici da gennaio, definendo Hegseth 'under-fire' e ricordando la polemica sull'esecuzione in diretta mai avvenuta.",
+     "b": "a"
+    }
+   ],
+   "divergono": "Al Jazeera e South China Morning Post riportano entrambi la smentita di Trump e il contesto politico, ma solo Al Jazeera cita direttamente i nomi dei possibili successori e la dichiarazione della deputata Stansbury sull'impeachment. South China Morning Post aggiunge il dettaglio della controversa esecuzione mai realizzata. NZZ tratta la notizia solo marginalmente in un live-ticker senza dettagli sulle accuse o sui nomi dei sostituti. Der Standard non è pertinente al tema."
+  },
+  "z51a6e8c8": {
+   "voci": [
+    {
+     "n": "BBC News",
+     "c": "Londra",
+     "p": "UK",
+     "t": "Spiega in modo didattico la crittografia post-quantistica, citando esperti (Hampton, Lovell, van der Hout) e le posizioni di NSA, NCSC Regno Unito e autorità tedesca e olandese, senza enfatizzare il crollo di Bitcoin.",
+     "b": "a"
+    },
+    {
+     "n": "Deutsche Welle",
+     "c": "Bonn",
+     "p": "DE",
+     "t": "Riporta cifre precise del crollo (Bitcoin -13% a 51.705 dollari, ethereum e solana -10%), cita il comunicato congiunto di otto big tech (Amazon, Apple, Google, ecc.) e la dichiarazione del BSI tedesco, definito 'la voce della Germania'.",
+     "b": "a"
+    },
+    {
+     "n": "NZ Herald",
+     "c": "Auckland",
+     "p": "XX",
+     "t": "Riporta il calo del 14% di Bitcoin con cifre di mercato globali (Nikkei, Kospi, petrolio), cita l'analista Plassard e il comunicato di Anthropic su una nuova 'scoperta matematica' per violare la crittografia.",
+     "b": "a"
+    },
+    {
+     "n": "la Repubblica",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Testo non leggibile (paywall): solo titolo e occhiello disponibili, che citano un calo del 10% di Bitcoin, il coinvolgimento di Coinbase e Strategy e deflussi di 6,2 miliardi di dollari dagli ETF nel mese di novembre; giudizio parziale.",
+     "b": "t"
+    },
+    {
+     "n": "la Repubblica – Economia",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Stesso titolo e occhiello della versione precedente, non leggibile nel testo completo; giudizio parziale basato solo su titolo e occhiello identici.",
+     "b": "t"
+    }
+   ],
+   "divergono": "Le testate divergono sulle cifre del calo di Bitcoin: Deutsche Welle parla di -13% a 51.705 dollari, NZ Herald di quasi -14% con ripresa parziale a 52.670 dollari, mentre la Repubblica (solo titolo) indica -10%. NZ Herald è l'unica a citare esplicitamente Anthropic come fonte della scoperta matematica che minaccia la crittografia, mentre Deutsche Welle attribuisce l'allarme a un comunicato congiunto NSA-CISA-ONCD senza nominare specificamente Anthropic come autore della scoperta. BBC News si concentra sugli aspetti tecnici e le tempistiche (2031) più che sul crollo di mercato, assente nei dettagli numerici. La Repubblica aggiunge il dato sui deflussi dagli ETF (6,2 miliardi), non menzionato dalle altre testate."
+  },
+  "z104fd2fc": {
+   "voci": [
+    {
+     "n": "Rai News",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Riporta solo titolo e occhiello, quindi il giudizio è parziale: segnala l'ipotesi di «ritocchi» per le piccole banche dopo un Consiglio dei ministri definito «lampo», con le misure della manovra già «sostanzialmente decise».",
+     "b": "t"
+    },
+    {
+     "n": "ANSA",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Riporta ampiamente le parole di Leo sul Superbonus, citando cifre precise (174 miliardi, 40 miliardi nel 2025-26, 20 nel 2027) e parlando di possibile «ripensamento» sullo spalma-crediti. Aggiunge dettagli sugli emendamenti del governo (cybersicurezza, forze armate, Scuola) e su un rapporto Upb che critica la scarsa accuratezza delle previsioni sui bonus edilizi.",
+     "b": "a"
+    },
+    {
+     "n": "Il Sole 24 Ore",
+     "c": "Milano",
+     "p": "IT",
+     "t": "Si concentra sulle dichiarazioni di Leo in conferenza stampa, parlando di un «dietrofront» in arrivo sullo spalmacrediti fino al 2036 e di possibili aperture sull'Irap per le «banche di minori dimensioni». Riporta anche il netto «no» di Leo alla patrimoniale, definita una «duplicazione» d'imposta che rischia di spingere i contribuenti a trasferirsi all'estero.",
+     "b": "a"
+    }
+   ],
+   "divergono": "Rai News, essendo solo titolo e occhiello, non consente un confronto approfondito e si limita a segnalare l'ipotesi di ritocchi. ANSA e Il Sole 24 Ore riportano le stesse dichiarazioni di Leo sul Superbonus e sulle banche, ma Il Sole 24 Ore aggiunge un elemento assente in ANSA: la netta chiusura del viceministro alla patrimoniale, con relative motivazioni sui rischi di delocalizzazione dei contribuenti. ANSA, invece, amplia il quadro con dettagli tecnici sugli emendamenti presentati (cybersicurezza, difesa, Scuola) e con il richiamo a uno studio dell'Upb sull'affidabilità delle previsioni di finanza pubblica, temi non menzionati da Il Sole 24 Ore."
   }
  },
  "luoghi": {
@@ -8052,13 +8448,6 @@ window.EDIZIONI["2026-12-03-sera"] = {
    "n": "Gerusalemme",
    "p": [
     "Israel"
-   ],
-   "pt": []
-  },
-  "zd3db6406": {
-   "n": "Gaza",
-   "p": [
-    "Palestine"
    ],
    "pt": []
   },
@@ -8888,13 +9277,6 @@ window.EDIZIONI["2026-12-03-sera"] = {
    ],
    "pt": []
   },
-  "zfb620359": {
-   "n": "Roma",
-   "p": [
-    "Italy"
-   ],
-   "pt": []
-  },
   "z1e5cb31f": {
    "n": "Khan Yunis",
    "p": [
@@ -9002,24 +9384,10 @@ window.EDIZIONI["2026-12-03-sera"] = {
    ],
    "pt": []
   },
-  "z50d6893f": {
-   "n": "Italia",
-   "p": [
-    "Italy"
-   ],
-   "pt": []
-  },
   "zc4c46c4b": {
    "n": "Hollywood",
    "p": [
     "United States of America"
-   ],
-   "pt": []
-  },
-  "z3e262642": {
-   "n": "Italia",
-   "p": [
-    "Italy"
    ],
    "pt": []
   },
@@ -9508,13 +9876,6 @@ window.EDIZIONI["2026-12-03-sera"] = {
    ],
    "pt": []
   },
-  "z16da264d": {
-   "n": "Bruxelles",
-   "p": [
-    "Russia"
-   ],
-   "pt": []
-  },
   "z7ffdab88": {
    "n": "Belgrado",
    "p": [
@@ -9561,16 +9922,78 @@ window.EDIZIONI["2026-12-03-sera"] = {
     "Ukraine"
    ],
    "pt": []
+  },
+  "z382e2f2e": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "zefe8a638": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z2cd41271": {
+   "n": "San Marino",
+   "p": [
+    "San Marino"
+   ],
+   "pt": []
+  },
+  "zf62040d0": {
+   "n": "Roma",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z93275c8c": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z232647f2": {
+   "n": "Stati Uniti",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "zf7c0984e": {
+   "n": "Italia",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "zff17a7c7": {
+   "n": "Kiev",
+   "p": [
+    "Ukraine"
+   ],
+   "pt": []
+  },
+  "ze3546f5e": {
+   "n": "Bruxelles",
+   "p": [
+    "Belgium"
+   ],
+   "pt": []
   }
  },
  "rilievo": {
   "za5443cc1": 1,
-  "zd3db6406": 2,
   "z520a1abb": 1,
   "z25168e3e": 1,
   "zec422553": 1,
   "zfc5f0a8c": 1,
-  "z717683ab": 1,
+  "z717683ab": 2,
   "za9cbfad0": 1,
   "z6ab7a2cd": 1,
   "z825258b7": 1,
@@ -9582,7 +10005,7 @@ window.EDIZIONI["2026-12-03-sera"] = {
   "zb49d6305": 1,
   "za5aa4533": 1,
   "z619fcc28": 2,
-  "z77ccd30a": 1,
+  "z77ccd30a": 3,
   "z057b6933": 1,
   "z8052892d": 1,
   "z14b4e88d": 2,
@@ -9630,10 +10053,10 @@ window.EDIZIONI["2026-12-03-sera"] = {
   "zbfe3555e": 1,
   "z087cd4d9": 1,
   "z28c9ae10": 1,
-  "z6a130a99": 1,
+  "z6a130a99": 2,
   "zbccff0a0": 1,
   "z51907620": 1,
-  "z2e748dfb": 1,
+  "z2e748dfb": 2,
   "zcf303594": 1,
   "z98f3cf3b": 1,
   "z8c5d5881": 1,
@@ -9674,7 +10097,6 @@ window.EDIZIONI["2026-12-03-sera"] = {
   "ze5546329": 1,
   "zc22c6dcd": 1,
   "z5beab667": 1,
-  "z747cf501": 1,
   "z0ab164f6": 1,
   "zc5cf4f2d": 1,
   "z35f839e1": 2,
@@ -9690,7 +10112,6 @@ window.EDIZIONI["2026-12-03-sera"] = {
   "zabed86f5": 1,
   "z0c0558e1": 1,
   "z3ed35b45": 2,
-  "zfb620359": 2,
   "z1e5cb31f": 3,
   "z334ec04b": 2,
   "z3d93982c": 1,
@@ -9706,9 +10127,7 @@ window.EDIZIONI["2026-12-03-sera"] = {
   "z03b633a5": 1,
   "z19a17bca": 1,
   "z1c3f9f91": 1,
-  "z50d6893f": 1,
   "zc4c46c4b": 1,
-  "z3e262642": 1,
   "z71273fdc": 1,
   "z7fadbdf5": 1,
   "z58fef62c": 1,
@@ -9778,13 +10197,21 @@ window.EDIZIONI["2026-12-03-sera"] = {
   "z402b7451": 1,
   "zb7508e1d": 1,
   "z6a4f567a": 1,
-  "z16da264d": 2,
   "z7ffdab88": 2,
   "z753676a1": 2,
   "z3188ff3a": 1,
   "zff2506bc": 1,
   "z86ce88f9": 2,
-  "z4fe6e378": 2
+  "z4fe6e378": 2,
+  "z382e2f2e": 1,
+  "zefe8a638": 2,
+  "z2cd41271": 1,
+  "zf62040d0": 1,
+  "z93275c8c": 1,
+  "z232647f2": 1,
+  "zf7c0984e": 1,
+  "zff17a7c7": 1,
+  "ze3546f5e": 1
  },
  "video": {},
  "pillole": []
