@@ -2356,39 +2356,6 @@ window.EDIZIONI["2026-12-03"] = {
    "uscita": "mattino"
   },
   {
-   "id": "z144b4917",
-   "sez": "mondo",
-   "titolo": "Kiev sotto attacco: i raid russi colpiscono anche il teatro dell'opera",
-   "orig": "Russia’s daytime strikes threaten to become a grim new normal in Kyiv",
-   "lead": "La città di Kiev è stata colpita da una nuova ondata di attacchi russi diurni che hanno interessato diversi edifici, tra cui il teatro dell'opera. Questi bombardamenti, che colpiscono indiscriminatamente obiettivi civili in pieno giorno, stanno diventando una tragica normalità per i residenti della capitale ucraina. I vigili del fuoco sono intervenuti per domare le fiamme mentre nuovi attacchi venivano segnalati in zone limitrofe.",
-   "more": [
-    "Dall'inizio dell'invasione russa nel 2022, Kiev è stata bersaglio frequente di droni e missili. Gli attacchi diurni sono particolarmente pericolosi perché colpiscono durante le ore di massima attività, causando un forte impatto psicologico oltre che danni materiali ingenti. La protezione dello spazio aereo ucraino rimane una delle priorità principali per il governo locale, che continua a sollecitare la fornitura di sistemi di difesa antiaerea avanzati."
-   ],
-   "fonti": [
-    {
-     "n": "Financial Times",
-     "p": "UK",
-     "c": "Londra",
-     "u": "https://www.ft.com/content/da9dfe61-705c-400f-8105-eea82e8f4a9c?syn-25a6b1a6=1",
-     "angolo": "",
-     "atlas": "United Kingdom",
-     "t": "2026-12-03T06:00+00:00"
-    },
-    {
-     "n": "The New York Times",
-     "p": "US",
-     "c": "New York",
-     "u": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
-     "angolo": "",
-     "atlas": "United States of America",
-     "t": "2026-12-02T21:08+00:00"
-    }
-   ],
-   "data": "3 dic",
-   "ora": "07:36",
-   "uscita": "mattino"
-  },
-  {
    "id": "zcf0c6845",
    "sez": "mondo",
    "titolo": "Svezia: nuovo mandato per Kristersson. Ombre sull'economia ucraina",
@@ -3828,6 +3795,24 @@ window.EDIZIONI["2026-12-03"] = {
      "angolo": "",
      "atlas": "Switzerland",
      "t": "2026-12-03T05:57+00:00"
+    },
+    {
+     "n": "Financial Times",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.ft.com/content/da9dfe61-705c-400f-8105-eea82e8f4a9c?syn-25a6b1a6=1",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-03T06:00+00:00"
+    },
+    {
+     "n": "The New York Times",
+     "p": "US",
+     "c": "New York",
+     "u": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-02T21:08+00:00"
     }
    ],
    "data": "3 dic",
@@ -4350,7 +4335,6 @@ window.EDIZIONI["2026-12-03"] = {
   "zcf2101b2": "The Guardian evidenzia la scoperta di buchi neri e pianeti grazie all'immensa quantità di dati forniti dalla missione Gaia.",
   "z466f3040": "El Comercio mette in risalto gli obiettivi finanziari e sportivi del club Deportivo Municipal per i prossimi anni.",
   "zeef1dbb3": "FBC News sottolinea il nuovo riconoscimento ottenuto da Swift a Hollywood e le sue ambizioni per l'Oscar.",
-  "z144b4917": "Il Financial Times evidenzia come i raid diurni su Kiev stiano assumendo una frequenza preoccupante per la popolazione.",
   "zcf0c6845": "Fox News riporta la conferma del governo conservatore in Svezia e le ombre sul futuro economico ucraino.",
   "z7f402c26": "Citizen Digital evidenzia le ammissioni del capo di Nvidia sulla destinazione dei chip verso il mercato cinese.",
   "z6972d426": "Hespress English focalizza l'attenzione sul rafforzamento della partnership agricola tra Marocco e Pakistan.",
@@ -5272,13 +5256,6 @@ window.EDIZIONI["2026-12-03"] = {
    ],
    "pt": []
   },
-  "z144b4917": {
-   "n": "Kyiv",
-   "p": [
-    "Ukraine"
-   ],
-   "pt": []
-  },
   "zcf0c6845": {
    "n": "Stockholm",
    "p": [
@@ -5951,7 +5928,6 @@ window.EDIZIONI["2026-12-03"] = {
   "zcf2101b2": 1,
   "z466f3040": 1,
   "zeef1dbb3": 2,
-  "z144b4917": 2,
   "zcf0c6845": 1,
   "z7f402c26": 2,
   "z6972d426": 1,
