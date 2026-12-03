@@ -188,30 +188,6 @@ window.EDIZIONI["2026-12-03"] = {
    "uscita": "mattino"
   },
   {
-   "id": "z3f6003f0",
-   "sez": "cultura",
-   "titolo": "La Cina limita le micro-serie prodotte con IA: \"Contenuti volgari e ripetitivi\"",
-   "orig": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
-   "lead": "Il regolatore televisivo cinese ha introdotto nuove restrizioni per contrastare la diffusione di micro-drama creati con l'intelligenza artificiale, giudicati di bassa qualità e volgari. Queste serie, composte da episodi di meno di un minuto, sono diventate un fenomeno di massa proponendo temi ripetitivi come eroi reincarnati o successi inaspettati. Le nuove misure mirano a migliorare la qualità artistica delle produzioni digitali e a ridurre l'omogeneità dei contenuti che inondano le piattaforme social. L'obiettivo è regolamentare un settore che ha visto il lancio di centinaia di migliaia di episodi in pochissimo tempo. Lo riferisce The Guardian.",
-   "more": [
-    "I micro-drama rappresentano una nuova frontiera dell'intrattenimento digitale in Cina, pensati per una fruizione rapida da smartphone. L'uso dell'intelligenza artificiale ha permesso una produzione massiccia a costi irrisori, sollevando tuttavia critiche sulla banalizzazione della narrativa e sulla mancanza di originalità, portando le autorità a intervenire per tutelare gli standard culturali."
-   ],
-   "fonti": [
-    {
-     "n": "The Guardian",
-     "p": "UK",
-     "c": "Londra",
-     "u": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
-     "angolo": "",
-     "atlas": "United Kingdom",
-     "t": "2026-12-03T03:00+00:00"
-    }
-   ],
-   "data": "3 dic",
-   "ora": "07:36",
-   "uscita": "mattino"
-  },
-  {
    "id": "zb65260d0",
    "sez": "mondo",
    "titolo": "Arabia Saudita, feriti a Riad dopo l'intercettazione di un missile Houthi",
@@ -1935,7 +1911,7 @@ window.EDIZIONI["2026-12-03"] = {
   },
   {
    "id": "zb926882d",
-   "sez": "economia",
+   "sez": "mondo",
    "titolo": "Bolivia, raggiunto preaccordo sul prezzo del diesel per fermare lo sciopero",
    "orig": "Gobierno llega a un preacuerdo con Cadetran para analizar la posibilidad de mantener el litro de diésel en Bs 17,95 por tres meses",
    "lead": "Il governo boliviano e la Camera Dipartimentale dei Trasporti di La Paz (Cadetran) hanno siglato un preaccordo per analizzare il mantenimento del prezzo del diesel a 17,95 boliviani per i prossimi tre mesi. L'intesa, raggiunta con il ministro Mauricio Zamora, ha portato alla sospensione dello sciopero che stava paralizzando la regione. Il settore del trasporto pesante ha concesso una tregua fino a lunedì, in attesa che le autorità ratifichino formalmente le proposte. La misura mira a stabilizzare i costi del carburante ed evitare ulteriori blocchi stradali. Lo riferiscono Brújula Digital, El Deber e Opinión.",
@@ -3125,7 +3101,6 @@ window.EDIZIONI["2026-12-03"] = {
   "zfa23dbee": "Rai News mette in rilievo le accuse dirette di Eisenkot contro Netanyahu e lo stallo politico.",
   "za368ca9c": "La BBC riporta la reazione presidenziale focalizzandosi sulla critica alla decisione dei funzionari locali.",
   "zbd80c07d": "The Guardian mette in guardia sulla vastità dell'ondata di calore che colpisce tutti gli stati continentali.",
-  "z3f6003f0": "The Guardian evidenzia la fine dell'era dei contenuti digitali seriali non regolamentati in Cina.",
   "zb65260d0": "Al Jazeera focalizza l'attenzione sui danni civili e sui feriti causati dall'intercettazione del missile sopra la capitale.",
   "z80e46506": "Dabanga evidenzia le diverse reazioni in Sudan a seguito dell'annuncio del ritiro degli Emirati dal gruppo di mediazione.",
   "zde4f7e1e": "Deutsche Welle sottolinea l'importanza legale del cambio normativo per le famiglie delle vittime in Nepal.",
@@ -3742,13 +3717,6 @@ window.EDIZIONI["2026-12-03"] = {
    ],
    "pt": []
   },
-  "z3f6003f0": {
-   "n": "Pechino",
-   "p": [
-    "China"
-   ],
-   "pt": []
-  },
   "zb65260d0": {
    "n": "Riad",
    "p": [
@@ -4307,7 +4275,6 @@ window.EDIZIONI["2026-12-03"] = {
   "zfa23dbee": 2,
   "za368ca9c": 1,
   "zbd80c07d": 1,
-  "z3f6003f0": 1,
   "zb65260d0": 1,
   "z80e46506": 2,
   "zde4f7e1e": 2,
