@@ -123,57 +123,6 @@ window.EDIZIONI["2026-12-03-sera"] = {
    "uscita": "17"
   },
   {
-   "id": "z2e0aa233",
-   "sez": "prima",
-   "titolo": "Rimpasto al Comitato Nobel, un critico di Israele al vertice",
-   "orig": "Amid Trump attacks, Nobel Prize panel shake-up puts Israel critic in charge",
-   "lead": "Il Comitato Nobel per la pace norvegese ha cambiato i suoi vertici, portando alla guida un critico di Israele, in un momento in cui l'istituzione è bersaglio di attacchi da parte del presidente statunitense Donald Trump. Secondo esperti citati da Al Jazeera, il rimpasto riflette più le dinamiche politiche interne norvegesi che un reale cambiamento di orientamento all'interno del Comitato Nobel stesso. Non vengono forniti dettagli specifici sul nuovo presidente né sulle modalità della nomina. La vicenda è collegata alla recente uscita del precedente presidente, Jørgen Watne Frydnes. Lo riferisce Al Jazeera.",
-   "more": [
-    "Il Comitato Nobel per la pace è nominato dal parlamento norvegese e le sue decisioni sui premiati hanno spesso ripercussioni diplomatiche internazionali. Le tensioni tra l'amministrazione Trump e istituzioni che assegnano riconoscimenti legati a diritti umani e pace sono aumentate negli ultimi anni."
-   ],
-   "fonti": [
-    {
-     "n": "Al Jazeera",
-     "p": "QA",
-     "c": "Doha",
-     "u": "https://www.aljazeera.com/news-analysis/2026/12/3/amid-trump-attacks-norway-nobel-panel-shakeup-puts-israel-critic-in-charge",
-     "angolo": "",
-     "atlas": "Qatar",
-     "t": "2026-12-03T15:23+00:00"
-    },
-    {
-     "n": "BBC News",
-     "p": "UK",
-     "c": "Londra",
-     "u": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo",
-     "angolo": "",
-     "atlas": "United Kingdom",
-     "t": "2026-12-03T15:17+00:00"
-    },
-    {
-     "n": "NZZ",
-     "p": "XX",
-     "c": "Zurigo",
-     "u": "https://www.nzz.ch/international/norwegens-arbeiterpartei-loest-eklat-um-nobelkomitee-chef-aus-ld.10082223",
-     "angolo": "",
-     "atlas": "Switzerland",
-     "t": "2026-12-03T15:28+00:00"
-    },
-    {
-     "n": "Der Standard",
-     "p": "XX",
-     "c": "Vienna",
-     "u": "https://www.derstandard.at/story/3000000352503/norwegen-aendert-besetzung-von-komitee-fuer-friedensnobelpreis-trump-wuetet-auf-truth-social?ref=rss",
-     "angolo": "",
-     "atlas": "Austria",
-     "t": "2026-12-03T15:00+00:00"
-    }
-   ],
-   "data": "3 dic",
-   "ora": "17:05",
-   "uscita": "17"
-  },
-  {
    "id": "z52f931fa",
    "sez": "salute",
    "titolo": "Nuovo vaccino contro l'Ebola in sperimentazione nella Repubblica Democratica del Congo",
@@ -4712,7 +4661,6 @@ window.EDIZIONI["2026-12-03-sera"] = {
   "z44afcd2f": "The Guardian evidenzia la distanza tra la promessa elettorale del 2018 e l'inazione attuale del governo Albanese.",
   "z2a178b50": "The Guardian sottolinea che la misura arriverebbe a mesi dalle elezioni statali e seguirebbe altri due Stati australiani.",
   "z2959a429": "Al Jazeera riporta che la ripresa dei voli segue trattative dirette tra funzionari israeliani e di Dubai.",
-  "z2e0aa233": "Al Jazeera attribuisce il cambiamento soprattutto a dinamiche politiche interne norvegesi, non a una svolta del Comitato.",
   "z52f931fa": "Al Jazeera si interroga se il nuovo vaccino possa essere una soluzione risolutiva contro l'epidemia in corso.",
   "z2bd58442": "Al Jazeera descrive una situazione di tragedia umanitaria aggravata dal maltempo e dalle restrizioni israeliane sugli aiuti.",
   "z43060830": "ANSA riporta l'esito dell'udienza preliminare, distinguendo tra chi va a processo e chi viene prosciolto.",
@@ -4793,7 +4741,6 @@ window.EDIZIONI["2026-12-03-sera"] = {
   "z4e6c9c44": "Nelle recenti giornate di Premier League si sono moltiplicate le polemiche sull'uso del Var, con diversi episodi dubbi non sottoposti a revisione on-field. Nel match tra Arsenal e Manchester City un presunto fallo di mano in area non è stato segnalato dalla sala Var, scatenando le proteste del club di Manchester, che ha chiesto chiarimenti all'organismo arbitrale internazionale sulla gestione dell'episodio.",
   "z7fb6d8c0": "Il governo Modi ha spinto per mesi la legge di delimitazione elettorale, presentata come aggiornamento necessario dei collegi dopo decenni di congelamento dei confini. Il testo ha superato la camera bassa tra proteste dell'opposizione, riunita nel blocco INDIA, che teme favoritismi verso le roccaforti del partito di governo e penalizzazioni per musulmani e minoranze, mentre l'esecutivo ha insistito sulla neutralità del processo.",
   "z35f839e1": "Il conflitto tra Russia e Ucraina prosegue da quasi quattro anni, con un'intensificazione degli attacchi aerei e con droni da entrambe le parti nelle ultime settimane, mentre proseguono a livello internazionale i tentativi diplomatici per arrivare a una tregua o a un accordo di pace, finora senza esito definitivo.",
-  "z2e0aa233": "Il Comitato Nobel per la pace norvegese, istituzione formalmente indipendente ma nominata dal parlamento di Oslo, è stato oggetto negli ultimi mesi di pressioni politiche crescenti, specie dopo attacchi verbali del presidente Trump insoddisfatto delle scelte sui vincitori. Il presidente uscente Jørgen Watne Frydnes ha lasciato l'incarico, aprendo la strada a un rinnovo dei vertici che riflette gli equilibri politici norvegesi più che un cambio di linea sostanziale del Comitato.",
   "z738ad55c": "Le relazioni tra Mosca e Washington restano segnate da tensioni su più fronti, incluse vicende giudiziarie riguardanti cittadini russi negli Stati Uniti. Negli ultimi anni diversi giornalisti e operatori dei media legati a organi di stato russi sono stati oggetto di controlli, restrizioni o procedimenti penali statunitensi, episodi che Mosca ha sistematicamente denunciato come persecuzione politica e tentativo di ostacolare l'informazione russa all'estero.",
   "z51a6e8c8": "Da tempo esperti di sicurezza informatica avvertono che i progressi del calcolo quantistico e dell'intelligenza artificiale potrebbero in futuro compromettere gli standard crittografici attuali, sollevando timori per settori sensibili come la finanza digitale. Le criptovalute, già volatili dopo mesi di oscillazioni di mercato, erano reduci da un clima di incertezza che ha reso gli investitori particolarmente sensibili a nuovi segnali di rischio sistemico.",
   "zb9742ef5": "La Commissione europea indaga da tempo Meta nell'ambito del Digital Services Act, concentrandosi su trasparenza pubblicitaria e moderazione dei contenuti. Negli ultimi mesi Bruxelles ha intensificato i controlli sulla diffusione di annunci truffaldini, inclusi quelli potenziati dall'intelligenza artificiale generativa, che hanno esposto milioni di utenti europei a rischi finanziari, avviando un procedimento che ora sfocia nella prima accusa formale contro l'azienda."
@@ -4853,20 +4800,6 @@ window.EDIZIONI["2026-12-03-sera"] = {
    [
     "2026-12-03",
     "La Russia afferma di aver abbattuto 918 droni ucraini nella notte"
-   ]
-  ],
-  "z2e0aa233": [
-   [
-    "Ottobre 2025",
-    "Assegnazione del Nobel per la pace, criticata da Trump"
-   ],
-   [
-    "Novembre 2025",
-    "Frydnes annuncia l'uscita dal Comitato"
-   ],
-   [
-    "3 dicembre",
-    "Rimpasto ai vertici, nominato un critico di Israele"
    ]
   ],
   "z738ad55c": [
@@ -5004,39 +4937,6 @@ window.EDIZIONI["2026-12-03-sera"] = {
     }
    ],
    "divergono": "Le tre testate concordano sul fatto principale, ma variano nei dettagli: CNA e Nile Post riportano il dialogo diretto tra l'arbitro Brooks e il VAR England, assente nel Guardian. Il Guardian sottolinea l'assenza di scuse a City e offre il confronto con il caso Haaland-United, non menzionato dagli altri due. Nile Post è l'unico a citare dati statistici precisi sugli errori VAR stagionali e il caso Yoro, oltre a indicare BBC Sport come fonte della notizia."
-  },
-  "z2e0aa233": {
-   "voci": [
-    {
-     "n": "Al Jazeera",
-     "c": "Doha",
-     "p": "QA",
-     "t": "Centra lo scossone al comitato come possibile minaccia all'indipendenza del Nobel, citando esperti norvegesi che parlano di 'politica interna' al Labour. Riporta le critiche di Israele a Staalsett per una petizione che accusa Israele di 'genocidio e apartheid', e ricorda gli attacchi di Trump e la rottura Cina-Norvegia del 2010.",
-     "b": "a"
-    },
-    {
-     "n": "BBC News",
-     "c": "Londra",
-     "p": "UK",
-     "t": "Racconta la non ricandidatura di Frydnes come fatto senza precedenti in 125 anni, legandola alle accuse di cattiva gestione finanziaria nella sua ex organizzazione di Utøya. Cita la reazione di Trump su Truth Social che parla di comitato 'altamente politico e politicamente controllato'.",
-     "b": "a"
-    },
-    {
-     "n": "NZZ",
-     "c": "Zurigo",
-     "p": "XX",
-     "t": "Dettaglia la carriera di Frydnes e lo scandalo finanziario di Utøya AS, con un report di PwC che ipotizza violazioni del diritto societario. Ricorda inoltre un precedente scandalo, i legami dell'ex presidente Jagland con Jeffrey Epstein, elemento assente nelle altre testate.",
-     "b": "a"
-    },
-    {
-     "n": "Der Standard",
-     "c": "Vienna",
-     "p": "XX",
-     "t": "Articolo molto breve, quasi integralmente bloccato da paywall: riporta solo che Trump, su Truth Social, accusa il comitato di controllo politico sul premio. Il giudizio è parziale per mancanza di testo leggibile.",
-     "b": "a"
-    }
-   ],
-   "divergono": "Al Jazeera e BBC concordano sul fatto che il cambio rifletta dinamiche interne al Labour, ma la BBC e la NZZ aggiungono un dettaglio assente in Al Jazeera: le accuse di cattiva gestione finanziaria di Frydnes a Utøya AS come possibile causa della mancata riconferma. Al Jazeera è l'unica a dare ampio spazio alla reazione ufficiale di Israele contro Staalsett per la sua petizione, aspetto che BBC e NZZ non approfondiscono allo stesso modo. La NZZ introduce inoltre lo scandalo Epstein legato all'ex presidente Jagland, non menzionato dalle altre fonti. Der Standard, per il paywall, offre solo l'elemento Trump, presente comunque in tutte le altre testate."
   },
   "z738ad55c": {
    "voci": [
@@ -5477,13 +5377,6 @@ window.EDIZIONI["2026-12-03-sera"] = {
    "n": "Dubai",
    "p": [
     "United Arab Emirates"
-   ],
-   "pt": []
-  },
-  "z2e0aa233": {
-   "n": "Oslo",
-   "p": [
-    "Norway"
    ],
    "pt": []
   },
@@ -6011,7 +5904,6 @@ window.EDIZIONI["2026-12-03-sera"] = {
   "z44afcd2f": 1,
   "z2a178b50": 1,
   "z2959a429": 1,
-  "z2e0aa233": 2,
   "z52f931fa": 1,
   "z2bd58442": 1,
   "z43060830": 1,
