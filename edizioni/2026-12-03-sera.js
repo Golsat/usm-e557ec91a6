@@ -3,6 +3,3001 @@ window.EDIZIONI["2026-12-03-sera"] = {
  "tipo": "sera",
  "news": [
   {
+   "id": "z1f9480f5",
+   "sez": "mondo",
+   "titolo": "Raid russo colpisce un centro commerciale, caos a Kiev",
+   "orig": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+   "lead": "L'episodio si inserisce in una serie di bombardamenti russi che negli ultimi mesi hanno preso di mira infrastrutture civili e abitative ucraine, mentre il conflitto tra Russia e Ucraina prosegue senza una soluzione diplomatica all'orizzonte. Lo riferisce BBC News.",
+   "more": [
+    "Dall'inizio dell'invasione russa dell'Ucraina nel febbraio 2022, Mosca ha intensificato periodicamente gli attacchi con droni e missili contro le città ucraine, inclusa la capitale Kiev, colpendo spesso infrastrutture civili ed energetiche oltre a obiettivi militari, in una guerra che dura ormai da quasi quattro anni."
+   ],
+   "fonti": [
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-03T15:10+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z70816938",
+   "sez": "economia",
+   "titolo": "Si dimette l'amministratore delegato della rete elettrica britannica Neso",
+   "orig": "Electricity grid operator boss resigns as government backs fresh leadership",
+   "lead": "L'amministratore delegato di Neso, il gestore della rete elettrica nazionale britannica, si è dimesso. Il governo del Regno Unito ha dichiarato di sostenere la decisione del consiglio di amministrazione di Neso, secondo cui era necessaria una nuova leadership. Non vengono specificate nel testo le ragioni che hanno portato a questa valutazione né il nome del dirigente uscente. La vicenda riguarda un'azienda chiave per la gestione dell'elettricità nel Regno Unito, in un momento di attenzione sulla sicurezza e l'efficienza della rete energetica nazionale. Lo riferisce BBC News.",
+   "more": [
+    "Neso (National Energy System Operator) è l'ente che gestisce la rete elettrica nazionale del Regno Unito, responsabile di bilanciare l'offerta e la domanda di energia e di garantire la stabilità del sistema elettrico, un ruolo diventato più complesso con la transizione verso fonti rinnovabili."
+   ],
+   "fonti": [
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-03T14:53+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z44afcd2f",
+   "sez": "mondo",
+   "titolo": "Il governo Albanese rinvia ancora la firma del trattato contro le armi nucleari",
+   "orig": "Albanese government continues to stall on global treaty to outlaw nuclear weapons despite 2018 promise",
+   "lead": "L'Australia continua a rimandare l'adesione al trattato internazionale che vieta le armi nucleari, nonostante il primo ministro Anthony Albanese avesse promesso otto anni fa, da leader laburista, che il partito avrebbe firmato e ratificato l'accordo una volta al governo. Canberra ha deciso di non rilasciare una dichiarazione alla prima conferenza di revisione del Trattato sulla proibizione delle armi nucleari alle Nazioni Unite a New York. La posizione ufficiale del Labor dal 2018 prevede l'adesione al trattato, ma il governo non ha ancora dato seguito all'impegno. Lo riferisce The Guardian.",
+   "more": [
+    "Il Trattato sulla proibizione delle armi nucleari (TPNW), entrato in vigore nel 2021, vieta lo sviluppo, il possesso e l'uso di armi nucleari ed è sostenuto da gran parte dei Paesi senza arsenali atomici, ma non è stato firmato dalle potenze nucleari né dai loro principali alleati, tra cui l'Australia, legata militarmente agli Stati Uniti."
+   ],
+   "fonti": [
+    {
+     "n": "The Guardian",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.theguardian.com/australia-news/2026/dec/04/albanese-government-continues-to-stall-on-global-treaty-to-outlaw-nuclear-weapons-despite-2018-promise",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-03T14:00+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z2a178b50",
+   "sez": "mondo",
+   "titolo": "Il New South Wales valuta lo stop al taglio delle foreste native entro il 2030",
+   "orig": "Native forest logging to cease in NSW by 2030, protecting 1.5m hectares of bushland, if Labor wins election",
+   "lead": "Il governo del New South Wales, guidato dai laburisti di Chris Minns, ha annunciato che l'abbattimento delle foreste native cesserà entro il 2030, proteggendo circa 1,5 milioni di ettari di bosco, qualora il Labor vincesse le prossime elezioni statali. Il taglio delle foreste di latifoglie statali verrebbe eliminato progressivamente a partire dal 2027, man mano che si esauriscono le forniture di legname esistenti. Gli attivisti ambientali parlano di una possibile fine di decenni di battaglie. Lo stato seguirebbe così l'esempio di Victoria e dell'Australia Occidentale, che hanno già vietato il disboscamento delle foreste statali. Lo riferisce The Guardian.",
+   "more": [
+    "Il disboscamento delle foreste native in Australia è contestato da anni dagli ambientalisti per l'impatto sulla biodiversità e sugli ecosistemi forestali, mentre l'industria del legname sostiene l'importanza economica del settore; diversi Stati australiani hanno già scelto di abbandonare questa pratica negli ultimi anni."
+   ],
+   "fonti": [
+    {
+     "n": "The Guardian",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.theguardian.com/australia-news/2026/dec/04/native-forest-logging-to-cease-in-nsw-by-2030-protecting-15m-hectares-of-bushland-if-labor-wins-election",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-03T13:01+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z2959a429",
+   "sez": "mondo",
+   "titolo": "Flydubai riprende i voli per Israele dopo l'attacco con un'ascia a bordo",
+   "orig": "Flydubai resumes flights to Israel after ‘terrorist’ axe attack on board",
+   "lead": "La compagnia aerea Flydubai ha ripreso i voli verso Israele dopo una sospensione di due mesi seguita a un attacco definito \"terroristico\" avvenuto a bordo di un aereo, in cui era stata usata un'ascia. Il ministro dei Trasporti israeliano ha approvato la ripresa delle operazioni dopo colloqui con le autorità di Dubai. Non vengono forniti ulteriori dettagli sulle vittime o sulla dinamica dell'attacco originario. La ripresa dei collegamenti rappresenta un segnale di normalizzazione dei rapporti aerei tra Emirati Arabi Uniti e Israele. Lo riferisce Al Jazeera.",
+   "more": [
+    "Flydubai è una compagnia aerea low-cost con sede a Dubai, parte del gruppo Emirates. I collegamenti aerei diretti tra Emirati Arabi Uniti e Israele sono iniziati dopo gli Accordi di Abramo del 2020, che hanno normalizzato le relazioni diplomatiche tra i due Paesi."
+   ],
+   "fonti": [
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2026/12/3/flydubai-resumes-flights-to-israel-after-terrorist-axe-attack-on-board",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-03T15:35+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z2e0aa233",
+   "sez": "prima",
+   "titolo": "Rimpasto al Comitato Nobel, un critico di Israele al vertice",
+   "orig": "Amid Trump attacks, Nobel Prize panel shake-up puts Israel critic in charge",
+   "lead": "Il Comitato Nobel per la pace norvegese ha cambiato i suoi vertici, portando alla guida un critico di Israele, in un momento in cui l'istituzione è bersaglio di attacchi da parte del presidente statunitense Donald Trump. Secondo esperti citati da Al Jazeera, il rimpasto riflette più le dinamiche politiche interne norvegesi che un reale cambiamento di orientamento all'interno del Comitato Nobel stesso. Non vengono forniti dettagli specifici sul nuovo presidente né sulle modalità della nomina. La vicenda è collegata alla recente uscita del precedente presidente, Jørgen Watne Frydnes. Lo riferisce Al Jazeera.",
+   "more": [
+    "Il Comitato Nobel per la pace è nominato dal parlamento norvegese e le sue decisioni sui premiati hanno spesso ripercussioni diplomatiche internazionali. Le tensioni tra l'amministrazione Trump e istituzioni che assegnano riconoscimenti legati a diritti umani e pace sono aumentate negli ultimi anni."
+   ],
+   "fonti": [
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news-analysis/2026/12/3/amid-trump-attacks-norway-nobel-panel-shakeup-puts-israel-critic-in-charge",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-03T15:23+00:00"
+    },
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-03T15:17+00:00"
+    },
+    {
+     "n": "NZZ",
+     "p": "XX",
+     "c": "Zurigo",
+     "u": "https://www.nzz.ch/international/norwegens-arbeiterpartei-loest-eklat-um-nobelkomitee-chef-aus-ld.10082223",
+     "angolo": "",
+     "atlas": "Switzerland",
+     "t": "2026-12-03T15:28+00:00"
+    },
+    {
+     "n": "Der Standard",
+     "p": "XX",
+     "c": "Vienna",
+     "u": "https://www.derstandard.at/story/3000000352503/norwegen-aendert-besetzung-von-komitee-fuer-friedensnobelpreis-trump-wuetet-auf-truth-social?ref=rss",
+     "angolo": "",
+     "atlas": "Austria",
+     "t": "2026-12-03T15:00+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z52f931fa",
+   "sez": "salute",
+   "titolo": "Nuovo vaccino contro l'Ebola in sperimentazione nella Repubblica Democratica del Congo",
+   "orig": "New Ebola vaccine now being tested in DRC: Is it a silver bullet?",
+   "lead": "Un nuovo vaccino contro l'Ebola è entrato in fase di sperimentazione nella Repubblica Democratica del Congo, mentre nel Paese è in corso un'epidemia del virus. Gruppi internazionali di advocacy sanitaria hanno accolto con favore la rapidità con cui il vaccino è passato alla sperimentazione sull'uomo. Non è chiaro se questo vaccino possa rappresentare una soluzione definitiva contro la malattia, come si chiede lo stesso titolo dell'articolo. Mancano nel testo dettagli su numero di casi dell'epidemia in corso o tempistiche attese per i risultati della sperimentazione. Lo riferisce Al Jazeera.",
+   "more": [
+    "L'Ebola è una malattia virale emorragica con alti tassi di mortalità, endemica in alcune aree dell'Africa centrale. La Repubblica Democratica del Congo ha affrontato diverse epidemie negli ultimi decenni; esistono già alcuni vaccini approvati, ma la ricerca di opzioni più efficaci e rapide da produrre resta una priorità sanitaria internazionale."
+   ],
+   "fonti": [
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2026/12/3/new-ebola-vaccine-now-being-tested-in-drc-is-it-a-silver-bullet",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-03T14:11+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z2bd58442",
+   "sez": "mondo",
+   "titolo": "Piogge torrenziali allagano tende e ospedali a Gaza mentre Israele limita gli aiuti",
+   "orig": "‘Tragedy’: Rains flood tents, hospitals in Gaza amid Israeli aid curbs",
+   "lead": "Piogge torrenziali hanno allagato tende e ospedali nella Striscia di Gaza, aggravando la situazione umanitaria già critica a causa delle restrizioni israeliane sugli aiuti. Secondo Al Jazeera, gli appelli per ricevere assistenza non hanno ricevuto risposta, mentre i ripari di fortuna sono crollati e gli ospedali risultano sovraffollati. La definizione di \"tragedia\" usata nel titolo riflette la gravità della situazione descritta dalle fonti locali. Non sono forniti numeri precisi su sfollati o feriti coinvolti negli allagamenti. Lo riferisce Al Jazeera.",
+   "more": [
+    "Gaza vive da tempo una grave crisi umanitaria legata al conflitto tra Israele e Hamas, con gran parte della popolazione sfollata e alloggiata in tende o ripari di fortuna. Le limitazioni israeliane all'ingresso di aiuti umanitari sono state più volte criticate da organizzazioni internazionali per il loro impatto sulla popolazione civile."
+   ],
+   "fonti": [
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news-analysis/2026/12/3/tragedy-rains-flood-tents-hospitals-in-gaza-amid-israeli-aid-curbs",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-03T13:52+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z43060830",
+   "sez": "italia",
+   "titolo": "Urbanistica Milano, il gup rinvia a giudizio otto persone e ne proscioglie 18",
+   "orig": "Urbanistica Milano, gup: 'Otto a processo e 18 prosciolti'",
+   "lead": "Il giudice dell'udienza preliminare di Milano ha disposto il rinvio a giudizio per otto persone e il proscioglimento per altre 18 nell'ambito dell'inchiesta sull'urbanistica milanese legata al caso di piazza Aspromonte. Si tratta della prima indagine sul tema venuta alla luce nel 2022, che ha dato il via a un più ampio filone di accertamenti giudiziari sulle procedure edilizie nella città. Non sono specificati nel testo i nomi degli imputati né i reati contestati nello specifico. Lo riferisce ANSA.",
+   "more": [
+    "L'inchiesta sull'urbanistica milanese riguarda presunte irregolarità nelle procedure di rilascio dei permessi edilizi per la costruzione di grattacieli e nuovi edifici in diverse zone della città, un filone giudiziario che dal 2022 ha coinvolto funzionari comunali, architetti e imprenditori del settore immobiliare."
+   ],
+   "fonti": [
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/sito/notizie/cronaca/2026/12/03/urbanistica-milano-gup-otto-a-processo-e-18-prosciolti_affc17b3-bad1-40f1-b5d5-6a5348ae5326.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T16:40+01:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z738ad55c",
+   "sez": "prima",
+   "titolo": "Mosca denuncia l'arresto di un giornalista della tv pubblica russa negli Stati Uniti",
+   "orig": "Rusia denuncia la detención de un periodista de televisión pública rusa en Estados Unidos",
+   "lead": "La Russia ha denunciato l'arresto negli Stati Uniti di un giornalista della televisione pubblica russa, sostenendo che si tratti di un tentativo di ostacolare l'attività giornalistica attraverso \"metodi coercitivi\". Non sono specificati nel testo il nome del giornalista arrestato, le accuse formali né le circostanze precise dell'arresto. La vicenda si inserisce in un contesto di tensioni diplomatiche tra Mosca e Washington, già segnato da precedenti casi riguardanti giornalisti e cittadini russi negli Stati Uniti. Lo riferisce 14ymedio.",
+   "more": [
+    "Negli ultimi anni diversi casi di arresto o detenzione di cittadini russi, inclusi giornalisti, negli Stati Uniti hanno alimentato tensioni diplomatiche tra i due Paesi, in un clima già segnato dalle sanzioni e dal conflitto in Ucraina, con accuse reciproche di persecuzione politica e spionaggio."
+   ],
+   "fonti": [
+    {
+     "n": "14ymedio",
+     "p": "XX",
+     "c": "Madrid (in esilio)",
+     "u": "https://www.14ymedio.com/internacional/rusia-denuncia-detencion-periodista-television_1_1134034.html",
+     "angolo": "",
+     "atlas": "Cuba",
+     "t": "2026-12-03T10:54+00:00"
+    },
+    {
+     "n": "La Nación",
+     "p": "XX",
+     "c": "Buenos Aires",
+     "u": "https://www.lanacion.com.ar/sociedad/gabriel-rolon-y-una-reflexion-sobre-la-vida-lo-que-fuiste-lo-que-queres-ser-y-lo-que-temes-coexisten-nid02122026/",
+     "angolo": "",
+     "atlas": "Argentina",
+     "t": "2026-12-03T15:46+00:00"
+    },
+    {
+     "n": "El Tiempo",
+     "p": "XX",
+     "c": "Bogotá",
+     "u": "https://www.eltiempo.com/mundo/eeuu-y-canada/jensen-huang-comparece-por-segunda-vez-ante-el-congreso-de-ee-uu-tras-reconocer-que-chips-de-nvidia-fueron-desviados-a-china-3606586",
+     "angolo": "",
+     "atlas": "Colombia",
+     "t": "2026-12-03T10:53-05:00"
+    },
+    {
+     "n": "El Comercio",
+     "p": "XX",
+     "c": "Lima",
+     "u": "https://elcomercio.pe/mundo/eeuu/chips-de-nvidia-ayudaron-a-entrenar-la-ia-del-satelite-de-china-usado-por-iran-contra-estados-unidos-noticia/",
+     "angolo": "",
+     "atlas": "Peru",
+     "t": "2026-12-03T15:54+00:00"
+    },
+    {
+     "n": "La Nación CR",
+     "p": "XX",
+     "c": "San José",
+     "u": "https://www.nacion.com/el-mundo/huang-reconoce-ante-el-senado-de-eeuu-que-ciertos/QSMNMRXR7ZFWDP33Y4U7HA7SSU/story/",
+     "angolo": "",
+     "atlas": "Costa Rica",
+     "t": "2026-12-03T15:53+00:00"
+    },
+    {
+     "n": "Diario Libre",
+     "p": "XX",
+     "c": "Santo Domingo",
+     "u": "https://www.diariolibre.com/actualidad/nacional/2026/12/03/arzobispo-de-santiago-advierte-sobre-costo-de-vida-y-crisis-educativa/3738931",
+     "angolo": "",
+     "atlas": "Dominican Rep.",
+     "t": "2026-12-03T10:01+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z7fb6d8c0",
+   "sez": "prima",
+   "titolo": "Il parlamento indiano approva le leggi di Modi per ampliare drasticamente i seggi",
+   "orig": "Modi's bills to dramatically expand parliament cleared by lawmakers",
+   "lead": "Il parlamento indiano ha approvato le leggi volute dal primo ministro Narendra Modi per ampliare in modo significativo il numero dei seggi parlamentari, attraverso la cosiddetta legge di delimitazione, considerata una delle riforme elettorali più rilevanti degli ultimi decenni in India. Il provvedimento ha ottenuto 177 voti favorevoli alla Rajya Sabha, la camera alta, dopo un acceso dibattito, e segue l'approvazione già avvenuta alla camera bassa. Critici e osservatori, citati da diverse testate, temono che la riforma avvantaggi le roccaforti elettorali di Modi e penalizzi musulmani e gruppi minoritari, mentre il governo assicura equità nel processo. L'opposizione, riunita nel blocco INDIA, è apparsa divisa durante il voto.",
+   "more": [
+    "La delimitazione è il processo di ridisegno dei collegi elettorali e di ridistribuzione dei seggi parlamentari in base ai cambiamenti demografici. In India è un tema sensibile perché gli Stati del sud, con crescita demografica più lenta, temono di perdere peso politico rispetto agli Stati del nord più popolosi, roccaforti del partito di Modi, il BJP."
+   ],
+   "fonti": [
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-03T10:41+00:00"
+    },
+    {
+     "n": "NPR",
+     "p": "US",
+     "c": "Washington",
+     "u": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-03T09:26-05:00"
+    },
+    {
+     "n": "Deutsche Welle",
+     "p": "DE",
+     "c": "Bonn",
+     "u": "https://www.dw.com/en/india-news-rajya-sabha-approves-delimitation-bill-after-fiery-debate/live-80125171",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-03T06:57+00:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/features/2026/12/3/indias-electoral-overhaul-will-muslims-marginalised-groups-lose-out",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-03T10:29+00:00"
+    },
+    {
+     "n": "The New York Times",
+     "p": "US",
+     "c": "New York",
+     "u": "https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-03T15:37+00:00"
+    },
+    {
+     "n": "Times of India",
+     "p": "XX",
+     "c": "Mumbai",
+     "u": "https://timesofindia.indiatimes.com/india/delimitation-divide-modi-govt-wins-big-india-bloc-in-disarray-congress-left-fighting-a-lonely-battle/articleshow/136418980.cms",
+     "angolo": "",
+     "atlas": "India",
+     "t": "2026-12-03T19:20+05:30"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z51a6e8c8",
+   "sez": "tech",
+   "titolo": "Allarme di sicurezza informatica e quantistica fa crollare bitcoin",
+   "orig": "Cyber security and quantum warning - how worried should we be?",
+   "lead": "Le autorità statunitensi per la cybersicurezza, insieme a otto grandi aziende tecnologiche, hanno lanciato un avvertimento sulla necessità di aggiornare rapidamente i sistemi di crittografia a causa dei progressi dell'intelligenza artificiale e del calcolo quantistico. L'allarme ha provocato un crollo del bitcoin e di altre criptovalute, con cali riportati fino a circa il 14%, il livello più basso da agosto 2024 secondo alcune fonti. Gli investitori hanno venduto le proprie posizioni in criptovalute temendo che gli standard di crittografia attuali possano diventare vulnerabili. Diverse testate internazionali hanno ripreso la notizia con cifre leggermente diverse sul calo registrato.",
+   "more": [
+    "La crittografia che protegge le criptovalute e molte comunicazioni digitali si basa su problemi matematici difficili da risolvere con i computer tradizionali; i computer quantistici, ancora in fase di sviluppo, potrebbero in futuro rendere vulnerabili questi sistemi, spingendo governi e aziende a sviluppare nuovi standard di crittografia resistenti al calcolo quantistico."
+   ],
+   "fonti": [
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-03T12:48+00:00"
+    },
+    {
+     "n": "Deutsche Welle",
+     "p": "DE",
+     "c": "Bonn",
+     "u": "https://www.dw.com/en/bitcoin-crypto-shares-tumble-after-ai-giants-encryption-warning/a-80129587",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-03T13:45+00:00"
+    },
+    {
+     "n": "NZ Herald",
+     "p": "XX",
+     "c": "Auckland",
+     "u": "https://www.nzherald.co.nz/business/bitcoin-tumbles-nearly-14-as-encryption-alert-dents-sentiment/CULPXS6MBVD65CNHSKYY3UAYPA/",
+     "angolo": "",
+     "atlas": "New Zealand",
+     "t": "2026-12-03T14:48+00:00"
+    },
+    {
+     "n": "Hespress English",
+     "p": "XX",
+     "c": "Rabat",
+     "u": "https://en.hespress.com/150429-bitcoin-plunges-11-as-us-encryption-warning-raises-fears-over-cryptocurrency-security.html",
+     "angolo": "",
+     "atlas": "Morocco",
+     "t": "2026-12-03T13:40+00:00"
+    },
+    {
+     "n": "Luxembourg Times",
+     "p": "XX",
+     "c": "Lussemburgo",
+     "u": "https://www.luxtimes.lu/businessandfinance/bitcoin-tumbles-as-nsa-warning-sparks-crypto-security-fears/165485685.html",
+     "angolo": "",
+     "atlas": "Luxembourg",
+     "t": "2026-12-03T11:52+00:00"
+    },
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/economia/2026/12/03/news/bitcoin_crollo_allarme_quantistico_accelera_vendite-425769248/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T14:28+00:00"
+    },
+    {
+     "n": "la Repubblica – Economia",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/economia/2026/12/03/news/bitcoin_crollo_allarme_quantistico_accelera_vendite-425769248/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T16:43+01:00"
+    },
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/economia/2026/12/03/diretta/le_borse_di_oggi_3_dicembre-425768167/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T07:52+00:00"
+    },
+    {
+     "n": "Euronews Albania",
+     "p": "XX",
+     "c": "Tirana",
+     "u": "https://euronews.al/bitcoin-bie-me-12-niveli-me-i-ulet-qe-nga-shtatori-2024-pas-paralajmerimeve-per-rrezikun-e-kompjutereve-kuantike/",
+     "angolo": "",
+     "atlas": "Albania",
+     "t": "2026-12-03T11:00+00:00"
+    },
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-03T10:52+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17",
+   "top": true
+  },
+  {
+   "id": "z1bad82d3",
+   "sez": "mondo",
+   "titolo": "La giudice indaga la numero due di Marlaska per la gestione dell'ingresso di massa a Ceuta",
+   "orig": "La jueza imputa a la ‘número dos’ de Marlaska por la gestión de la entrada masiva en Ceuta",
+   "lead": "Una giudice dell'Audiencia Nacional spagnola ha messo sotto indagine Aina Calvo, segretaria di Stato per la Sicurezza e numero due del ministro dell'Interno Fernando Grande-Marlaska, in relazione alla gestione dell'ingresso massiccio di migranti a Ceuta. La magistrata ha citato Calvo a deporre come indagata il prossimo 9 dicembre. Secondo la giudice istruttrice, gli atti finora raccolti permettono di ritenere in modo indiziario che Calvo abbia ricevuto informazioni continuative sul progressivo deterioramento della situazione al confine. Il re Felipe VI ha definito l'episodio un grave attentato subito dalla città di Ceuta.",
+   "more": [
+    "Ceuta è un'enclave spagnola in territorio nordafricano, confinante con il Marocco, diventata negli anni punto critico per gli ingressi irregolari di migranti verso l'Europa. Episodi di ingressi di massa hanno più volte messo sotto pressione le autorità spagnole e alimentato polemiche sulla gestione della sicurezza alla frontiera da parte del ministero dell'Interno."
+   ],
+   "fonti": [
+    {
+     "n": "El País",
+     "p": "XX",
+     "c": "Madrid",
+     "u": "https://elpais.com/espana/2026-12-03/la-jueza-cita-a-la-numero-dos-de-marlaska-por-la-gestion-de-la-entrada-masiva-en-ceuta.html",
+     "angolo": "",
+     "atlas": "Spain",
+     "t": "2026-12-03T15:45+00:00"
+    },
+    {
+     "n": "El Mundo",
+     "p": "XX",
+     "c": "Madrid",
+     "u": "https://www.elmundo.es/espana/2026/12/03/6b117c05e4d4d8e46f8b45b5.html",
+     "angolo": "",
+     "atlas": "Spain",
+     "t": "2026-12-03T16:08+01:00"
+    },
+    {
+     "n": "El Mundo",
+     "p": "XX",
+     "c": "Madrid",
+     "u": "https://www.elmundo.es/espana/2026/12/03/6b115c5be85ece7a238b459b.html",
+     "angolo": "",
+     "atlas": "Spain",
+     "t": "2026-12-03T14:19+01:00"
+    },
+    {
+     "n": "El Deber",
+     "p": "XX",
+     "c": "Santa Cruz",
+     "u": "https://eldeber.com.bo/pais/juez-cita-declarar-zapatero-26-febrero-presunto-trafico-influencias-bolivia_1796310525",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-03T15:08+00:00"
+    },
+    {
+     "n": "El Universo",
+     "p": "XX",
+     "c": "Guayaquil",
+     "u": "https://eluniverso.com/politica/expedientes/caso-goleada-juez-suspende-audiencia-y-convoca-reinstalacion-para-el-7-de-diciembre-y-advierte-que-no-aceptara-mas-diferimientos-nota/",
+     "angolo": "",
+     "atlas": "Ecuador",
+     "t": "2026-12-03T15:37+00:00"
+    },
+    {
+     "n": "Opinión (Bolivia)",
+     "p": "XX",
+     "c": "La Paz",
+     "u": "https://www.opinion.com.bo/pais/llega-bolivia-subsecretario-estado-eeuu-abordar-temas-seguridad-inversion/202612031016031000018.html",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-03T10:16-04:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "za7bf9a31",
+   "sez": "mondo",
+   "titolo": "Incriminata per riciclaggio l'ex first lady del Paraguay dopo il crollo della banca Ueno",
+   "orig": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
+   "lead": "Leticia Ocampos, moglie dell'ex presidente paraguaiano Santiago Peña, attualmente in carcere, è stata incriminata per riciclaggio di denaro in relazione al crollo della banca Ueno, che ha innescato una crisi finanziaria nel Paese. Ocampos nega di essere stata coautrice del crollo dell'istituto bancario. Il caso ha portato alla caduta dello stesso presidente Peña ed è considerato uno degli scandali finanziari più rilevanti della recente storia paraguaiana. Non sono specificati nel testo i dettagli sulle accuse specifiche o sulla tempistica del procedimento giudiziario. Lo riferisce BBC News.",
+   "more": [
+    "La banca Ueno era uno dei principali istituti di credito del Paraguay; il suo crollo ha generato una crisi finanziaria che ha coinvolto la classe politica del Paese, portando a dimissioni e incriminazioni ai massimi livelli dello Stato, incluso l'ex presidente Santiago Peña."
+   ],
+   "fonti": [
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-02T17:17+00:00"
+    },
+    {
+     "n": "Mail & Guardian",
+     "p": "XX",
+     "c": "Johannesburg",
+     "u": "https://mg.co.za/news/south-africa/2026-12-03-breaking-jozi-fm-ceo-mpho-mhlongo-appears-in-court-over-fraud-and-money-laundering-charges/",
+     "angolo": "",
+     "atlas": "South Africa",
+     "t": "2026-12-03T14:01+00:00"
+    },
+    {
+     "n": "Gulf News",
+     "p": "XX",
+     "c": "Dubai",
+     "u": "https://gulfnews.com/business/banking/uae-central-bank-finds-anti-money-laundering-violations-at-united-bank-1.500770418",
+     "angolo": "",
+     "atlas": "United Arab Emirates",
+     "t": "2026-12-03T19:05+04:00"
+    },
+    {
+     "n": "Brújula Digital",
+     "p": "XX",
+     "c": "La Paz",
+     "u": "https://brujuladigital.net/reportajes/los-protagonistas-del-caso-ueno-bank-un-mes-despues-del-inicio-de-la-tormenta-en-paraguay",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-03T10:44-04:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "zb9742ef5",
+   "sez": "tech",
+   "titolo": "L'Ue accusa Meta di non aver individuato annunci truffa con l'IA su Facebook e Instagram",
+   "orig": "EU says Meta failed to spot scam AI ads on Facebook and Instagram",
+   "lead": "La Commissione europea ha accusato Meta, proprietaria di Facebook e Instagram, di non aver fatto abbastanza per individuare annunci pubblicitari truffaldini, inclusi contenuti generati con l'intelligenza artificiale, sulle sue piattaforme. Secondo Bruxelles, l'indagine condotta nell'ambito del Digital Services Act ha rilevato milioni di questi annunci, che hanno esposto gli utenti al rischio di gravi perdite finanziarie. L'azienda rischia ora una sanzione fino al 6% del fatturato globale. Si tratta del primo verdetto dell'indagine Dsa su Meta riguardo a questo tema specifico. Lo riferisce Deutsche Welle, tra le altre testate.",
+   "more": [
+    "Il Digital Services Act (Dsa) è la normativa europea che impone alle grandi piattaforme online obblighi di trasparenza e controllo sui contenuti, incluse le pubblicità, per proteggere gli utenti da truffe e contenuti illeciti; le violazioni possono comportare multe fino al 6% del fatturato annuo globale dell'azienda."
+   ],
+   "fonti": [
+    {
+     "n": "Deutsche Welle",
+     "p": "DE",
+     "c": "Bonn",
+     "u": "https://www.dw.com/en/eu-says-meta-failed-to-spot-scam-ai-ads-on-facebook-and-instagram/a-80129793",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-03T14:29+00:00"
+    },
+    {
+     "n": "The Guardian",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-03T15:39+00:00"
+    },
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/03/ue-meta-non-protegge-gli-utenti-da-truffe-su-facebook-e-instagram_3bed08c1-1d30-49fd-8b72-0f32d21beab4.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T14:44+01:00"
+    },
+    {
+     "n": "South China Morning Post",
+     "p": "XX",
+     "c": "Hong Kong",
+     "u": "https://www.scmp.com/news/world/europe/article/3376774/eu-accuses-meta-failing-protect-social-media-users-scam-ads",
+     "angolo": "",
+     "atlas": "China",
+     "t": "2026-12-03T14:41+00:00"
+    },
+    {
+     "n": "CNA",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.channelnewsasia.com/business/meta-faces-fines-eu-accuses-it-failing-protect-facebook-instagram-users-scammers-6602236",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-03T19:03+08:00"
+    },
+    {
+     "n": "RÚV",
+     "p": "XX",
+     "c": "Reykjavík",
+     "u": "https://www.ruv.is/frettir/erlent/2026-12-03-segir-facebook-og-instagram-ekki-gera-nog-gegn-svindlurum-494825/",
+     "angolo": "",
+     "atlas": "Iceland",
+     "t": "2026-12-03T11:00+00:00"
+    },
+    {
+     "n": "The Straits Times",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.straitstimes.com/world/europe/meta-faces-fines-as-eu-accuses-it-of-failing-to-protect-facebook-instagram-users-from-scammers",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-03T19:06+08:00"
+    },
+    {
+     "n": "Euronews",
+     "p": "XX",
+     "c": "Lione",
+     "u": "https://www.euronews.com/2026/12/03/meta-must-make-it-easier-to-report-illegal-content-on-facebook-and-instagram-under-eu-rule",
+     "angolo": "",
+     "atlas": "",
+     "t": "2026-12-03T12:21+01:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17",
+   "top": true
+  },
+  {
+   "id": "zb01b9113",
+   "sez": "economia",
+   "titolo": "Dove andrà la fortuna di Warren Buffett",
+   "orig": "Where will Warren Buffett's billions go?",
+   "lead": "Dopo la morte dell'investitore statunitense Warren Buffett, considerato tra i più abili al mondo, si discute su come verranno distribuiti i suoi miliardi di dollari, dato che aveva promesso di donare oltre il 99% del proprio patrimonio in beneficenza. I suoi tre figli avranno il compito insolito di amministrare la destinazione di quasi tutta la fortuna lasciata dal padre, soprannominato \"il saggio di Omaha\". Buffett aveva anche spinto altri miliardari a impegnarsi a donare gran parte delle proprie ricchezze. Non sono specificate nel testo le cifre esatte né i tempi previsti per le donazioni.",
+   "more": [
+    "Warren Buffett ha guidato per decenni la holding Berkshire Hathaway, trasformando una piccola azienda tessile in un colosso finanziario diversificato. È stato tra i promotori del \"Giving Pledge\", l'iniziativa che invita i miliardari a donare la maggior parte del proprio patrimonio in beneficenza."
+   ],
+   "fonti": [
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-02T13:11+00:00"
+    },
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-02T00:09+00:00"
+    },
+    {
+     "n": "Folha de S.Paulo",
+     "p": "XX",
+     "c": "San Paolo",
+     "u": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/voceviu/2026/12/conheca-os-tres-filhos-de-warren-buffett-que-terao-de-doar-995-da-fortuna-do-pai.shtml",
+     "angolo": "",
+     "atlas": "Brazil",
+     "t": "2026-12-03T12:20-03:00"
+    },
+    {
+     "n": "El Tiempo",
+     "p": "XX",
+     "c": "Bogotá",
+     "u": "https://www.eltiempo.com/mundo/eeuu-y-canada/warren-buffett-el-multimillonario-que-conquisto-wall-street-sin-formulas-magicas-y-con-una-filosofia-tan-sencilla-como-dificil-de-imitar-3606440",
+     "angolo": "",
+     "atlas": "Colombia",
+     "t": "2026-12-03T00:01-05:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "zdca70ad1",
+   "sez": "organizzazioni",
+   "titolo": "Jürgen Ebner nuovo direttore esecutivo di Europol",
+   "orig": "Europol: Council appoints Jürgen Ebner as new executive director",
+   "lead": "Il Consiglio dell'Unione europea ha nominato Jürgen Ebner nuovo direttore esecutivo di Europol, l'agenzia dell'Ue per la cooperazione tra le forze di polizia degli Stati membri. La nomina è stata annunciata ufficialmente giovedì. Non sono forniti nel testo dettagli sul percorso professionale di Ebner né sulla data esatta di insediamento nel nuovo incarico. Europol coordina la collaborazione investigativa tra le polizie nazionali europee su criminalità organizzata, terrorismo e altri reati transnazionali. Lo riferisce il Consiglio dell'Unione europea.",
+   "more": [
+    "Europol è l'agenzia dell'Unione europea che supporta le forze di polizia degli Stati membri nella lotta contro il crimine organizzato, il terrorismo e altre forme gravi di criminalità transnazionale, facilitando lo scambio di informazioni e il coordinamento tra le autorità nazionali."
+   ],
+   "fonti": [
+    {
+     "n": "Consiglio dell'Unione europea",
+     "p": "XX",
+     "c": "Bruxelles",
+     "u": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/03/europol-council-appoints-jurgen-ebner-as-new-executive-director/",
+     "angolo": "",
+     "atlas": "",
+     "t": "2026-12-03T15:25+01:00"
+    },
+    {
+     "n": "Construction Index",
+     "p": "UK",
+     "c": "Regno Unito",
+     "u": "https://www.theconstructionindex.co.uk/news/view/wates-appoints-pre-construction-director",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-03T08:19+00:00"
+    },
+    {
+     "n": "IPN (inglese)",
+     "p": "XX",
+     "c": "Chisinau",
+     "u": "https://ipn.md/en/jurgen-ebner-appointed-executive-director-of-europol/",
+     "angolo": "",
+     "atlas": "Moldova",
+     "t": "2026-12-03T15:01+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "zbfe3555e",
+   "sez": "mondo",
+   "titolo": "Gli Stati Uniti valutano una nuova strategia artica per far spendere di più gli alleati sulla sicurezza",
+   "orig": "US considering new Arctic strategy that would push allies to ramp up security spending",
+   "lead": "Gli Stati Uniti starebbero valutando una nuova strategia per l'Artico che spingerebbe Paesi alleati come Canada e Regno Unito ad aumentare la spesa per la sicurezza nella regione. La notizia si basa su una bozza del piano ottenuta dalla BBC. Non sono specificati nel testo i tempi previsti per l'adozione della strategia né le cifre di spesa richieste agli alleati. L'iniziativa si inserisce in un contesto di crescente attenzione geopolitica sull'Artico, legata a risorse naturali, rotte marittime e competizione con Russia e Cina nella regione. Lo riferisce BBC News.",
+   "more": [
+    "L'Artico è diventato negli ultimi anni un'area di crescente interesse strategico per le grandi potenze, per via dello scioglimento dei ghiacci che apre nuove rotte marittime e l'accesso a risorse naturali, alimentando la competizione tra Stati Uniti, Russia, Cina e i Paesi membri della Nato con interessi nella regione."
+   ],
+   "fonti": [
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-02T10:18+00:00"
+    },
+    {
+     "n": "South China Morning Post",
+     "p": "XX",
+     "c": "Hong Kong",
+     "u": "https://www.scmp.com/news/china/diplomacy/article/3376776/nvidia-ceo-jensen-huang-testifies-us-house-committee-over-chip-export-controls",
+     "angolo": "",
+     "atlas": "China",
+     "t": "2026-12-03T15:32+00:00"
+    },
+    {
+     "n": "South China Morning Post – Tecnologia",
+     "p": "XX",
+     "c": "Hong Kong",
+     "u": "https://www.scmp.com/tech/tech-war/article/3376733/us-export-curbs-could-push-us20-billion-china-ai-chip-spending-local-firms-nomura",
+     "angolo": "",
+     "atlas": "China",
+     "t": "2026-12-03T12:00+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z087cd4d9",
+   "sez": "cultura",
+   "titolo": "Ad Art Basel Miami gli artisti si confrontano con l'intelligenza artificiale",
+   "orig": "Art Basel Miami 2026: artists confront onset of AI and advanced technology",
+   "lead": "Alla fiera d'arte Art Basel Miami 2026 numerosi artisti da tutto il mondo presentano opere che affrontano l'avvento dell'intelligenza artificiale e delle tecnologie avanzate. Tra questi, l'artista di arte multimediale Sarah Meyohas ha spiegato di aver voluto rappresentare l'IA senza ricorrere alle parole, sottolineando come il linguaggio testuale non sia il formato più naturale per l'intelligenza artificiale ma solo quello scelto dal marketing per vendere di più. La manifestazione mette in mostra opere che riflettono sul rapporto tra arte e tecnologia nel mondo contemporaneo. Lo riferisce The Guardian.",
+   "more": [
+    "Art Basel Miami Beach è una delle fiere d'arte contemporanea più importanti al mondo, che ogni anno richiama collezionisti, galleristi e artisti internazionali in Florida durante la settimana nota come Miami Art Week, diventata negli ultimi anni anche un luogo di confronto su temi legati alle nuove tecnologie nell'arte."
+   ],
+   "fonti": [
+    {
+     "n": "The Guardian",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.theguardian.com/artanddesign/2026/dec/03/art-basel-miami-ai-technology",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-03T11:00+00:00"
+    },
+    {
+     "n": "Designboom",
+     "p": "XX",
+     "c": "Internazionale",
+     "u": "https://www.designboom.com/art/salvaged-ethiopian-taxi-becomes-a-double-sided-cinema-at-art-basel-miami-beach/",
+     "angolo": "",
+     "atlas": "",
+     "t": "2026-12-03T14:51+00:00"
+    },
+    {
+     "n": "Condé Nast Traveler",
+     "p": "US",
+     "c": "New York",
+     "u": "https://www.cntraveler.com/story/the-art-restaurants-and-hotels-to-hit-during-miamis-art-basel",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-02T20:24+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z28c9ae10",
+   "sez": "salute",
+   "titolo": "Undici sperimentazioni cliniche che segneranno la medicina nel 2027",
+   "orig": "Eleven clinical trials that will shape medicine in 2027",
+   "lead": "La rivista Nature Medicine presenta una rassegna di undici sperimentazioni cliniche considerate destinate a influenzare la pratica medica nel 2027. Non sono specificati nel testo i dettagli delle singole sperimentazioni né le aree terapeutiche coinvolte. La pubblicazione si inserisce in un più ampio dibattito scientifico sulla rappresentatività delle sperimentazioni cliniche a livello globale, con un'altra ricerca che segnala come le persone del Sud del mondo siano fortemente sottorappresentate negli studi clinici, nonostante l'analisi di oltre 78.000 trial condotti in 24 anni. Lo riferisce Nature Medicine.",
+   "more": [
+    "Le sperimentazioni cliniche sono studi condotti su pazienti per valutare l'efficacia e la sicurezza di nuovi farmaci o trattamenti prima della loro approvazione; la rappresentatività geografica dei partecipanti è un tema rilevante perché condizioni di salute, genetica e accesso alle cure variano tra le diverse popolazioni mondiali."
+   ],
+   "fonti": [
+    {
+     "n": "Nature Medicine",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.nature.com/articles/s41591-026-04791-y",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-02T00:00+00:00"
+    },
+    {
+     "n": "Science (AAAS)",
+     "p": "US",
+     "c": "Washington",
+     "u": "https://www.science.org/content/article/people-global-south-are-severely-underrepresented-clinical-trials",
+     "angolo": "",
+     "atlas": "United States of America"
+    },
+    {
+     "n": "Medical Xpress",
+     "p": "US",
+     "c": "Douglas",
+     "u": "https://medicalxpress.com/news/2026-12-weights-ease-depression-evidence-clinical.html",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-03T10:20-05:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z6a130a99",
+   "sez": "viaggi",
+   "titolo": "L'Ue riduce i visti turistici per i cittadini russi",
+   "orig": "EU countries will issue fewer visas to Russian tourists and athletes",
+   "lead": "I Paesi dell'Unione europea hanno concordato di ridurre il numero di visti turistici rilasciati a cittadini russi, inclusi turisti e atleti, in risposta alla guerra in Ucraina. L'intesa è stata raggiunta nell'ambito del Consiglio Giustizia e Affari interni dell'Unione europea, ma le modalità pratiche di attuazione non sono ancora definite. La misura si inserisce nel più ampio pacchetto di restrizioni adottate dall'Ue nei confronti della Russia dall'inizio del conflitto in Ucraina. Non sono specificati nel testo i tempi previsti per l'entrata in vigore delle nuove regole. Lo riferisce IPN.",
+   "more": [
+    "Dall'inizio dell'invasione russa dell'Ucraina nel 2022, l'Unione europea ha adottato numerose misure restrittive nei confronti della Russia, comprese limitazioni ai visti per i cittadini russi, nel tentativo di esercitare pressione politica ed economica su Mosca senza colpire direttamente la popolazione civile ucraina."
+   ],
+   "fonti": [
+    {
+     "n": "IPN (inglese)",
+     "p": "XX",
+     "c": "Chisinau",
+     "u": "https://ipn.md/en/eu-countries-will-issue-fewer-visas-to-russian-tourists-and-athletes/",
+     "angolo": "",
+     "atlas": "Moldova",
+     "t": "2026-12-03T14:38+00:00"
+    },
+    {
+     "n": "The Baltic Times",
+     "p": "XX",
+     "c": "Vilnius",
+     "u": "http://www.baltictimes.com/eu_member_states_agree_to_restrict_tourist_visas_for_russian_citizens/",
+     "angolo": "",
+     "atlas": "Lithuania"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "zbccff0a0",
+   "sez": "organizzazioni",
+   "titolo": "L'Omc conclude il primo round di colloqui tecnici sulla plastica dopo la MC14",
+   "orig": "Plastics Dialogue concludes first round of technical discussions after MC14",
+   "lead": "A Ginevra, il 27 novembre, i membri dell'Organizzazione mondiale del commercio che partecipano al Dialogo sull'inquinamento da plastica e sul commercio sostenibile dei materiali plastici (DPP) hanno concluso il primo round di discussioni tecniche del 2026. Gli incontri hanno riguardato tre aree: alternative sostenibili alla plastica, metodi statistici per misurare i flussi commerciali di plastica e classificazione doganale. Il 26 novembre si è svolto anche un workshop dedicato alle alternative alla plastica, nell'ambito dello stesso Dialogo. Lo riferisce l'Organizzazione mondiale del commercio.",
+   "more": [
+    "Il Dialogo sulla plastica dell'Omc è un'iniziativa volontaria lanciata nel 2020 da un gruppo di Paesi membri per affrontare l'inquinamento da plastica attraverso strumenti commerciali, come la standardizzazione doganale e la promozione di materiali alternativi, in assenza di un accordo multilaterale vincolante sul tema."
+   ],
+   "fonti": [
+    {
+     "n": "Organizzazione mondiale del commercio (Omc)",
+     "p": "XX",
+     "c": "Ginevra",
+     "u": "https://www.wto.org/english/news_e/news26_e/ppesp_27nov26_568_e.htm",
+     "angolo": "",
+     "atlas": "",
+     "t": "2026-11-27T00:00+00:00"
+    },
+    {
+     "n": "Kurdistan24",
+     "p": "XX",
+     "c": "Baghdad",
+     "u": "https://www.kurdistan24.net/en/story/957526/meps26-forum-concludes-in-duhok-after-three-days-of-discussions",
+     "angolo": "",
+     "atlas": "Iraq",
+     "t": "2026-12-03T17:02+03:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z51907620",
+   "sez": "musica",
+   "titolo": "Madame annuncia il nuovo album \"Notti bianche\" in uscita il 15 gennaio",
+   "orig": "Madame annuncia il nuovo album “Notti bianche”: data di uscita, tracklist e date del tour",
+   "lead": "Madame ha annunciato il suo nuovo disco di inediti, intitolato \"Notti bianche\", in uscita il 15 gennaio 2027 per Sugar Music. L'album arriva a meno di un anno dalla pubblicazione di \"Disincanto\", certificato disco di platino. La cantautrice veneta aveva già anticipato la notizia al pubblico durante i primi concerti del Disincanto Tour. Insieme all'annuncio sono stati diffusi anche data di uscita, tracklist e nuove date del tour. Lo riferisce OndaRock.",
+   "more": [
+    "Madame, all'anagrafe Francesca Calearo, è una delle cantautrici più seguite della scena pop italiana contemporanea, affermatasi dopo la partecipazione a Sanremo e diventata un riferimento per il pubblico giovane grazie a testi personali e sonorità che mescolano pop, rap e cantautorato."
+   ],
+   "fonti": [
+    {
+     "n": "OndaRock",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ondarock.it/news/madame-nuovo-album-notti-bianche-uscita-tracklist-date-tour/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T14:49+00:00"
+    },
+    {
+     "n": "Rolling Stone Italia",
+     "p": "IT",
+     "c": "Milano",
+     "u": "https://www.rollingstone.it/musica/news-musica/madame-ha-annunciato-un-nuovo-album/1046720/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T12:27+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z2e748dfb",
+   "sez": "italia",
+   "titolo": "Mattarella a Milano per i 210 anni della Fondazione Cariplo",
+   "orig": "Mattarella: 'Cariplo ha una storia nobile che ha come unico principio la solidarietà'",
+   "lead": "Il presidente della Repubblica Sergio Mattarella è intervenuto a Milano in occasione dei 210 anni di attività della Fondazione Cariplo, definendola un'istituzione con \"una storia nobile che ha come unico principio la solidarietà\". Mattarella ha sottolineato il contributo degli istituti di credito del territorio al progresso dell'Italia. La Fondazione, erede della storica Cassa di Risparmio delle Province Lombarde, è oggi una delle maggiori fondazioni filantropiche europee. Lo riferisce l'ANSA.",
+   "more": [
+    "La Fondazione Cariplo nasce dalla Cassa di Risparmio delle Province Lombarde, fondata nel 1816 come istituto di credito con finalità di assistenza ai meno abbienti. Dopo la riforma bancaria degli anni Novanta, le attività creditizie confluirono in Intesa Sanpaolo, mentre la Fondazione proseguì l'attività filantropica, sostenendo oggi progetti in ambito sociale, culturale e ambientale in Lombardia."
+   ],
+   "fonti": [
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/sito/notizie/speciali/fondazione-cariplo/2026/12/03/mattarella-cariplo-ha-storia-nobile-che-ha-come-unico-principio-la-solidarieta_cd5a6baa-bb4f-4d1a-b129-b3b9bd0327e7.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T14:23+01:00"
+    },
+    {
+     "n": "Il Sole 24 Ore",
+     "p": "IT",
+     "c": "Milano",
+     "u": "https://www.ilsole24ore.com/art/cariplo-oltre-due-secoli-storia-lombardia-dall-assistenza-poveri-ad-emblema-prosperita-dell-italia-AJ43IdaC",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T09:10+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "zcf303594",
+   "sez": "mondo",
+   "titolo": "Il ministro pachistano Naqvi: il premier Shehbaz è il \"perno\" del sistema",
+   "orig": "Naqvi lauds PM Shehbaz's 'political acumen', calls him 'linchpin' of the entire system",
+   "lead": "Il ministro dell'Interno pachistano Mohsin Naqvi ha definito giovedì il primo ministro Shehbaz Sharif il \"perno\" dell'intero sistema di governo, affermando che senza di lui l'impianto istituzionale avrebbe potuto collassare da tempo. Secondo Naqvi, la capacità politica e la gestione accorta di Shehbaz hanno evitato lo stallo del sistema, cosa che sarebbe potuta accadere con un'altra persona al suo posto. Le dichiarazioni sono state riportate da più testate pachistane. Lo riferisce Dawn.",
+   "more": [
+    "Shehbaz Sharif è a capo del governo pachistano in un contesto politico segnato da tensioni istituzionali tra esecutivo, opposizione e apparati di sicurezza, con frequenti dichiarazioni di esponenti di governo volte a sottolineare la stabilità garantita dalla leadership in carica."
+   ],
+   "fonti": [
+    {
+     "n": "Dawn",
+     "p": "XX",
+     "c": "Karachi",
+     "u": "https://www.dawn.com/news/2048777/naqvi-lauds-pm-shehbazs-political-acumen-calls-him-linchpin-of-the-entire-system",
+     "angolo": "",
+     "atlas": "Pakistan",
+     "t": "2026-12-03T20:28+05:00"
+    },
+    {
+     "n": "The Express Tribune",
+     "p": "XX",
+     "c": "Karachi",
+     "u": "https://tribune.com.pk/story/2643713/naqvi-calls-pm-shehbaz-linchpin-of-system-credits-him-with-preventing-its-collapse",
+     "angolo": "",
+     "atlas": "Pakistan",
+     "t": "2026-12-03T11:38+05:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z98f3cf3b",
+   "sez": "tech",
+   "titolo": "Il Regno Unito è pronto a un attacco informatico basato sull'IA?",
+   "orig": "Is the UK government prepared for an AI attack? – podcast",
+   "lead": "Un podcast del Guardian discute se il governo britannico sia preparato ad affrontare un attacco informatico condotto con l'intelligenza artificiale. Il ministro Andy Burnham è apparso colto di sorpresa dalla gravità della minaccia dopo un attacco informatico al Department for Work and Pensions, parlando davanti ai parlamentari di un pericoloso punto di non ritorno legato all'IA. Aziende come OpenAI e Anthropic hanno inoltre lanciato un nuovo avvertimento sulla necessità di rafforzare urgentemente le misure di protezione dei dati. Lo riferisce The Guardian.",
+   "more": [
+    "Le minacce informatiche basate su intelligenza artificiale permettono di automatizzare e rendere più sofisticati gli attacchi contro infrastrutture pubbliche e private, sollevando preoccupazioni crescenti tra i governi occidentali sulla capacità delle istituzioni di difendersi da strumenti che evolvono più rapidamente delle normative esistenti."
+   ],
+   "fonti": [
+    {
+     "n": "The Guardian – Istruzione",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.theguardian.com/politics/audio/2026/dec/03/is-the-uk-government-prepared-for-an-ai-attack-podcast",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-03T15:39+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z8c5d5881",
+   "sez": "economia",
+   "titolo": "L'inflazione annuale della Georgia resta al 5,9% a novembre",
+   "orig": "Georgia’s Annual Inflation Remains 5.9% in November 2026",
+   "lead": "L'inflazione annuale della Georgia si è attestata al 5,9% a novembre 2026, invariata rispetto a ottobre, mentre i prezzi al consumo sono aumentati dello 0,4% su base mensile. Lo riferiscono i dati diffusi il 3 dicembre dall'Ufficio nazionale di statistica (Geostat). L'aumento annuale è stato trainato principalmente dai prezzi dei trasporti, cresciuti del 22,9%, seguiti da quelli legati ad abitazione, acqua, elettricità e gas. Lo riferisce Civil.ge.",
+   "more": [
+    "L'inflazione misura la variazione dei prezzi al consumo nel tempo ed è un indicatore chiave della stabilità economica di un Paese; un'inflazione elevata nei trasporti e nell'energia può riflettere aumenti dei costi delle materie prime o delle tariffe regolamentate."
+   ],
+   "fonti": [
+    {
+     "n": "Civil.ge",
+     "p": "XX",
+     "c": "Tbilisi",
+     "u": "https://civil.ge/archives/762812",
+     "angolo": "",
+     "atlas": "Georgia",
+     "t": "2026-12-03T10:04+00:00"
+    },
+    {
+     "n": "Bianet English",
+     "p": "XX",
+     "c": "Istanbul",
+     "u": "https://bianet.org/haber/turkeys-inflation-stands-at-30-in-november-as-essential-expenses-rise-faster-326028",
+     "angolo": "",
+     "atlas": "Turkey",
+     "t": "2026-12-03T18:03+03:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "zf0203244",
+   "sez": "sport",
+   "titolo": "Fifpro chiede 14 giorni di riposo obbligatorio per i calciatori a fine stagione",
+   "orig": "Fifpro calls for 14-day post-season ‘blackout’ rest period for all professional players",
+   "lead": "Il sindacato internazionale dei calciatori Fifpro ha chiesto che a tutti i professionisti sia garantito un periodo di riposo obbligatorio di 14 giorni al termine di ogni stagione, durante il quale non debbano lavorare né essere contattabili dai club. La richiesta è contenuta nel rapporto annuale del sindacato sul carico di lavoro dei giocatori, che documenta gli impegni fisici estremi degli atleti di vertice: Declan Rice, ad esempio, ha disputato 205 partite tra club e nazionale in un certo periodo. Fifpro chiede anche la creazione di un consiglio dei giocatori con voce in capitolo nella Fifa. Lo riferisce The Guardian.",
+   "more": [
+    "Il calendario internazionale del calcio è cresciuto negli ultimi anni con l'aggiunta di competizioni come il Mondiale per club allargato, aumentando il numero di partite per i giocatori di vertice e alimentando il dibattito tra sindacati dei calciatori, club e federazioni sulla sostenibilità dei carichi di lavoro."
+   ],
+   "fonti": [
+    {
+     "n": "The Guardian",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.theguardian.com/football/2026/dec/03/fifpro-annual-report-workload-blackout-professional-players",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-03T11:00+00:00"
+    },
+    {
+     "n": "Cyprus Mail",
+     "p": "XX",
+     "c": "Nicosia",
+     "u": "https://cyprus-mail.com/2026/12/03/football-is-breaking-players-calls-for-new-workload-safeguards",
+     "angolo": "",
+     "atlas": "Cyprus",
+     "t": "2026-12-03T17:30+02:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z71f23301",
+   "sez": "ingegneria",
+   "titolo": "Il governo britannico aggiunge 500 progetti da 73 miliardi di sterline al piano infrastrutture",
+   "orig": "Government adds 500 projects worth £73bn to Infrastructure Pipeline",
+   "lead": "Il governo del Regno Unito ha ampliato la propria Infrastructure Pipeline, il piano nazionale degli investimenti infrastrutturali, aggiungendo 500 nuovi progetti per un valore di 73 miliardi di sterline. Il piano arriva così a comprendere 791 miliardi di sterline di investimenti pubblici e privati previsti nel prossimo decennio, in aumento rispetto al precedente aggiornamento di marzo. Lo riferisce New Civil Engineer.",
+   "more": [
+    "L'Infrastructure Pipeline è lo strumento con cui il governo britannico pianifica e rende pubblici gli investimenti futuri in opere pubbliche e private, utile per orientare le decisioni di imprese e investitori su settori come trasporti, energia e edilizia."
+   ],
+   "fonti": [
+    {
+     "n": "New Civil Engineer",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.newcivilengineer.com/latest/government-adds-500-projects-worth-73bn-to-infrastructure-pipeline-02-12-2026/",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-02T15:02+00:00"
+    },
+    {
+     "n": "Daryo",
+     "p": "XX",
+     "c": "Tashkent",
+     "u": "https://daryo.uz/en/2026/12/03/uzbekistan-assigns-dedicated-officials-to-investment-projects-worth-over-50mn/",
+     "angolo": "",
+     "atlas": "Uzbekistan",
+     "t": "2026-12-03T12:00+00:00"
+    },
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-03T09:50+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "zd0c9f816",
+   "sez": "salute",
+   "titolo": "Il Viagra potrebbe aiutare a fermare la diffusione del cancro, secondo uno studio",
+   "orig": "Scientists discover how Viagra may help stop cancer from spreading",
+   "lead": "Un nuovo studio scientifico suggerisce che il Viagra possa contribuire a prevenire la diffusione metastatica del cancro, interrompendo l'accesso delle cellule tumorali al colesterolo, una risorsa essenziale per la formazione di nuovi tumori in organi distanti. I ricercatori hanno inoltre scoperto che la combinazione di Viagra e statine potrebbe potenziare questo effetto: l'analisi di cartelle cliniche ha mostrato legami promettenti con una migliore sopravvivenza dei pazienti oncologici. Lo riferisce ScienceDaily.",
+   "more": [
+    "Il Viagra (sildenafil) è un farmaco sviluppato originariamente per la disfunzione erettile; negli ultimi anni diversi studi hanno esplorato possibili effetti secondari di farmaci già approvati, come statine e sildenafil, su processi biologici legati alla crescita tumorale, nell'ottica del cosiddetto riposizionamento farmacologico."
+   ],
+   "fonti": [
+    {
+     "n": "ScienceDaily – Medicina",
+     "p": "US",
+     "c": "Rockville",
+     "u": "https://www.sciencedaily.com/releases/2026/11/261130004245.htm",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-01T05:21-05:00"
+    },
+    {
+     "n": "Daily Tribune (Bahrein)",
+     "p": "XX",
+     "c": "Manama",
+     "u": "https://www.newsofbahrain.com/en/article/scientists-discover-glowing-porcupines",
+     "angolo": "",
+     "atlas": "Bahrain",
+     "t": "2026-12-03T14:59+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "zff61e469",
+   "sez": "italia",
+   "titolo": "Jolanda di Savoia, il paese più basso d'Italia: tre metri e mezzo sotto il livello del mare",
+   "orig": "Jolanda di Savoia, il paese più basso d’Italia: tre metri e mezzo sotto il mare. “Le case pendono”",
+   "lead": "L'Istituto Geografico Militare ha certificato che Jolanda di Savoia, in provincia di Ferrara, è il comune più basso d'Italia, trovandosi tre metri e mezzo sotto il livello del mare. Il paese, nato all'inizio del Novecento dopo le bonifiche delle paludi, conta oggi circa 2.600 abitanti e la sua economia si basa principalmente sulla coltivazione del riso. Secondo quanto riportato, alcune case nel paese presentano segni di cedimento del terreno. Lo riferisce la Repubblica.",
+   "more": [
+    "Le bonifiche delle paludi del basso ferrarese, avviate tra Otto e Novecento, hanno trasformato vaste aree paludose in terreni agricoli sottraendoli al mare attraverso sistemi di drenaggio e pompaggio, creando territori come Jolanda di Savoia che restano oggi sotto il livello del mare e necessitano di continua manutenzione idraulica."
+   ],
+   "fonti": [
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://bologna.repubblica.it/cronaca/2026/12/03/news/jolanda_savoia_paese_piu_basso_italia-425768897/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T11:58+00:00"
+    },
+    {
+     "n": "la Repubblica – Tecnologia",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/tecnologia/2026/12/03/news/gta_6_tutti_i_misteri_nascosti_sotto_il_mare_dai_galeoni_spagnoli_al_kraken-425769240/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T15:27+01:00"
+    },
+    {
+     "n": "Geopop",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.geopop.it/gas-acque-sotto-faglie-cosa-raccontano-sui-terremoti-ingv-li-misura-129-stazioni/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T14:00+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "zd79ca8af",
+   "sez": "manga",
+   "titolo": "Tsugumi Project: nuovi dettagli sul cast, debutto il 7 gennaio",
+   "orig": "Tsugumi Project Anime Reveals More Cast, Main Staff, January 7 Debut in Video",
+   "lead": "La produzione dell'anime Tsugumi Project ha rivelato nuovi membri del cast e dello staff principale, confermando il debutto per il 7 gennaio. Tra le new entry nel cast figurano Aoi Koga, Akeno Watanabe e Yoshimitsu Shimoyama, mentre la band Mili interpreterà il tema di apertura. La regia è affidata a Yasuhiro Irie, già noto per Fullmetal Alchemist: Brotherhood, per una serie action ambientata in uno scenario post-apocalittico. Lo riferiscono Anime News Network e Crunchyroll News.",
+   "more": [
+    "Tsugumi Project si inserisce nel filone degli anime action post-apocalittici, un genere che negli ultimi anni ha trovato ampio seguito internazionale grazie a produzioni di alto profilo tecnico e registi affermati del settore."
+   ],
+   "fonti": [
+    {
+     "n": "Anime News Network",
+     "p": "US",
+     "c": "Houston",
+     "u": "https://www.animenewsnetwork.com/news/2026-12-03/tsugumi-project-anime-reveals-more-cast-main-staff-january-7-debut-in-video/.244439",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-03T06:55-05:00"
+    },
+    {
+     "n": "Anime News Network",
+     "p": "US",
+     "c": "Houston",
+     "u": "https://www.animenewsnetwork.com/news/2026-12-03/kusunoki-flunking-her-high-school-glow-up-tv-anime-reveals-2-more-cast-members-april-2027-debut/.244438",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-03T06:47-05:00"
+    },
+    {
+     "n": "Anime News Network",
+     "p": "US",
+     "c": "Houston",
+     "u": "https://www.animenewsnetwork.com/news/2026-12-03/i-was-exiled-as-a-villainess-tv-anime-unveils-main-cast-and-staff-2027-debut/.244437",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-03T05:55-05:00"
+    },
+    {
+     "n": "Crunchyroll News",
+     "p": "US",
+     "c": "San Francisco",
+     "u": "https://crunchyroll.com/news/latest/2026/12/3/tsugumi-project-anime-january-7-2027-release-date-main-trailer-staff-additional-cast",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-03T11:20+00:00"
+    },
+    {
+     "n": "Crunchyroll News",
+     "p": "US",
+     "c": "San Francisco",
+     "u": "https://crunchyroll.com/news/latest/2026/12/3/kusunokis-flunking-her-high-school-glow-up-anime-april-2027-release-date-key-visual-additional-cast",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-03T10:34+00:00"
+    },
+    {
+     "n": "Crunchyroll News",
+     "p": "US",
+     "c": "San Francisco",
+     "u": "https://crunchyroll.com/news/latest/2026/12/3/i-was-exiled-as-a-villainess-i-am-now-a-sister-living-the-good-life-through-a-culinary-reform-anime-2027-release-date-teaser-visual-cast",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-03T09:04+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "zfb5b1b10",
+   "sez": "italia",
+   "titolo": "Alta velocità Roma-Napoli sospesa dal 18 gennaio al 1° febbraio per lavori",
+   "orig": "Rfi, dal 18 gennaio al 1 febbraio 2027 sospesa Av Roma-Napoli per lavori",
+   "lead": "Rete Ferroviaria Italiana (Rfi) sospenderà la linea ad alta velocità Roma-Napoli dal 18 gennaio al 1° febbraio 2027 per consentire lavori di sostituzione di deviatoi e binari, con l'installazione di un nuovo sistema di gestione della circolazione. I collegamenti saranno deviati sulle linee di Formia o Cassino, comportando un allungamento dei tempi di viaggio di circa 60 e 90 minuti rispettivamente. Alcune corse partiranno o termineranno a Roma Termini, altre saranno cancellate, con ripercussioni anche sui treni regionali. Lo riferisce l'ANSA.",
+   "more": [
+    "La linea ad alta velocità Roma-Napoli è una delle tratte più trafficate della rete ferroviaria italiana, utilizzata quotidianamente da pendolari e viaggiatori a lunga percorrenza; interventi di manutenzione su infrastrutture critiche come deviatoi e binari richiedono periodicamente la sospensione totale o parziale del servizio."
+   ],
+   "fonti": [
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/sito/notizie/economia/2026/12/03/rfi-dal-18-gennaio-al-1-febbraio-2027-sospesa-av-roma-napoli-per-lavori_9dbfe909-bb2f-41ea-878f-0c0186f59c3e.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T16:15+01:00"
+    },
+    {
+     "n": "la Repubblica – Economia",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/economia/2026/12/03/news/alta_velocita_roma_napoli_lavori_cantieri_2027-425768845/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T12:49+01:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z73295d10",
+   "sez": "organizzazioni",
+   "titolo": "L'Onu condanna l'attacco con drone contro una foresteria umanitaria in Sudan",
+   "orig": "UN condemns drone strike on humanitarian guesthouse in Sudan",
+   "lead": "Il massimo funzionario delle Nazioni Unite in Sudan ha condannato un attacco con drone che ha colpito mercoledì sera una foresteria utilizzata da operatori umanitari a Nyala, chiedendo alle parti in conflitto di proteggere il personale umanitario. L'episodio si inserisce nel conflitto in corso nel Paese, dove gli operatori umanitari continuano a operare in condizioni di grave rischio. Lo riferisce UN News.",
+   "more": [
+    "Il Sudan è dilaniato dal 2023 da un conflitto tra l'esercito regolare e le Forze di supporto rapido, che ha causato una delle maggiori crisi umanitarie al mondo, con milioni di sfollati e un accesso sempre più difficile per le organizzazioni che portano assistenza alla popolazione civile."
+   ],
+   "fonti": [
+    {
+     "n": "Nazioni Unite (UN News)",
+     "p": "XX",
+     "c": "New York",
+     "u": "https://news.un.org/feed/view/en/story/2026/12/1168923",
+     "angolo": "",
+     "atlas": "",
+     "t": "2026-12-03T12:00+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "zf6cd4851",
+   "sez": "adolescenti",
+   "titolo": "Case per minori in Inghilterra: l'allarme dell'Ofsted su gruppi criminali",
+   "orig": "Rapid growth in children’s homes in England attracting ‘shady world’ of criminal gangs",
+   "lead": "L'autorità di vigilanza britannica Ofsted ha denunciato che la rapida crescita del numero di case per minori in Inghilterra sta attirando un \"mondo oscuro\" di profittatori, riciclatori di denaro e gruppi criminali tra operatori e personale del settore. Secondo l'ente, responsabile dell'ispezione delle strutture finanziate dalle autorità locali, centinaia di bambini continuano a vivere in case non registrate e illegali, prive delle necessarie tutele. Lo riferisce The Guardian.",
+   "more": [
+    "Nel Regno Unito le case per minori ospitano bambini e adolescenti che non possono vivere con la propria famiglia; la crescente domanda di posti, non sempre accompagnata da adeguati controlli, ha favorito negli anni l'ingresso di operatori privati con finalità di profitto, sollevando preoccupazioni sulla qualità e sicurezza dell'accoglienza."
+   ],
+   "fonti": [
+    {
+     "n": "The Guardian – Istruzione",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.theguardian.com/education/2026/dec/03/childrens-homes-illegal-england-criminal-gangs-ofsted",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-03T14:39+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17",
+   "sub": "cinema"
+  },
+  {
+   "id": "ze98d4763",
+   "sez": "economia",
+   "titolo": "Il debito pubblico dell'Uzbekistan sale a 48,9 miliardi di dollari",
+   "orig": "Uzbekistan’s Public Debt Rises to $48.9 Billion",
+   "lead": "Il debito pubblico dell'Uzbekistan ha raggiunto 48,86 miliardi di dollari al 1° ottobre 2026, con un aumento di circa 2 miliardi di dollari, pari al 4,3%, dall'inizio dell'anno. Il dato arriva in un contesto di crescente domanda di valuta estera nel Paese, che tra gennaio e ottobre 2026 ha raggiunto 58,2 miliardi di dollari a fronte di un'offerta di 50,4 miliardi. Lo riferisce The Times of Central Asia.",
+   "more": [
+    "L'Uzbekistan ha intrapreso negli ultimi anni un percorso di riforme economiche e apertura ai mercati internazionali, che ha comportato un maggiore ricorso all'indebitamento estero per finanziare investimenti pubblici e infrastrutture, pur mantenendo livelli di debito ancora contenuti rispetto al prodotto interno lordo."
+   ],
+   "fonti": [
+    {
+     "n": "The Times of Central Asia",
+     "p": "XX",
+     "c": "Bishkek",
+     "u": "https://timesca.com/uzbekistan-public-debt-reaches-48-9-billion/",
+     "angolo": "",
+     "atlas": "Kazakhstan",
+     "t": "2026-12-03T12:07+00:00"
+    },
+    {
+     "n": "Kun.uz (inglese)",
+     "p": "XX",
+     "c": "Tashkent",
+     "u": "https://kun.uz/en/news/2026/12/03/foreign-currency-demand-in-uzbekistan-reaches-usd-582-billion-in-january-october-63366",
+     "angolo": "",
+     "atlas": "Uzbekistan",
+     "t": "2026-12-03T17:38+05:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "zc8bb930f",
+   "sez": "cultura",
+   "titolo": "Grand Theft Auto VI divide la destra americana tra moralisti e manosphere",
+   "orig": "Grand Theft Auto VI split the American right into moralisers v manosphere – but neither wants women along for the joyride",
+   "lead": "L'uscita di Grand Theft Auto VI a novembre, accolta da critica unanime e da un'enorme copertura mediatica, è stata trascinata nelle guerre culturali statunitensi. Secondo il Guardian, da una parte alcune voci legate a Fox hanno criticato l'amoralità del gioco, dall'altra ambienti della destra alternativa e della cosiddetta manosphere lo accusano di essere diventato \"woke\". Il quotidiano osserva che, pur su posizioni opposte, entrambi gli schieramenti condividono una visione datata della politica sessuale, escludendo le donne dal pubblico immaginato del gioco. Lo riferisce The Guardian.",
+   "more": [
+    "Grand Theft Auto è una delle saghe videoludiche più celebri e controverse al mondo, spesso al centro di dibattiti su violenza, rappresentazione di genere e libertà artistica; la nuova uscita, attesissima dopo anni di sviluppo, ha riacceso discussioni già note nel panorama mediatico statunitense."
+   ],
+   "fonti": [
+    {
+     "n": "The Guardian",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.theguardian.com/games/2026/dec/03/grand-theft-auto-vi-has-divided-the-american-right-but-not-on-reactionary-sexual-politics",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-03T14:00+00:00"
+    },
+    {
+     "n": "The Guardian – Videogiochi",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.theguardian.com/commentisfree/2026/nov/28/grand-theft-anthropic-gta-fightback-against-ai",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-11-28T07:00+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z644c379f",
+   "sez": "dibattito",
+   "titolo": "Pena di morte in Israele: il governo italiano boccia le mozioni dell'opposizione",
+   "orig": "Il governo boccia mozioni dell’opposizione contro la pena di morte in Israele: “Sarebbe atto ostile”",
+   "lead": "Il governo italiano ha respinto in Parlamento due mozioni presentate dal centrosinistra che chiedevano di condannare la legge israeliana sulla pena di morte voluta da Netanyahu. Secondo il sottosegretario agli Esteri Giorgio Dell'Utri, approvare tali mozioni sarebbe stato un \"atto ostile\" nei confronti di Israele, e ha invitato a non puntare il dito solo contro Tel Aviv. La maggioranza ha invece presentato un proprio testo in cui si afferma di non voler \"discriminare un Paese amico\". Lo riferisce la Repubblica.",
+   "more": [
+    "In Israele è stata approvata una legge che prevede la pena di morte per alcuni reati legati al terrorismo, suscitando reazioni critiche da parte di diversi governi e organizzazioni internazionali contrarie alla pena capitale, mentre altri Paesi, incluso il governo italiano in questo caso, evitano condanne esplicite verso alleati."
+   ],
+   "fonti": [
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/politica/2026/12/03/news/governo_boccia_mozioni_opposizione_pena_morte_israele-425769361/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T15:07+00:00"
+    },
+    {
+     "n": "Sky TG24",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://tg24.sky.it/economia/2026/12/03/condono-edilizio-2027-silenzio-assenso-scadenze-novita",
+     "angolo": "",
+     "atlas": "Italy"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "zc29192f1",
+   "sez": "salute",
+   "titolo": "I Czech AI Awards premiano progetti su cybersicurezza e diagnosi del cancro",
+   "orig": "Czech AI Awards recognise cybersecurity and cancer detection projects",
+   "lead": "I Czech AI Awards hanno premiato quest'anno progetti di intelligenza artificiale applicati alla cybersicurezza e alla diagnosi precoce del cancro. Il riconoscimento, secondo quanto riportato, valorizza l'innovazione tecnologica ceca in due ambiti considerati prioritari: la difesa da minacce informatiche e il miglioramento degli strumenti diagnostici in campo oncologico. Lo riferisce Radio Prague International.",
+   "more": [
+    "L'uso dell'intelligenza artificiale in medicina si sta diffondendo soprattutto nella diagnostica per immagini, dove algoritmi addestrati su grandi quantità di dati possono aiutare i medici a individuare precocemente tumori e altre patologie, riducendo tempi e margini di errore rispetto all'analisi manuale."
+   ],
+   "fonti": [
+    {
+     "n": "Radio Prague International",
+     "p": "XX",
+     "c": "Praga",
+     "u": "https://english.radio.cz/czech-ai-awards-recognise-cybersecurity-and-cancer-detection-projects-8904316",
+     "angolo": "",
+     "atlas": "Czechia",
+     "t": "2026-12-03T13:12+01:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z6410d180",
+   "sez": "tech",
+   "titolo": "La Pontificia Accademia di Teologia chiede regole comuni per Internet",
+   "orig": "Pontificia Accademia di Teologia, appello ai governi per regolamentare Internet",
+   "lead": "La Pontificia Accademia di Teologia (PATH) ha lanciato un appello ai governi affinché regolamentino Internet, sollecitando interventi a tutela dei minori, del rispetto della privacy e per contrastare i contenuti pericolosi online. In una conferenza stampa, l'Accademia ha chiesto norme comuni condivise tra gli Stati e le grandi piattaforme digitali, sottolineando la necessità di una responsabilità congiunta nella gestione dei rischi legati alla rete. Lo riferisce Vatican News.",
+   "more": [
+    "La regolamentazione di Internet è oggetto di dibattito internazionale da anni, in particolare riguardo alla protezione dei minori da contenuti dannosi, alla gestione dei dati personali e al contrasto della disinformazione, con posizioni spesso divergenti tra governi, piattaforme tecnologiche e organizzazioni della società civile."
+   ],
+   "fonti": [
+    {
+     "n": "Vatican News (italiano)",
+     "p": "XX",
+     "c": "Città del Vaticano",
+     "u": "https://www.vaticannews.va/it/vaticano/news/2026-12/la-pontificia-accademia-di-teologia-chiede-regole-per-internet.html",
+     "angolo": "",
+     "atlas": "Vatican",
+     "t": "2026-12-03T13:08+01:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z637c069e",
+   "sez": "economia",
+   "titolo": "Il dollaro sale a 1.670 dinari sul mercato parallelo iracheno",
+   "orig": "US dollar exchange rate hit 1,670 dinars in Iraq’s parallel market",
+   "lead": "Il tasso di cambio del dollaro statunitense rispetto al dinaro iracheno è salito leggermente giovedì sul mercato parallelo, sia a Baghdad sia a Erbil, capitale della regione del Kurdistan iracheno. Lo riferisce Iraqi News, senza indicare le cause specifiche della variazione.",
+   "more": [
+    "In Iraq esiste da anni un divario tra il tasso di cambio ufficiale del dinaro e quello praticato sul mercato parallelo, legato a restrizioni sull'accesso alla valuta estera attraverso i canali bancari ufficiali e a pratiche di controllo valutario imposte dalle autorità."
+   ],
+   "fonti": [
+    {
+     "n": "Iraqi News",
+     "p": "XX",
+     "c": "Baghdad",
+     "u": "https://www.iraqinews.com/iraq/us-dollar-exchange-rate-hit-1670-dinars-in-iraqs-parallel-market/",
+     "angolo": "",
+     "atlas": "Iraq",
+     "t": "2026-12-03T15:55+00:00"
+    },
+    {
+     "n": "Ukrinform",
+     "p": "XX",
+     "c": "Kyiv",
+     "u": "https://www.ukrinform.net/rubric-economy/4191375-nbu-plans-to-replace-dollar-with-euro-as-base-currency-for-hryvnia-exchange-rate.html",
+     "angolo": "",
+     "atlas": "Ukraine",
+     "t": "2026-12-03T15:58+02:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "zac0cd428",
+   "sez": "italia",
+   "titolo": "Vannacci attacca la Lega sulle famiglie arcobaleno, botta e risposta con Siri",
+   "orig": "Lite Vannacci-Lega sulle famiglie arcobaleno: “Tradite gli elettori”. “No, vivi fuori dalla realtà”",
+   "lead": "Il leader di Forza Nuova (Fn) Roberto Vannacci ha attaccato la Lega dopo che Armando Siri, braccio destro di Matteo Salvini, ha partecipato a un convegno sull'omogenitorialità, accusando il partito di \"tradire gli elettori\" e sostenendo che \"due mamme non è famiglia\". Siri ha replicato definendolo fuori dalla realtà e accusandolo di \"annaspare nei suoi sensi di colpa\". Lo riferisce la Repubblica.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/politica/2026/12/03/news/vannacci_fn_lega_lite_famiglie_arcobaleno_siri_diritti-425769326/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T14:51+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z7fd56040",
+   "sez": "dibattito",
+   "titolo": "Valditara: \"No alla propaganda in classe, ma non si può cancellare il Natale\"",
+   "orig": "Valditara: “No alla propaganda in classe, ma non si può cancellare il Natale. Senza identità non c’è integrazione”",
+   "lead": "Il ministro dell'Istruzione Giuseppe Valditara è intervenuto sul tema del Natale nelle scuole, affermando che non deve esserci propaganda politica in classe, ma che la festività non può essere cancellata. Secondo il ministro, il Natale non è soltanto una ricorrenza religiosa ma rappresenta un pilastro culturale su cui si fondano l'identità italiana, la Costituzione e lo stesso principio di laicità dello Stato, aggiungendo che senza identità non può esserci integrazione. Lo riferisce Orizzonte Scuola.",
+   "more": [
+    "Il dibattito sul Natale nelle scuole italiane si ripropone periodicamente attorno a temi come l'inclusione di alunni di diverse religioni e culture e il bilanciamento tra laicità dello Stato e valorizzazione delle tradizioni culturali e religiose storicamente radicate nel Paese."
+   ],
+   "fonti": [
+    {
+     "n": "Orizzonte Scuola",
+     "p": "IT",
+     "c": "Italia",
+     "u": "https://www.orizzontescuola.it/valditara-no-alla-propaganda-in-classe-ma-non-si-puo-cancellare-il-natale-senza-identita-non-ce-integrazione/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T15:37+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "zeb751939",
+   "sez": "economia",
+   "titolo": "Forrest non cede sui prezzi del minerale di ferro, nonostante i rischi di tagli occupazionali",
+   "orig": "Forrest holds line on iron ore prices despite job cut warnings",
+   "lead": "Il magnate minerario australiano Andrew Forrest, attraverso la sua Fortescue, mantiene la propria posizione sui prezzi del minerale di ferro, nonostante gli avvertimenti su possibili tagli occupazionali. La fermezza dell'azienda ha portato all'accumulo di scorte di minerale di ferro di qualità inferiore, con il rischio che si debbano ridurre sia la produzione sia i posti di lavoro se non si arriverà a un accordo tra le parti coinvolte. Lo riferisce Sydney Morning Herald.",
+   "more": [
+    "Fortescue è una delle maggiori compagnie minerarie australiane, specializzata nell'estrazione ed esportazione di minerale di ferro, materia prima fondamentale per la produzione di acciaio; le oscillazioni dei prezzi internazionali del minerale influenzano direttamente redditività e occupazione del settore minerario australiano."
+   ],
+   "fonti": [
+    {
+     "n": "Sydney Morning Herald",
+     "p": "XX",
+     "c": "Sydney",
+     "u": "https://www.smh.com.au/national/western-australia/forrest-holds-line-on-iron-ore-prices-despite-job-cut-warnings-20261203-p61jmk.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+     "angolo": "",
+     "atlas": "Australia",
+     "t": "2026-12-03T21:10+11:00"
+    },
+    {
+     "n": "STAT",
+     "p": "US",
+     "c": "Boston",
+     "u": "https://www.statnews.com/2026/12/03/exosome-treatments-boom-unapproved-therapy-market-growth/?utm_campaign=rss",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-03T16:00+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z71e108b7",
+   "sez": "dibattito",
+   "titolo": "Reclutamento docenti, la FLC CGIL critica il Ministero su supplenze e organici",
+   "orig": "Reclutamento docenti, l’affondo della FLC CGIL al Ministero: “Oltre 136 mila supplenze e risposte evasive sugli organici, basta proclami sulla carta”",
+   "lead": "Durante un incontro al Ministero dell'Istruzione e del Merito il 3 dicembre, sollecitato dalla FLC CGIL, sono emersi i dati sul precariato scolastico per l'anno 2026/27: oltre 136.623 supplenze attribuite finora, di cui 102.222 sul sostegno. Il sindacato denuncia risposte evasive del Ministero sugli organici, a fronte di un nuovo concorso ordinario da 13.868 posti che riguarderà solo le classi di concorso prive di graduatorie di merito ed elenchi regionali capienti. Secondo la FLC CGIL, servono misure concrete oltre ai \"proclami sulla carta\". Lo riferisce Orizzonte Scuola.",
+   "more": [
+    "Il precariato nella scuola italiana è un tema ricorrente legato alla carenza cronica di insegnanti di ruolo, specialmente nel sostegno, dove le supplenze annuali restano elevate anche a seguito di concorsi che non riescono a coprire tutti i posti vacanti, in particolare nelle regioni con graduatorie esaurite."
+   ],
+   "fonti": [
+    {
+     "n": "Orizzonte Scuola",
+     "p": "IT",
+     "c": "Italia",
+     "u": "https://www.orizzontescuola.it/reclutamento-docenti-laffondo-della-flc-cgil-al-ministero-oltre-136-mila-supplenze-e-risposte-evasive-sugli-organici-basta-proclami-sulla-carta/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T15:16+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "zbd4afac9",
+   "sez": "economia",
+   "titolo": "Il ministro Chernor Bah: carenza di carburante finirà entro settimana",
+   "orig": "“Fuel Prices Won’t Go Up”: Chernor Bah Assures Shortage Will End This Week",
+   "lead": "Il ministro dell'Informazione della Sierra Leone, Chernor Bah, ha assicurato che la carenza di carburante in corso nel Paese terminerà entro la fine di questa settimana, grazie all'arrivo di una importante fornitura. Il ministro ha inoltre garantito che i prezzi del carburante non subiranno aumenti nonostante le difficoltà di approvvigionamento che hanno colpito le stazioni di servizio del Paese negli ultimi giorni. Lo riferisce Sierraloaded.",
+   "more": [
+    "Le carenze di carburante sono un problema ricorrente in diversi Paesi africani, spesso legate a ritardi nelle forniture, problemi logistici nei porti o difficoltà valutarie che rendono complesso il pagamento delle importazioni di petrolio raffinato, da cui molti Paesi della regione dipendono quasi interamente."
+   ],
+   "fonti": [
+    {
+     "n": "Sierraloaded",
+     "p": "XX",
+     "c": "Freetown",
+     "u": "https://sierraloaded.sl/news/fuel-prices-wont-go-up-chernor-bah-assures/",
+     "angolo": "",
+     "atlas": "Sierra Leone",
+     "t": "2026-12-03T11:43+00:00"
+    },
+    {
+     "n": "Tatoli (inglese)",
+     "p": "XX",
+     "c": "Dili",
+     "u": "https://en.tatoli.tl/2026/11/30/the-fuel-shortage-was-due-to-delayed-fuel-shipment-says-minister-monteiro/20/",
+     "angolo": "",
+     "atlas": "Timor-Leste",
+     "t": "2026-11-30T11:46+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z765fb8af",
+   "sez": "economia",
+   "titolo": "Nuova barca e motore fuoribordo per i coltivatori di alghe di West Kwaio",
+   "orig": "New boat and 40HP outboard motor to boost seaweed farming in West Kwaio",
+   "lead": "Le Isole Salomone hanno consegnato una nuova imbarcazione e un motore fuoribordo da 40 cavalli destinati a sostenere la coltivazione di alghe nella regione di West Kwaio. L'iniziativa punta a rafforzare la produttività dei coltivatori locali, un'attività economica importante per le comunità costiere dell'arcipelago del Pacifico. Lo riferisce SIBC.",
+   "more": [
+    "La coltivazione delle alghe rappresenta per molte comunità costiere del Pacifico una fonte di reddito accessibile, che richiede investimenti contenuti rispetto ad altre attività agricole o ittiche, ed è spesso sostenuta da programmi di sviluppo rurale per migliorare le condizioni economiche delle famiglie che vivono nelle isole più remote."
+   ],
+   "fonti": [
+    {
+     "n": "SIBC",
+     "p": "XX",
+     "c": "Honiara",
+     "u": "https://www.sibconline.com.sb/new-boat-and-40hp-outboard-motor-to-boost-seaweed-farming-in-west-kwaio/",
+     "angolo": "",
+     "atlas": "Solomon Is.",
+     "t": "2026-12-02T04:56+00:00"
+    },
+    {
+     "n": "Malay Mail",
+     "p": "XX",
+     "c": "Kuala Lumpur",
+     "u": "https://www.malaymail.com/news/malaysia/2026/12/03/sarawaks-lubok-punggor-aims-to-boost-rice-yields-with-mechanised-farming/245789",
+     "angolo": "",
+     "atlas": "Malaysia",
+     "t": "2026-12-03T21:00+08:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z104fd2fc",
+   "sez": "economia",
+   "titolo": "Manovra, Leo apre a ritocchi per le piccole banche e dietrofront sul Superbonus",
+   "orig": "Leo: ipotesi ritocchi per piccole banche",
+   "lead": "Il viceministro dell'Economia Maurizio Leo ha annunciato che il governo sta valutando correzioni alla legge di Bilancio riguardanti la tassazione delle piccole banche, forse attraverso modifiche all'Irap, e un possibile ripensamento sullo spalma-crediti del Superbonus. Le dichiarazioni arrivano dopo un Consiglio dei ministri lampo in cui sarebbero state sostanzialmente definite le misure della manovra. L'esecutivo ha già depositato un primo pacchetto di 20 emendamenti, che toccano temi come la scuola e le minacce ibride. Lo riferisce Rai News.",
+   "more": [
+    "La manovra di Bilancio italiana viene discussa ogni anno in Parlamento tra fine anno e inizio anno successivo; gli emendamenti del governo servono spesso a correggere o affinare misure già previste, dopo le reazioni di settori economici, come banche o imprese edili, coinvolti da norme fiscali specifiche."
+   ],
+   "fonti": [
+    {
+     "n": "Rai News",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.rainews.it/articoli/ultimora/leo-ipotesi-ritocchi-per-piccole-banche-53eb2565-bde3-424c-a62f-eccecf45946f.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T12:58+00:00"
+    },
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/sito/notizie/politica/2026/12/03/primo-pacchetto-di-20-emendamenti-del-governo-da-scuola-a-minacce-ibride_ec5bda4c-3095-4037-8759-0096e597a1c0.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T16:34+01:00"
+    },
+    {
+     "n": "Il Sole 24 Ore",
+     "p": "IT",
+     "c": "Milano",
+     "u": "https://www.ilsole24ore.com/art/manovra-leo-dietrofront-superbonus-possibili-ritocchi-piccole-banche-AJgdduaC",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T12:43+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "zc954b8d2",
+   "sez": "ingegneria",
+   "titolo": "Lingua dei segni nei caselli autostradali, al via la sperimentazione",
+   "orig": "Autostrade, al via sperimentazione con lingua dei segni nei primi caselli",
+   "lead": "Autostrade per l'Italia e l'Ente nazionale sordi hanno lanciato un progetto per introdurre la lingua dei segni italiana nei sistemi di assistenza dei primi caselli autostradali, in collaborazione con il ministero delle Infrastrutture e dei Trasporti. L'iniziativa coincide con la Giornata internazionale delle persone con disabilità e punta a migliorare l'accessibilità delle infrastrutture viarie per gli automobilisti sordi. Lo riferisce Il Sole 24 Ore.",
+   "more": [
+    "La Giornata internazionale delle persone con disabilità si celebra ogni 3 dicembre per promuovere i diritti e il benessere delle persone con disabilità. In Italia, progetti di accessibilità nei servizi pubblici e nelle infrastrutture sono spesso realizzati in collaborazione con associazioni come l'Ente nazionale sordi."
+   ],
+   "fonti": [
+    {
+     "n": "Il Sole 24 Ore",
+     "p": "IT",
+     "c": "Milano",
+     "u": "https://www.ilsole24ore.com/art/autostrade-via-sperimentazione-lingua-segni-primi-caselli-AJPGO2aC",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T14:45+00:00"
+    },
+    {
+     "n": "Il Fatto Quotidiano",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ilfattoquotidiano.it/2026/12/03/autostrade-piu-accessibili-la-lingua-dei-segni-arriva-nei-caselli-italiani/8592194/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T15:40+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "zddd48e83",
+   "sez": "dibattito",
+   "titolo": "Fondo nuovi nati, il Pd chiede chiarezza sulla tassazione",
+   "orig": "Fondo nuovi nati, ancora senza bussola sul fisco. Il Pd: regime tutto da definire",
+   "lead": "Il fondo per i nuovi nati previsto dalla manovra di Bilancio presenta ancora incertezze sul regime fiscale applicabile. Il Partito democratico, tramite la senatrice Cecilia Guerra, ha presentato una richiesta di chiarimenti al governo sul tema della tassazione del fondo, ritenuto non ancora definito. Secondo il Pd la misura necessita di precisazioni prima della sua applicazione concreta. Lo riferisce Il Sole 24 Ore.",
+   "more": [
+    "Il fondo nuovi nati è una misura prevista nelle recenti manovre finanziarie italiane per sostenere economicamente le famiglie con figli appena nati, generalmente tramite versamenti o agevolazioni fiscali. La definizione del regime di tassazione è un passaggio tecnico necessario per stabilire come la misura inciderà sui redditi dei beneficiari."
+   ],
+   "fonti": [
+    {
+     "n": "Il Sole 24 Ore",
+     "p": "IT",
+     "c": "Milano",
+     "u": "https://www.ilsole24ore.com/art/fondo-nuovi-nati-ancora-senza-bussola-fisco-pd-regime-tutto-definire-AJtbSnaC",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T11:33+00:00"
+    },
+    {
+     "n": "Il Fatto Quotidiano",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ilfattoquotidiano.it/2026/12/03/e-stato-un-incidente-che-ho-saputo-sopportare-senza-tragedie-ero-innamoratissimo-della-signora-lho-dimostrato-fino-in-fondo-al-bano-sul-divorzio-con-romina-power/8592229/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T16:00+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "zbe4e787b",
+   "sez": "mondo",
+   "titolo": "Shehbaz Sharif visiterà l'Iran dopo la Russia per il vertice ECO",
+   "orig": "PM Shehbaz to visit Iran after Russia trip for ECO summit on Dec 4",
+   "lead": "Il primo ministro pakistano Shehbaz Sharif si recherà in Iran venerdì 4 dicembre per partecipare al 18° vertice dell'Organizzazione di cooperazione economica (ECO) a Teheran, dedicato al tema di una regione ECO prospera attraverso maggiore solidarietà e integrazione. Il premier presenterà la prospettiva del Pakistan su sfide regionali e globali e ribadirà l'impegno del Paese verso gli obiettivi strategici recentemente adottati dall'organizzazione. A margine del summit sono previsti incontri bilaterali con il presidente iraniano e altri leader. Lo riferisce Dawn.",
+   "more": [
+    "L'Organizzazione di cooperazione economica riunisce dieci Paesi dell'Asia centrale e meridionale, tra cui Pakistan, Iran e Turchia, con l'obiettivo di promuovere la cooperazione economica regionale. I vertici annuali servono a coordinare politiche commerciali, infrastrutturali ed energetiche tra gli Stati membri."
+   ],
+   "fonti": [
+    {
+     "n": "Dawn",
+     "p": "XX",
+     "c": "Karachi",
+     "u": "https://www.dawn.com/news/2048769/pm-shehbaz-to-visit-iran-after-russia-trip-for-eco-summit-on-dec-4",
+     "angolo": "",
+     "atlas": "Pakistan",
+     "t": "2026-12-03T17:08+05:00"
+    },
+    {
+     "n": "The Express Tribune",
+     "p": "XX",
+     "c": "Karachi",
+     "u": "https://tribune.com.pk/story/2643710/pm-shehbaz-to-visit-iran-tomorrow-to-attend-18th-eco-summit",
+     "angolo": "",
+     "atlas": "Pakistan",
+     "t": "2026-12-03T11:12+05:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "zbc50c9d0",
+   "sez": "economia",
+   "titolo": "Riserve petrolifere Usa ai minimi da oltre quarant'anni",
+   "orig": "US oil reserve hits lowest level in more than four decades",
+   "lead": "Le riserve strategiche di petrolio degli Stati Uniti hanno raggiunto quota 270,5 milioni di barili, il livello più basso registrato in oltre quarant'anni. Il dato segnala un significativo calo delle scorte nazionali statunitensi di greggio. Lo riferisce Al Jazeera.",
+   "more": [
+    "La riserva strategica di petrolio degli Stati Uniti è un deposito governativo creato negli anni Settanta dopo la crisi petrolifera del 1973, pensato per garantire forniture di greggio in caso di emergenze. Negli ultimi anni le scorte sono state più volte utilizzate per calmierare i prezzi del carburante."
+   ],
+   "fonti": [
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/economy/2026/12/3/us-oil-reserve-hits-lowest-level-in-more-than-four-decades",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-03T15:10+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z58811333",
+   "sez": "economia",
+   "titolo": "Paesi di Visegrad chiedono fondi Ue per compensare i prezzi dell'energia",
+   "orig": "Visegrad countries to seek EU funds for energy price compensation",
+   "lead": "I Paesi del gruppo di Visegrad intendono chiedere all'Unione europea finanziamenti per compensare i costi energetici sostenuti dai loro cittadini e dalle imprese. La richiesta punta a ottenere risorse comunitarie per attenuare l'impatto dei prezzi dell'energia nei rispettivi Paesi. Lo riferisce Radio Prague International.",
+   "more": [
+    "Il gruppo di Visegrad comprende Polonia, Repubblica Ceca, Slovacchia e Ungheria, Paesi che collaborano su temi di politica economica e energetica all'interno dell'Unione europea. Le richieste di sostegno finanziario comunitario sono frequenti quando i prezzi dell'energia salgono a causa di crisi internazionali o tensioni sui mercati delle materie prime."
+   ],
+   "fonti": [
+    {
+     "n": "Radio Prague International",
+     "p": "XX",
+     "c": "Praga",
+     "u": "https://english.radio.cz/visegrad-countries-seek-eu-funds-energy-price-compensation-8904312",
+     "angolo": "",
+     "atlas": "Czechia",
+     "t": "2026-12-03T13:04+01:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z00b5fba6",
+   "sez": "mondo",
+   "titolo": "Feijóo e Abascal avviano le trattative per formare il governo spagnolo",
+   "orig": "Feijóo y Abascal se reúnen para comenzar las negociaciones para formar gobierno",
+   "lead": "Il leader del Partito popolare Alberto Núñez Feijóo e quello di Vox Santiago Abascal si sono incontrati mercoledì in un hotel di Madrid per iniziare i negoziati sulla formazione di un nuovo governo spagnolo. Il Pp punta a includere Vox nell'esecutivo dopo che i due partiti di destra hanno ottenuto le maggioranze necessarie alle elezioni di domenica. I due leader hanno dichiarato l'intenzione di formare un governo stabile il più presto possibile, mantenendo riservate le conversazioni. Lo riferisce El País.",
+   "more": [
+    "In Spagna la formazione di un governo richiede spesso trattative tra più partiti quando nessuna forza ottiene la maggioranza assoluta. Un'alleanza tra Partito popolare e Vox rappresenterebbe la prima esperienza di governo nazionale condiviso tra i due partiti, dopo collaborazioni già avvenute a livello regionale e comunale in Spagna."
+   ],
+   "fonti": [
+    {
+     "n": "El País",
+     "p": "XX",
+     "c": "Madrid",
+     "u": "https://elpais.com/espana/elecciones-generales/2026-12-03/feijoo-y-abascal-se-reunen-presencialmente-para-arrancar-las-negociaciones.html",
+     "angolo": "",
+     "atlas": "Spain",
+     "t": "2026-12-03T10:19+00:00"
+    },
+    {
+     "n": "El Mundo",
+     "p": "XX",
+     "c": "Madrid",
+     "u": "https://www.elmundo.es/espana/2026/12/03/6b114028e4d4d8004f8b457b.html",
+     "angolo": "",
+     "atlas": "Spain",
+     "t": "2026-12-03T11:32+01:00"
+    },
+    {
+     "n": "El Tiempo",
+     "p": "XX",
+     "c": "Bogotá",
+     "u": "https://www.eltiempo.com/mundo/europa/lideres-de-los-partidos-de-derecha-en-espana-alberto-nunez-feijoo-y-santiago-abascal-inician-negociaciones-para-formar-un-nuevo-gobierno-3606551",
+     "angolo": "",
+     "atlas": "Colombia",
+     "t": "2026-12-03T08:45-05:00"
+    },
+    {
+     "n": "El Comercio",
+     "p": "XX",
+     "c": "Lima",
+     "u": "https://elcomercio.pe/tecnologia/ecologia/balance-ambiental-de-peru-2026-el-nuevo-gobierno-amenaza-con-desproteger-areas-naturales-el-nino-impacta-y-la-mineria-ilegal-no-retrocede-noticia/",
+     "angolo": "",
+     "atlas": "Peru",
+     "t": "2026-12-03T02:50+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z454acd10",
+   "sez": "mondo",
+   "titolo": "Air France-KLM cambia nome in Aravel Group",
+   "orig": "Air France-KLM gaat verder onder de nieuwe naam Aravel Group",
+   "lead": "La holding che controlla Air France e KLM ha annunciato un nuovo nome, Aravel Group, in un incontro con l'amministratore delegato Ben Smith. Non è ancora chiaro quando il cambio di denominazione diventerà effettivo. Sotto la holding, nata nel 2004, rientrano anche Transavia, Martinair e la compagnia scandinava SAS, il cui ingresso imminente ha reso necessario un nuovo nome che raggruppi tutte le compagnie, le quali manterranno comunque i propri marchi. Lo riferisce NOS.",
+   "more": [
+    "Air France-KLM è uno dei principali gruppi aeronautici europei, nato dalla fusione tra la compagnia francese e quella olandese. Negli ultimi anni il gruppo ha ampliato il proprio portafoglio di compagnie aeree, rendendo il nome originario non più rappresentativo dell'insieme delle attività controllate."
+   ],
+   "fonti": [
+    {
+     "n": "NOS",
+     "p": "XX",
+     "c": "Hilversum",
+     "u": "https://nos.nl/l/2642108",
+     "angolo": "",
+     "atlas": "Netherlands",
+     "t": "2026-12-03T16:27+01:00"
+    },
+    {
+     "n": "Le Figaro",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lefigaro.fr/economie/air-france-klm-s-appellera-desormais-aravel-group-20261203",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-03T16:23+01:00"
+    },
+    {
+     "n": "Skift",
+     "p": "US",
+     "c": "New York",
+     "u": "https://skift.com/2026/12/03/air-france-klm-sheds-corporate-name-after-22-years-unveils-aravel-group/",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-03T15:32+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z419693c8",
+   "sez": "mondo",
+   "titolo": "Repubblica Centrafricana, il governo risponde al caro vita legato al carburante",
+   "orig": "Dossier du jour : « le chef de l’Etat travaille sur la cherté de la vie », affirme Fidèle Gouandjika",
+   "lead": "Il ministro consigliere speciale del presidente della Repubblica Centrafricana, Fidèle Gouandjika, ha affrontato il tema delle difficili condizioni di vita della popolazione, legate al caro vita causato dall'aumento dei prezzi del carburante alla pompa. Il ministro ha assicurato che il capo dello Stato sta lavorando su questa situazione. Lo riferisce Radio Ndeke Luka.",
+   "more": [
+    "L'aumento dei prezzi dei carburanti incide pesantemente sulle economie dei Paesi africani, spesso dipendenti dalle importazioni di petrolio raffinato, con ripercussioni dirette sul costo dei trasporti e dei beni di prima necessità per la popolazione."
+   ],
+   "fonti": [
+    {
+     "n": "Radio Ndeke Luka",
+     "p": "XX",
+     "c": "Bangui",
+     "u": "https://www.radiondekeluka.org/109240-dossier-du-jour-le-chef-de-letat-travaille-sur-la-cherte-de-la-vie-affirme-fidele-gouandjika",
+     "angolo": "",
+     "atlas": "Central African Rep.",
+     "t": "2026-12-03T15:07+00:00"
+    },
+    {
+     "n": "Le Figaro",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-de-l-etat-de-palestine-si-elle-est-elue-presidente-20261203",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-03T14:25+01:00"
+    },
+    {
+     "n": "Le Matin Algérie",
+     "p": "XX",
+     "c": "Algeri",
+     "u": "https://lematindalgerie.com/presidentielle-2027-marine-le-pen-affirme-quelle-denoncera-la-reconnaissance-dun-etat-de-palestine-si-elle-est-elue/",
+     "angolo": "",
+     "atlas": "Algeria",
+     "t": "2026-12-03T14:18+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "ze52c84c7",
+   "sez": "economia",
+   "titolo": "Senegal, il ministero delle Miniere chiede ai titolari di autorizzazioni di segnalarsi",
+   "orig": "Mines : Les titulaires d’autorisations semi mécanisées appelés à se signaler",
+   "lead": "Il ministero delle Miniere e della Geologia del Senegal ha avviato un'operazione di censimento e aggiornamento delle autorizzazioni per l'esploitazione mineraria semi-meccanizzata. Gli operatori i cui nomi non compaiono nella lista ufficiale devono regolarizzare la propria posizione entro il 15 gennaio 2027, pena la decadenza delle autorizzazioni. Lo riferisce Le Soleil.",
+   "more": [
+    "L'esploitazione mineraria semi-meccanizzata è una forma intermedia tra l'attività artigianale e quella industriale, diffusa in diversi Paesi africani. I censimenti periodici servono alle autorità a contrastare l'attività illegale e a garantire una migliore tracciabilità delle risorse estratte."
+   ],
+   "fonti": [
+    {
+     "n": "Le Soleil",
+     "p": "XX",
+     "c": "Dakar",
+     "u": "https://lesoleil.sn/actualites/mines-les-titulaires-dautorisations-semi-mecanisees-appeles-a-se-signaler/",
+     "angolo": "",
+     "atlas": "Senegal",
+     "t": "2026-12-03T15:01+00:00"
+    },
+    {
+     "n": "Seneweb",
+     "p": "XX",
+     "c": "Dakar",
+     "u": "https://www.seneweb.com/fr/news/Societe/exploitation-miniere-semi-mecanisee-lultimatum-du-ministere-des-mines-et-de-la-geologie_n_999005443.html",
+     "angolo": "",
+     "atlas": "Senegal",
+     "t": "2026-12-03T15:37+00:00"
+    },
+    {
+     "n": "Gabonreview",
+     "p": "XX",
+     "c": "Libreville",
+     "u": "https://www.gabonreview.com/exploitation-miniere-fortescue-belinga-renforce-ses-capacites-et-mise-sur-les-competences-gabonaises/",
+     "angolo": "",
+     "atlas": "Gabon",
+     "t": "2026-12-03T07:14+00:00"
+    },
+    {
+     "n": "Gabonactu",
+     "p": "XX",
+     "c": "Libreville",
+     "u": "https://gabonactu.com/blog/2026/12/03/projet-belinga-fortescue-augmente-sa-flotte-de-forage-avec-a-la-cle-le-transfert-progressif-des-competences/",
+     "angolo": "",
+     "atlas": "Gabon",
+     "t": "2026-12-03T06:37+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z153746ba",
+   "sez": "dibattito",
+   "titolo": "Assemblea francese, gli ecologisti ottengono tre vittorie su tumore al seno, schiavitù e siccità",
+   "orig": "Les écologistes obtiennent trois succès à l’Assemblée nationale sur le cancer du sein, les réparations liées à l’esclavage et l’indemnisation des dégâts de la sécheresse",
+   "lead": "Il gruppo Ecologista e sociale dell'Assemblea nazionale francese ha ottenuto tre successi nella sua giornata di iniziativa parlamentare: il riconoscimento del tumore al seno come possibile malattia professionale, misure su riparazioni legate alla schiavitù e una migliore indennizzazione dei danni causati dalla siccità alle abitazioni. I testi sono stati approvati prima di una fase successiva di dibattito più contesa, con il Rassemblement National che ha annunciato di voler opporsi al congedo climatico. Lo riferisce Le Monde.",
+   "more": [
+    "In Francia ogni gruppo parlamentare dispone periodicamente di una giornata, detta niche parlementaire, per far discutere in aula i testi di legge di propria scelta. Il tumore al seno e il fenomeno del ritiro-rigonfiamento delle argille, che causa fessurazioni alle abitazioni per effetto della siccità, sono temi affrontati di frequente nel dibattito pubblico francese su salute e clima."
+   ],
+   "fonti": [
+    {
+     "n": "Le Monde",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lemonde.fr/politique/article/2026/12/03/les-ecologistes-obtiennent-trois-succes-a-l-assemblee-nationale-sur-le-cancer-du-sein-les-reparations-liees-a-l-esclavage-et-l-indemnisation-des-degats-de-la-secheresse_6817895_823448.html",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-03T16:02+01:00"
+    },
+    {
+     "n": "Libération",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.liberation.fr/environnement/maisons-fissurees-lassemblee-vote-a-lunanimite-en-faveur-dune-meilleure-indemnisation-des-sinistres-20261203_2XFJTAVIJFHVLL2NULIEKESAX4/",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-03T12:33+00:00"
+    },
+    {
+     "n": "Libération",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.liberation.fr/economie/social/a-lassemblee-les-deputes-adoptent-une-resolution-sur-la-reconnaissance-de-lorigine-professionnelle-du-cancer-du-sein-20261203_YK7S6GN2ARBCBOV72YGOR5V62M/",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-03T11:07+00:00"
+    },
+    {
+     "n": "L'Express de Madagascar",
+     "p": "XX",
+     "c": "Antananarivo",
+     "u": "https://www.lexpress.mg/feeds/438227392951530984/comments/default",
+     "angolo": "",
+     "atlas": "Madagascar",
+     "t": "2026-12-03T05:50+03:00"
+    },
+    {
+     "n": "2424.mg",
+     "p": "XX",
+     "c": "Antananarivo",
+     "u": "https://www.2424.mg/assemblee-nationale-treize-ministres-presents-a-la-premiere-journee-de-la-seance-de-questions-reponses-avec-les-deputes-a-tsimbazaza",
+     "angolo": "",
+     "atlas": "Madagascar",
+     "t": "2026-12-03T15:14+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z47f69836",
+   "sez": "mondo",
+   "titolo": "Senegal, naufragio di migranti partiti da Bargny: centinaia di dispersi",
+   "orig": "Sénégal : Que sait-on du drame migratoire de Bargny ?",
+   "lead": "Una piroga partita da Bargny, in Senegal, è andata alla deriva fino alla Mauritania dopo giorni di navigazione, in quello che potrebbe essere uno dei peggiori drammi migratori mai vissuti dal Senegal. Le autorità locali parlano di 224 dispersi e 176 superstiti su un'imbarcazione che trasportava quasi 400 persone, ma il bilancio resta incerto. Il presidente senegalese Bassirou Diomaye Faye ha annullato un viaggio previsto a Doha a seguito della tragedia. Lo riferisce France 24.",
+   "more": [
+    "La rotta migratoria atlantica verso le Canarie, che attraversa le acque di Senegal e Mauritania, è tra le più pericolose al mondo: le imbarcazioni di legno percorrono centinaia di chilometri in mare aperto, spesso sovraccariche, esposte a correnti forti e scarsità di cibo e acqua, con un alto numero di vittime ogni anno."
+   ],
+   "fonti": [
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/vid%C3%A9o/20261203-s%C3%A9n%C3%A9gal-que-sait-on-du-drame-migratoire-de-bargny",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-03T14:39+00:00"
+    },
+    {
+     "n": "Seneweb",
+     "p": "XX",
+     "c": "Dakar",
+     "u": "https://www.seneweb.com/fr/news/Societe/drame-de-bargny-alioune-tine-interpelle-diomaye-et-appelle-a-un-sursaut-national_n_999005438.html",
+     "angolo": "",
+     "atlas": "Senegal",
+     "t": "2026-12-03T15:01+00:00"
+    },
+    {
+     "n": "Le Soleil",
+     "p": "XX",
+     "c": "Dakar",
+     "u": "https://lesoleil.sn/actualites/politique/bassirou-diomaye-faye-annule-son-deplacement-a-doha-apres-le-drame-de-bargny/",
+     "angolo": "",
+     "atlas": "Senegal",
+     "t": "2026-12-03T12:58+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "zd5f978f4",
+   "sez": "mondo",
+   "titolo": "Guinea ribadisce il sostegno alla Corte penale internazionale",
+   "orig": "Ibrahima Sory 2 à l’AG des États parties au Statut de Rome : « La CPI, c’est le dernier espoir des victimes de la déshumanisation »",
+   "lead": "Il ministro ha sottolineato le preoccupazioni esistenti su una Corte che attraversa un momento di difficoltà, segnato dal ritiro di alcuni Stati africani e da critiche severe. La Guinea ha ribadito di non voler abbandonare l'istituzione. Lo riferisce Mosaïque Guinée.",
+   "more": [
+    "La Corte penale internazionale, con sede all'Aia, giudica crimini di guerra, genocidio e crimini contro l'umanità. Negli ultimi anni diversi Paesi africani hanno criticato l'istituzione, accusandola di concentrarsi eccessivamente sul continente, mentre altri Stati, come la Guinea, ne hanno ribadito il sostegno come strumento di giustizia internazionale."
+   ],
+   "fonti": [
+    {
+     "n": "Mosaïque Guinée",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://mosaiqueguinee.com/2026/12/ibrahima-sory-2-a-lag-des-etats-parties-au-statut-de-rome-la-cpi-cest-le-dernier-espoir-des-victimes-de-la-deshumanisation/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-03T01:06+00:00"
+    },
+    {
+     "n": "Africaguinee",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://www.africaguinee.com/la-guinee-refuse-de-tourner-le-dos-a-la-cpi-cest-le-dernier-espoir-des-victimes-de-la-deshumanisation-dit-le-garde-des-sceaux-a-la-haye/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-03T06:52+00:00"
+    },
+    {
+     "n": "Actualite.cd",
+     "p": "XX",
+     "c": "Kinshasa",
+     "u": "https://actualite.cd/2026/12/03/cpi-face-aux-crimes-les-plus-graves-lindifference-nest-pas-une-reponse-affirme-la-rdc",
+     "angolo": "",
+     "atlas": "Dem. Rep. Congo",
+     "t": "2026-12-03T13:50+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z4ba064a8",
+   "sez": "mondo",
+   "titolo": "Chisinau chiede il rilascio di un giovane detenuto in Transnistria per critiche a Krasnoselski",
+   "orig": "Chisinau calls for the release of a young man from the Transnistrian region detained for allegedly criticizing Vadim Krasnoselski",
+   "lead": "L'Ufficio per le politiche di reintegrazione della Moldova ha chiesto alle autorità di Tiraspol il rilascio immediato di Alexei Ungureanu, un giovane del villaggio di Hirtop, nel distretto di Grigoriopol, detenuto dopo presunte critiche al leader separatista della Transnistria Vadim Krasnoselski. Lo riferisce IPN.",
+   "more": [
+    "La Transnistria è una regione separatista della Moldova, non riconosciuta dalla comunità internazionale, che dal 1990 mantiene un'amministrazione autonoma con il sostegno russo. I casi di detenzione per motivi politici nella regione sono frequentemente denunciati dalle autorità moldave di Chisinau."
+   ],
+   "fonti": [
+    {
+     "n": "IPN (inglese)",
+     "p": "XX",
+     "c": "Chisinau",
+     "u": "https://ipn.md/en/chisinau-calls-for-the-release-of-a-young-man-from-the-transnistrian-region-detained-for-allegedly-criticizing-vadim-krasnoselski/",
+     "angolo": "",
+     "atlas": "Moldova",
+     "t": "2026-12-03T15:15+00:00"
+    },
+    {
+     "n": "The Guardian",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.theguardian.com/us-news/2026/dec/03/russia-channel-one-journalist-ice-detainment",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-03T15:33+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "ze5546329",
+   "sez": "mondo",
+   "titolo": "Chiese del Pacifico denunciano violenze contro studenti papuani in Indonesia",
+   "orig": "Pacific churches raise alarm over 'violence and racial hostility' against West Papuan students",
+   "lead": "La Conferenza delle Chiese del Pacifico ha espresso grave preoccupazione per le segnalazioni di violenza e ostilità razziale contro studenti originari della Papua Occidentale in Indonesia. L'organizzazione ha definito allarmante la situazione denunciata dagli studenti papuani. Lo riferisce RNZ Pacific.",
+   "more": [
+    "La Papua Occidentale è una regione indonesiana abitata in gran parte da popolazioni melanesiane, segnata da tensioni storiche con il governo centrale indonesiano e da episodi di discriminazione segnalati nei confronti degli studenti papuani che si trasferiscono in altre parti del Paese per motivi di studio."
+   ],
+   "fonti": [
+    {
+     "n": "RNZ Pacific",
+     "p": "XX",
+     "c": "Wellington",
+     "u": "https://www.rnz.co.nz/news/pacific/2952721/pacific-churches-raise-alarm-over-violence-and-racial-hostility-against-west-papuan-students",
+     "angolo": "",
+     "atlas": "Papua New Guinea",
+     "t": "2026-12-02T14:55+13:00"
+    },
+    {
+     "n": "Prothom Alo (inglese)",
+     "p": "XX",
+     "c": "Dacca",
+     "u": "https://en.prothomalo.com/bangladesh/ly8zm8et0n",
+     "angolo": "",
+     "atlas": "Bangladesh",
+     "t": "2026-12-03T14:08+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "zc22c6dcd",
+   "sez": "mondo",
+   "titolo": "Papa Leone XIV invita le comunità ebraiche spagnole a lavorare per la pace",
+   "orig": "Pope tells Spanish Jewish communities to work for peace",
+   "lead": "Papa Leone XIV, rivolgendosi alla Federazione delle comunità ebraiche di Spagna, ha rinnovato l'appello già espresso nel documento Magnifica humanitas a evitare parole che umiliano o contrappongono le persone, chiedendo rispetto per la dignità della persona umana, inclusi i più vulnerabili. Lo riferisce Vatican News.",
+   "more": [
+    "Magnifica humanitas è un documento di Papa Leone XIV dedicato alla dignità umana. Gli incontri del Papa con le comunità ebraiche si inseriscono nel dialogo interreligioso promosso dalla Chiesa cattolica, tema particolarmente sensibile nel contesto delle tensioni internazionali legate al conflitto in Medio Oriente."
+   ],
+   "fonti": [
+    {
+     "n": "Vatican News (inglese)",
+     "p": "XX",
+     "c": "Città del Vaticano",
+     "u": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-audience-spanish-jewish-communities-peace.html",
+     "angolo": "",
+     "atlas": "Vatican",
+     "t": "2026-12-03T13:30+01:00"
+    },
+    {
+     "n": "SIBC",
+     "p": "XX",
+     "c": "Honiara",
+     "u": "https://www.sibconline.com.sb/mp-bonunga-tells-canadian-legislators-of-hardship-facing-temotu-pele-communities/",
+     "angolo": "",
+     "atlas": "Solomon Is.",
+     "t": "2026-12-02T00:46+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z5beab667",
+   "sez": "organizzazioni",
+   "titolo": "Vaticano, terzo rapporto sulla tutela dei minori chiede giustizia nella verità",
+   "orig": "Protection of Minors: Third Safeguarding Report urges justice in truth",
+   "lead": "La Pontificia Commissione per la Tutela dei Minori ha pubblicato il suo terzo rapporto annuale sulle politiche e procedure della Chiesa in materia di salvaguardia, con nuove raccomandazioni rivolte alla Curia Romana. Il documento raccoglie testimonianze di sopravvissuti ad abusi e di religiosi, proponendo un percorso per la possibile rimozione di vescovi e superiori religiosi nei casi gravi di negligenza. Lo riferisce Vatican News.",
+   "more": [
+    "La Pontificia Commissione per la Tutela dei Minori è stata istituita da Papa Francesco nel 2014 per affrontare il tema degli abusi sessuali nella Chiesa cattolica. I rapporti annuali valutano l'applicazione delle politiche di salvaguardia nelle diverse diocesi del mondo e formulano raccomandazioni per prevenire e sanzionare le negligenze."
+   ],
+   "fonti": [
+    {
+     "n": "Vatican News (inglese)",
+     "p": "XX",
+     "c": "Città del Vaticano",
+     "u": "https://www.vaticannews.va/en/vatican-city/news/2026-12/commission-protection-minors-third-church-safeguarding-report.html",
+     "angolo": "",
+     "atlas": "Vatican",
+     "t": "2026-12-03T12:02+01:00"
+    },
+    {
+     "n": "Defimedia",
+     "p": "XX",
+     "c": "Port Louis",
+     "u": "https://defimedia.info/truth-and-justice-commission-un-comite-interministeriel-charge-du-suivi-de-290-recommandations",
+     "angolo": "",
+     "atlas": "Mauritius",
+     "t": "2026-12-03T18:45+04:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z747cf501",
+   "sez": "mondo",
+   "titolo": "La Russia diffonde una falsa telefonata Macron-Burnham sulla guerra in Ucraina",
+   "orig": "Fact check: Russia turns fake Macron-Burnham call into Kaliningrad war scare",
+   "lead": "Funzionari russi e media filo-Cremlino stanno diffondendo una registrazione fabbricata di una telefonata tra i leader francese e britannico, in cui si afferma falsamente che i due avrebbero discusso di prolungare la guerra in Ucraina e di minacce all'exclave russa di Kaliningrad. Il portavoce del Cremlino ha insistito sull'autenticità della registrazione, mentre un deputato russo ha chiesto che il Consiglio di sicurezza dell'Onu valuti la conversazione. Lo riferisce The Kyiv Independent.",
+   "more": [
+    "Kaliningrad è un'exclave russa sul Baltico, incastonata tra Polonia e Lituania, considerata dalla Russia un punto sensibile per la propria sicurezza militare. La diffusione di registrazioni o notizie fabbricate attribuite a leader occidentali è una tattica di disinformazione più volte documentata nel contesto del conflitto russo-ucraino."
+   ],
+   "fonti": [
+    {
+     "n": "The Kyiv Independent",
+     "p": "XX",
+     "c": "Kyiv",
+     "u": "https://kyivindependent.com/fact-check-russia-turns-fake-macron-burnham-call-into-kaliningrad-war-scare/",
+     "angolo": "",
+     "atlas": "Ukraine",
+     "t": "2026-12-03T15:42+00:00"
+    },
+    {
+     "n": "TASS",
+     "p": "XX",
+     "c": "Mosca",
+     "u": "https://tass.com/politics/2229197",
+     "angolo": "",
+     "atlas": "Russia",
+     "t": "2026-12-03T18:31+03:00"
+    },
+    {
+     "n": "TASS",
+     "p": "XX",
+     "c": "Mosca",
+     "u": "https://tass.com/politics/2229183",
+     "angolo": "",
+     "atlas": "Russia",
+     "t": "2026-12-03T18:19+03:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z0ab164f6",
+   "sez": "mondo",
+   "titolo": "Tbilisi, il sindaco Kaladze afferra per la giacca un attivista durante una discussione",
+   "orig": "Mayor Kaladze Seen Grabbing Activist by Jacket During Argument Over Rustaveli Avenue Renovation",
+   "lead": "Il sindaco di Tbilisi Kakha Kaladze, del partito Sogno Georgiano, è stato ripreso mentre afferrava per la giacca l'attivista Beka Papashvili durante una discussione sulla qualità dei lavori di rinnovamento di viale Rustaveli. L'episodio è avvenuto mentre il sindaco ispezionava la via centrale della capitale, riaperta da poco dopo mesi di lavori che hanno sollevato dubbi sulla qualità della ristrutturazione. Lo riferisce Civil.ge.",
+   "more": [
+    "Viale Rustaveli è la principale arteria di Tbilisi, cuore politico e simbolico della capitale georgiana, teatro in passato di importanti manifestazioni. I lavori di rinnovamento, durati oltre cento giorni, sono stati criticati sui social per presunte imperfezioni nonostante la celebrazione ufficiale del completamento da parte delle autorità."
+   ],
+   "fonti": [
+    {
+     "n": "Civil.ge",
+     "p": "XX",
+     "c": "Tbilisi",
+     "u": "https://civil.ge/archives/762839",
+     "angolo": "",
+     "atlas": "Georgia",
+     "t": "2026-12-03T13:31+00:00"
+    },
+    {
+     "n": "Civil.ge",
+     "p": "XX",
+     "c": "Tbilisi",
+     "u": "https://civil.ge/archives/762639",
+     "angolo": "",
+     "atlas": "Georgia",
+     "t": "2026-12-02T08:10+00:00"
+    },
+    {
+     "n": "OC Media",
+     "p": "XX",
+     "c": "Baku",
+     "u": "https://oc-media.org/tbilisis-reopened-rustaveli-avenue-criticised-over-poor-quality-construction/",
+     "angolo": "",
+     "atlas": "Azerbaijan",
+     "t": "2026-12-03T12:04+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "zc5cf4f2d",
+   "sez": "cultura",
+   "titolo": "Lo zellige entra nel patrimonio Unesco tra le rivendicazioni di Algeria e Marocco",
+   "orig": "Tensions Algérie-Maroc : objet de discorde, le zellige inscrit au patrimoine immatériel de l'Unesco",
+   "lead": "Lo zellige, ceramica tradizionale usata nel Maghreb e in Andalusia per creare mosaici, è stato inserito giovedì nel patrimonio immateriale dell'Unesco dopo un'intensa contesa tra Algeria e Marocco, che ne rivendicano entrambi la paternità. La decisione arriva al termine di un dibattito diplomatico tra i due Paesi nordafricani sull'origine della tecnica artigianale. Lo riferisce France 24.",
+   "more": [
+    "Lo zellige è una tecnica decorativa a base di piccole tessere di ceramica smaltata, utilizzata da secoli nell'architettura del Maghreb e dell'Andalusia per creare motivi geometrici complessi. Le rivendicazioni culturali tra Algeria e Marocco su tradizioni artigianali condivise sono frequenti e riflettono tensioni politiche più ampie tra i due Paesi."
+   ],
+   "fonti": [
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/afrique/20261203-tensions-alg%C3%A9rie-maroc-objet-discorde-zellige-inscrit-patrimoine-immat%C3%A9riel-unesco",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-03T15:31+00:00"
+    },
+    {
+     "n": "Le Matin Algérie",
+     "p": "XX",
+     "c": "Algeri",
+     "u": "https://lematindalgerie.com/le-zellige-devant-lunesco-le-carreau-de-la-discorde-entre-alger-et-rabat/",
+     "angolo": "",
+     "atlas": "Algeria",
+     "t": "2026-12-03T11:55+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z35f839e1",
+   "sez": "prima",
+   "titolo": "Russia e Ucraina, continua l'escalation di attacchi con droni",
+   "orig": "Entre la Russie et l’Ukraine, l’escalade de frappes de drones continue",
+   "lead": "Mosca afferma di aver abbattuto 918 droni ucraini nella notte tra mercoledì e giovedì 3 dicembre, mentre la guerra dei droni tra Russia e Ucraina prosegue senza sosta. Lo riferisce France 24.",
+   "more": [
+    "Gli attacchi con droni sono diventati una componente centrale del conflitto tra Russia e Ucraina, usati da entrambe le parti per colpire infrastrutture, obiettivi militari e centri urbani a lunga distanza, con conseguenze crescenti anche sulle strutture diplomatiche straniere presenti nelle città colpite."
+   ],
+   "fonti": [
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/vid%C3%A9o/20261203-entre-la-russie-et-l-ukraine-l-escalade-de-frappes-de-drones-continue",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-03T15:05+00:00"
+    },
+    {
+     "n": "La Nouvelle Tribune",
+     "p": "XX",
+     "c": "Cotonou",
+     "u": "https://lanouvelletribune.info/2026/12/en-pleine-guerre-en-ukraine-la-russie-lance-des-engins-militaires-spatiaux-via-une-fusee-soyouz-2-1b/",
+     "angolo": "",
+     "atlas": "Benin",
+     "t": "2026-12-03T14:33+00:00"
+    },
+    {
+     "n": "Meduza",
+     "p": "XX",
+     "c": "Riga (in esilio)",
+     "u": "https://meduza.io/en/news/2026/12/03/russia-says-it-downed-more-than-900-ukrainian-drones-across-the-country-overnight-as-officials-in-the-refinery-city-of-nizhnekamsk-report-industrial-damage",
+     "angolo": "",
+     "atlas": "Russia",
+     "t": "2026-12-03T10:30+03:00"
+    },
+    {
+     "n": "Moscow Times",
+     "p": "XX",
+     "c": "Amsterdam (in esilio)",
+     "u": "https://www.themoscowtimes.com/2026/12/03/ukrainian-drones-kill-2-strike-tatarstan-s-industrial-hub-a812440",
+     "angolo": "",
+     "atlas": "Russia",
+     "t": "2026-12-03T10:38+00:00"
+    },
+    {
+     "n": "The Express Tribune",
+     "p": "XX",
+     "c": "Karachi",
+     "u": "https://tribune.com.pk/story/2643697/pm-shehbaz-tatarstan-head-discuss-strengthening-trade-investment-and-industrial-cooperation",
+     "angolo": "",
+     "atlas": "Pakistan",
+     "t": "2026-12-03T09:37+05:00"
+    },
+    {
+     "n": "Trend",
+     "p": "XX",
+     "c": "Baku",
+     "u": "https://www.trend.az/azerbaijan/4253656.html",
+     "angolo": "",
+     "atlas": "Azerbaijan",
+     "t": "2026-12-03T19:40+04:00"
+    },
+    {
+     "n": "Trend",
+     "p": "XX",
+     "c": "Baku",
+     "u": "https://www.trend.az/azerbaijan/4253684.html",
+     "angolo": "",
+     "atlas": "Azerbaijan",
+     "t": "2026-12-03T19:28+04:00"
+    },
+    {
+     "n": "Trend",
+     "p": "XX",
+     "c": "Baku",
+     "u": "https://www.trend.az/azerbaijan/4253673.html",
+     "angolo": "",
+     "atlas": "Azerbaijan",
+     "t": "2026-12-03T19:08+04:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z4eaa527b",
+   "sez": "sport",
+   "titolo": "Mondiali di nuoto in vasca corta, Léon Marchand oro e record nei 200 farfalla",
+   "orig": "Mondiaux petit bassin : Léon Marchand sacré sur 200 m papillon avec le record du monde",
+   "lead": "Il nuotatore francese Léon Marchand ha vinto la medaglia d'oro nei 200 metri farfalla ai Mondiali di nuoto in vasca corta, in corso a Pechino, stabilendo giovedì 3 dicembre anche un nuovo record del mondo nella specialità. Lo riferisce France 24.",
+   "more": [
+    "I Mondiali di nuoto in vasca corta, disputati su piscine da 25 metri, si svolgono generalmente in anni senza grandi rassegne estive e permettono tempi più rapidi rispetto alla vasca olimpica da 50 metri, favorendo spesso nuovi record del mondo."
+   ],
+   "fonti": [
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/vid%C3%A9o/20261203-mondiaux-petit-bassin-l%C3%A9on-marchand-sacr%C3%A9-sur-200-m-papillon-avec-le-record-du-monde",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-03T15:01+00:00"
+    },
+    {
+     "n": "L'Express de Madagascar",
+     "p": "XX",
+     "c": "Antananarivo",
+     "u": "https://www.lexpress.mg/feeds/6209716914832599375/comments/default",
+     "angolo": "",
+     "atlas": "Madagascar",
+     "t": "2026-12-03T05:50+03:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "zf494a011",
+   "sez": "economia",
+   "titolo": "Egitto punta a 3 miliardi di dollari di export farmaceutico entro il 2030",
+   "orig": "Egypt targets $3 billion in pharmaceutical exports by 2030-EDA chief",
+   "lead": "Il presidente dell'Autorità egiziana per i farmaci, Ali al-Ghamrawy, ha dichiarato che l'Egitto intende portare le esportazioni di prodotti farmaceutici a tre miliardi di dollari entro il 2030, rispetto a una stima di 1,6 miliardi nel 2026 e 1,3 miliardi nel 2025, ampliando la propria presenza nei mercati africani. Le dichiarazioni sono arrivate a margine della conferenza Africa Medical Products 2026. Lo riferisce Egypt Independent.",
+   "more": [
+    "L'Egitto è uno dei principali produttori farmaceutici del continente africano e punta da anni a rafforzare il proprio ruolo come hub regionale per la produzione e l'esportazione di medicinali verso i mercati africani, in un settore considerato strategico per lo sviluppo economico del Paese."
+   ],
+   "fonti": [
+    {
+     "n": "Egypt Independent",
+     "p": "XX",
+     "c": "Il Cairo",
+     "u": "https://www.egyptindependent.com/egypt-targets-3-billion-in-pharmaceutical-exports-by-2030-eda-chief/",
+     "angolo": "",
+     "atlas": "Egypt",
+     "t": "2026-12-03T10:56+00:00"
+    },
+    {
+     "n": "Kun.uz (inglese)",
+     "p": "XX",
+     "c": "Tashkent",
+     "u": "https://kun.uz/en/news/2026/12/03/uzbekistan-aims-to-raise-digital-services-exports-to-5-billion-by-2030-63391",
+     "angolo": "",
+     "atlas": "Uzbekistan",
+     "t": "2026-12-03T19:42+05:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z396a4eb3",
+   "sez": "mondo",
+   "titolo": "Arabia Saudita conferisce la sua massima decorazione militare al capo della Marina pakistana",
+   "orig": "Saudi Arabia's highest military award conferred on naval chief: ISPR",
+   "lead": "L'Arabia Saudita ha assegnato la sua massima decorazione militare, la Medaglia di Eccellenza del Re Abdulaziz, al capo di stato maggiore della Marina pakistana Admiral Naveed Ashraf durante una visita nel regno. La cerimonia formale è stata presieduta dal generale Fayyadh bin Hamed Al Ruwaili. Lo riferisce Dawn.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Dawn",
+     "p": "XX",
+     "c": "Karachi",
+     "u": "https://www.dawn.com/news/2048782/saudi-arabias-highest-military-award-conferred-on-naval-chief-ispr",
+     "angolo": "",
+     "atlas": "Pakistan",
+     "t": "2026-12-03T18:46+05:00"
+    },
+    {
+     "n": "ABC Color",
+     "p": "XX",
+     "c": "Asunción",
+     "u": "https://www.abc.com.py/internacionales/2026/12/03/arabia-saudi-emitira-la-primera-moneda-de-oro-morado-del-mundo-por-su-tricentenario/",
+     "angolo": "",
+     "atlas": "Paraguay",
+     "t": "2026-12-03T15:50+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z98aa34d7",
+   "sez": "mondo",
+   "titolo": "Peacekeepers multinazionali schierano 500 effettivi a Gaza entro 60 giorni",
+   "orig": "Foreign peacekeepers to deploy to Gaza within 60 days, commander says",
+   "lead": "Una forza multinazionale di mantenimento della pace appoggiata dal presidente Trump dispiegherà fino a 500 effettivi nella Striscia di Gaza entro sessanta giorni secondo il comandante della missione. L'operazione segue l'accordo di cessate il fuoco 2025 mediato dagli Stati Uniti. Lo riferisce The Straits Times.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "The Straits Times",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.straitstimes.com/world/europe/foreign-peacekeepers-to-deploy-to-gaza-within-60-days-commander-says",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-03T23:38+08:00"
+    },
+    {
+     "n": "Hespress English",
+     "p": "XX",
+     "c": "Rabat",
+     "u": "https://en.hespress.com/150426-international-force-for-gaza-says-aims-to-deploy-up-to-500-troops-in-next-60-days.html",
+     "angolo": "",
+     "atlas": "Morocco",
+     "t": "2026-12-03T11:56+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z5598c259",
+   "sez": "economia",
+   "titolo": "Egitto autorizza tre broker per lo short selling sulla Borsa nazionale",
+   "orig": "Short selling moves closer in Egypt as regulator clears three brokers",
+   "lead": "L'Autorità di regolamentazione finanziaria egiziana ha approvato tre intermediari per operare secondo le nuove norme sullo short selling, anticipando il lancio del meccanismo sulla Borsa egiziana. Tra gli autorizzati Arab African International Securities, Halan Securities Brokerage e Beltone Securities Trading. Lo riferisce Daily News Egypt.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Daily News Egypt",
+     "p": "XX",
+     "c": "Il Cairo",
+     "u": "https://dailynewsegypt.com/2026/12/02/short-selling-moves-closer-in-egypt-as-regulator-clears-three-brokers/",
+     "angolo": "",
+     "atlas": "Egypt",
+     "t": "2026-12-02T18:06+00:00"
+    },
+    {
+     "n": "New Civil Engineer",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.newcivilengineer.com/latest/dlr-extension-to-thamesmead-moves-closer-to-planning-submission-03-12-2026/",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-03T12:51+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "zd5e25d0a",
+   "sez": "mondo",
+   "titolo": "Malesia estende protezione previdenziale ai lavoratori all'estero",
+   "orig": "A safety net beyond borders: Dewan Rakyat passes Bill extending Socso protection to Malaysians working overseas",
+   "lead": "Il Dewan Rakyat ha approvato il Self-Employment Social Security Amendment Bill 2026, estendendo la protezione previdenziale ai lavoratori malesi impiegati all'estero. La norma amplia la copertura sociale oltre i confini nazionali per i cittadini al lavoro internazionale. Lo riferisce Malay Mail.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Malay Mail",
+     "p": "XX",
+     "c": "Kuala Lumpur",
+     "u": "https://www.malaymail.com/news/malaysia/2026/12/03/a-safety-net-beyond-borders-dewan-rakyat-passes-bill-extending-socso-protection-to-malaysians-working-overseas/245821",
+     "angolo": "",
+     "atlas": "Malaysia",
+     "t": "2026-12-03T20:19+08:00"
+    },
+    {
+     "n": "Island Times",
+     "p": "XX",
+     "c": "Ngerulmud",
+     "u": "https://islandtimes.org/house-passes-bill-to-ease-land-claims-fix-title-errors/",
+     "angolo": "",
+     "atlas": "Palau",
+     "t": "2026-12-02T09:03+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "zbd2454a5",
+   "sez": "mondo",
+   "titolo": "Dopo quattordici giornate il campionato calcistico burundese si divide fra leader dominante e contendenti in lotta",
+   "orig": "Le championnat se coupe en deux, et le milieu brûle.",
+   "lead": "Dopo quattordici giornate del campionato calcistico burundese, la classifica rivela una competizione divisa fra un leader dominante, contendenti in lotta al vertice e squadre in coda impegnate nella lotta salvezza. La narrazione sportiva racconta una stagione ricca di sorprese e drammi. Lo riferisce Iwacu.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Iwacu",
+     "p": "XX",
+     "c": "Gitega",
+     "u": "https://www.iwacu-burundi.org/le-championnat-se-coupe-en-deux-et-le-milieu-brule/",
+     "angolo": "",
+     "atlas": "Burundi",
+     "t": "2026-12-02T23:02+00:00"
+    },
+    {
+     "n": "Actualite.cd",
+     "p": "XX",
+     "c": "Kinshasa",
+     "u": "https://actualite.cd/2026/12/03/ebola-beni-apres-lattaque-de-deux-structures-sanitaires-le-personnel-soignant-travaille",
+     "angolo": "",
+     "atlas": "Dem. Rep. Congo",
+     "t": "2026-12-03T14:00+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "ze41be48e",
+   "sez": "mondo",
+   "titolo": "Giornata mondiale della disabilità: il Gabon intende tradurre gli impegni in azioni concrete",
+   "orig": "Journée des personnes handicapées : le Gabon veut traduire ses engagements en actes",
+   "lead": "In occasione della Giornata internazionale delle persone con disabilità celebrata il 3 dicembre, la ministra degli Affari sociali del Gabon Raïssa Nana Ghogho ha esortato a rafforzare la protezione e garantire la piena partecipazione dei disabili alla vita nazionale. Lo riferisce Gabonreview.",
+   "more": [
+    "La celebrazione annuale della giornata UNESCO mette in luce le persistenti sfide dell'inclusione nei paesi africani subsahariani, ventanni dopo l'adozione di convenzioni internazionali sulla disabilità."
+   ],
+   "fonti": [
+    {
+     "n": "Gabonreview",
+     "p": "XX",
+     "c": "Libreville",
+     "u": "https://www.gabonreview.com/journee-des-personnes-handicapees-le-gabon-veut-traduire-ses-engagements-en-actes/",
+     "angolo": "",
+     "atlas": "Gabon",
+     "t": "2026-12-03T08:00+00:00"
+    },
+    {
+     "n": "Tchadinfos",
+     "p": "XX",
+     "c": "N'Djamena",
+     "u": "https://tchadinfos.com/2026/12/03/les-personnes-handicapees-ne-doivent-pas-etre-reduites-a-leur-handicap-galmai-moussa-abdramane-directeur-general-de-lanppdph/",
+     "angolo": "",
+     "atlas": "Chad",
+     "t": "2026-12-03T11:45+00:00"
+    },
+    {
+     "n": "Tchadinfos",
+     "p": "XX",
+     "c": "N'Djamena",
+     "u": "https://tchadinfos.com/2026/12/03/journee-mondiale-des-personnes-handicapees-mon-handicap-cest-dans-ma-tete-toimal-ndingangar-journaliste/",
+     "angolo": "",
+     "atlas": "Chad",
+     "t": "2026-12-03T07:30+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z163975c8",
+   "sez": "mondo",
+   "titolo": "Kiev in lutto per gli attacchi russi: oltre trenta feriti negli ultimi due giorni",
+   "orig": "EN DIRECT, guerre en Ukraine : journée de deuil à Kiev après les attaques russes meurtrières des deux derniers jours",
+   "lead": "Kiev dedica una giornata di lutto dopo i letali attacchi russi dei due giorni precedenti. Lo riferisce Le Monde.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Le Monde",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lemonde.fr/international/live/2026/12/03/en-direct-guerre-en-ukraine-la-russie-a-de-nouveau-attaque-des-villes-et-des-sites-energetiques-ainsi-qu-un-centre-commercial-a-kiev-ou-4-personnes-ont-ete-tuees_6816226_3210.html",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-03T12:26+01:00"
+    },
+    {
+     "n": "Actualite.cd",
+     "p": "XX",
+     "c": "Kinshasa",
+     "u": "https://actualite.cd/2026/12/03/ituri-une-journee-ville-morte-decretee-babila-babombi-pour-inhumer-les-victimes-des",
+     "angolo": "",
+     "atlas": "Dem. Rep. Congo",
+     "t": "2026-12-03T12:52+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "zabed86f5",
+   "sez": "salute",
+   "titolo": "Argentina: nuovo sistema di distribuzione farmaci per i pensionati PAMI",
+   "orig": "Medicamentos de PAMI: cómo será el nuevo sistema para jubilados y pensionados",
+   "lead": "Il nuovo sistema per la distribuzione di farmaci ai pensionati argentini della PAMI prevede autorizzazioni per ritirare i medicinali tramite familiari o persone delegate. Ogni consegna sarà registrata nel sistema informatico della farmacia fornendo tracciabilità completa del processo. Lo riferisce Clarín.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Clarín",
+     "p": "XX",
+     "c": "Buenos Aires",
+     "u": "https://www.clarin.com/informacion-general/medicamentos-pami-nuevo-sistema-jubilados-pensionados_0_pRqEzaMQW1.html",
+     "angolo": "",
+     "atlas": "Argentina",
+     "t": "2026-12-03T15:14+00:00"
+    },
+    {
+     "n": "Panamá América",
+     "p": "XX",
+     "c": "Città di Panama",
+     "u": "https://www.panamaamerica.com.pa/sociedad/nuevo-director-del-sistema-penitenciario-promete-transparencia-y-cero-tolerancia-la",
+     "angolo": "",
+     "atlas": "Panama"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
+   "id": "z0c0558e1",
+   "sez": "ambiente",
+   "titolo": "Super Niño 2026: fenomeno climatico record atteso in Argentina con calore intenso e piogge torrenziali",
+   "orig": "Super Niño 2026: qué se espera en la Argentina (y el mundo) del fenómeno que la ONU calificó como “el más intenso” de la historia moderna",
+   "lead": "Le ultime previsioni indicano l'arrivo di ondate di calore intense e piogge torrenziali in diverse regioni dell'Argentina a causa del fenomeno Super Niño 2026, classificato dall'ONU come il più intenso mai osservato in epoca moderna. Le autorità avvertono dei danni già in corso. Lo riferisce La Nación.",
+   "more": [
+    "Il fenomeno El Niño 2026 rappresenta un evento meteorologico straordinario con effetti climatici globali: intensità record secondo i dati dal 1950, persistenza prevista fino a marzo 2027, impatti su Perù, Messico, Stati Uniti, Ecuador, Brasile e Indonesia."
+   ],
+   "fonti": [
+    {
+     "n": "La Nación",
+     "p": "XX",
+     "c": "Buenos Aires",
+     "u": "https://www.lanacion.com.ar/sociedad/super-nino-2026-que-se-espera-en-la-argentina-y-el-mundo-del-fenomeno-que-la-onu-califico-como-el-nid03122026/",
+     "angolo": "",
+     "atlas": "Argentina",
+     "t": "2026-12-03T15:48+00:00"
+    },
+    {
+     "n": "El Tiempo",
+     "p": "XX",
+     "c": "Bogotá",
+     "u": "https://www.eltiempo.com/mundo/latinoamerica/el-actual-fenomeno-de-el-nino-es-el-mas-intenso-jamas-observado-alerta-la-onu-peru-mexico-ee-uu-ecuador-brasil-e-indonesia-reportan-alertas-3606536",
+     "angolo": "",
+     "atlas": "Colombia",
+     "t": "2026-12-03T07:42-05:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "17:05",
+   "uscita": "17"
+  },
+  {
    "id": "za5443cc1",
    "sez": "cultura",
    "titolo": "David Grossman annuncia di avere il Parkinson",
@@ -29,54 +3024,6 @@ window.EDIZIONI["2026-12-03-sera"] = {
      "angolo": "",
      "atlas": "Italy",
      "t": "2026-12-03T12:01+01:00"
-    }
-   ],
-   "data": "3 dic",
-   "ora": "12:33",
-   "uscita": "13"
-  },
-  {
-   "id": "zb035189b",
-   "sez": "tech",
-   "titolo": "Big tech chiedono standard di sicurezza più alti contro minacce IA",
-   "orig": "Tech companies issue urgent call for advanced security over AI threat",
-   "lead": "Un gruppo di grandi aziende tecnologiche, tra cui OpenAI, Anthropic, Microsoft e Google, ha lanciato un appello urgente perché le organizzazioni rafforzino gli standard di cifratura dei dati, citando i rischi crescenti legati all'intelligenza artificiale. L'iniziativa punta a spingere imprese e istituzioni ad adottare sistemi di sicurezza più avanzati prima che le minacce informatiche basate su IA diventino più sofisticate. Lo riferisce BBC News.",
-   "more": [
-    "L'intelligenza artificiale può essere usata sia per difendersi dagli attacchi informatici sia per renderli più efficaci, ad esempio automatizzando la ricerca di vulnerabilità nei sistemi. La cifratura dei dati è una delle principali difese contro accessi non autorizzati, e il suo rafforzamento è spesso richiesto quando emergono nuove capacità tecnologiche ritenute pericolose."
-   ],
-   "fonti": [
-    {
-     "n": "BBC News",
-     "p": "UK",
-     "c": "Londra",
-     "u": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no",
-     "angolo": "",
-     "atlas": "United Kingdom",
-     "t": "2026-12-03T10:52+00:00"
-    }
-   ],
-   "data": "3 dic",
-   "ora": "12:33",
-   "uscita": "13"
-  },
-  {
-   "id": "z15e67e79",
-   "sez": "economia",
-   "titolo": "Alstom vince contratto ferroviario da 1,7 miliardi di sterline nel Regno Unito",
-   "orig": "'Christmas arrives' for Alstom with £1.7bn rail deal",
-   "lead": "L'azienda francese Alstom è stata scelta per fornire una nuova flotta ferroviaria nel Regno Unito, in un contratto del valore di 1,7 miliardi di sterline. I treni saranno costruiti nello stabilimento Alstom di Derby, in Inghilterra. Lo riferisce BBC News.",
-   "more": [
-    "Alstom è uno dei principali costruttori ferroviari europei e lo stabilimento di Derby è storicamente uno dei siti industriali più importanti del Regno Unito per la produzione di treni. Contratti di questa entità hanno un impatto significativo sull'occupazione locale e sulla filiera industriale ferroviaria britannica."
-   ],
-   "fonti": [
-    {
-     "n": "BBC News",
-     "p": "UK",
-     "c": "Londra",
-     "u": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o",
-     "angolo": "",
-     "atlas": "United Kingdom",
-     "t": "2026-12-03T09:50+00:00"
     }
    ],
    "data": "3 dic",
@@ -790,39 +3737,6 @@ window.EDIZIONI["2026-12-03-sera"] = {
    "uscita": "13"
   },
   {
-   "id": "zec6407dd",
-   "sez": "economia",
-   "titolo": "Bitcoin ai minimi dal 2024, Borse asiatiche in rialzo",
-   "orig": "Le Borse di oggi, 3 dicembre. Tonfo del Bitcoin, ai minimi dal 2024",
-   "lead": "Il Bitcoin ha subito un forte calo, toccando i livelli più bassi dal 2024, mentre le Borse asiatiche hanno chiuso in rialzo, con Tokyo che ha guadagnato l'1,61%. Il crollo della criptovaluta è legato, secondo alcune fonti, ad avvertimenti sui rischi posti dai computer quantistici alla sicurezza delle criptovalute, lanciati da grandi aziende tecnologiche come Google, Apple, Microsoft, Amazon e OpenAI. Lo riferisce la Repubblica.",
-   "more": [
-    "Il Bitcoin è la criptovaluta più diffusa al mondo, nota per l'elevata volatilità dei prezzi. I timori legati al calcolo quantistico riguardano la possibilità futura che computer molto più potenti degli attuali possano violare i sistemi criptografici su cui si basa la sicurezza delle criptovalute."
-   ],
-   "fonti": [
-    {
-     "n": "la Repubblica",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.repubblica.it/economia/2026/12/03/diretta/le_borse_di_oggi_3_dicembre-425768167/",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-03T07:52+00:00"
-    },
-    {
-     "n": "Euronews Albania",
-     "p": "XX",
-     "c": "Tirana",
-     "u": "https://euronews.al/bitcoin-bie-me-12-niveli-me-i-ulet-qe-nga-shtatori-2024-pas-paralajmerimeve-per-rrezikun-e-kompjutereve-kuantike/",
-     "angolo": "",
-     "atlas": "Albania",
-     "t": "2026-12-03T11:00+00:00"
-    }
-   ],
-   "data": "3 dic",
-   "ora": "12:33",
-   "uscita": "13"
-  },
-  {
    "id": "z8052892d",
    "sez": "cultura",
    "titolo": "Natale, l'Italia si illumina con i festival delle luci",
@@ -1390,57 +4304,6 @@ window.EDIZIONI["2026-12-03-sera"] = {
    "riempimento": true
   },
   {
-   "id": "zb90738c1",
-   "sez": "mondo",
-   "titolo": "Ue accusa Meta: protezione insufficiente da truffatori su Facebook e Instagram",
-   "orig": "Meta faces fines as EU accuses it of failing to protect Facebook, Instagram users from scammers",
-   "lead": "La Commissione europea ha accusato Meta di non fare abbastanza per proteggere gli utenti di Facebook e Instagram da truffe e pubblicità false. L'azienda rischia sanzioni significative per violazioni del Digital Services Act europeo. Lo riferisce CNA.",
-   "more": [
-    "Meta ha assunto impegni giuridicamente vincolanti per semplificare gli strumenti di segnalazione e dare agli utenti più modalità per contestare le decisioni di moderazione."
-   ],
-   "fonti": [
-    {
-     "n": "CNA",
-     "p": "XX",
-     "c": "Singapore",
-     "u": "https://www.channelnewsasia.com/business/meta-faces-fines-eu-accuses-it-failing-protect-facebook-instagram-users-scammers-6602236",
-     "angolo": "",
-     "atlas": "Singapore",
-     "t": "2026-12-03T19:03+08:00"
-    },
-    {
-     "n": "RÚV",
-     "p": "XX",
-     "c": "Reykjavík",
-     "u": "https://www.ruv.is/frettir/erlent/2026-12-03-segir-facebook-og-instagram-ekki-gera-nog-gegn-svindlurum-494825/",
-     "angolo": "",
-     "atlas": "Iceland",
-     "t": "2026-12-03T11:00+00:00"
-    },
-    {
-     "n": "The Straits Times",
-     "p": "XX",
-     "c": "Singapore",
-     "u": "https://www.straitstimes.com/world/europe/meta-faces-fines-as-eu-accuses-it-of-failing-to-protect-facebook-instagram-users-from-scammers",
-     "angolo": "",
-     "atlas": "Singapore",
-     "t": "2026-12-03T19:06+08:00"
-    },
-    {
-     "n": "Euronews",
-     "p": "XX",
-     "c": "Lione",
-     "u": "https://www.euronews.com/2026/12/03/meta-must-make-it-easier-to-report-illegal-content-on-facebook-and-instagram-under-eu-rule",
-     "angolo": "",
-     "atlas": "",
-     "t": "2026-12-03T12:21+01:00"
-    }
-   ],
-   "data": "3 dic",
-   "ora": "12:33",
-   "uscita": "13"
-  },
-  {
    "id": "z2ceac233",
    "sez": "mondo",
    "titolo": "Kim Jong Un conclude visita in Cina con tour economico di Tianjin",
@@ -1798,8 +4661,6 @@ window.EDIZIONI["2026-12-03-sera"] = {
  "quiz": [],
  "sguardi": {
   "za5443cc1": "La Repubblica riporta la rivelazione personale fatta dallo scrittore durante la presentazione del libro.",
-  "zb035189b": "BBC News sottolinea l'allarme lanciato dalle principali aziende di intelligenza artificiale sulla sicurezza informatica.",
-  "z15e67e79": "BBC News definisce il contratto come un «Natale anticipato» per l'azienda.",
   "zd3db6406": "Al Jazeera documenta le conseguenze del maltempo sulle famiglie sfollate che vivono nelle tende.",
   "z520a1abb": "Rai News riporta il commento del presidente della Fin sull'impresa dell'atleta.",
   "z25168e3e": "Deutsche Welle sottolinea gli ostacoli normativi e la probabile opposizione degli azionisti.",
@@ -1819,7 +4680,6 @@ window.EDIZIONI["2026-12-03-sera"] = {
   "z619fcc28": "ANSA documenta l'evento con un video dedicato al tema dell'inclusione.",
   "z77ccd30a": "ANSA sottolinea l'estensione della rimborsabilità a tutti i pazienti indipendentemente dalla regione.",
   "z057b6933": "NPR raccoglie i ricordi personali dell'artista in occasione del nuovo album.",
-  "zec6407dd": "la Repubblica evidenzia il contrasto tra il crollo del Bitcoin e l'andamento positivo delle Borse asiatiche.",
   "z8052892d": "ANSA propone una rassegna delle iniziative luminose in diverse città italiane.",
   "z14b4e88d": "ANSA collega la visita agli attacchi ucraini a Bengasi e ai possibili accordi di cooperazione.",
   "ze8475a7c": "L'Ema presenta la riforma come l'inizio di un nuovo capitolo per la regolazione dei medicinali in Europa.",
@@ -1838,7 +4698,6 @@ window.EDIZIONI["2026-12-03-sera"] = {
   "zbcbd9d07": "Riporta la contrazione nei tassi di successo agli esami civili nazionali",
   "z63df0349": "Rimarca l'impegno australiano per l'inclusione dei disabili negli affari regionali",
   "z4e6c9c44": "Critica la decisione Var sottolineando l'errore nella gestione della possibile infrazione",
-  "zb90738c1": "Evidenzia i provvedimenti dell'Ue verso le grandi piattaforme tecnologiche su protezione utenti",
   "z2ceac233": "Interpreta la visita come strategia nordcoreana di acquisire modelli di sviluppo urbano",
   "z78154472": "Registra miglioramenti diffusi negli indicatori di sviluppo umano della regione",
   "ze8d5c2e8": "Celebra il riconoscimento internazionale al sistema sanitario nazionale tunisino",
@@ -1847,12 +4706,97 @@ window.EDIZIONI["2026-12-03-sera"] = {
   "zb7d40a1e": "Denuncia l'allargamento geografico della criminalità organizzata in Amazzonia",
   "z7090b3fa": "Riferisce sulla strategia di tempismo tattico nel ritorno della leader",
   "z1da0b2fe": "Amplifica la retorica di critica verso la politica americana",
-  "z2eb10a4f": "Riporta criticità nel processo educativo collegato all'uso della tecnologia IA"
+  "z2eb10a4f": "Riporta criticità nel processo educativo collegato all'uso della tecnologia IA",
+  "z1f9480f5": "BBC News sottolinea che la quantità di droni e missili ha sopraffatto le difese aeree ucraine.",
+  "z70816938": "BBC News riporta che il governo sostiene la decisione del board di Neso di cambiare leadership.",
+  "z44afcd2f": "The Guardian evidenzia la distanza tra la promessa elettorale del 2018 e l'inazione attuale del governo Albanese.",
+  "z2a178b50": "The Guardian sottolinea che la misura arriverebbe a mesi dalle elezioni statali e seguirebbe altri due Stati australiani.",
+  "z2959a429": "Al Jazeera riporta che la ripresa dei voli segue trattative dirette tra funzionari israeliani e di Dubai.",
+  "z2e0aa233": "Al Jazeera attribuisce il cambiamento soprattutto a dinamiche politiche interne norvegesi, non a una svolta del Comitato.",
+  "z52f931fa": "Al Jazeera si interroga se il nuovo vaccino possa essere una soluzione risolutiva contro l'epidemia in corso.",
+  "z2bd58442": "Al Jazeera descrive una situazione di tragedia umanitaria aggravata dal maltempo e dalle restrizioni israeliane sugli aiuti.",
+  "z43060830": "ANSA riporta l'esito dell'udienza preliminare, distinguendo tra chi va a processo e chi viene prosciolto.",
+  "z738ad55c": "14ymedio riporta la denuncia russa, che parla di metodi coercitivi contro l'attività giornalistica.",
+  "z7fb6d8c0": "Le testate internazionali concordano nel definire la riforma una vittoria politica per Modi, ma divergono sull'impatto che avrà su minoranze e opposizione.",
+  "z51a6e8c8": "Le testate concordano sul forte impatto dell'allarme sulle quotazioni delle criptovalute, pur con cifre leggermente differenti sul calo registrato.",
+  "z1bad82d3": "El Mundo riporta le motivazioni della giudice, che parla di informazioni ricevute in modo continuativo da Calvo sulla situazione.",
+  "za7bf9a31": "BBC News riporta l'incriminazione di Ocampos, che respinge le accuse di complicità nel crollo bancario.",
+  "zb9742ef5": "Più testate concordano nel riportare l'accusa della Commissione europea e il rischio di sanzioni per Meta.",
+  "zb01b9113": "BBC News e altre testate si interrogano su come verrà distribuita l'eredità di Buffett tra opere benefiche.",
+  "zdca70ad1": "Il comunicato del Consiglio Ue annuncia formalmente la nomina del nuovo direttore esecutivo di Europol.",
+  "zbfe3555e": "BBC News riporta i contenuti di una bozza del piano statunitense ottenuta in esclusiva.",
+  "z087cd4d9": "The Guardian evidenzia come gli artisti presenti alla fiera sfruttino e riflettano sull'intelligenza artificiale nelle proprie opere.",
+  "z28c9ae10": "Nature Medicine seleziona undici studi clinici ritenuti rilevanti per il futuro della medicina, mentre Science segnala le disuguaglianze globali nella partecipazione agli studi.",
+  "z6a130a99": "The Baltic Times conferma l'accordo raggiunto dai Paesi Ue sulla riduzione dei visti turistici per i russi.",
+  "zbccff0a0": "L'Omc evidenzia il progresso tecnico dei lavori sul commercio sostenibile della plastica.",
+  "z51907620": "OndaRock segnala l'annuncio del nuovo disco a pochi mesi dal precedente successo discografico.",
+  "z2e748dfb": "L'ANSA riporta le parole del presidente sul ruolo storico della Fondazione.",
+  "zcf303594": "Dawn riporta le dichiarazioni del ministro dell'Interno a sostegno del primo ministro.",
+  "z98f3cf3b": "The Guardian pone la domanda sulla preparazione del governo britannico di fronte alla minaccia IA.",
+  "z8c5d5881": "Civil.ge riporta i dati ufficiali diffusi dall'ente statistico georgiano.",
+  "zf0203244": "Più testate, tra cui The Guardian e Cyprus Mail, riportano l'allarme di Fifpro sul carico di lavoro dei calciatori.",
+  "z71f23301": "New Civil Engineer riporta i dati aggiornati sul piano infrastrutturale britannico.",
+  "zd0c9f816": "ScienceDaily riporta i risultati preliminari della ricerca sul possibile effetto antitumorale.",
+  "zff61e469": "La Repubblica racconta la particolare condizione geografica del comune ferrarese.",
+  "zd79ca8af": "Anime News Network e Crunchyroll News riportano in dettaglio cast e staff della nuova serie.",
+  "zfb5b1b10": "L'ANSA riporta i dettagli tecnici e l'impatto previsto sui viaggiatori.",
+  "z73295d10": "L'Onu denuncia l'attacco e chiede maggiore protezione per gli operatori umanitari.",
+  "zf6cd4851": "The Guardian riporta le conclusioni dell'ente di vigilanza britannico sulle case per minori.",
+  "ze98d4763": "The Times of Central Asia riporta i dati ufficiali sulla crescita del debito pubblico.",
+  "zc8bb930f": "The Guardian analizza le reazioni contrapposte della destra statunitense al videogioco.",
+  "z644c379f": "La Repubblica riporta lo scontro parlamentare tra maggioranza e opposizione sul tema.",
+  "zc29192f1": "Radio Prague International segnala i progetti vincitori del premio nazionale sull'IA.",
+  "z6410d180": "Vatican News riporta l'appello dell'Accademia pontificia ai governi.",
+  "z637c069e": "Iraqi News segnala la lieve variazione del cambio sul mercato non ufficiale.",
+  "zac0cd428": "La Repubblica riporta lo scontro verbale tra i due esponenti politici.",
+  "z7fd56040": "Orizzonte Scuola riporta le dichiarazioni del ministro sul tema dell'identità culturale a scuola.",
+  "zeb751939": "Sydney Morning Herald segnala la tensione tra Fortescue e le controparti sui prezzi del minerale.",
+  "z71e108b7": "Orizzonte Scuola riporta le richieste del sindacato al Ministero dopo l'incontro del 3 dicembre.",
+  "zbd4afac9": "La testata riporta le rassicurazioni del governo sulla fine della crisi",
+  "z765fb8af": "La testata evidenzia il sostegno pratico fornito ai coltivatori locali",
+  "z104fd2fc": "La testata segnala l'apertura del governo a modifiche su banche e Superbonus",
+  "zc954b8d2": "La testata presenta il progetto come un passo verso una maggiore accessibilità",
+  "zddd48e83": "La testata segnala le richieste di chiarimento del Pd sulla misura",
+  "zbe4e787b": "La testata descrive l'agenda diplomatica del premier pakistano",
+  "zbc50c9d0": "La testata sottolinea il livello storicamente basso delle riserve",
+  "z58811333": "La testata riporta la richiesta congiunta dei quattro Paesi",
+  "z00b5fba6": "Le testate spagnole seguono l'avvio ufficiale delle trattative",
+  "z454acd10": "Le testate europee riportano l'annuncio del cambio di nome del gruppo",
+  "z419693c8": "La testata riporta le rassicurazioni del governo sul caro vita",
+  "ze52c84c7": "La testata riporta l'ultimatum fissato dal ministero",
+  "z153746ba": "Le testate francesi seguono l'esito dei voti all'Assemblea nazionale",
+  "z47f69836": "Le testate senegalesi seguono le conseguenze politiche e umane del naufragio",
+  "zd5f978f4": "Le testate africane riportano la posizione della Guinea sulla Cpi",
+  "z4ba064a8": "La testata moldava riporta la richiesta ufficiale di rilascio",
+  "ze5546329": "La testata riporta la denuncia dell'organizzazione religiosa regionale",
+  "zc22c6dcd": "La testata vaticana riporta il messaggio del Papa alle comunità ebraiche",
+  "z5beab667": "La testata vaticana presenta le conclusioni del rapporto annuale",
+  "z747cf501": "La testata ucraina smentisce l'autenticità della registrazione diffusa dalla Russia",
+  "z0ab164f6": "Le testate georgiane documentano l'episodio con un video diffuso sui social",
+  "zc5cf4f2d": "Le testate nordafricane seguono la disputa sulla paternità della tecnica",
+  "z35f839e1": "La testata francese documenta l'intensità degli scambi di attacchi aerei",
+  "z4eaa527b": "La testata francese celebra la vittoria e il record del connazionale",
+  "zf494a011": "La testata egiziana riporta gli obiettivi di crescita dichiarati dal governo",
+  "z396a4eb3": "L'agenzia pakistana evidenzia il riconoscimento diplomatico della Marina pakistana da parte di Riad.",
+  "z98aa34d7": "La testata di Singapore sottolinea l'attesa del dispiegamento della missione di pace post-conflitto in Medio Oriente.",
+  "z5598c259": "Il quotidiano egiziano annuncia l'apertura progressiva dei mercati finanziari nazionali alle pratiche di speculazione.",
+  "zd5e25d0a": "La testata malese evidenzia l'allargamento della rete di protezione sociale ai lavoratori emigranti.",
+  "zbd2454a5": "La cronaca locale offre una prospettiva narrativa del campionato nazionale raccordando dati e storie umane.",
+  "ze41be48e": "La testata gabonese catalizza la rivendicazione di diritti dei disabili nel contesto celebrativo ufficiale.",
+  "z163975c8": "Il quotidiano francese sottolinea il tributo umanitario della guerra con una narrazione focalizzata sul lutto civile e sui danni collaterali.",
+  "zabed86f5": "Il quotidiano argentino illustra i dettagli tecnici del nuovo protocollo amministrativo per l'accesso ai farmaci sussidiati.",
+  "z0c0558e1": "Il quotidiano argentino catalizza l'allerta climatica sul fenomeno El Niño enfatizzando i rischi immediati per il territorio nazionale."
  },
  "contesti": {
   "z619fcc28": "Il DisFestival è nato a Torino alcuni anni fa come iniziativa per sensibilizzare sul tema della disabilità e promuovere l'inclusione sociale attraverso sport, cultura e spettacolo. Le edizioni precedenti hanno coinvolto istituzioni, associazioni e cittadini, affermandosi come appuntamento fisso del panorama cittadino dedicato all'accessibilità e alla partecipazione delle persone con disabilità alla vita pubblica.",
   "zb8a26918": "Negli ultimi mesi sono emerse segnalazioni di malfunzionamenti nel sistema di scarico di alcuni modelli Ford Bronco ed Escape, con casi di perdite di monossido di carbonio all'interno dell'abitacolo. Le indagini interne dell'azienda e le denunce dei consumatori hanno portato all'apertura di un'inchiesta che ha infine collegato il difetto a due decessi avvenuti nel corso del 2026, spingendo la casa automobilistica a un richiamo di sicurezza su scala globale.",
-  "z4e6c9c44": "Nelle recenti giornate di Premier League si sono moltiplicate le polemiche sull'uso del Var, con diversi episodi dubbi non sottoposti a revisione on-field. Nel match tra Arsenal e Manchester City un presunto fallo di mano in area non è stato segnalato dalla sala Var, scatenando le proteste del club di Manchester, che ha chiesto chiarimenti all'organismo arbitrale internazionale sulla gestione dell'episodio."
+  "z4e6c9c44": "Nelle recenti giornate di Premier League si sono moltiplicate le polemiche sull'uso del Var, con diversi episodi dubbi non sottoposti a revisione on-field. Nel match tra Arsenal e Manchester City un presunto fallo di mano in area non è stato segnalato dalla sala Var, scatenando le proteste del club di Manchester, che ha chiesto chiarimenti all'organismo arbitrale internazionale sulla gestione dell'episodio.",
+  "z7fb6d8c0": "Il governo Modi ha spinto per mesi la legge di delimitazione elettorale, presentata come aggiornamento necessario dei collegi dopo decenni di congelamento dei confini. Il testo ha superato la camera bassa tra proteste dell'opposizione, riunita nel blocco INDIA, che teme favoritismi verso le roccaforti del partito di governo e penalizzazioni per musulmani e minoranze, mentre l'esecutivo ha insistito sulla neutralità del processo.",
+  "z35f839e1": "Il conflitto tra Russia e Ucraina prosegue da quasi quattro anni, con un'intensificazione degli attacchi aerei e con droni da entrambe le parti nelle ultime settimane, mentre proseguono a livello internazionale i tentativi diplomatici per arrivare a una tregua o a un accordo di pace, finora senza esito definitivo.",
+  "z2e0aa233": "Il Comitato Nobel per la pace norvegese, istituzione formalmente indipendente ma nominata dal parlamento di Oslo, è stato oggetto negli ultimi mesi di pressioni politiche crescenti, specie dopo attacchi verbali del presidente Trump insoddisfatto delle scelte sui vincitori. Il presidente uscente Jørgen Watne Frydnes ha lasciato l'incarico, aprendo la strada a un rinnovo dei vertici che riflette gli equilibri politici norvegesi più che un cambio di linea sostanziale del Comitato.",
+  "z738ad55c": "Le relazioni tra Mosca e Washington restano segnate da tensioni su più fronti, incluse vicende giudiziarie riguardanti cittadini russi negli Stati Uniti. Negli ultimi anni diversi giornalisti e operatori dei media legati a organi di stato russi sono stati oggetto di controlli, restrizioni o procedimenti penali statunitensi, episodi che Mosca ha sistematicamente denunciato come persecuzione politica e tentativo di ostacolare l'informazione russa all'estero.",
+  "z51a6e8c8": "Da tempo esperti di sicurezza informatica avvertono che i progressi del calcolo quantistico e dell'intelligenza artificiale potrebbero in futuro compromettere gli standard crittografici attuali, sollevando timori per settori sensibili come la finanza digitale. Le criptovalute, già volatili dopo mesi di oscillazioni di mercato, erano reduci da un clima di incertezza che ha reso gli investitori particolarmente sensibili a nuovi segnali di rischio sistemico.",
+  "zb9742ef5": "La Commissione europea indaga da tempo Meta nell'ambito del Digital Services Act, concentrandosi su trasparenza pubblicitaria e moderazione dei contenuti. Negli ultimi mesi Bruxelles ha intensificato i controlli sulla diffusione di annunci truffaldini, inclusi quelli potenziati dall'intelligenza artificiale generativa, che hanno esposto milioni di utenti europei a rischi finanziari, avviando un procedimento che ora sfocia nella prima accusa formale contro l'azienda."
  },
  "cronologie": {
   "z619fcc28": [
@@ -1895,6 +4839,90 @@ window.EDIZIONI["2026-12-03-sera"] = {
    [
     "3 dicembre 2026",
     "L'organismo arbitrale riconosce l'errore nella gestione Var"
+   ]
+  ],
+  "z35f839e1": [
+   [
+    "2022-02-24",
+    "Inizio dell'invasione russa su larga scala dell'Ucraina"
+   ],
+   [
+    "2026-12-02",
+    "Attacchi russi causano 24 morti in Ucraina e danni a Kiev, inclusa l'ambasciata tedesca"
+   ],
+   [
+    "2026-12-03",
+    "La Russia afferma di aver abbattuto 918 droni ucraini nella notte"
+   ]
+  ],
+  "z2e0aa233": [
+   [
+    "Ottobre 2025",
+    "Assegnazione del Nobel per la pace, criticata da Trump"
+   ],
+   [
+    "Novembre 2025",
+    "Frydnes annuncia l'uscita dal Comitato"
+   ],
+   [
+    "3 dicembre",
+    "Rimpasto ai vertici, nominato un critico di Israele"
+   ]
+  ],
+  "z738ad55c": [
+   [
+    "Anni recenti",
+    "Diversi casi di giornalisti russi fermati o indagati negli Usa"
+   ],
+   [
+    "Novembre 2025",
+    "Nuovo deterioramento dei rapporti diplomatici Mosca-Washington"
+   ],
+   [
+    "3 dicembre",
+    "Mosca denuncia l'arresto del giornalista della tv pubblica russa"
+   ]
+  ],
+  "z7fb6d8c0": [
+   [
+    "Ottobre-novembre 2025",
+    "Presentazione e dibattito della legge alla camera bassa"
+   ],
+   [
+    "Fine novembre 2025",
+    "Approvazione alla Lok Sabha nonostante le proteste"
+   ],
+   [
+    "3 dicembre",
+    "Via libera alla Rajya Sabha con 177 voti favorevoli"
+   ]
+  ],
+  "z51a6e8c8": [
+   [
+    "Agosto 2024",
+    "Precedente minimo di riferimento per bitcoin"
+   ],
+   [
+    "Novembre 2025",
+    "Crescenti discussioni su rischi quantistici per la crittografia"
+   ],
+   [
+    "3 dicembre",
+    "Allarme congiunto Usa-big tech, crollo di bitcoin fino al 14%"
+   ]
+  ],
+  "zb9742ef5": [
+   [
+    "2023",
+    "Entrata in vigore del Digital Services Act"
+   ],
+   [
+    "2024-2025",
+    "Indagine Dsa su Meta per pubblicità truffaldine"
+   ],
+   [
+    "3 dicembre",
+    "Bruxelles accusa formalmente Meta, rischio multa fino al 6%"
    ]
   ]
  },
@@ -1976,6 +5004,119 @@ window.EDIZIONI["2026-12-03-sera"] = {
     }
    ],
    "divergono": "Le tre testate concordano sul fatto principale, ma variano nei dettagli: CNA e Nile Post riportano il dialogo diretto tra l'arbitro Brooks e il VAR England, assente nel Guardian. Il Guardian sottolinea l'assenza di scuse a City e offre il confronto con il caso Haaland-United, non menzionato dagli altri due. Nile Post è l'unico a citare dati statistici precisi sugli errori VAR stagionali e il caso Yoro, oltre a indicare BBC Sport come fonte della notizia."
+  },
+  "z2e0aa233": {
+   "voci": [
+    {
+     "n": "Al Jazeera",
+     "c": "Doha",
+     "p": "QA",
+     "t": "Centra lo scossone al comitato come possibile minaccia all'indipendenza del Nobel, citando esperti norvegesi che parlano di 'politica interna' al Labour. Riporta le critiche di Israele a Staalsett per una petizione che accusa Israele di 'genocidio e apartheid', e ricorda gli attacchi di Trump e la rottura Cina-Norvegia del 2010.",
+     "b": "a"
+    },
+    {
+     "n": "BBC News",
+     "c": "Londra",
+     "p": "UK",
+     "t": "Racconta la non ricandidatura di Frydnes come fatto senza precedenti in 125 anni, legandola alle accuse di cattiva gestione finanziaria nella sua ex organizzazione di Utøya. Cita la reazione di Trump su Truth Social che parla di comitato 'altamente politico e politicamente controllato'.",
+     "b": "a"
+    },
+    {
+     "n": "NZZ",
+     "c": "Zurigo",
+     "p": "XX",
+     "t": "Dettaglia la carriera di Frydnes e lo scandalo finanziario di Utøya AS, con un report di PwC che ipotizza violazioni del diritto societario. Ricorda inoltre un precedente scandalo, i legami dell'ex presidente Jagland con Jeffrey Epstein, elemento assente nelle altre testate.",
+     "b": "a"
+    },
+    {
+     "n": "Der Standard",
+     "c": "Vienna",
+     "p": "XX",
+     "t": "Articolo molto breve, quasi integralmente bloccato da paywall: riporta solo che Trump, su Truth Social, accusa il comitato di controllo politico sul premio. Il giudizio è parziale per mancanza di testo leggibile.",
+     "b": "a"
+    }
+   ],
+   "divergono": "Al Jazeera e BBC concordano sul fatto che il cambio rifletta dinamiche interne al Labour, ma la BBC e la NZZ aggiungono un dettaglio assente in Al Jazeera: le accuse di cattiva gestione finanziaria di Frydnes a Utøya AS come possibile causa della mancata riconferma. Al Jazeera è l'unica a dare ampio spazio alla reazione ufficiale di Israele contro Staalsett per la sua petizione, aspetto che BBC e NZZ non approfondiscono allo stesso modo. La NZZ introduce inoltre lo scandalo Epstein legato all'ex presidente Jagland, non menzionato dalle altre fonti. Der Standard, per il paywall, offre solo l'elemento Trump, presente comunque in tutte le altre testate."
+  },
+  "z738ad55c": {
+   "voci": [
+    {
+     "n": "14ymedio",
+     "c": "Madrid (in esilio)",
+     "p": "XX",
+     "t": "Il testo disponibile è solo un elenco di titoli e link di altre notizie del giorno (Cuba, Venezuela, Iran), senza un articolo vero e proprio sulla vicenda del giornalista russo. Il giudizio è quindi parziale, limitato a titolo e occhiello.",
+     "b": "a"
+    },
+    {
+     "n": "La Nación",
+     "c": "Buenos Aires",
+     "p": "XX",
+     "t": "Il testo fornito riguarda un'intervista allo psicoanalista Gabriel Rolón sulla felicità e non tratta la notizia del giornalista russo arrestato. Il giudizio su questo tema è quindi parziale, basato solo su titolo e occhiello.",
+     "b": "a"
+    },
+    {
+     "n": "El Tiempo",
+     "c": "Bogotá",
+     "p": "XX",
+     "t": "Il testo disponibile contiene solo elementi di navigazione del sito (newsletter, social, app) e non un articolo sulla vicenda. Il giudizio è parziale, limitato a titolo e occhiello.",
+     "b": "a"
+    },
+    {
+     "n": "El Comercio",
+     "c": "Lima",
+     "p": "XX",
+     "t": "L'articolo tratta in realtà lo scandalo dei chip Nvidia, riportando che chip A800 avrebbero aiutato a addestrare l'IA di un satellite cinese usato dall'Iran contro basi USA, con oltre 20 soldati americani uccisi. Cita Jensen Huang davanti al Senato e la dipendente Alice Huang sospettata di spionaggio cinese.",
+     "b": "a"
+    },
+    {
+     "n": "La Nación CR",
+     "c": "San José",
+     "p": "XX",
+     "t": "Anch'esso dedicato allo scandalo Nvidia: riporta che Jensen Huang ha ammesso davanti al Senato USA che 'chip di contrabando' sono finiti all'estero, citando le dichiarazioni dei senatori Tim Scott e Elizabeth Warren, che parla di 'scandalo di corruzione'.",
+     "b": "a"
+    }
+   ],
+   "divergono": "I testi forniti per questa notizia non corrispondono al tema indicato (l'arresto del giornalista russo): 14ymedio, La Nación ed El Tiempo offrono contenuti non pertinenti (rispettivamente un indice di notizie, un'intervista di psicologia e elementi di navigazione del sito), per cui il confronto su questi tre resta parziale. El Comercio e La Nación CR trattano invece entrambi lo scandalo Nvidia-Huang, ma il primo si concentra sui chip usati da satelliti cinesi e dall'Iran, mentre il secondo enfatizza le accuse dirette dei senatori USA a Huang, con citazioni diverse (Tim Scott ed Elizabeth Warren assenti in El Comercio)."
+  },
+  "z7fb6d8c0": {
+   "voci": [
+    {
+     "n": "BBC News",
+     "c": "Londra",
+     "p": "UK",
+     "t": "Riporta il voto (177 contro 65) e i contenuti delle leggi: espansione a 850 seggi e quota donne. Cita le accuse dell'opposizione (Kharge, Rahul Gandhi) di 'manovre' e minacce ai parlamentari, e la replica di Amit Shah che nega 'mandati fabbricati'. Descrive anche proteste di strada e un atto vandalico contro una deputata DMK.",
+     "b": "a"
+    },
+    {
+     "n": "NPR",
+     "c": "Washington",
+     "p": "US",
+     "t": "Inquadra la riforma nell'orizzonte delle elezioni 2029, citando dati su popolazione per parlamentare e differenze di seggi tra Uttar Pradesh e Tamil Nadu. Riporta pareri di analisti (Sanjay Kumar, Rasheed Kidwai) secondo cui il BJP potrebbe beneficiarne, e precedenti delimitazioni in Assam e Kashmir citati come indizi di 'gerrymandering'.",
+     "b": "a"
+    },
+    {
+     "n": "Deutsche Welle",
+     "c": "Bonn",
+     "p": "DE",
+     "t": "Formato live-blog che unisce il voto del Rajya Sabha (177-65) ad altre notizie del giorno, tra cui le accuse di Rahul Gandhi su presunte 'tangenti' per 10 miliardi di rupie e la frase di Modi sul 'primo fallimento' di aprile. Dà spazio anche al dibattito tra Shah e Kharge e a notizie separate su Bangladesh e Sheikh Hasina.",
+     "b": "a"
+    },
+    {
+     "n": "Al Jazeera",
+     "c": "Doha",
+     "p": "QA",
+     "t": "Si concentra sull'impatto della riforma su musulmani e minoranze, citando casi concreti in Kashmir e Assam dove la ridefinizione dei collegi avrebbe ridotto il peso del voto musulmano (es. Dhubri, Anantnag). Riporta testimonianze di attivisti e parlamentari locali che parlano di 'gerrymandering' e 'maggioritarismo di Delhi'.",
+     "b": "a"
+    },
+    {
+     "n": "Times of India",
+     "c": "Mumbai",
+     "p": "XX",
+     "t": "Il testo integrale non era disponibile (paywall); dal titolo e occhiello emerge solo che la legge rappresenta una 'vittoria importante' per il governo Modi e che il blocco INDIA, in particolare il Congress, appare diviso dopo il cross-voting. Giudizio parziale.",
+     "b": "t"
+    }
+   ],
+   "divergono": "BBC e Deutsche Welle si concentrano sulla cronaca parlamentare e sulle accuse reciproche tra governo e opposizione, mentre NPR aggiunge dati quantitativi sulla disparità di seggi tra stati del nord e del sud. Al Jazeera si distingue per il focus esclusivo sulle conseguenze per musulmani e minoranze tribali, citando casi specifici (Assam, Kashmir, Manipur) assenti negli altri articoli. Deutsche Welle inserisce inoltre, a differenza delle altre, le accuse di Rahul Gandhi su presunte tangenti e notizie collaterali su Bangladesh. Times of India, per mancanza del testo, non permette confronti puntuali."
   }
  },
  "luoghi": {
@@ -1983,20 +5124,6 @@ window.EDIZIONI["2026-12-03-sera"] = {
    "n": "Gerusalemme",
    "p": [
     "Israel"
-   ],
-   "pt": []
-  },
-  "zb035189b": {
-   "n": "Londra",
-   "p": [
-    "United Kingdom"
-   ],
-   "pt": []
-  },
-  "z15e67e79": {
-   "n": "Derby",
-   "p": [
-    "United Kingdom"
    ],
    "pt": []
   },
@@ -2255,13 +5382,6 @@ window.EDIZIONI["2026-12-03-sera"] = {
    ],
    "pt": []
   },
-  "zb90738c1": {
-   "n": "Bruxelles",
-   "p": [
-    "Belgium"
-   ],
-   "pt": []
-  },
   "z2ceac233": {
    "n": "Tianjin",
    "p": [
@@ -2324,12 +5444,522 @@ window.EDIZIONI["2026-12-03-sera"] = {
     "Poland"
    ],
    "pt": []
+  },
+  "z1f9480f5": {
+   "n": "Kiev",
+   "p": [
+    "Ukraine"
+   ],
+   "pt": []
+  },
+  "z70816938": {
+   "n": "Londra",
+   "p": [
+    "United Kingdom"
+   ],
+   "pt": []
+  },
+  "z44afcd2f": {
+   "n": "Canberra",
+   "p": [
+    "Australia"
+   ],
+   "pt": []
+  },
+  "z2a178b50": {
+   "n": "Sydney",
+   "p": [
+    "Australia"
+   ],
+   "pt": []
+  },
+  "z2959a429": {
+   "n": "Dubai",
+   "p": [
+    "United Arab Emirates"
+   ],
+   "pt": []
+  },
+  "z2e0aa233": {
+   "n": "Oslo",
+   "p": [
+    "Norway"
+   ],
+   "pt": []
+  },
+  "z52f931fa": {
+   "n": "Kinshasa",
+   "p": [
+    "Dem. Rep. Congo"
+   ],
+   "pt": []
+  },
+  "z2bd58442": {
+   "n": "Striscia di Gaza",
+   "p": [
+    "Palestine"
+   ],
+   "pt": []
+  },
+  "z43060830": {
+   "n": "Milano",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z738ad55c": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z7fb6d8c0": {
+   "n": "Nuova Delhi",
+   "p": [
+    "India"
+   ],
+   "pt": []
+  },
+  "z51a6e8c8": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z1bad82d3": {
+   "n": "Ceuta",
+   "p": [
+    "Spain"
+   ],
+   "pt": []
+  },
+  "za7bf9a31": {
+   "n": "Asunción",
+   "p": [
+    "Paraguay"
+   ],
+   "pt": []
+  },
+  "zb9742ef5": {
+   "n": "Bruxelles",
+   "p": [
+    "Belgium"
+   ],
+   "pt": []
+  },
+  "zb01b9113": {
+   "n": "Omaha",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "zdca70ad1": {
+   "n": "L'Aia",
+   "p": [
+    "Netherlands"
+   ],
+   "pt": []
+  },
+  "zbfe3555e": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z087cd4d9": {
+   "n": "Miami",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z28c9ae10": {
+   "n": "Londra",
+   "p": [
+    "United Kingdom"
+   ],
+   "pt": []
+  },
+  "z6a130a99": {
+   "n": "Bruxelles",
+   "p": [
+    "Belgium"
+   ],
+   "pt": []
+  },
+  "zbccff0a0": {
+   "n": "Ginevra",
+   "p": [
+    "Switzerland"
+   ],
+   "pt": []
+  },
+  "z51907620": {
+   "n": "Italia",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z2e748dfb": {
+   "n": "Milano",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "zcf303594": {
+   "n": "Islamabad",
+   "p": [
+    "Pakistan"
+   ],
+   "pt": []
+  },
+  "z98f3cf3b": {
+   "n": "Londra",
+   "p": [
+    "United Kingdom"
+   ],
+   "pt": []
+  },
+  "z8c5d5881": {
+   "n": "Tbilisi",
+   "p": [
+    "Georgia"
+   ],
+   "pt": []
+  },
+  "zf0203244": {
+   "n": "Zurigo",
+   "p": [
+    "Switzerland"
+   ],
+   "pt": []
+  },
+  "z71f23301": {
+   "n": "Londra",
+   "p": [
+    "United Kingdom"
+   ],
+   "pt": []
+  },
+  "zd0c9f816": {
+   "n": "Rockville",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "zff61e469": {
+   "n": "Jolanda di Savoia",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "zd79ca8af": {
+   "n": "Tokyo",
+   "p": [
+    "Japan"
+   ],
+   "pt": []
+  },
+  "zfb5b1b10": {
+   "n": "Roma",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z73295d10": {
+   "n": "Nyala",
+   "p": [
+    "Sudan"
+   ],
+   "pt": []
+  },
+  "zf6cd4851": {
+   "n": "Londra",
+   "p": [
+    "United Kingdom"
+   ],
+   "pt": []
+  },
+  "ze98d4763": {
+   "n": "Tashkent",
+   "p": [
+    "Uzbekistan"
+   ],
+   "pt": []
+  },
+  "zc8bb930f": {
+   "n": "Stati Uniti",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z644c379f": {
+   "n": "Roma",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "zc29192f1": {
+   "n": "Praga",
+   "p": [
+    "Czechia"
+   ],
+   "pt": []
+  },
+  "z6410d180": {
+   "n": "Città del Vaticano",
+   "p": [],
+   "pt": []
+  },
+  "z637c069e": {
+   "n": "Baghdad",
+   "p": [
+    "Iraq"
+   ],
+   "pt": []
+  },
+  "zac0cd428": {
+   "n": "Roma",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z7fd56040": {
+   "n": "Roma",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "zeb751939": {
+   "n": "Perth",
+   "p": [
+    "Australia"
+   ],
+   "pt": []
+  },
+  "z71e108b7": {
+   "n": "Roma",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "zbd4afac9": {
+   "n": "Freetown",
+   "p": [
+    "Sierra Leone"
+   ],
+   "pt": []
+  },
+  "z765fb8af": {
+   "n": "West Kwaio",
+   "p": [
+    "Solomon Is."
+   ],
+   "pt": []
+  },
+  "z104fd2fc": {
+   "n": "Roma",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "zc954b8d2": {
+   "n": "Roma",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "zddd48e83": {
+   "n": "Roma",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "zbe4e787b": {
+   "n": "Teheran",
+   "p": [
+    "Iran"
+   ],
+   "pt": []
+  },
+  "z00b5fba6": {
+   "n": "Madrid",
+   "p": [
+    "Spain"
+   ],
+   "pt": []
+  },
+  "z454acd10": {
+   "n": "Parigi",
+   "p": [
+    "France"
+   ],
+   "pt": []
+  },
+  "z419693c8": {
+   "n": "Bangui",
+   "p": [
+    "Central African Rep."
+   ],
+   "pt": []
+  },
+  "ze52c84c7": {
+   "n": "Dakar",
+   "p": [
+    "Senegal"
+   ],
+   "pt": []
+  },
+  "z153746ba": {
+   "n": "Parigi",
+   "p": [
+    "France"
+   ],
+   "pt": []
+  },
+  "z47f69836": {
+   "n": "Bargny",
+   "p": [
+    "Senegal"
+   ],
+   "pt": []
+  },
+  "zd5f978f4": {
+   "n": "L'Aia",
+   "p": [
+    "Netherlands"
+   ],
+   "pt": []
+  },
+  "z4ba064a8": {
+   "n": "Grigoriopol",
+   "p": [
+    "Moldova"
+   ],
+   "pt": []
+  },
+  "zc22c6dcd": {
+   "n": "Città del Vaticano",
+   "p": [],
+   "pt": []
+  },
+  "z5beab667": {
+   "n": "Città del Vaticano",
+   "p": [],
+   "pt": []
+  },
+  "z0ab164f6": {
+   "n": "Tbilisi",
+   "p": [
+    "Georgia"
+   ],
+   "pt": []
+  },
+  "z35f839e1": {
+   "n": "Kiev",
+   "p": [
+    "Ukraine"
+   ],
+   "pt": []
+  },
+  "z4eaa527b": {
+   "n": "Pechino",
+   "p": [
+    "China"
+   ],
+   "pt": []
+  },
+  "zf494a011": {
+   "n": "Il Cairo",
+   "p": [
+    "Egypt"
+   ],
+   "pt": []
+  },
+  "z396a4eb3": {
+   "n": "Arabia Saudita",
+   "p": [
+    "Saudi Arabia"
+   ],
+   "pt": []
+  },
+  "z98aa34d7": {
+   "n": "Striscia di Gaza",
+   "p": [
+    "Palestine"
+   ],
+   "pt": []
+  },
+  "z5598c259": {
+   "n": "Egitto",
+   "p": [
+    "Egypt"
+   ],
+   "pt": []
+  },
+  "zd5e25d0a": {
+   "n": "Malesia",
+   "p": [
+    "Malaysia"
+   ],
+   "pt": []
+  },
+  "zbd2454a5": {
+   "n": "Burundi",
+   "p": [
+    "Burundi"
+   ],
+   "pt": []
+  },
+  "ze41be48e": {
+   "n": "Gabon",
+   "p": [
+    "Gabon"
+   ],
+   "pt": []
+  },
+  "z163975c8": {
+   "n": "Ucraina",
+   "p": [
+    "Ukraine"
+   ],
+   "pt": []
+  },
+  "zabed86f5": {
+   "n": "Argentina",
+   "p": [
+    "Argentina"
+   ],
+   "pt": []
+  },
+  "z0c0558e1": {
+   "n": "Argentina",
+   "p": [
+    "Argentina"
+   ],
+   "pt": []
   }
  },
  "rilievo": {
   "za5443cc1": 1,
-  "zb035189b": 1,
-  "z15e67e79": 1,
   "zd3db6406": 2,
   "z520a1abb": 1,
   "z25168e3e": 1,
@@ -2349,7 +5979,6 @@ window.EDIZIONI["2026-12-03-sera"] = {
   "z619fcc28": 2,
   "z77ccd30a": 1,
   "z057b6933": 1,
-  "zec6407dd": 2,
   "z8052892d": 1,
   "z14b4e88d": 2,
   "ze8475a7c": 1,
@@ -2368,7 +5997,6 @@ window.EDIZIONI["2026-12-03-sera"] = {
   "zbcbd9d07": 1,
   "z63df0349": 1,
   "z4e6c9c44": 2,
-  "zb90738c1": 1,
   "z2ceac233": 2,
   "z78154472": 2,
   "ze8d5c2e8": 2,
@@ -2377,7 +6005,86 @@ window.EDIZIONI["2026-12-03-sera"] = {
   "zb7d40a1e": 1,
   "z7090b3fa": 2,
   "z1da0b2fe": 1,
-  "z2eb10a4f": 1
+  "z2eb10a4f": 1,
+  "z1f9480f5": 2,
+  "z70816938": 1,
+  "z44afcd2f": 1,
+  "z2a178b50": 1,
+  "z2959a429": 1,
+  "z2e0aa233": 2,
+  "z52f931fa": 1,
+  "z2bd58442": 1,
+  "z43060830": 1,
+  "z738ad55c": 2,
+  "z7fb6d8c0": 3,
+  "z51a6e8c8": 3,
+  "z1bad82d3": 2,
+  "za7bf9a31": 1,
+  "zb9742ef5": 3,
+  "zb01b9113": 2,
+  "zdca70ad1": 1,
+  "zbfe3555e": 1,
+  "z087cd4d9": 1,
+  "z28c9ae10": 1,
+  "z6a130a99": 1,
+  "zbccff0a0": 1,
+  "z51907620": 1,
+  "z2e748dfb": 1,
+  "zcf303594": 1,
+  "z98f3cf3b": 1,
+  "z8c5d5881": 1,
+  "zf0203244": 2,
+  "z71f23301": 2,
+  "zd0c9f816": 1,
+  "zff61e469": 1,
+  "zd79ca8af": 1,
+  "zfb5b1b10": 1,
+  "z73295d10": 1,
+  "zf6cd4851": 1,
+  "ze98d4763": 1,
+  "zc8bb930f": 1,
+  "z644c379f": 1,
+  "zc29192f1": 1,
+  "z6410d180": 1,
+  "z637c069e": 1,
+  "zac0cd428": 1,
+  "z7fd56040": 1,
+  "zeb751939": 1,
+  "z71e108b7": 1,
+  "zbd4afac9": 1,
+  "z765fb8af": 1,
+  "z104fd2fc": 2,
+  "zc954b8d2": 1,
+  "zddd48e83": 1,
+  "zbe4e787b": 1,
+  "zbc50c9d0": 1,
+  "z58811333": 1,
+  "z00b5fba6": 2,
+  "z454acd10": 2,
+  "z419693c8": 1,
+  "ze52c84c7": 1,
+  "z153746ba": 2,
+  "z47f69836": 2,
+  "zd5f978f4": 1,
+  "z4ba064a8": 1,
+  "ze5546329": 1,
+  "zc22c6dcd": 1,
+  "z5beab667": 1,
+  "z747cf501": 1,
+  "z0ab164f6": 1,
+  "zc5cf4f2d": 1,
+  "z35f839e1": 2,
+  "z4eaa527b": 1,
+  "zf494a011": 1,
+  "z396a4eb3": 1,
+  "z98aa34d7": 1,
+  "z5598c259": 1,
+  "zd5e25d0a": 1,
+  "zbd2454a5": 1,
+  "ze41be48e": 1,
+  "z163975c8": 1,
+  "zabed86f5": 1,
+  "z0c0558e1": 1
  },
  "video": {},
  "pillole": []
