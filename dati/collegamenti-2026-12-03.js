@@ -1,0 +1,1 @@
+window.COLLEGAMENTI = Object.assign(window.COLLEGAMENTI||{}, {"zd936b965":[["2026-12-01","zda3be480","1 dic","Scacchi, Sindarov vince due partite di fila e balza in testa contro Gukesh"]],"z8b1ce7cf":[["2026-12-02-sera","z2c4b90ef","2 dic","Telegram lancia il feed algoritmico e le traduzioni automatiche per gli utenti Premium"]]});
