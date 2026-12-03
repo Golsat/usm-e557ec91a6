@@ -3,41 +3,6 @@ window.EDIZIONI["2026-12-03-sera"] = {
  "tipo": "sera",
  "news": [
   {
-   "id": "z930309a4",
-   "sez": "prima",
-   "titolo": "Jensen Huang davanti al Senato USA sulle vendite di chip in Cina",
-   "orig": "Nvidia’s Jensen Huang to face the US Senate: What to know, what’s at stake",
-   "lead": "Il Ceo di Nvidia Jensen Huang è chiamato a testimoniare davanti al Senato degli Stati Uniti su come i chip avanzati per l'intelligenza artificiale della sua azienda arrivino in Cina, un tema legato alla sicurezza nazionale americana e alla corsa tecnologica tra Washington e Pechino. Secondo quanto riporta NPR, Huang dirà ai senatori di «non aver visto chiaramente» i rischi geopolitici legati alla Cina. Gli verranno poste domande anche sul suo rapporto con Alice Huang, di cui funzionari statunitensi sostengono abbia avuto contatti con l'intelligence cinese.",
-   "more": [
-    "Nvidia produce i chip più avanzati al mondo per l'addestramento di sistemi di intelligenza artificiale e le restrizioni statunitensi all'export verso la Cina, introdotte per motivi di sicurezza nazionale, sono da anni al centro di tensioni tra le due potenze. Washington teme che tecnologie militari possano beneficiarne, mentre le aziende temono di perdere un mercato enorme."
-   ],
-   "fonti": [
-    {
-     "n": "Al Jazeera",
-     "p": "QA",
-     "c": "Doha",
-     "u": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake",
-     "angolo": "",
-     "atlas": "Qatar",
-     "t": "2026-12-03T08:49+00:00"
-    },
-    {
-     "n": "NPR",
-     "p": "US",
-     "c": "Washington",
-     "u": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
-     "angolo": "",
-     "atlas": "United States of America",
-     "t": "2026-12-03T05:00-05:00"
-    }
-   ],
-   "data": "3 dic",
-   "ora": "12:33",
-   "uscita": "13",
-   "sez_prima": "mondo",
-   "riempimento": true
-  },
-  {
    "id": "za5443cc1",
    "sez": "cultura",
    "titolo": "David Grossman annuncia di avere il Parkinson",
@@ -1832,7 +1797,6 @@ window.EDIZIONI["2026-12-03-sera"] = {
  ],
  "quiz": [],
  "sguardi": {
-  "z930309a4": "Al Jazeera evidenzia i rischi per la sicurezza nazionale legati alla vendita di chip avanzati alla Cina.",
   "za5443cc1": "La Repubblica riporta la rivelazione personale fatta dallo scrittore durante la presentazione del libro.",
   "zb035189b": "BBC News sottolinea l'allarme lanciato dalle principali aziende di intelligenza artificiale sulla sicurezza informatica.",
   "z15e67e79": "BBC News definisce il contratto come un «Natale anticipato» per l'azienda.",
@@ -1886,30 +1850,11 @@ window.EDIZIONI["2026-12-03-sera"] = {
   "z2eb10a4f": "Riporta criticità nel processo educativo collegato all'uso della tecnologia IA"
  },
  "contesti": {
-  "z930309a4": "Da tempo l'amministrazione americana ha imposto restrizioni sull'export di chip avanzati verso la Cina, temendo un uso militare o di sorveglianza. Nvidia, leader mondiale nei semiconduttori per l'IA, è finita sotto osservazione per le modalità con cui i suoi prodotti raggiungono il mercato cinese nonostante i controlli. Il Congresso ha intensificato le indagini sui legami tra aziende tech e Pechino, mentre cresce la preoccupazione per possibili infiltrazioni dell'intelligence cinese.",
   "z619fcc28": "Il DisFestival è nato a Torino alcuni anni fa come iniziativa per sensibilizzare sul tema della disabilità e promuovere l'inclusione sociale attraverso sport, cultura e spettacolo. Le edizioni precedenti hanno coinvolto istituzioni, associazioni e cittadini, affermandosi come appuntamento fisso del panorama cittadino dedicato all'accessibilità e alla partecipazione delle persone con disabilità alla vita pubblica.",
   "zb8a26918": "Negli ultimi mesi sono emerse segnalazioni di malfunzionamenti nel sistema di scarico di alcuni modelli Ford Bronco ed Escape, con casi di perdite di monossido di carbonio all'interno dell'abitacolo. Le indagini interne dell'azienda e le denunce dei consumatori hanno portato all'apertura di un'inchiesta che ha infine collegato il difetto a due decessi avvenuti nel corso del 2026, spingendo la casa automobilistica a un richiamo di sicurezza su scala globale.",
   "z4e6c9c44": "Nelle recenti giornate di Premier League si sono moltiplicate le polemiche sull'uso del Var, con diversi episodi dubbi non sottoposti a revisione on-field. Nel match tra Arsenal e Manchester City un presunto fallo di mano in area non è stato segnalato dalla sala Var, scatenando le proteste del club di Manchester, che ha chiesto chiarimenti all'organismo arbitrale internazionale sulla gestione dell'episodio."
  },
  "cronologie": {
-  "z930309a4": [
-   [
-    "2022-2023",
-    "Washington introduce controlli sull'export di chip avanzati verso la Cina"
-   ],
-   [
-    "2024-2025",
-    "Nvidia sviluppa versioni 'depotenziate' dei chip per il mercato cinese"
-   ],
-   [
-    "Novembre 2026",
-    "Emergono accuse su contatti tra Alice Huang e l'intelligence cinese"
-   ],
-   [
-    "3 dicembre 2026",
-    "Jensen Huang testimonia davanti al Senato USA"
-   ]
-  ],
   "z619fcc28": [
    [
     "Edizione 2024",
@@ -2034,13 +1979,6 @@ window.EDIZIONI["2026-12-03-sera"] = {
   }
  },
  "luoghi": {
-  "z930309a4": {
-   "n": "Washington",
-   "p": [
-    "United States of America"
-   ],
-   "pt": []
-  },
   "za5443cc1": {
    "n": "Gerusalemme",
    "p": [
@@ -2389,7 +2327,6 @@ window.EDIZIONI["2026-12-03-sera"] = {
   }
  },
  "rilievo": {
-  "z930309a4": 2,
   "za5443cc1": 1,
   "zb035189b": 1,
   "z15e67e79": 1,
