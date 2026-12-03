@@ -3,6 +3,1245 @@ window.EDIZIONI["2026-12-03"] = {
  "tipo": "mattino",
  "news": [
   {
+   "id": "zc8259711",
+   "sez": "sport",
+   "titolo": "Barcola regala al Liverpool la vittoria in extremis sul Sunderland",
+   "orig": "Bradley Barcola’s first league goal lifts Liverpool to late win over Sunderland",
+   "lead": "Bradley Barcola ha segnato il suo primo gol in Premier League con il Liverpool, firmando al 95' il gol vittoria per 2-1 contro il Sunderland ad Anfield. Il tiro di Alexis Mac Allister, deviato da Dayann Méthalie, è finito sui piedi di Barcola, che ha chiuso una partita in cui il Sunderland aveva resistito a lungo nel secondo tempo dopo il vantaggio iniziale di Florian Wirtz. Lo riportano The Guardian e altre testate.",
+   "more": [
+    "Il Liverpool, allenato da Arne Slot, sta vivendo una stagione di Premier League segnata da alti e bassi dopo il titolo conquistato la stagione precedente. Bradley Barcola, arrivato in estate per circa 123 milioni di sterline, era finora sotto osservazione per il rendimento sotto le aspettative."
+   ],
+   "fonti": [
+    {
+     "n": "The Guardian",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.theguardian.com/football/2026/dec/02/liverpool-sunderland-premier-league-match-report",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-02T21:53+00:00"
+    },
+    {
+     "n": "Clarín",
+     "p": "XX",
+     "c": "Buenos Aires",
+     "u": "https://www.clarin.com/estados-unidos/doncic-logra-45-puntos-y-un-triple-doble-en-el-triunfo-de-los-lakers-129-123-sobre-pelicans_0_umd4WCDcva.html",
+     "angolo": "",
+     "atlas": "Argentina",
+     "t": "2026-12-03T04:30+00:00"
+    },
+    {
+     "n": "CGTN – Sport",
+     "p": "XX",
+     "c": "Pechino",
+     "u": "https://news.cgtn.com/news/2026-11-26/Isak-double-lifts-Liverpool-past-Brugge-Barcelona-beats-Sabah-1SnEfWkag6s/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=Sports",
+     "angolo": "",
+     "atlas": "China",
+     "t": "2026-11-26T06:53+00:00"
+    },
+    {
+     "n": "ABC Color",
+     "p": "XX",
+     "c": "Asunción",
+     "u": "https://www.abc.com.py/deportes/basquetbol/2026/12/03/123-129-doncic-destroza-a-los-pelicans-con-un-triple-doble-de-45-puntos/",
+     "angolo": "",
+     "atlas": "Paraguay",
+     "t": "2026-12-03T04:25+00:00"
+    },
+    {
+     "n": "The Namibian",
+     "p": "XX",
+     "c": "Windhoek",
+     "u": "https://www.namibian.com.na/liverpool-sink-sunderland-after-late-strike/",
+     "angolo": "",
+     "atlas": "Namibia",
+     "t": "2026-12-02T22:30+00:00"
+    },
+    {
+     "n": "Iraqi News",
+     "p": "XX",
+     "c": "Baghdad",
+     "u": "https://www.iraqinews.com/sports/depleted-76ers-win-while-doncic-triple-double-lifts-lakers/",
+     "angolo": "",
+     "atlas": "Iraq",
+     "t": "2026-12-03T05:35+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "zf5744b7b",
+   "sez": "mondo",
+   "titolo": "Colorado, video choc di un arresto: una bambina cerca di difendere la madre",
+   "orig": "Video shock di un arresto in Colorado, una bambina cerca di difendere la madre",
+   "lead": "Un video diventato virale mostra un agente di polizia in Colorado che tiene a terra una donna durante un arresto, mentre la figlia piccola cerca di intervenire per proteggerla. La donna si lamenta di non riuscire a respirare. L'episodio, avvenuto il 30 novembre 2026 nella contea di El Paso, sarebbe nato da una disputa per un parcheggio secondo le prime ricostruzioni; le autorità hanno poi fornito chiarimenti sulla dinamica dei fatti. Lo riporta ANSA.",
+   "more": [
+    "Negli Stati Uniti gli episodi di uso della forza da parte della polizia, soprattutto quando coinvolgono minori o vengono ripresi e diffusi online, alimentano periodicamente un dibattito pubblico su addestramento, protocolli e trasparenza delle forze dell'ordine."
+   ],
+   "fonti": [
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/sito/notizie/mondo/2026/12/02/video-shock-di-un-arresto-in-colorado-una-bambina-cerca-di-difendere-la-madre_a77fcc0b-efec-4397-bdb8-211edc39c474.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-02T14:13+01:00"
+    },
+    {
+     "n": "El Tiempo",
+     "p": "XX",
+     "c": "Bogotá",
+     "u": "https://www.eltiempo.com/mundo/eeuu-y-canada/los-inmigrantes-estan-en-estados-unidos-para-quedarse-no-van-a-irse-a-ninguna-parte-3606471",
+     "angolo": "",
+     "atlas": "Colombia",
+     "t": "2026-12-02T22:12-05:00"
+    },
+    {
+     "n": "El Tiempo",
+     "p": "XX",
+     "c": "Bogotá",
+     "u": "https://www.eltiempo.com/mundo/eeuu-y-canada/caso-nvidia-secretario-de-comercio-de-estados-unidos-comparecera-ante-el-congreso-por-venta-de-chips-a-china-3606465",
+     "angolo": "",
+     "atlas": "Colombia",
+     "t": "2026-12-02T19:47-05:00"
+    },
+    {
+     "n": "El Tiempo",
+     "p": "XX",
+     "c": "Bogotá",
+     "u": "https://www.eltiempo.com/mundo/eeuu-y-canada/viralizan-video-de-nina-que-intenta-evitar-el-arresto-de-su-madre-en-estados-unidos-autoridades-aclaran-que-ocurrio-3606391",
+     "angolo": "",
+     "atlas": "Colombia",
+     "t": "2026-12-02T15:43-05:00"
+    },
+    {
+     "n": "El Nacional",
+     "p": "XX",
+     "c": "Caracas",
+     "u": "https://www.elnacional.com/2026/12/gobierno-de-estados-unidos-celebra-el-acuerdo-de-continental-resources-con-venezuela-para-desarrollar-el-bloque-petrolero-ayacucho-2/",
+     "angolo": "",
+     "atlas": "Venezuela",
+     "t": "2026-12-03T00:42+00:00"
+    },
+    {
+     "n": "El Universo",
+     "p": "XX",
+     "c": "Guayaquil",
+     "u": "https://eluniverso.com/politica/seguridad/xavier-jordan-arriba-a-ecuador-la-noche-de-este-miercoles-2-de-diciembre-nota/",
+     "angolo": "",
+     "atlas": "Ecuador",
+     "t": "2026-12-03T02:23+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z29df60b9",
+   "sez": "ambiente",
+   "titolo": "Alluvioni nella California del sud, tra immagini vere e video falsi",
+   "orig": "What video is real and what's fake from California storm?",
+   "lead": "Dopo le forti piogge che hanno colpito la California meridionale, con allagamenti improvvisi e operazioni di salvataggio, sui social sono circolati anche video fuorvianti insieme a quelli autentici dell'emergenza. Il servizio meteorologico nazionale statunitense ha segnalato che in alcune zone è caduta in 24 ore una quantità di pioggia pari a quella di un mese, causando almeno un morto, un uomo di 72 anni travolto dall'acqua mentre si trovava a casa. Lo riportano BBC News e altre testate.",
+   "more": [
+    "Le tempeste intense nella California meridionale, spesso legate a fenomeni come i fiumi atmosferici, possono provocare in poche ore allagamenti e frane in aree urbane dense, mettendo sotto pressione i sistemi di drenaggio. La diffusione di contenuti manipolati durante le emergenze climatiche è un fenomeno ricorrente che complica le operazioni di soccorso."
+   ],
+   "fonti": [
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/videos/cr20v89ey01lo",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-02T23:24+00:00"
+    },
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-02T11:31+00:00"
+    },
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/videos/cwdd15ye27gyo",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-01T20:00+00:00"
+    },
+    {
+     "n": "The Guardian",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.theguardian.com/us-news/2026/dec/02/los-angeles-storm-flooding-damage",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-02T13:50+00:00"
+    },
+    {
+     "n": "NPR",
+     "p": "US",
+     "c": "Washington",
+     "u": "https://www.npr.org/sections/the-picture-show/2026/12/02/nx-s1-6061788/photos-southern-california-storm",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-02T11:07-05:00"
+    },
+    {
+     "n": "PBS NewsHour",
+     "p": "US",
+     "c": "Arlington",
+     "u": "https://www.pbs.org/newshour/show/southern-california-assess-damage-from-powerful-storm-and-floods",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-02T18:50-05:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "07:57",
+   "uscita": "mattino",
+   "top": true
+  },
+  {
+   "id": "zc0e4a947",
+   "sez": "salute",
+   "titolo": "Gli Stati Uniti perdono lo status di eliminazione del morbillo",
+   "orig": "[World Report] USA loses measles elimination status",
+   "lead": "Gli Stati Uniti hanno perso nel novembre 2026 lo status di paese che ha eliminato il morbillo, detenuto dal 2000, a causa della ripresa della trasmissione sostenuta della malattia sul territorio nazionale. Il direttore dei Centri per il controllo e la prevenzione delle malattie ha annunciato che l'agenzia pubblicherà presto un piano per recuperare lo status perduto, in un contesto di indebolimento della capacità di sanità pubblica che fa temere il ritorno di malattie prevenibili con il vaccino. Lo riferisce The Lancet.",
+   "more": [
+    "Lo status di eliminazione indica l'assenza di trasmissione continua di una malattia per almeno dodici mesi consecutivi. Il calo delle coperture vaccinali ha favorito la ricomparsa di focolai di morbillo, malattia molto contagiosa che può causare complicazioni gravi soprattutto nei bambini."
+   ],
+   "fonti": [
+    {
+     "n": "The Lancet",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02401-3/fulltext?rss=yes",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-11-28T00:00+00:00"
+    },
+    {
+     "n": "STAT",
+     "p": "US",
+     "c": "Boston",
+     "u": "https://www.statnews.com/2026/12/02/cdc-director-measles-elimination-status-remarks/?utm_campaign=rss",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-02T22:59+00:00"
+    },
+    {
+     "n": "Medical Xpress",
+     "p": "US",
+     "c": "Douglas",
+     "u": "https://medicalxpress.com/news/2026-12-qa-measles-status.html",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-02T22:40-05:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "za69524c9",
+   "sez": "spazio",
+   "titolo": "Come la materia oscura potrebbe nascondersi nella reionizzazione cosmica",
+   "orig": "How dark matter could hide in cosmic reionization",
+   "lead": "Un nuovo studio guidato dall'Osservatorio astronomico di Shanghai dell'Accademia cinese delle scienze propone un modello teorico che collega le proprietà della materia oscura alla formazione delle prime galassie e ai fenomeni osservabili della reionizzazione cosmica. I ricercatori hanno confrontato le implicazioni fisiche del modello con simulazioni numeriche estese e dati osservativi esistenti, proponendo una nuova strategia per studiare la materia oscura tramite misurazioni dell'idrogeno neutro a 21 cm. Lo riferisce Phys.org.",
+   "more": [
+    "La reionizzazione cosmica è il periodo, avvenuto centinaia di milioni di anni dopo il Big Bang, in cui le prime stelle e galassie hanno ionizzato il gas di idrogeno neutro diffuso nell'universo. Studiare questo processo aiuta a comprendere come si siano formate le prime strutture cosmiche e a vincolare le proprietà della materia oscura."
+   ],
+   "fonti": [
+    {
+     "n": "Phys.org – Spazio",
+     "p": "US",
+     "c": "Douglas",
+     "u": "https://phys.org/news/2026-12-dark-cosmic-reionization.html",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-02T17:20-05:00"
+    },
+    {
+     "n": "Nature Astronomy",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.nature.com/articles/s41550-026-03017-y",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-11-26T00:00+00:00"
+    }
+   ],
+   "data": "2 dic",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "zaa5f761d",
+   "sez": "economia",
+   "titolo": "Guinea, la banca centrale fa il punto su inflazione, pagamenti digitali e riserve valutarie",
+   "orig": "Stabilité des prix, dématérialisation des paiements et réserves de change : Dr Karamo Kaba fait le point",
+   "lead": "Durante un seminario sulle prospettive economiche dell'Africa subsahariana tenuto a Conakry, il governatore della Banca centrale della Repubblica di Guinea, Karamo Kaba, ha presentato le azioni dell'istituto in materia di lotta all'inflazione, transizione verso i pagamenti digitali e rafforzamento delle riserve di cambio. L'incontro, organizzato il 2 dicembre 2026 e promosso dal Fondo monetario internazionale, era dedicato al tema L'Africa subsahariana e la Guinea a un bivio. Lo riferisce Mosaïque Guinée.",
+   "more": [
+    "Le banche centrali africane sono spesso chiamate a bilanciare il controllo dell'inflazione con il sostegno alla crescita, in un contesto di dipendenza dalle materie prime e di accesso limitato ai mercati finanziari internazionali. La digitalizzazione dei pagamenti è vista come strumento per aumentare l'inclusione finanziaria."
+   ],
+   "fonti": [
+    {
+     "n": "Mosaïque Guinée",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://mosaiqueguinee.com/2026/12/stabilite-des-prix-dematerialisation-des-paiements-et-reserves-de-change-dr-karamo-kaba-fait-le-point/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-02T23:17+00:00"
+    },
+    {
+     "n": "Guinée News",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://guineenews.org/2026/12/02/politique-monetaire-reserves-de-change-financement-de-leconomie-karamo-kaba-devoile-les-ambitions-de-la-bcrg/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-02T18:51+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z0b54fffb",
+   "sez": "organizzazioni",
+   "titolo": "UE, accordo tra Consiglio e Parlamento sulle nuove regole per i controlli dei veicoli",
+   "orig": "Roadworthiness package: Council and Parliament agree on updated EU rules on inspections of vehicles and their registration",
+   "lead": "Il Consiglio dell'Unione europea e il Parlamento europeo hanno raggiunto un'intesa provvisoria sul pacchetto sulla revisione dei veicoli, che aggiorna le norme sui controlli tecnici e sulla loro immatricolazione. L'accordo riguarda le regole di revisione periodica applicate in tutti gli Stati membri. Lo riferisce il Consiglio dell'Unione europea.",
+   "more": [
+    "Le norme UE sui controlli tecnici dei veicoli stabiliscono requisiti minimi comuni di revisione periodica per garantire la sicurezza stradale e la tutela ambientale in tutti gli Stati membri, armonizzando le verifiche su emissioni, freni, pneumatici e altri componenti essenziali."
+   ],
+   "fonti": [
+    {
+     "n": "Consiglio dell'Unione europea",
+     "p": "XX",
+     "c": "Bruxelles",
+     "u": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/02/roadworthiness-package-council-and-parliament-agree-on-updated-eu-rules-on-inspections-of-vehicles-and-their-registration/",
+     "angolo": "",
+     "atlas": "",
+     "t": "2026-12-02T23:50+01:00"
+    }
+   ],
+   "data": "2 dic",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z8daa30b9",
+   "sez": "sport",
+   "titolo": "Rebeca Andrade vince per la quinta volta il Premio Brasile Olimpico",
+   "orig": "Maior vencedora, Rebeca Andrade é penta no Prêmio Brasil Olímpico",
+   "lead": "La ginnasta Rebeca Andrade è stata premiata come migliore atleta dell'anno in Brasile nell'edizione 2026 del Premio Brasile Olimpico, aggiudicandosi il riconoscimento per la quinta volta (2021, 2022, 2023, 2024 e 2026) e diventando la vincitrice assoluta più premiata nella storia del premio. La cerimonia si è svolta mercoledì sera alla Cidade das Artes, a Rio de Janeiro, dove tra gli uomini ha vinto Lucas Pinheiro Braathen. Lo riferisce Agência Brasil.",
+   "more": [
+    "Il Premio Brasile Olimpico riconosce ogni anno i migliori atleti brasiliani nelle discipline olimpiche. Rebeca Andrade è una delle ginnaste più decorate della storia del Brasile, con diverse medaglie olimpiche e mondiali conquistate nell'ultimo quinquennio."
+   ],
+   "fonti": [
+    {
+     "n": "Agência Brasil",
+     "p": "XX",
+     "c": "Brasília",
+     "u": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/maior-vencedora-rebeca-andrade-e-penta-no-premio-brasil-olimpico",
+     "angolo": "",
+     "atlas": "Brazil",
+     "t": "2026-12-02T22:09-03:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "zb510faf4",
+   "sez": "dibattito",
+   "titolo": "Caporalato, la Camera valuta di affidare le indagini alle procure antimafia",
+   "orig": "Caporalato, indagini verso le procure antimafia: cosa prevede il decreto Cortei",
+   "lead": "La commissione Giustizia della Camera ha approvato un emendamento al decreto Cortei che punta ad attribuire alle procure antimafia le indagini sul caporalato svolto in contesti associativi. Secondo chi ha proposto la modifica, l'obiettivo è rafforzare il contrasto allo sfruttamento del lavoro, fenomeno che riguarda settori diversi come l'alta moda, la logistica, la grande distribuzione e il food delivery. Il provvedimento dovrà ora completare il suo percorso parlamentare. Lo riferisce Il Sole 24 Ore.",
+   "more": [
+    "Il caporalato è una forma di intermediazione illegale di manodopera, spesso accompagnata da sfruttamento e violazione dei diritti dei lavoratori, punita in Italia dal 2016 con una legge specifica. Le procure antimafia si occupano tradizionalmente di reati legati alla criminalità organizzata: estendere la loro competenza al caporalato significherebbe trattarlo come fenomeno spesso gestito da reti organizzate."
+   ],
+   "fonti": [
+    {
+     "n": "Il Sole 24 Ore",
+     "p": "IT",
+     "c": "Milano",
+     "u": "https://www.ilsole24ore.com/art/caporalato-indagini-le-procure-antimafia-cosa-prevede-decreto-cortei-AJVLEGaC",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-02T23:52+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z2d37b414",
+   "sez": "ambiente",
+   "titolo": "Novembre 2026, temperature record a livelli previsti solo per anni futuri",
+   "orig": "Temperatures break records, and hit levels not expected for years",
+   "lead": "La temperatura media globale di novembre ha superato i record precedenti, raggiungendo un livello di calore che molti modelli climatici non prevedevano prima di altri otto anni. Il dato arriva in un contesto di crescente preoccupazione per l'accelerazione del cambiamento climatico rispetto alle previsioni degli scienziati. Lo riferisce Sky News.",
+   "more": [
+    "I modelli climatici elaborano proiezioni sulla base di scenari di emissioni e dinamiche atmosferiche complesse; quando le temperature reali superano le previsioni con largo anticipo, ciò alimenta dubbi sulla velocità con cui si stanno manifestando alcuni effetti del riscaldamento globale."
+   ],
+   "fonti": [
+    {
+     "n": "Sky News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://news.sky.com/story/climate-change-temperatures-break-records-and-hit-levels-not-expected-for-years-13619419",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-03T03:36+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z3736aa30",
+   "sez": "ingegneria",
+   "titolo": "Herzog & de Meuron completa il Memphis Art Museum ispirato alle scogliere del Mississippi",
+   "orig": "Herzog & de Meuron completes bluff-informed Memphis Art Museum",
+   "lead": "Lo studio di architettura Herzog & de Meuron ha completato il Memphis Art Museum, un edificio caratterizzato da un'ampia piattaforma che richiama le scogliere lungo il fiume Mississippi e da un rivestimento in mattoni sottili di colore sabbia. Lo riferisce Dezeen.",
+   "more": [
+    "Herzog & de Meuron è uno studio svizzero noto per progetti museali in tutto il mondo, tra cui la Tate Modern di Londra. Memphis è una città statunitense situata sulle rive del fiume Mississippi, caratterizzata da scogliere naturali che spesso ispirano l'architettura locale."
+   ],
+   "fonti": [
+    {
+     "n": "Dezeen",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.dezeen.com/2026/12/02/herzog-de-meuron-the-memphis-art-museum-tennesseee/",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-02T22:31+00:00"
+    }
+   ],
+   "data": "2 dic",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z9c746094",
+   "sez": "tech",
+   "titolo": "CXMT investe nei chip AI cinesi mentre Pechino punta sull'autosufficienza tecnologica",
+   "orig": "China’s memory giant CXMT bets on domestic AI chip design as US tightens curbs",
+   "lead": "Il colosso cinese della memoria ChangXin Memory Technologies (CXMT) investirà circa 900 milioni di yuan (135 milioni di dollari) in un'azienda cinese che progetta chip AI per dispositivi edge, acquisendo una quota del 20% nella filiale di ASR Microelectronics, quotata a Shanghai. L'operazione punta a sfruttare la crescente domanda di semiconduttori per intelligenza artificiale prodotti internamente, in un contesto di restrizioni statunitensi sempre più severe alle esportazioni verso la Cina. Anche Tencent, Alibaba e ByteDance stanno spostando parte dei budget 2027 destinati ai chip Nvidia verso alternative cinesi. Lo riferisce South China Morning Post.",
+   "more": [
+    "Le restrizioni statunitensi all'esportazione di semiconduttori avanzati verso la Cina hanno spinto Pechino a investire nello sviluppo di una filiera interna di chip per l'intelligenza artificiale, con l'obiettivo di ridurre la dipendenza da fornitori come Nvidia."
+   ],
+   "fonti": [
+    {
+     "n": "South China Morning Post",
+     "p": "XX",
+     "c": "Hong Kong",
+     "u": "https://www.scmp.com/tech/tech-war/article/3376671/chinas-memory-giant-cxmt-bets-domestic-ai-chip-design-us-tightens-curbs",
+     "angolo": "",
+     "atlas": "China",
+     "t": "2026-12-03T04:48+00:00"
+    },
+    {
+     "n": "South China Morning Post – Tecnologia",
+     "p": "XX",
+     "c": "Hong Kong",
+     "u": "https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources",
+     "angolo": "",
+     "atlas": "China",
+     "t": "2026-12-02T08:50+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z10f595bf",
+   "sez": "musica",
+   "titolo": "Mgła torna con l'album Traitors To The Human Cause",
+   "orig": "Mgła - Traitors To The Human Cause",
+   "lead": "La band polacca black metal Mgła ha pubblicato a sorpresa un nuovo album, Traitors To The Human Cause, definito dalla critica il ritorno di uno dei punti di riferimento più luminosi della scena black metal contemporanea. Lo riferisce OndaRock.",
+   "more": [
+    "Mgła è un duo polacco fondato nel 2000, noto per uno stile black metal atmosferico e per l'anonimato mantenuto dai suoi membri. Negli anni il gruppo si è affermato come una delle formazioni più influenti del genere a livello internazionale."
+   ],
+   "fonti": [
+    {
+     "n": "OndaRock",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ondarock.it/recensioni/sullacrestadellonda/2026-mga-traitors-to-the-human-cause/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-02T23:41+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z04512720",
+   "sez": "italia",
+   "titolo": "Istituti tecnici e professionali, protocollo tra Ministero dell'Istruzione e Fondazione Del Vecchio",
+   "orig": "Istituti tecnici e professionali, protocollo tra MIM e Fondazione Del Vecchio. Valditara: il 4+2 è un percorso “fortemente innovativo”",
+   "lead": "Il Ministero dell'Istruzione e del Merito e la Fondazione Leonardo Del Vecchio hanno firmato un protocollo d'intesa dedicato agli istituti tecnici e professionali. Il ministro Giuseppe Valditara ha definito il percorso 4+2 previsto dall'accordo come fortemente innovativo. Lo riferisce Orizzonte Scuola.",
+   "more": [
+    "Il modello 4+2 prevede un percorso di istruzione tecnica e professionale di quattro anni seguito da due anni di specializzazione post-diploma, con l'obiettivo di rafforzare il legame tra scuola e mondo del lavoro. La Fondazione Leonardo Del Vecchio sostiene progetti educativi e di formazione professionale in Italia."
+   ],
+   "fonti": [
+    {
+     "n": "Orizzonte Scuola",
+     "p": "IT",
+     "c": "Italia",
+     "u": "https://www.orizzontescuola.it/istituti-tecnici-e-professionali-protocollo-tra-mim-e-fondazione-del-vecchio-valditara-il-42-e-un-percorso-fortemente-innovativo/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-02T19:45+00:00"
+    }
+   ],
+   "data": "2 dic",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z9f3bda46",
+   "sez": "salute",
+   "titolo": "Un americano su tre rinuncia a cure necessarie per motivi economici",
+   "orig": "1 in 3 Americans skip needed health care as costs force millions to cut back on basic necessities",
+   "lead": "Secondo un nuovo studio del West Health-Gallup Center on Healthcare in America, un adulto statunitense su tre ha dichiarato che nella propria famiglia qualcuno ha rinunciato a cure mediche necessarie negli ultimi tre mesi perché non poteva permettersele. I costi sanitari costringono milioni di persone a scegliere tra curarsi e sostenere spese quotidiane essenziali. Lo riferisce Medical Xpress.",
+   "more": [
+    "Gli Stati Uniti non dispongono di un sistema sanitario universale pubblico come molti paesi europei, e una parte significativa della popolazione dipende da assicurazioni private spesso costose. Studi periodici come questo monitorano l'impatto dei costi sanitari sulle scelte economiche delle famiglie americane."
+   ],
+   "fonti": [
+    {
+     "n": "Medical Xpress",
+     "p": "US",
+     "c": "Douglas",
+     "u": "https://medicalxpress.com/news/2026-12-americans-health-millions-basic-necessities.html",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-03T00:00-05:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z0bb5c7fc",
+   "sez": "organizzazioni",
+   "titolo": "L'AIEA usa la scienza nucleare per valutare le risorse idriche del Nepal dopo le alluvioni",
+   "orig": "IAEA Uses Nuclear Science to Assess Nepal’s Water Resources After Devastating Floods",
+   "lead": "L'Agenzia internazionale per l'energia atomica ha utilizzato tecniche di scienza nucleare per valutare le risorse idriche del Nepal dopo le devastanti alluvioni che hanno colpito il paese. L'iniziativa fa parte del supporto tecnico che l'agenzia fornisce ai paesi membri per la gestione delle risorse naturali. Lo riferisce l'Agenzia internazionale per l'energia atomica.",
+   "more": [
+    "Le tecniche isotopiche nucleari permettono di tracciare l'origine e i movimenti dell'acqua nel sottosuolo e nei bacini idrici, aiutando a comprendere l'impatto di eventi estremi come le alluvioni sulle riserve idriche. L'AIEA offre regolarmente assistenza tecnica ai paesi in via di sviluppo."
+   ],
+   "fonti": [
+    {
+     "n": "Agenzia internazionale per l'energia atomica (Aiea)",
+     "p": "XX",
+     "c": "Vienna",
+     "u": "http://www.iaea.org/newscenter/pressreleases/iaea-uses-nuclear-science-to-assess-nepals-water-resources-after-devastating-floods",
+     "angolo": "",
+     "atlas": ""
+    }
+   ],
+   "data": "",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z88015fec",
+   "sez": "mondo",
+   "titolo": "Israele minaccia di revocare la cittadinanza all'attivista pro-palestinese Andrey Khrzhanovsky",
+   "orig": "Andrey Khrzhanovsky moved from Russia to Israel in 2022 and became an activist in the West Bank. Now Israel is threatening to revoke his citizenship. Meduza spoke to him.",
+   "lead": "Andrey Khrzhanovsky, nato in Russia e trasferitosi in Israele nel febbraio 2022 grazie alla Legge del Ritorno, rischia ora la revoca della cittadinanza israeliana. Figlio del regista Ilya Khrzhanovsky e nipote dell'animatore Andrey Khrzhanovsky, era arrivato nel paese sapendo poco della sua realtà, ma è diventato noto come attivista nei Territori palestinesi occupati. Con il nome Andrey X filma e documenta attacchi di coloni e soldati israeliani contro i palestinesi in Cisgiordania. Lo riferisce Meduza.",
+   "more": [
+    "La Legge del Ritorno israeliana garantisce la cittadinanza a chiunque abbia origini ebraiche, inclusi discendenti. Negli ultimi anni alcuni attivisti pro-palestinesi con cittadinanza israeliana, inclusi coloni critici verso le politiche dei coloni, hanno subito pressioni o minacce legali dalle autorità per le loro denunce pubbliche sulle violenze in Cisgiordania."
+   ],
+   "fonti": [
+    {
+     "n": "Meduza",
+     "p": "XX",
+     "c": "Riga (in esilio)",
+     "u": "https://meduza.io/en/feature/2026/12/03/andrey-khrzhanovsky-moved-from-russia-to-israel-in-2022-and-became-an-activist-in-the-west-bank-now-israel-is-threatening-to-revoke-his-citizenship-meduza-spoke-to-him",
+     "angolo": "",
+     "atlas": "Russia",
+     "t": "2026-12-03T03:44+03:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z410f7013",
+   "sez": "tech",
+   "titolo": "Attacchi informatici con l'IA: chi deve pagare i danni?",
+   "orig": "AI cyberattacks stir business leaders on who should shoulder the costs",
+   "lead": "A Manila, dirigenti di settori come logistica, alimentare e tecnologia discutono su chi dovrebbe sostenere i costi quando strumenti basati sull'intelligenza artificiale contribuiscono a violazioni di sicurezza o altri danni. Le opinioni divergono: alcuni ritengono che la responsabilità debba ricadere sulle aziende produttrici degli strumenti IA, altri sulle imprese che li utilizzano. Il tema riflette la crescente diffusione di attacchi informatici potenziati dall'IA, che rendono più complesso stabilire responsabilità legali e finanziarie. Lo riferisce Rappler.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Rappler",
+     "p": "XX",
+     "c": "Manila",
+     "u": "https://www.rappler.com/technology/ai-cyberattacks-stir-business-leaders-who-shoulders-costs/",
+     "angolo": "",
+     "atlas": "Philippines",
+     "t": "2026-12-03T11:47+08:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "zc3850bd1",
+   "sez": "dibattito",
+   "titolo": "Disoccupazione giovanile in Italia al 21,8%, sesto posto in Europa",
+   "orig": "Disoccupazione giovanile, l’Italia è sesta in Europa con il 21,8%: un anno fa era al 19,1%. I dati",
+   "lead": "L'Italia si colloca al sesto posto in Europa per disoccupazione giovanile, con un tasso del 21,8%, in crescita rispetto al 19,1% di un anno fa. Il dato emerge da una rilevazione che segnala anche una lieve risalita della disoccupazione generale nell'area euro, arrivata al 6,6% in ottobre, un decimo in più rispetto a settembre. Nell'Unione europea il tasso resta fermo al 6,2%, ma un anno fa era al 6%. L'aumento della disoccupazione giovanile italiana si inserisce in un quadro europeo in leggero peggioramento.",
+   "more": [
+    "La disoccupazione giovanile misura la quota di persone tra 15 e 24 anni senza lavoro ma disponibili a lavorare, sul totale della forza lavoro di quella fascia d'età. In Italia resta storicamente più alta della media europea per fattori come il disallineamento tra formazione scolastica e richieste del mercato, la scarsità di contratti stabili e le differenze territoriali tra Nord e Sud."
+   ],
+   "fonti": [
+    {
+     "n": "Orizzonte Scuola",
+     "p": "IT",
+     "c": "Italia",
+     "u": "https://www.orizzontescuola.it/disoccupazione-giovanile-litalia-e-sesta-in-europa-con-il-218-un-anno-fa-era-al-191-i-dati/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-02T19:30+00:00"
+    }
+   ],
+   "data": "2 dic",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z99b6b76c",
+   "sez": "salute",
+   "titolo": "Microrobot nel sangue per combattere il cancro",
+   "orig": "Microrobots that swim through blood vessels could transform the future of cancer treatment",
+   "lead": "Un team di ricercatori sta sviluppando microrobot wireless, chiamati RUMARS (Radioactive Untethered Magnetic Robots), capaci di muoversi all'interno dei vasi sanguigni guidati da un campo magnetico esterno. L'obiettivo è rilasciare dosi precise di radiazioni direttamente sui tumori situati in profondità nel corpo, riducendo i danni ai tessuti sani circostanti. Il progetto rappresenta un passo avanti nella navigazione wireless attraverso i vasi sanguigni e potrebbe apportare benefici concreti nella cura oncologica nei prossimi anni. Lo riferisce Medical Xpress.",
+   "more": [
+    "La radioterapia tradizionale può danneggiare i tessuti sani vicino al tumore. I microrobot magnetici, ancora in fase sperimentale, promettono di superare questo limite consegnando radiazioni con maggiore precisione, grazie a sistemi di guida esterna che ne controllano il movimento nel corpo senza necessità di cavi o incisioni invasive."
+   ],
+   "fonti": [
+    {
+     "n": "Medical Xpress",
+     "p": "US",
+     "c": "Douglas",
+     "u": "https://medicalxpress.com/news/2026-12-microrobots-blood-vessels-future-cancer.html",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-02T23:40-05:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z5854f7a3",
+   "sez": "salute",
+   "titolo": "La FDA approva Rinvoq per la vitiligine non segmentale negli adolescenti e adulti",
+   "orig": "FDA approves Rinvoq for nonsegmental vitiligo in adults and children aged 12+",
+   "lead": "L'Agenzia statunitense per il cibo e i farmaci (FDA) ha approvato Rinvoq, prodotto da AbbVie, per il trattamento della vitiligine non segmentale in pazienti adulti e adolescenti a partire dai 12 anni. Il farmaco, principio attivo upadacitinib, va assunto in compresse da 15 mg una volta al giorno. L'approvazione amplia le opzioni terapeutiche disponibili per questa patologia dermatologica che causa la perdita di pigmentazione della pelle. Lo riferisce Medical Xpress.",
+   "more": [
+    "La vitiligine è una malattia autoimmune che provoca la perdita di melanociti, le cellule responsabili della pigmentazione della pelle, causando macchie bianche. La forma non segmentale è la più comune e tende a progredire su entrambi i lati del corpo. Upadacitinib è un inibitore delle Janus chinasi, già usato per altre patologie autoimmuni."
+   ],
+   "fonti": [
+    {
+     "n": "Medical Xpress",
+     "p": "US",
+     "c": "Douglas",
+     "u": "https://medicalxpress.com/news/2026-12-fda-rinvoq-nonsegmental-vitiligo-adults.html",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-02T21:40-05:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "za4a2a202",
+   "sez": "economia",
+   "titolo": "Disabilità e lavoro, dal 2027 aumentano del 13% esoneri e sanzioni per le aziende",
+   "orig": "Disabilità e lavoro, dal 2027 rincari del 13% su esoneri e sanzioni",
+   "lead": "Dal 1° gennaio 2027 le imprese italiane che non rispettano le quote di riserva per l'assunzione di persone con disabilità dovranno sostenere costi più elevati. Il decreto ministeriale del Lavoro n. 100/2026 prevede un aumento del 13% sul contributo esonerativo previsto dalla normativa esistente, rendendo più oneroso per le aziende non adempienti il mancato rispetto degli obblighi di inclusione lavorativa. La misura punta a incentivare maggiormente le assunzioni di lavoratori con disabilità. Lo riferisce Il Sole 24 Ore.",
+   "more": [
+    "In Italia la legge 68/1999 impone alle aziende con più di 15 dipendenti di riservare una quota di posti a persone con disabilità. Chi non rispetta questi obblighi può versare un contributo esonerativo invece di assumere, ma l'importo viene periodicamente aggiornato per rendere la misura più efficace nel favorire l'inclusione lavorativa."
+   ],
+   "fonti": [
+    {
+     "n": "Il Sole 24 Ore",
+     "p": "IT",
+     "c": "Milano",
+     "u": "https://www.ilsole24ore.com/art/disabilita-e-lavoro-2027-rincari-13percento-esoneri-e-sanzioni-AJoEcxZC",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T06:28+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z1ccbe88b",
+   "sez": "italia",
+   "titolo": "Alla Camera voto su programma droni da 43 milioni in quattro anni",
+   "orig": "Camera, al voto della Commissione Difesa un programma droni da 43 milioni in 4 anni",
+   "lead": "La commissione Difesa della Camera dei Deputati è chiamata a votare un parere su un programma di acquisizione di droni militari dal valore di 43 milioni di euro, da realizzare in quattro anni. La richiesta di parere parlamentare è stata trasmessa dal Governo il 30 ottobre. Le commissioni Difesa della Camera e Affari esteri e Difesa del Senato hanno tempo fino al 13 dicembre per esprimersi sul programma, che rientra negli investimenti italiani nel settore della difesa. Lo riferisce Il Sole 24 Ore.",
+   "more": [
+    "I programmi di armamento del Governo italiano devono ottenere il parere delle commissioni parlamentari competenti prima di procedere. I droni militari sono sempre più centrali nelle strategie di difesa moderne, usati per sorveglianza, ricognizione e, in alcuni casi, operazioni offensive."
+   ],
+   "fonti": [
+    {
+     "n": "Il Sole 24 Ore",
+     "p": "IT",
+     "c": "Milano",
+     "u": "https://www.ilsole24ore.com/art/camera-voto-commissione-difesa-programma-droni-43-milioni-4-anni-AJyMPhYC",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-02T20:14+00:00"
+    }
+   ],
+   "data": "2 dic",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z6a51abec",
+   "sez": "economia",
+   "titolo": "La maggior parte delle auto elettriche vendute nell'UE non otterrebbe i sussidi 'Made in Europe'",
+   "orig": "Most EVs sold in EU would not get ‘Made in Europe’ subsidies, study says",
+   "lead": "Secondo uno studio dell'associazione di categoria dei costruttori automobilistici europei, la maggioranza dei veicoli elettrici attualmente venduti nell'Unione europea non soddisferebbe i requisiti per ottenere i sussidi previsti dalle nuove regole 'Made in Europe' del blocco comunitario. L'associazione chiede che alle aziende venga concesso più tempo per adeguarsi alle normative, segnalando difficoltà nel rispettare i criteri richiesti nei tempi stabiliti. Lo riferisce il Financial Times.",
+   "more": [
+    "Le regole 'Made in Europe' dell'Unione europea mirano a incentivare la produzione locale di componenti per veicoli elettrici, come batterie, per ridurre la dipendenza da fornitori extraeuropei, in particolare cinesi. I sussidi sono condizionati al rispetto di soglie minime di contenuto europeo nella produzione dei veicoli."
+   ],
+   "fonti": [
+    {
+     "n": "Financial Times",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.ft.com/content/64dbda94-cce3-44a5-b1ce-21059e54b440?syn-25a6b1a6=1",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-03T05:00+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "za903314c",
+   "sez": "economia",
+   "titolo": "L'ambasciatore canadese negli USA si dice ottimista sui negoziati commerciali",
+   "orig": "Canada's ambassador to the U.S. optimistic about trade talks",
+   "lead": "Mark Wiseman, ambasciatore del Canada negli Stati Uniti, ha espresso ottimismo riguardo ai negoziati commerciali in corso tra i due paesi durante un evento organizzato dal Canadian Club di Ottawa. Wiseman ha però avvertito che l'amministrazione Trump resta impegnata a mantenere i dazi commerciali, segnalando che le trattative proseguono in un contesto di tensioni persistenti sulle tariffe tra Canada e Stati Uniti. Lo riferisce The Globe and Mail.",
+   "more": [
+    "Canada e Stati Uniti sono partner commerciali storici, ma negli ultimi anni le relazioni sono state segnate da tensioni sui dazi, in particolare durante le amministrazioni Trump. I negoziati commerciali riguardano settori chiave come acciaio, alluminio, automotive ed energia, con impatti significativi sulle economie di entrambi i paesi."
+   ],
+   "fonti": [
+    {
+     "n": "The Globe and Mail",
+     "p": "XX",
+     "c": "Toronto",
+     "u": "https://www.theglobeandmail.com/business/video-canadas-ambassador-to-the-us-optimistic-about-trade-talks/",
+     "angolo": "",
+     "atlas": "Canada",
+     "t": "2026-12-03T01:04+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "zdc38f129",
+   "sez": "tech",
+   "titolo": "In Corea del Sud cresce la popolarità dell'assistente IA Pickle",
+   "orig": "Why Koreans love viral AI agent Pickle as Naver and Coupang push back",
+   "lead": "In Corea del Sud l'assistente di intelligenza artificiale Pickle sta guadagnando grande popolarità tra gli utenti, che lo usano per compiti vari come gestire chiamate sospette, scrivere post per blog e produrre audiolibri su YouTube. Una recensione pubblicata il 13 novembre racconta di un'utente che ha usato Pickle per respingere un tentativo di truffa telefonica in 19 secondi. Il successo del servizio arriva mentre grandi aziende come Naver e Coupang cercano di contrastarne la crescita con propri prodotti concorrenti. Lo riferisce The Korea Herald.",
+   "more": [
+    "Gli assistenti basati su intelligenza artificiale generativa si stanno diffondendo rapidamente in Asia, offrendo funzioni che vanno dalla gestione delle comunicazioni quotidiane alla produzione di contenuti multimediali, spesso in competizione con i grandi gruppi tecnologici locali che cercano di mantenere la propria quota di mercato."
+   ],
+   "fonti": [
+    {
+     "n": "The Korea Herald",
+     "p": "XX",
+     "c": "Seul",
+     "u": "https://www.koreaherald.com/article/10958329",
+     "angolo": "",
+     "atlas": "South Korea"
+    }
+   ],
+   "data": "",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "zb8d19f98",
+   "sez": "dibattito",
+   "titolo": "Comuni belgi riducono la spesa senza alzare le tasse, ma i cittadini pagano comunque",
+   "orig": "Gemeenten besparen zonder belastingen te verhogen, maar rekening komt toch bij burger terecht",
+   "lead": "In Belgio, diversi comuni fiamminghi affermano pubblicamente di non voler aumentare le tasse per far fronte ai tagli di bilancio, ma secondo un'analisi i costi dei risparmi finiscono comunque a carico dei cittadini in modi indiretti. Gli amministratori locali sostengono di non voler trasferire i tagli agli abitanti, ma l'effetto si manifesta attraverso l'aumento dei costi ai centri di raccolta rifiuti, agli sportelli comunali o tramite la riduzione dei servizi offerti alla popolazione.",
+   "more": [
+    "In molti paesi europei, i comuni affrontano pressioni di bilancio crescenti dovute a inflazione, costi energetici e minori trasferimenti statali. Quando evitano di aumentare le imposte locali dirette, spesso ricorrono a tagli di servizi o aumenti di tariffe su prestazioni specifiche, un meccanismo che sposta il peso finanziario sui cittadini in forma meno visibile."
+   ],
+   "fonti": [
+    {
+     "n": "VRT NWS",
+     "p": "XX",
+     "c": "Bruxelles",
+     "u": "https://www.vrt.be/vrtnws/nl/2026/12/02/lokale-besturen-steden-gemeenten-geen-extra-belastingen-politico.rss.xml",
+     "angolo": "",
+     "atlas": "Belgium",
+     "t": "2026-12-03T05:34+00:00"
+    },
+    {
+     "n": "NRC",
+     "p": "XX",
+     "c": "Rotterdam",
+     "u": "https://www.nrc.nl/nieuws/2026/12/03/als-je-op-je-telefoon-zit-kun-je-niks-anders-meer-doen-sociale-media-verdringen-vooral-de-momenten-dat-kinderen-toch-al-niks-doen-maar-wat-nog-meer-a4941713",
+     "angolo": "",
+     "atlas": "Netherlands",
+     "t": "2026-12-03T06:00+01:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z935f0cb1",
+   "sez": "mondo",
+   "titolo": "A Beni centri per il recupero scolastico chiedono aiuto al governo per i bambini vulnerabili",
+   "orig": "Dix-sept centres de rattrapage scolaire de Beni sollicitent l’aide du Gouvernement pour les enfants vulnérables",
+   "lead": "Diciassette centri di recupero scolastico (CRS) nella città di Beni, nel Nord Kivu in Congo, segnalano difficoltà nell'assistere i bambini vulnerabili a causa della mancanza di materiale scolastico e dell'insufficiente accompagnamento psicologico. Questi centri chiedono il sostegno del governo congolese per garantire la reinserimento scolastico dei minori coinvolti, molti dei quali hanno subito traumi legati al contesto di insicurezza nella regione orientale della Repubblica Democratica del Congo. Lo riferisce Radio Okapi.",
+   "more": [
+    "Il Nord Kivu, nella Repubblica Democratica del Congo, è teatro da anni di conflitti armati che hanno costretto molte famiglie a fuggire, interrompendo la scolarizzazione di migliaia di bambini. I centri di recupero scolastico cercano di reintegrare questi minori nel sistema educativo, ma spesso mancano di risorse materiali e di supporto psicologico adeguato."
+   ],
+   "fonti": [
+    {
+     "n": "Radio Okapi",
+     "p": "XX",
+     "c": "Kinshasa",
+     "u": "https://www.radiookapi.net/2026/12/03/actualite/societe/dix-sept-centres-de-rattrapage-scolaire-de-beni-sollicitent-laide-du",
+     "angolo": "",
+     "atlas": "Dem. Rep. Congo",
+     "t": "2026-12-03T06:30+01:00"
+    },
+    {
+     "n": "Tchadinfos",
+     "p": "XX",
+     "c": "N'Djamena",
+     "u": "https://tchadinfos.com/2026/12/02/moyen-chari-un-projet-pour-renforcer-la-protection-des-enfants-vulnerables/",
+     "angolo": "",
+     "atlas": "Chad",
+     "t": "2026-12-02T21:00+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z9285f847",
+   "sez": "mondo",
+   "titolo": "La Cina conduce pattugliamenti di prontezza al combattimento nel Mar Cinese Orientale in risposta al Giappone",
+   "orig": "China holds combat readiness patrols in East China Sea in response to Japan",
+   "lead": "Le forze armate cinesi hanno condotto pattugliamenti di prontezza al combattimento nello spazio aereo del Mar Cinese Orientale, definendoli una risposta ad attività giapponesi non specificate. Secondo un portavoce del Comando del Teatro Orientale dell'Esercito Popolare di Liberazione, le operazioni rispondono a quanto definito «atti provocatori e illegittimi» da parte del Giappone, senza fornire ulteriori dettagli sugli episodi contestati. La tensione tra i due paesi nella regione resta alta. Lo riferiscono The Japan Times e CGTN.",
+   "more": [
+    "Il Mar Cinese Orientale è teatro di dispute territoriali tra Cina e Giappone, in particolare riguardo alle isole Senkaku/Diaoyu, contese da decenni. Pattugliamenti militari reciproci e sorvoli sono frequenti nella regione e spesso generano tensioni diplomatiche tra Pechino e Tokyo, alleato storico degli Stati Uniti nell'area del Pacifico."
+   ],
+   "fonti": [
+    {
+     "n": "The Japan Times",
+     "p": "XX",
+     "c": "Tokyo",
+     "u": "https://www.japantimes.co.jp/news/2026/12/03/japan/patrols-east-china-sea/",
+     "angolo": "",
+     "atlas": "Japan",
+     "t": "2026-12-03T12:26+09:00"
+    },
+    {
+     "n": "CGTN – Cina",
+     "p": "XX",
+     "c": "Pechino",
+     "u": "https://news.cgtn.com/news/2026-12-02/PLA-Air-patrols-over-East-China-Sea-response-to-Japan-s-provocations-1SyfP2YLHhK/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+     "angolo": "",
+     "atlas": "China",
+     "t": "2026-12-02T12:50+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "zbd73a7ad",
+   "sez": "economia",
+   "titolo": "Hyundai apre il primo nuovo stabilimento coreano in 30 anni per spingere sulle auto elettriche",
+   "orig": "Hyundai opens first new Korean plant in 30 years to power EV drive",
+   "lead": "Hyundai Motor ha inaugurato un nuovo impianto dedicato alla produzione di veicoli elettrici nel complesso di Ulsan, il più grande sito produttivo automobilistico singolo al mondo. Si tratta del primo nuovo stabilimento di assemblaggio aperto da Hyundai in Corea del Sud in 30 anni, dopo quello di Asan inaugurato nel 1996. Alla cerimonia di completamento, tenutasi giovedì, hanno partecipato il Primo Ministro Han Seong-sook e altri funzionari di governo e dell'azienda. Lo riferiscono The Korea Herald e Nikkei Asia.",
+   "more": [
+    "Hyundai è uno dei maggiori produttori automobilistici mondiali e sta investendo pesantemente nella transizione verso i veicoli elettrici, in un contesto di crescente concorrenza globale, soprattutto da parte dei costruttori cinesi, e di un recente rallentamento delle vendite di auto elettriche in diversi mercati internazionali."
+   ],
+   "fonti": [
+    {
+     "n": "The Korea Herald",
+     "p": "XX",
+     "c": "Seul",
+     "u": "https://www.koreaherald.com/article/10958313",
+     "angolo": "",
+     "atlas": "South Korea"
+    },
+    {
+     "n": "Nikkei Asia",
+     "p": "XX",
+     "c": "Tokyo",
+     "u": "https://asia.nikkei.com/business/automobiles/electric-vehicles/hyundai-motor-opens-new-ev-factory-in-south-korea-amid-slowdown-in-sales",
+     "angolo": "",
+     "atlas": "Japan"
+    }
+   ],
+   "data": "",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z8d85e2b7",
+   "sez": "mondo",
+   "titolo": "Trump avrebbe discusso con gli alleati la possibile sostituzione di Hegseth",
+   "orig": "“Trump ha discusso con gli alleati la sostituzione di Hegseth”. La rivelazione del Washington Post",
+   "lead": "Secondo il Washington Post, il presidente statunitense Donald Trump avrebbe discusso con alcuni alleati la possibile sostituzione del Segretario alla Difesa Pete Hegseth. Quattro persone citate dal quotidiano riferiscono che Trump ha consultato alcuni consiglieri durante il Giorno del Ringraziamento, e per alcuni funzionari l'uscita di Hegseth sarebbe ormai «inevitabile». Tra i possibili candidati alla successione figurerebbero il direttore della CIA John Ratcliffe, il governatore della Florida Ron DeSantis e il senatore Dan Sullivan. Lo riferisce il Washington Post.",
+   "more": [
+    "Pete Hegseth è Segretario alla Difesa dell'amministrazione Trump dal 2025. Le voci su una sua possibile sostituzione si inseriscono in un contesto di frequenti cambiamenti nei vertici dell'amministrazione americana, con figure politiche di area repubblicana spesso indicate come possibili successori nei ruoli chiave del governo."
+   ],
+   "fonti": [
+    {
+     "n": "la Repubblica – Esteri",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/esteri/2026/12/03/news/hegseth_trump_segretario_difesa-425767910/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T05:54+01:00"
+    },
+    {
+     "n": "Kurdistan24",
+     "p": "XX",
+     "c": "Baghdad",
+     "u": "https://www.kurdistan24.net/en/story/957386/trump-sounds-out-allies-on-hegseth-replacement",
+     "angolo": "",
+     "atlas": "Iraq",
+     "t": "2026-12-03T07:48+03:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z1d88c376",
+   "sez": "mondo",
+   "titolo": "A Ruyigi, in Burundi, classi sovraffollate e abbandono scolastico mettono in crisi il sistema educativo",
+   "orig": "Ruyigi : classes surchargées, abandons scolaires et échecs, le système éducatif en difficulté",
+   "lead": "Nel comune di Ruyigi, nella provincia burundese di Buhumuza, il sistema educativo affronta una grave crisi: più di 59.000 studenti si trovano a disposizione solo 995 aule, con conseguente sovraffollamento delle classi. La situazione contribuisce ad abbandoni scolastici e insuccessi tra gli studenti, aggravando le difficoltà già presenti nel sistema educativo locale. La denuncia arriva da un reportage pubblicato il 28 novembre scorso. Lo riferisce SOS Médias Burundi.",
+   "more": [
+    "Il Burundi è uno dei paesi più poveri al mondo e il suo sistema scolastico soffre da anni di carenza di infrastrutture, insegnanti e materiali didattici, aggravata dalla crescita demografica. Il sovraffollamento nelle scuole è un problema diffuso in molte aree rurali dell'Africa centrale, con effetti negativi sulla qualità dell'insegnamento e sui risultati degli studenti."
+   ],
+   "fonti": [
+    {
+     "n": "SOS Médias Burundi",
+     "p": "XX",
+     "c": "Gitega",
+     "u": "https://www.sosmediasburundi.org/2026/11/30/ruyigi-classes-surchargees-abandons-scolaires-et-echecs-le-systeme-educatif-en-difficulte/",
+     "angolo": "",
+     "atlas": "Burundi",
+     "t": "2026-11-30T20:47+00:00"
+    },
+    {
+     "n": "Actualite.cd",
+     "p": "XX",
+     "c": "Kinshasa",
+     "u": "https://actualite.cd/2026/12/02/ces-jean-pierre-kiwakana-plaide-pour-une-refondation-totale-du-systeme-educatif-face-la",
+     "angolo": "",
+     "atlas": "Dem. Rep. Congo",
+     "t": "2026-12-02T19:50+00:00"
+    }
+   ],
+   "data": "2 dic",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z6dc60fe4",
+   "sez": "mondo",
+   "titolo": "A quasi un anno dalla caduta di Maduro, il Venezuela vive una transizione incompiuta",
+   "orig": "La esperanza de un pueblo en libertad condicional",
+   "lead": "Quasi un anno dopo la caduta di Nicolás Maduro, il Venezuela attraversa quello che viene descritto come un periodo di disgelo politico che non si è ancora tradotto in una piena transizione democratica. Secondo il quotidiano, nel paese persistono persecuzioni politiche, prigionieri e un clima di incertezza, mentre crescono le aspettative della popolazione per un cambiamento più concreto nella vita pubblica e istituzionale venezuelana. Lo riferisce La Nación.",
+   "more": [
+    "Il Venezuela ha vissuto per decenni sotto governi chavisti, prima con Hugo Chávez e poi con Nicolás Maduro, caratterizzati da crisi economica, migrazione di massa e accuse internazionali di repressione del dissenso. La fine del governo Maduro segna una svolta storica, ma la costruzione di istituzioni democratiche stabili richiede tempo e resta oggetto di osservazione internazionale."
+   ],
+   "fonti": [
+    {
+     "n": "La Nación",
+     "p": "XX",
+     "c": "Buenos Aires",
+     "u": "https://www.lanacion.com.ar/el-mundo/la-esperanza-de-un-pueblo-en-libertad-condicional-nid03122026/",
+     "angolo": "",
+     "atlas": "Argentina",
+     "t": "2026-12-03T05:00+00:00"
+    },
+    {
+     "n": "La Tercera",
+     "p": "XX",
+     "c": "Santiago",
+     "u": "https://www.latercera.com/nacional/noticia/condenado-por-caso-campillai-excarabinero-patricio-maturana-abandona-la-carcel-tras-acceder-a-libertad-condicional/",
+     "angolo": "",
+     "atlas": "Chile",
+     "t": "2026-12-03T04:43+00:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z342a4dbe",
+   "sez": "mondo",
+   "titolo": "L'UEMOA punta 7.050 miliardi di franchi CFA per cotone, fosfati e riso",
+   "orig": "UEMOA/Coton-textile, phosphate-engrais, riz : 7 050 milliards de FCFA pour produire plus, transformer localement et importer moins",
+   "lead": "La Commissione dell'Unione Economica e Monetaria dell'Africa Occidentale (UEMOA) intende mobilitare 7.050 miliardi di franchi CFA per tre programmi regionali dedicati a cotone-tessile, fosfato-fertilizzanti e riso, con l'obiettivo di aumentare la produzione, trasformare localmente le materie prime e ridurre la dipendenza dalle importazioni. Il commissario Paul Koffi Koffi ha presentato l'iniziativa il 1° dicembre a Ouagadougou, invitando Stati, settore privato e partner tecnici e finanziari a sostenere questi programmi strutturanti per l'economia regionale. Lo riferisce Lefaso.net.",
+   "more": [
+    "L'UEMOA riunisce otto paesi dell'Africa occidentale che condividono una moneta comune, il franco CFA. La regione dipende fortemente dalle importazioni di beni alimentari e industriali, nonostante disponga di risorse agricole e minerarie significative, da qui gli sforzi per sviluppare filiere locali di trasformazione."
+   ],
+   "fonti": [
+    {
+     "n": "Lefaso.net",
+     "p": "XX",
+     "c": "Ouagadougou",
+     "u": "https://lefaso.net/spip.php?article151220",
+     "angolo": "",
+     "atlas": "Burkina Faso",
+     "t": "2026-12-02T22:40+00:00"
+    },
+    {
+     "n": "La Nouvelle Tribune",
+     "p": "XX",
+     "c": "Cotonou",
+     "u": "https://lanouvelletribune.info/2026/12/laboratoire-adn-le-benin-obtient-354-milliards-fcfa-de-bpifrance-pour-son-projet/",
+     "angolo": "",
+     "atlas": "Benin",
+     "t": "2026-12-02T07:28+00:00"
+    }
+   ],
+   "data": "2 dic",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "ze44328d6",
+   "sez": "prima",
+   "titolo": "Antitrust autorizza Opas Intesa su Mps con condizioni sulle filiali",
+   "orig": "Antitrust: sì ad accordo Mps-Intesa",
+   "lead": "L'Antitrust ha autorizzato l'Opas di Intesa Sanpaolo su Monte Paschi, imponendo condizioni specifiche per le filiali della banca senese. Il presidente Valentino garantisce l'accesso al credito e l'autonomia gestionale del Leone. L'Autorità verificherà anche l'integrazione successiva tra Bper e Monte Paschi guidata da Cimbri.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Rai News",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.rainews.it/articoli/ultimora/-antitrust-si-ad-accordo-mps-intesa--606ec92b-1148-4e3d-8b6e-3579e20ba42d.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-02T09:01+00:00"
+    },
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/economia/2026/12/03/news/intesa_mps_intervista_valentino_antitrust-425767739/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T00:00+00:00"
+    },
+    {
+     "n": "Il Messaggero – Economia",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ilmessaggero.it/economia/news/mps_antitrust_intesa_sanpaolo_opas_cessione_filiali-9927646.html",
+     "angolo": "",
+     "atlas": "Italy"
+    },
+    {
+     "n": "la Repubblica – Economia",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/economia/2026/12/03/news/intesa_mps_intervista_valentino_antitrust-425767739/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T01:00+01:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z44788023",
+   "sez": "mondo",
+   "titolo": "Corea del Sud: Corte Suprema conferma condanna ex first lady Kim",
+   "orig": "La Corte Suprema della Corea del Sud ha confermato la condanna a cinque anni di prigione per l’ex first lady Kim Keon-hee",
+   "lead": "La Corte Suprema della Corea del Sud ha confermato mercoledì la condanna a cinque anni di prigione per l'ex first lady Kim Keon-hee. La decisione conclude il procedimento della massima magistratura sud-coreana nel caso relativo alla consorte dell'ex presidente. Lo riferisce Il Post.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Il Post",
+     "p": "IT",
+     "c": "Milano",
+     "u": "https://www.ilpost.it/2026/12/03/corte-suprema-corea-del-sud-conferma-condanna-ex-first-lady-kim-keon-hee/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T05:51+00:00"
+    },
+    {
+     "n": "El Observador",
+     "p": "XX",
+     "c": "Montevideo",
+     "u": "https://www.elobservador.com.uy/nacional/casa-galicia-la-suprema-corte-confirmo-que-el-bps-debera-pagar-creditos-posconcursales-extrabajadores-n6065956",
+     "angolo": "",
+     "atlas": "Uruguay",
+     "t": "2026-12-02T19:40-03:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "za1c090e9",
+   "sez": "mondo",
+   "titolo": "Bolivia: generale Zúñiga condannato a 15 anni per tentato colpo di stato",
+   "orig": "Il generale boliviano Juan José Zúñiga è stato condannato a 15 anni di carcere per il tentato colpo di stato del 2024",
+   "lead": "Il generale boliviano Juan José Zúñiga, ex comandante dell'Esercito, è stato condannato mercoledì a 15 anni di carcere per il tentato golpe del 26 giugno 2024. La sentenza conclude la procedura giudiziaria sulla asonada militare che scosse la Bolivia. Lo riferisce Il Post.",
+   "more": [
+    "Il tentativo di colpo di stato del 26 giugno 2024 rappresentò una crisi politica e militare significativa in Bolivia, con il generale Zúñiga alla guida delle operazioni armate contro il governo di Luis Arce. L'evento generò allarme nella nazione andina."
+   ],
+   "fonti": [
+    {
+     "n": "Il Post",
+     "p": "IT",
+     "c": "Milano",
+     "u": "https://www.ilpost.it/2026/12/03/generale-boliviano-juan-jose-zuniga-condanna-colpo-di-stato-2024/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T05:33+00:00"
+    },
+    {
+     "n": "Opinión (Bolivia)",
+     "p": "XX",
+     "c": "La Paz",
+     "u": "https://www.opinion.com.bo/pais/justicia-dicta-15-anos-carcel-juan-jose-zuniga-asonada-militar-2024/202612022205331000002.html",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-02T22:05-04:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "ze7f68041",
+   "sez": "mondo",
+   "titolo": "Cina e Corea del Nord rafforzano la cooperazione bilaterale",
+   "orig": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+   "lead": "La Cina e la Corea del Nord rafforzano i legami bilaterali nel secondo giorno della visita di stato del leader nordcoreano Kim Jong Un a Pechino. Xi Jinping e Kim hanno concordato l'approfondimento della cooperazione strategica tra i due Paesi dell'Asia Orientale.",
+   "more": [
+    "Le relazioni sino-nordcoreane si sono intensificate nel 2024 dopo un periodo di distanziamento, durante il quale il leader Kim Jong Un aveva privilegiato i rapporti con la Russia in relazione al conflitto in Ucraina. La visita rappresenta un significativo riavvicinamento strategico."
+   ],
+   "fonti": [
+    {
+     "n": "NPR",
+     "p": "US",
+     "c": "Washington",
+     "u": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-02T05:22-05:00"
+    },
+    {
+     "n": "PBS NewsHour",
+     "p": "US",
+     "c": "Arlington",
+     "u": "https://www.pbs.org/newshour/world/xi-and-kim-agree-to-deepen-cooperation-between-china-and-north-korea",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-02T19:22-05:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
+   "id": "zbf12c995",
+   "sez": "mondo",
+   "titolo": "Spagna: Guardia Civil chiede inchiesta su Sánchez",
+   "orig": "Guardia Civil vuole indagine su Sanchez",
+   "lead": "La Guardia Civil spagnola chiede l'avvio di un'inchiesta sul leader socialista Pedro Sánchez per presunte violazioni nei rapporti con l'ex militante Diez e l'ex segretario del Psoe Cerdan. È sospettato di aver ostacolato gli accertamenti su famigliari e alleati politici.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Rai News",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.rainews.it/articoli/ultimora/guardia-civil-vuole-indagine-su-sanchez-aee50d75-d9dd-4473-a6b9-8ebc9b254bce.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-02T14:10+00:00"
+    },
+    {
+     "n": "la Repubblica – Esteri",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/esteri/2026/12/03/news/spagna_guardia_civil_accelera_si_indaghi_su_sanchez-425767136/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-03T01:00+01:00"
+    }
+   ],
+   "data": "3 dic",
+   "ora": "07:57",
+   "uscita": "mattino"
+  },
+  {
    "id": "zf9a4f62d",
    "sez": "prima",
    "titolo": "Nvidia, i legislatori USA contestano il CEO Huang: divergenze con il legale dell'azienda",
@@ -65,6 +1304,24 @@ window.EDIZIONI["2026-12-03"] = {
      "angolo": "",
      "atlas": "United States of America",
      "t": "2026-12-02T20:23+00:00"
+    },
+    {
+     "n": "FBC News",
+     "p": "XX",
+     "c": "Suva",
+     "u": "https://www.fbcnews.com.fj/world/nvidia-seeks-to-reassure-investors-as-lawmakers-challenge-huang-over-alleged-spy-ties/",
+     "angolo": "",
+     "atlas": "Fiji",
+     "t": "2026-12-03T05:43+00:00"
+    },
+    {
+     "n": "Dawn",
+     "p": "XX",
+     "c": "Karachi",
+     "u": "https://www.dawn.com/news/2048695/finance-minister-aurangzeb-seeks-deeper-economic-ties-with-us",
+     "angolo": "",
+     "atlas": "Pakistan",
+     "t": "2026-12-03T07:23+05:00"
     }
    ],
    "data": "3 dic",
@@ -282,7 +1539,7 @@ window.EDIZIONI["2026-12-03"] = {
   },
   {
    "id": "zde4f7e1e",
-   "sez": "prima",
+   "sez": "mondo",
    "titolo": "Nepal, dichiarati morti oltre 3.900 dispersi dell'alluvione di agosto",
    "orig": "Nepal declares 3,915 people dead more than three months after a flash flood devastated its Himalayan border region",
    "lead": "Il governo del Nepal ha ufficialmente dichiarato morte 3.915 persone che risultavano disperse da oltre tre mesi a causa delle catastrofiche inondazioni himalayane di agosto. Una recente modifica alla legge ha permesso di accorciare i tempi d'attesa a 45 giorni, consentendo alle famiglie di ottenere i certificati di morte necessari per l'eredità e i risarcimenti. Con questa conferma, il bilancio totale delle vittime del disastro supera i 5.300 decessi. La decisione amministrativa pone fine a un lungo periodo di incertezza legale per migliaia di sopravvissuti colpiti dalla tragedia naturale.",
@@ -338,9 +1595,7 @@ window.EDIZIONI["2026-12-03"] = {
    ],
    "data": "3 dic",
    "ora": "07:36",
-   "uscita": "mattino",
-   "sez_prima": "mondo",
-   "riempimento": true
+   "uscita": "mattino"
   },
   {
    "id": "z0e9b8a09",
@@ -678,48 +1933,6 @@ window.EDIZIONI["2026-12-03"] = {
      "angolo": "",
      "atlas": "United States of America",
      "t": "2026-12-02T02:14-08:00"
-    }
-   ],
-   "data": "3 dic",
-   "ora": "07:36",
-   "uscita": "mattino"
-  },
-  {
-   "id": "zc0e4a947",
-   "sez": "salute",
-   "titolo": "USA, revocato lo status di eliminazione del morbillo dopo 26 anni",
-   "orig": "[World Report] USA loses measles elimination status",
-   "lead": "Gli Stati Uniti hanno ufficialmente perso lo status di eliminazione del morbillo, un traguardo raggiunto nel 2000 e mantenuto per oltre due decenni. La decisione è dovuta alla ripresa della trasmissione locale sostenuta del virus, alimentata dal calo delle coperture vaccinali e dall'indebolimento del sistema di sanità pubblica. Il direttore dei CDC ha annunciato un piano d'emergenza per tentare di riconquistare la certificazione. Esperti sanitari avvertono che questo arretramento potrebbe presagire il ritorno di altre malattie prevenibili con il vaccino se non si interverrà tempestivamente per ripristinare la fiducia nei protocolli sanitari.",
-   "more": [
-    "Perdere lo status di eliminazione significa che il virus circola in modo endemico nel territorio per più di un anno. Il morbillo è una malattia altamente contagiosa e pericolosa per i bambini; la sua ricomparsa in nazioni sviluppate è spesso legata ai movimenti anti-vaccinali e alla scarsa informazione sui rischi reali della malattia rispetto alla sicurezza dei vaccini."
-   ],
-   "fonti": [
-    {
-     "n": "The Lancet",
-     "p": "UK",
-     "c": "Londra",
-     "u": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02401-3/fulltext?rss=yes",
-     "angolo": "",
-     "atlas": "United Kingdom",
-     "t": "2026-11-28T00:00+00:00"
-    },
-    {
-     "n": "STAT",
-     "p": "US",
-     "c": "Boston",
-     "u": "https://www.statnews.com/2026/12/02/cdc-director-measles-elimination-status-remarks/?utm_campaign=rss",
-     "angolo": "",
-     "atlas": "United States of America",
-     "t": "2026-12-02T22:59+00:00"
-    },
-    {
-     "n": "Medical Xpress",
-     "p": "US",
-     "c": "Douglas",
-     "u": "https://medicalxpress.com/news/2026-12-qa-measles-status.html",
-     "angolo": "",
-     "atlas": "United States of America",
-     "t": "2026-12-02T22:40-05:00"
     }
    ],
    "data": "3 dic",
@@ -1327,7 +2540,7 @@ window.EDIZIONI["2026-12-03"] = {
   },
   {
    "id": "z3b282b94",
-   "sez": "prima",
+   "sez": "italia",
    "titolo": "Caro gas: inverno record in Italia con rincari di 480 euro",
    "orig": "Gas, l’inverno più costoso di sempre: rincari di 480 euro in bolletta. Milano peggio di Roma",
    "lead": "Un'analisi del think tank Ecco prevede per le famiglie italiane l'inverno più costoso di sempre, con rincari medi di 480 euro in bolletta. Tra novembre e marzo, la spesa per il gas sarà superiore del 50% rispetto alla stagione precedente e di circa 800 euro rispetto al periodo pre-crisi energetica. Milano risulta la città più colpita dai rincari. Parallelamente, le Regioni del Nord esprimono forte preoccupazione per le norme sull'idroelettrico nella legge di Bilancio, temendo la svendita di una risorsa strategica. Lo riferisce la Repubblica.",
@@ -1356,9 +2569,7 @@ window.EDIZIONI["2026-12-03"] = {
    ],
    "data": "3 dic",
    "ora": "07:36",
-   "uscita": "mattino",
-   "sez_prima": "italia",
-   "riempimento": true
+   "uscita": "mattino"
   },
   {
    "id": "z8265ae61",
@@ -2227,6 +3438,24 @@ window.EDIZIONI["2026-12-03"] = {
      "angolo": "",
      "atlas": "Italy",
      "t": "2026-12-03T06:23+00:00"
+    },
+    {
+     "n": "El Tiempo",
+     "p": "XX",
+     "c": "Bogotá",
+     "u": "https://www.eltiempo.com/mundo/europa/ucrania-prepara-nueva-ronda-de-paz-con-europeos-pero-la-otan-sigue-dividida-sobre-derribar-misiles-rusos-3606432",
+     "angolo": "",
+     "atlas": "Colombia",
+     "t": "2026-12-02T17:21-05:00"
+    },
+    {
+     "n": "El Observador",
+     "p": "XX",
+     "c": "Montevideo",
+     "u": "https://www.elobservador.com.uy/nacional/msp-detecto-uruguay-la-nueva-variante-coronavirus-pj21-pero-aseguro-que-no-existe-evidencia-que-provoque-cuadros-mas-graves-n6065944",
+     "angolo": "",
+     "atlas": "Uruguay",
+     "t": "2026-12-02T16:55-03:00"
     }
    ],
    "data": "3 dic",
@@ -3109,7 +4338,7 @@ window.EDIZIONI["2026-12-03"] = {
   "z7feb7ddd": "La BBC riporta le dichiarazioni del Pentagono sottolineando la crescente minaccia alle infrastrutture spaziali.",
   "z838921bf": "Construction Dive si concentra sugli strumenti urbanistici a disposizione delle amministrazioni per gestire l'espansione dei giganti tecnologici.",
   "zbdf0a7ba": "Anime News Network pone l'accento sulla partecipazione dei King Gnu e sulla data di uscita del film Leviathan.",
-  "zc0e4a947": "The Lancet lancia un allarme sulla fragilità del sistema sanitario pubblico americano di fronte a malattie precedentemente contenute.",
+  "zc0e4a947": "The Lancet segnala la perdita dello status di eliminazione del morbillo negli Stati Uniti.",
   "z8abdbb4c": "la Repubblica sottolinea come le scuole di provincia abbiano battuto le storiche eccellenze delle grandi metropoli.",
   "z94d1187b": "Agência Brasil descrive nei dettagli la drammatica definizione dell'ultima giornata di campionato.",
   "z0222147a": "ANSA sottolinea la festa della Cremonese e il primo ko interno stagionale della squadra di Fabregas.",
@@ -3176,7 +4405,45 @@ window.EDIZIONI["2026-12-03"] = {
   "ze7e4b2cd": "La testata analizza la decisione politica insolita e le relative polemiche istituzionali attorno alla guida del comitato del Nobel.",
   "z28e8e714": "La testata focalizza l'attenzione sull'impatto devastante della guerra sulla popolazione vulnerabile e disabile in Sudan.",
   "z29a7555e": "La testata riporta la decisione finanziaria del FMI nei confronti del Paese asiatico nonostante il mancato rispetto di alcuni impegni presi.",
-  "zef7027a5": "La testata evidenzia l'appello delle organizzazioni umanitarie per la tutela dei diritti dei cittadini venezuelani che fanno ritorno in patria."
+  "zef7027a5": "La testata evidenzia l'appello delle organizzazioni umanitarie per la tutela dei diritti dei cittadini venezuelani che fanno ritorno in patria.",
+  "zc8259711": "The Guardian racconta il gol decisivo di Barcola nei minuti finali della sfida di Anfield.",
+  "zf5744b7b": "ANSA diffonde il video dell'arresto diventato virale, segnalando la reazione della bambina.",
+  "z29df60b9": "BBC News distingue tra filmati autentici e contenuti fuorvianti diffusi durante l'alluvione.",
+  "za69524c9": "Phys.org presenta il nuovo modello teorico sulla materia oscura elaborato dai ricercatori cinesi.",
+  "zaa5f761d": "Mosaïque Guinée riporta le dichiarazioni del governatore della banca centrale guineana sulle politiche monetarie.",
+  "z0b54fffb": "Il Consiglio dell'Unione europea annuncia l'intesa raggiunta con il Parlamento sul pacchetto controlli veicoli.",
+  "z8daa30b9": "Agência Brasil celebra il record di premi vinti da Rebeca Andrade.",
+  "zb510faf4": "Il Sole 24 Ore illustra il contenuto dell'emendamento approvato in commissione Giustizia.",
+  "z2d37b414": "Sky News sottolinea quanto il dato di novembre superi le aspettative dei modelli climatici.",
+  "z3736aa30": "Dezeen descrive le caratteristiche architettoniche del nuovo museo.",
+  "z9c746094": "South China Morning Post descrive la strategia cinese di investimento nei chip AI domestici.",
+  "z10f595bf": "OndaRock recensisce il nuovo album della band polacca Mgła.",
+  "z04512720": "Orizzonte Scuola riporta la firma del protocollo e le dichiarazioni del ministro Valditara.",
+  "z9f3bda46": "Medical Xpress presenta i dati dello studio sulle rinunce alle cure per motivi economici.",
+  "z0bb5c7fc": "L'AIEA descrive l'uso della scienza nucleare per la valutazione delle risorse idriche nepalesi.",
+  "z88015fec": "Meduza racconta la vicenda personale dell'attivista minacciato di perdere la cittadinanza israeliana",
+  "z410f7013": "Rappler riporta il dibattito tra leader aziendali asiatici sulla responsabilità dei danni da attacchi IA",
+  "zc3850bd1": "Orizzonte Scuola segnala l'aumento della disoccupazione giovanile italiana rispetto alla media europea",
+  "z99b6b76c": "Medical Xpress presenta la ricerca su microrobot per la radioterapia oncologica di precisione",
+  "z5854f7a3": "Medical Xpress riporta l'approvazione FDA di un nuovo farmaco per la vitiligine",
+  "za4a2a202": "Il Sole 24 Ore descrive l'inasprimento delle sanzioni per le aziende inadempienti sulle quote disabili",
+  "z1ccbe88b": "Il Sole 24 Ore segnala la scadenza parlamentare per il parere sul programma droni della Difesa",
+  "z6a51abec": "Il Financial Times riporta le preoccupazioni dei costruttori europei sui nuovi requisiti per i sussidi EV",
+  "za903314c": "The Globe and Mail riporta le dichiarazioni dell'ambasciatore canadese sui negoziati con Washington",
+  "zdc38f129": "The Korea Herald descrive il successo dell'app Pickle tra gli utenti coreani",
+  "zb8d19f98": "VRT NWS segnala come i tagli comunali ricadano indirettamente sui cittadini fiamminghi",
+  "z935f0cb1": "Radio Okapi riporta le difficoltà dei centri di recupero scolastico per bambini vulnerabili a Beni",
+  "z9285f847": "The Japan Times e CGTN riportano versioni diverse sulle cause dei pattugliamenti militari cinesi",
+  "zbd73a7ad": "The Korea Herald celebra l'apertura del nuovo impianto, Nikkei Asia la inquadra nel calo delle vendite EV",
+  "z8d85e2b7": "Il Washington Post riporta indiscrezioni su una possibile sostituzione del capo del Pentagono",
+  "z1d88c376": "SOS Médias Burundi denuncia il sovraffollamento scolastico nel comune di Ruyigi",
+  "z6dc60fe4": "La Nación descrive un Venezuela in transizione incerta, tra apertura e persistenti repressioni politiche",
+  "z342a4dbe": "Lefaso.net riporta il piano di investimento regionale dell'UEMOA per tre settori produttivi strategici",
+  "ze44328d6": "La testata enfatizza le garanzie dell'Autorità sulla continuità creditizia e l'indipendenza della gestione.",
+  "z44788023": "La testata riporta il verdetto definitivo della Corte Suprema sul caso della ex first lady.",
+  "za1c090e9": "La testata copre la sentenza della giustizia boliviana contro il principale responsabile del tentato golpe militare.",
+  "ze7f68041": "La testata documenta l'approfondimento delle relazioni strategiche tra Pechino e Pyongyang nel contesto geopolitico asiatico.",
+  "zbf12c995": "La testata copre la richiesta investigativa delle autorità spagnole contro il capo del governo socialista."
  },
  "contesti": {
   "z80e46506": "Il conflitto sudanese ha già causato milioni di sfollati e una carestia diffusa. Negli ultimi mesi, diversi tentativi di mediazione internazionale sono falliti a causa del mancato rispetto delle tregue. Gli Emirati Arabi Uniti sono stati spesso accusati di influenzare le dinamiche sul campo, alimentando tensioni con gli altri partner del blocco diplomatico.",
@@ -3201,7 +4468,10 @@ window.EDIZIONI["2026-12-03"] = {
   "zf9a4f62d": "Nelle ultime settimane, Nvidia è finita sotto la lente delle autorità statunitensi per le strategie di esportazione di chip verso la Cina, soggette a restrizioni federali. Parallelamente, il CEO Jensen Huang ha ripreso la guida operativa dell'azienda dopo un breve allontanamento. Tuttavia, divergenze nelle deposizioni rese ai legislatori dal capo dell'ufficio legale, Tim Teter, hanno sollevato dubbi sulla trasparenza delle comunicazioni aziendali in materia di sicurezza nazionale e conformità commerciale.",
   "zec359b90": "Il caso dell'omicidio di Chiara Poggi, avvenuto nel 2007, è tornato al centro del dibattito giudiziario a seguito di una revisione interna avviata dai Carabinieri. Già a ottobre, l'Arma aveva istituito una commissione per riesaminare il materiale scientifico raccolto all'epoca. L'analisi si è focalizzata sulle tracce biologiche che portarono alla condanna di Alberto Stasi, cercando conferme sulla correttezza delle procedure del Ris effettuate quasi vent'anni fa durante le prime indagini.",
   "zfa23dbee": "La politica israeliana attraversa una fase di estrema frammentazione mentre Gadi Eisenkot tenta di formare un nuovo esecutivo per superare la leadership di Benjamin Netanyahu. Eisenkot ha accusato il Premier di minare la coesione del Paese in un momento critico. Tuttavia, il tentativo di costruire una coalizione alternativa ha incontrato l'opposizione di figure chiave come Naftali Bennett, contrario a un governo sostenuto dai partiti arabi, protraendo lo stallo istituzionale e le tensioni tra le fazioni.",
-  "z3b282b94": "L'Italia si prepara ad affrontare un inverno difficile sul fronte energetico a causa della risalita dei prezzi del gas sui mercati internazionali. Dopo una relativa stabilità post-crisi, le proiezioni indicano un aumento significativo dei costi per le utenze domestiche rispetto all'anno precedente. Contemporaneamente, il dibattito politico si è acceso sulle norme inserite nella legge di Bilancio riguardanti le concessioni idroelettriche, con le Regioni del Nord preoccupate per la gestione futura di una risorsa idrica strategica."
+  "z3b282b94": "L'Italia si prepara ad affrontare un inverno difficile sul fronte energetico a causa della risalita dei prezzi del gas sui mercati internazionali. Dopo una relativa stabilità post-crisi, le proiezioni indicano un aumento significativo dei costi per le utenze domestiche rispetto all'anno precedente. Contemporaneamente, il dibattito politico si è acceso sulle norme inserite nella legge di Bilancio riguardanti le concessioni idroelettriche, con le Regioni del Nord preoccupate per la gestione futura di una risorsa idrica strategica.",
+  "z6dc60fe4": "Nicolás Maduro ha governato il Venezuela per oltre un decennio in un contesto di crisi economica, repressione politica e isolamento internazionale, prima di essere rimosso dal potere circa un anno fa. Da allora il paese ha vissuto una fase di apertura parziale, con aspettative di cambiamento democratico che finora non si sono completamente realizzate.",
+  "z29df60b9": "Nei giorni scorsi un sistema di tempeste alimentato da aria umida subtropicale ha investito la California meridionale, scaricando piogge intense in tempi brevissimi. Le autorità locali hanno diramato allerte per allagamenti improvvisi ed evacuazioni in diverse contee, mentre squadre di soccorso sono intervenute per salvare automobilisti e residenti bloccati dall'acqua. L'emergenza ha inevitabilmente generato grande attenzione mediatica e social, terreno fertile anche per contenuti manipolati o decontestualizzati.",
+  "ze44328d6": "Nelle ultime settimane l'offerta pubblica di acquisto e scambio lanciata da Intesa Sanpaolo su Monte dei Paschi di Siena è passata attraverso le verifiche delle autorità competenti, dopo un'operazione che ha riacceso il risiko bancario italiano. Nel frattempo si è delineato anche un possibile intervento di Bper, guidata da Cimbri, su Mps, aprendo scenari di riassetto complessivo del settore creditizio che hanno richiesto un'attenta valutazione degli effetti concorrenziali da parte dell'Antitrust."
  },
  "cronologie": {
   "z80e46506": [
@@ -3557,6 +4827,52 @@ window.EDIZIONI["2026-12-03"] = {
     "Oggi",
     "Pubblicazione dell'analisi del think tank Ecco sulle bollette"
    ]
+  ],
+  "z6dc60fe4": [
+   [
+    "2024",
+    "Crisi politica ed elettorale in Venezuela sotto la presidenza Maduro"
+   ],
+   [
+    "2026",
+    "Caduta del governo di Nicolás Maduro"
+   ],
+   [
+    "2026-12",
+    "Il paese attraversa una fase di transizione incompiuta, secondo La Nación"
+   ]
+  ],
+  "z29df60b9": [
+   [
+    "giorni scorsi",
+    "Arrivo di un sistema temporalesco intenso sulla California meridionale"
+   ],
+   [
+    "stessi giorni",
+    "Il servizio meteo nazionale registra piogge pari a un mese in 24 ore"
+   ],
+   [
+    "stessi giorni",
+    "Operazioni di salvataggio e morte di un uomo di 72 anni travolto dall'acqua"
+   ],
+   [
+    "3 dicembre",
+    "Diffusione sui social di video autentici mescolati a filmati falsi sull'alluvione"
+   ]
+  ],
+  "ze44328d6": [
+   [
+    "settimane scorse",
+    "Intesa Sanpaolo lancia l'Opas su Monte dei Paschi di Siena"
+   ],
+   [
+    "settimane scorse",
+    "Emergono ipotesi di integrazione tra Bper e Mps guidata da Cimbri"
+   ],
+   [
+    "3 dicembre",
+    "L'Antitrust, con il presidente Valentino, autorizza l'operazione con condizioni sulle filiali"
+   ]
   ]
  },
  "confronti": {
@@ -3679,6 +4995,105 @@ window.EDIZIONI["2026-12-03"] = {
     }
    ],
    "divergono": "Le testate divergono nel focus geografico e nei dati complessivi. Vatican News (Santa Sede) si discosta completamente dalle altre testate parlando delle inondazioni in Perù e Ecuador e del Papa, senza menzionare il Nepal. Per quanto riguarda il disastro in Nepal, TASS calcola un bilancio totale delle vittime superiore a 5.300 includendo i dati precedenti, mentre Deutsche Welle, CNA e Prothom Alo si concentrano sui 3.915 nuovi morti dichiarati e sul totale aggiornato. Inoltre, TASS e CNA specificano nei dettagli i dati sui cittadini stranieri coinvolti, menzionando rispettivamente i cittadini russi e le diverse nazionalità (India, Stati Uniti, Ucraina e altri), particolari assenti nei resoconti di Deutsche Welle e Prothom Alo."
+  },
+  "z29df60b9": {
+   "voci": [
+    {
+     "n": "BBC News",
+     "c": "Londra",
+     "p": "UK",
+     "t": "Titolo e occhiello segnalano la diffusione online di video falsi insieme a filmati reali dell'alluvione; articolo non leggibile, giudizio parziale.",
+     "b": "a"
+    },
+    {
+     "n": "NPR",
+     "c": "Washington",
+     "p": "US",
+     "t": "Riporta oltre 10 pollici di pioggia a Thousand Oaks e un disperso 72enne, citando il sindaco Mikey Taylor e il National Weather Service. Descrive strade e auto sommerse e frane dove gli incendi avevano spogliato le colline, con linguaggio fattuale e foto a supporto.",
+     "b": "a"
+    },
+    {
+     "n": "BBC News",
+     "c": "Londra",
+     "p": "UK",
+     "t": "Nell'articolo sulla tempesta 'gnarly' cita la meteorologa NWS Lisa Phillips e Kristan Lund, parlando di tempesta 'once-in-a-decade' con oltre 29.000 utenze senza corrente e voli cancellati a LAX. Riporta anche critiche alla sindaca Karen Bass per aver mantenuto aperte le scuole.",
+     "b": "a"
+    },
+    {
+     "n": "BBC News",
+     "c": "Londra",
+     "p": "UK",
+     "t": "Nel terzo pezzo, breve e previsionale, descrive la tempesta come un'area di bassa pressione alimentata da El Niño, con stime di pioggia fino a 12 pollici sulle colline e il salvataggio di due persone da un camion caduto da un'autostrada.",
+     "b": "a"
+    },
+    {
+     "n": "The Guardian",
+     "c": "Londra",
+     "p": "UK",
+     "t": "Riporta il ritrovamento del corpo di un uomo in un'auto sommersa, oltre 10 pollici di pioggia a Thousand Oaks, lo stato di emergenza dichiarato dal governatore Gavin Newsom e cita l'esperto climatico Daniel Swain che parla di giornata 'likely the wettest on record'. Menziona anche un morto a Tijuana e due persone cercate in Messico.",
+     "b": "a"
+    }
+   ],
+   "divergono": "NPR e la prima BBC News concordano su un disperso di 72 anni, mentre The Guardian aggiorna la notizia riferendo che il corpo di un uomo non identificato è stato trovato in un'auto sommersa, oltre al disperso di Lake Sherwood. The Guardian amplia il quadro con lo stato di emergenza di Newsom e l'impatto transfrontaliero a Tijuana, assente negli altri pezzi. Le fonti citate differiscono: NPR e BBC si affidano a meteorologi NWS, mentre The Guardian aggiunge il climatologo Daniel Swain e dati su infrastrutture e senzatetto."
+  },
+  "ze44328d6": {
+   "voci": [
+    {
+     "n": "Rai News",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Titolo e occhiello riportano solo il via libera dell'Antitrust con condizioni sulle filiali; articolo non leggibile, giudizio parziale.",
+     "b": "t"
+    },
+    {
+     "n": "la Repubblica",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Titolo e occhiello citano dichiarazioni del presidente Antitrust Valentino su accesso al credito e autonomia di Generali ('il Leone'); articolo non leggibile, giudizio parziale.",
+     "b": "t"
+    },
+    {
+     "n": "Il Messaggero – Economia",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Articolo completo e dettagliato: riporta il via libera dell'Antitrust guidato da Saverio Valentino, condizionato a 'stringenti misure strutturali e comportamentali', con cessione di 635 filiali a Bper tramite Unipol e 4 ulteriori sportelli a terzi. Cita il parere Ivass del 30 novembre e il limite di tre consiglieri indipendenti per Intesa in Generali.",
+     "b": "a"
+    },
+    {
+     "n": "la Repubblica – Economia",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Stesso titolo e occhiello della versione precedente, con citazione di Valentino su garanzie di credito e autonomia di Generali e sull'integrazione Bper-Mps guidata da Cimbri; articolo non leggibile, giudizio parziale.",
+     "b": "t"
+    }
+   ],
+   "divergono": "Solo Il Messaggero – Economia fornisce il testo completo, con dettagli numerici (635 filiali, 4 cedute a terzi, quota 13,3% in Generali) assenti nei titoli delle altre testate. Rai News e le due versioni de la Repubblica, essendo leggibili solo in titolo/occhiello, non permettono un confronto approfondito sui contenuti."
+  },
+  "z0e9b8a09": {
+   "voci": [
+    {
+     "n": "NPR",
+     "c": "Washington",
+     "p": "US",
+     "t": "Racconta l'approvazione unanime al Senato come seguito della legge già in vigore, citando le lacune nelle redazioni denunciate dalle vittime e la definizione del DOJ \"deeply flawed\". Riporta dichiarazioni di Massie, Merkley, Luján e della sopravvissuta Dani Bensky, con tono informativo.",
+     "b": "a"
+    },
+    {
+     "n": "The Japan Times",
+     "c": "Tokyo",
+     "p": "XX",
+     "t": "Definisce il voto un \"rebuke\" bipartisan a Trump e al procuratore generale Blanche, citando la cifra di circa 3 milioni di pagine già rilasciate. Sottolinea che i margini di voto basterebbero a superare un eventuale veto presidenziale.",
+     "b": "a"
+    },
+    {
+     "n": "NZ Herald",
+     "c": "Auckland",
+     "p": "XX",
+     "t": "Si concentra sulle conseguenze per i co-conspiratori, riportando le parole dure della deputata Nancy Mace («vadano in prigione») e della vittima Sharlene Rochard («la trasparenza non significa nulla senza responsabilità»). Cita Massie su redazioni che avrebbero protetto il miliardario Les Wexner.",
+     "b": "a"
+    }
+   ],
+   "divergono": "Le testate divergono negli elementi messi in risalto: The Globe and Mail (1) collega il voto al calo di popolarità di Trump e ai midterm, dato assente altrove; NZ Herald si concentra sulle richieste di incarcerazione per i co-conspiratori e sul caso Wexner citato da Massie; The Japan Times sottolinea la possibilità di un veto superabile, aspetto non ripreso dagli altri. NPR dà più spazio alle voci delle vittime presenti in aula, mentre The Globe and Mail (2) resta non valutabile per la mancanza del testo completo."
   }
  },
  "luoghi": {
@@ -4267,6 +5682,247 @@ window.EDIZIONI["2026-12-03"] = {
     "Venezuela"
    ],
    "pt": []
+  },
+  "zc8259711": {
+   "n": "Liverpool",
+   "p": [
+    "United Kingdom"
+   ],
+   "pt": []
+  },
+  "zf5744b7b": {
+   "n": "Colorado",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z29df60b9": {
+   "n": "California",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "za69524c9": {
+   "n": "Shanghai",
+   "p": [
+    "China"
+   ],
+   "pt": []
+  },
+  "zaa5f761d": {
+   "n": "Conakry",
+   "p": [
+    "Guinea"
+   ],
+   "pt": []
+  },
+  "z0b54fffb": {
+   "n": "Bruxelles",
+   "p": [
+    "Belgium"
+   ],
+   "pt": []
+  },
+  "z8daa30b9": {
+   "n": "Rio de Janeiro",
+   "p": [
+    "Brazil"
+   ],
+   "pt": []
+  },
+  "zb510faf4": {
+   "n": "Roma",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z2d37b414": {
+   "n": "globale",
+   "p": [],
+   "pt": []
+  },
+  "z3736aa30": {
+   "n": "Memphis",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z9c746094": {
+   "n": "Shanghai",
+   "p": [
+    "China"
+   ],
+   "pt": []
+  },
+  "z04512720": {
+   "n": "Roma",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z88015fec": {
+   "n": "Cisgiordania",
+   "p": [
+    "Israel",
+    "Palestine"
+   ],
+   "pt": []
+  },
+  "z410f7013": {
+   "n": "Manila",
+   "p": [
+    "Philippines"
+   ],
+   "pt": []
+  },
+  "zc3850bd1": {
+   "n": "Italia",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z99b6b76c": {
+   "n": "Non specificato",
+   "p": [],
+   "pt": []
+  },
+  "z5854f7a3": {
+   "n": "Stati Uniti",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "za4a2a202": {
+   "n": "Italia",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z1ccbe88b": {
+   "n": "Roma",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z6a51abec": {
+   "n": "Unione Europea",
+   "p": [],
+   "pt": []
+  },
+  "za903314c": {
+   "n": "Ottawa",
+   "p": [
+    "Canada"
+   ],
+   "pt": []
+  },
+  "zdc38f129": {
+   "n": "Corea del Sud",
+   "p": [
+    "South Korea"
+   ],
+   "pt": []
+  },
+  "zb8d19f98": {
+   "n": "Fiandre",
+   "p": [
+    "Belgium"
+   ],
+   "pt": []
+  },
+  "z935f0cb1": {
+   "n": "Beni",
+   "p": [
+    "Dem. Rep. Congo"
+   ],
+   "pt": []
+  },
+  "z9285f847": {
+   "n": "Mar Cinese Orientale",
+   "p": [
+    "China",
+    "Japan"
+   ],
+   "pt": []
+  },
+  "zbd73a7ad": {
+   "n": "Ulsan",
+   "p": [
+    "South Korea"
+   ],
+   "pt": []
+  },
+  "z8d85e2b7": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z1d88c376": {
+   "n": "Ruyigi",
+   "p": [
+    "Burundi"
+   ],
+   "pt": []
+  },
+  "z6dc60fe4": {
+   "n": "Venezuela",
+   "p": [
+    "Venezuela"
+   ],
+   "pt": []
+  },
+  "z342a4dbe": {
+   "n": "Ouagadougou",
+   "p": [
+    "Burkina Faso"
+   ],
+   "pt": []
+  },
+  "ze44328d6": {
+   "n": "Roma",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z44788023": {
+   "n": "Seoul",
+   "p": [
+    "South Korea"
+   ],
+   "pt": []
+  },
+  "za1c090e9": {
+   "n": "La Paz",
+   "p": [
+    "Bolivia"
+   ],
+   "pt": []
+  },
+  "ze7f68041": {
+   "n": "Beijing",
+   "p": [
+    "China"
+   ],
+   "pt": []
+  },
+  "zbf12c995": {
+   "n": "Madrid",
+   "p": [
+    "Spain"
+   ],
+   "pt": []
   }
  },
  "rilievo": {
@@ -4350,7 +6006,45 @@ window.EDIZIONI["2026-12-03"] = {
   "ze7e4b2cd": 1,
   "z28e8e714": 1,
   "z29a7555e": 1,
-  "zef7027a5": 1
+  "zef7027a5": 1,
+  "zc8259711": 2,
+  "zf5744b7b": 2,
+  "z29df60b9": 3,
+  "za69524c9": 1,
+  "zaa5f761d": 2,
+  "z0b54fffb": 1,
+  "z8daa30b9": 1,
+  "zb510faf4": 2,
+  "z2d37b414": 2,
+  "z3736aa30": 1,
+  "z9c746094": 2,
+  "z10f595bf": 1,
+  "z04512720": 1,
+  "z9f3bda46": 1,
+  "z0bb5c7fc": 1,
+  "z88015fec": 1,
+  "z410f7013": 1,
+  "zc3850bd1": 1,
+  "z99b6b76c": 1,
+  "z5854f7a3": 1,
+  "za4a2a202": 1,
+  "z1ccbe88b": 1,
+  "z6a51abec": 1,
+  "za903314c": 1,
+  "zdc38f129": 1,
+  "zb8d19f98": 1,
+  "z935f0cb1": 1,
+  "z9285f847": 2,
+  "zbd73a7ad": 2,
+  "z8d85e2b7": 2,
+  "z1d88c376": 1,
+  "z6dc60fe4": 2,
+  "z342a4dbe": 1,
+  "ze44328d6": 2,
+  "z44788023": 1,
+  "za1c090e9": 1,
+  "ze7f68041": 1,
+  "zbf12c995": 1
  },
  "video": {},
  "pillole": []
