@@ -3,39 +3,6 @@ window.EDIZIONI["2026-12-04-sera"] = {
  "tipo": "sera",
  "news": [
   {
-   "id": "zcaf79bce",
-   "sez": "mondo",
-   "titolo": "Come è nata la bufala russa sulla telefonata tra Macron e Burnham",
-   "orig": "Com’è nata la bufala di Mosca sulla telefonata Macron-Burnham che è diventata un caso diplomatico",
-   "lead": "Mosca ha diffuso la registrazione di una presunta telefonata tra il presidente francese Emmanuel Macron e il premier britannico Burnham, in cui si discuteva di un assedio a Kaliningrad e alla Crimea e di una guerra a oltranza contro la Russia fino al 2029. La conversazione si è rivelata falsa, ma è diventata un caso diplomatico: Mosca ha convocato gli ambasciatori di Regno Unito e Francia, mentre Parigi ha protestato convocando l'incaricato d'affari russo. Il Cremlino ha collegato l'episodio alla difficoltà dei negoziati sulla presenza europea ai colloqui di pace.",
-   "more": [
-    "Le operazioni di disinformazione russa sono diventate un elemento ricorrente nella guerra in Ucraina, con false registrazioni, deepfake e documenti contraffatti diffusi per seminare discordia tra gli alleati occidentali e influenzare l'opinione pubblica sui negoziati di pace in corso."
-   ],
-   "fonti": [
-    {
-     "n": "la Repubblica",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.repubblica.it/esteri/2026/12/04/news/bufala_mosca_telefonata_macron-burnham_diventata_caso_diplomatico-425771527/",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-04T10:21+00:00"
-    },
-    {
-     "n": "ANSA",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.ansa.it/sito/notizie/mondo/2026/12/04/la-falsa-telefonata-macron-burnham-parigi-convoca-lincaricato-daffari-russo-_088d888d-2e73-4adc-921d-d5279c852ff0.html",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-04T12:09+01:00"
-    }
-   ],
-   "data": "4 dic",
-   "ora": "12:34",
-   "uscita": "13"
-  },
-  {
    "id": "z3c326e73",
    "sez": "mondo",
    "titolo": "Piogge record causano inondazioni e frane in California",
@@ -1876,39 +1843,6 @@ window.EDIZIONI["2026-12-04-sera"] = {
    "uscita": "13"
   },
   {
-   "id": "z6574bbe8",
-   "sez": "tech",
-   "titolo": "La Cina vuole regolare le relazioni tra umani e robot",
-   "orig": "China seeks to regulate relationships between humans and robots",
-   "lead": "La Cina ha proposto nuove norme per disciplinare le relazioni tra persone e robot, con l'obiettivo di impedire che gli individui si innamorino di macchine e di limitare forme di \"eccessiva compagnia emotiva\" offerte da dispositivi robotici. Lo riferisce la BBC.",
-   "more": [
-    "Negli ultimi anni sono cresciuti nel mondo, inclusa la Cina, robot e assistenti basati su intelligenza artificiale progettati per offrire compagnia emotiva, suscitando dibattiti su possibili effetti sulle relazioni umane, sull'isolamento sociale e sulla necessità di regolamentazione dei rapporti tra persone e macchine capaci di simulare affetto."
-   ],
-   "fonti": [
-    {
-     "n": "BBC News",
-     "p": "UK",
-     "c": "Londra",
-     "u": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o",
-     "angolo": "",
-     "atlas": "United Kingdom",
-     "t": "2026-12-03T18:53+00:00"
-    },
-    {
-     "n": "MyJoyOnline",
-     "p": "XX",
-     "c": "Accra",
-     "u": "https://www.myjoyonline.com/china-seeks-to-regulate-relationships-between-humans-and-robots-2/",
-     "angolo": "",
-     "atlas": "Ghana",
-     "t": "2026-12-04T09:02+00:00"
-    }
-   ],
-   "data": "4 dic",
-   "ora": "12:34",
-   "uscita": "13"
-  },
-  {
    "id": "z03807731",
    "sez": "salute",
    "titolo": "Scoperto un possibile nuovo trattamento contro il cancro al seno aggressivo",
@@ -2351,7 +2285,6 @@ window.EDIZIONI["2026-12-04-sera"] = {
  ],
  "quiz": [],
  "sguardi": {
-  "zcaf79bce": "la Repubblica ricostruisce la genesi della falsa telefonata e le sue conseguenze diplomatiche",
   "z3c326e73": "The Guardian descrive l'impatto delle piogge record sul territorio californiano",
   "z279cde3a": "Al Jazeera racconta la particolarità del sistema di voto gambiano",
   "z225efda4": "Al Jazeera riporta le dichiarazioni di Duterte durante la sua prima testimonianza",
@@ -2400,7 +2333,6 @@ window.EDIZIONI["2026-12-04-sera"] = {
   "z7e86fd78": "Yonhap riporta l'intenzione del presidente sudcoreano di ottenere un riconoscimento congiunto dopo la richiesta unilaterale nordcoreana",
   "zbacd03ed": "Asia-Plus segnala la partecipazione dei leader regionali al vertice e gli incontri bilaterali a margine",
   "z151ccaf5": "Keep Talking Greece riporta la testimonianza diretta della condizione delle aule scolastiche prive di riscaldamento durante il freddo",
-  "z6574bbe8": "La BBC riporta l'iniziativa normativa cinese volta a limitare i legami emotivi tra persone e robot",
   "z03807731": "RTÉ News presenta i risultati dello studio irlandese sul nuovo possibile trattamento",
   "z74609326": "FBC News riporta l'allarme della polizia sull'evoluzione del ruolo delle Figi nel traffico internazionale di droga",
   "zc7fe0d08": "Vatican News riporta gli interventi dei relatori sul tema dell'etica nell'intelligenza artificiale",
@@ -2633,13 +2565,6 @@ window.EDIZIONI["2026-12-04-sera"] = {
   }
  },
  "luoghi": {
-  "zcaf79bce": {
-   "n": "Mosca",
-   "p": [
-    "Russia"
-   ],
-   "pt": []
-  },
   "z3c326e73": {
    "n": "California",
    "p": [
@@ -2974,13 +2899,6 @@ window.EDIZIONI["2026-12-04-sera"] = {
    ],
    "pt": []
   },
-  "z6574bbe8": {
-   "n": "Pechino",
-   "p": [
-    "China"
-   ],
-   "pt": []
-  },
   "z03807731": {
    "n": "Dublino",
    "p": [
@@ -3081,7 +2999,6 @@ window.EDIZIONI["2026-12-04-sera"] = {
   }
  },
  "rilievo": {
-  "zcaf79bce": 2,
   "z3c326e73": 1,
   "z279cde3a": 1,
   "z225efda4": 1,
@@ -3130,7 +3047,6 @@ window.EDIZIONI["2026-12-04-sera"] = {
   "z7e86fd78": 2,
   "zbacd03ed": 1,
   "z151ccaf5": 1,
-  "z6574bbe8": 1,
   "z03807731": 1,
   "z74609326": 1,
   "zc7fe0d08": 1,
