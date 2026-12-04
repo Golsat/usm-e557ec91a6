@@ -1,0 +1,1 @@
+window.COLLEGAMENTI = Object.assign(window.COLLEGAMENTI||{}, {"z82c38539":[["2026-12-03-sera","z5771c397","3 dic","Venezuela, l'ex candidato dell'opposizione Edmundo González torna dall'esilio in Spagna"],["2026-11-05-sera","zcb29a51c","5 nov","Opposizione venezuelana: democrazia incompiuta senza Cuba e Nicaragua"]]});
