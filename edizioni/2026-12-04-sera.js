@@ -1191,7 +1191,7 @@ window.EDIZIONI["2026-12-04-sera"] = {
   },
   {
    "id": "z64d7dac3",
-   "sez": "ingegneria",
+   "sez": "musica",
    "titolo": "Gorillaz e We Are Rewind lanciano un boombox da collezione per i 25 anni dell'album d'esordio",
    "orig": "The GB-001-GZ boombox pairs French firm We Are Rewind with globe-spanning group Gorillaz",
    "lead": "La casa francese We Are Rewind ha realizzato insieme alla band Gorillaz un mangianastri portatile in edizione speciale, il GB-001-GZ, per celebrare i 25 anni dall'uscita del primo album del gruppo. L'oggetto riprende lo stile dei classici boombox e viene proposto come omaggio al percorso musicale della band. Lo riferisce Wallpaper*.",
