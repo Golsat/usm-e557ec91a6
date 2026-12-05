@@ -2259,7 +2259,7 @@ window.EDIZIONI["2026-12-05-sera"] = {
   },
   {
    "id": "z968a1a3c",
-   "sez": "cultura",
+   "sez": "tech",
    "titolo": "Oltre ventimila riviste scientifiche esibiscono indicatori di impatto ingannevoli",
    "orig": "More than 20,000 academic journals boast dubious ‘impact factors’",
    "lead": "Un'inchiesta ha svelato che più di ventimila riviste accademiche utilizzano fattori di impatto dubbi o non verificati. L'indagine ha identificato otto società specializzate che commercializzano metriche prive di fondamento scientifico rigoroso, facendosi pagare dalle testate per attribuire loro punteggi privi di convalida. La pratica solleva allarme nel mondo accademico per via dell'inganno che ne deriva sulla reale qualità e autorevolezza delle pubblicazioni scientifiche sul mercato. Lo riferisce Science.",
@@ -2479,29 +2479,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
      "p": "IT",
      "c": "Roma",
      "u": "https://www.ilmessaggero.it/economia/schede/rottamazione_pagamenti_entro_quando_scadenza_come_fare-9933223.html",
-     "angolo": "",
-     "atlas": "Italy"
-    }
-   ],
-   "data": "",
-   "ora": "20:05",
-   "uscita": "sera"
-  },
-  {
-   "id": "zc574d7f4",
-   "sez": "economia",
-   "titolo": "Allarme sicurezza sui mercati digitali per la stabilità del Bitcoin",
-   "orig": "Bitcoin, allarme sicurezza trema la regina delle cripto",
-   "lead": "Un rinnovato allarme sicurezza ha investito il comparto delle criptovalute e in particolare il Bitcoin. Il settore tecnologico e finanziario si trova a fare i conti con gli avvertimenti lanciati dai colossi del settore alle aziende a livello globale, con l'invito a intervenire tempestivamente per aggiornare i sistemi di protezione informatica e mitigare le vulnerabilità che potrebbero mettere a rischio le transazioni e la custodia delle risorse digitali. Lo riferisce Il Messaggero.",
-   "more": [
-    "Le criptovalute e le relative infrastrutture di scambio richiedono protocolli crittografici avanzati, poiché falle nei sistemi operativi o nei wallet digitali possono esporre ingenti volumi di capitale al rischio di intrusioni e attacchi informatici."
-   ],
-   "fonti": [
-    {
-     "n": "Il Messaggero – Economia",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.ilmessaggero.it/economia/bitcoin_50000_dollari_sicurezza_crittografia_intelligenza_artificiale-9932023.html",
      "angolo": "",
      "atlas": "Italy"
     }
@@ -6204,6 +6181,14 @@ window.EDIZIONI["2026-12-05-sera"] = {
      "angolo": "",
      "atlas": "Luxembourg",
      "t": "2026-12-05T10:05+00:00"
+    },
+    {
+     "n": "Il Messaggero – Economia",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ilmessaggero.it/economia/bitcoin_50000_dollari_sicurezza_crittografia_intelligenza_artificiale-9932023.html",
+     "angolo": "",
+     "atlas": "Italy"
     }
    ],
    "data": "5 dic",
@@ -8112,7 +8097,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
   "za00704e6": "La testata valorizza il messaggio dei promotori per un racconto mediatico slegato dalle logiche del conflitto.",
   "zfbd65ac1": "Il giornale riporta i dati puntuali degli incrementi registrati sulle diverse carature del metallo prezioso.",
   "zd60b3a2f": "Il quotidiano richiama i termini perentori entro cui effettuare i versamenti per non perdere le agevolazioni.",
-  "zc574d7f4": "Il quotidiano mette a fuoco i rischi informatici che minacciano la sicurezza delle piattaforme legate alla principale criptovaluta.",
   "zd60b6596": "Il giornale sottolinea il dilemma della Fed tra il rallentamento dei posti di lavoro e l'inflazione vicina al 4%.",
   "zdd310a3d": "Il quotidiano focalizza l'attenzione sull'elevata mortalità delle agenzie dovuta a limiti manageriali e finanziari.",
   "z692b1a63": "Il quotidiano pone in primo piano l'intesa tra FS e Intesa Sanpaolo per il potenziamento sostenibile dei binari.",
@@ -10112,13 +10096,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
    ],
    "pt": []
   },
-  "zc574d7f4": {
-   "n": "Roma",
-   "p": [
-    "Italy"
-   ],
-   "pt": []
-  },
   "zd60b6596": {
    "n": "Washington",
    "p": [
@@ -10783,7 +10760,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
   "za00704e6": 1,
   "zfbd65ac1": 1,
   "zd60b3a2f": 1,
-  "zc574d7f4": 1,
   "zd60b6596": 1,
   "zdd310a3d": 1,
   "z692b1a63": 1,
