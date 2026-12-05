@@ -3,6 +3,960 @@ window.EDIZIONI["2026-12-05-sera"] = {
  "tipo": "sera",
  "news": [
   {
+   "id": "zf5eb4e7b",
+   "sez": "mondo",
+   "titolo": "La parentela a scherzo del Sahel diventa patrimonio immateriale Unesco",
+   "orig": "Patrimoine culturel immatériel de l'humanité : Quand les réseaux sociaux réinventent la parenté à plaisanterie",
+   "lead": "L’Unesco ha ufficialmente iscritto le pratiche e le espressioni della parentela a scherzo di Burkina Faso, Mali e Niger nella Lista rappresentativa del patrimonio culturale immateriale dell’umanità. Questa antica istituzione sociale, fondata su alleanze e canzonature rituali, si sta rinnovando e diffondendo anche attraverso le piattaforme dei social network contemporanei.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Lefaso.net",
+     "p": "XX",
+     "c": "Ouagadougou",
+     "u": "https://lefaso.net/spip.php?article151299",
+     "angolo": "",
+     "atlas": "Burkina Faso",
+     "t": "2026-12-05T18:21+00:00"
+    },
+    {
+     "n": "Mosaïque Guinée",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://mosaiqueguinee.com/2026/12/guinee-internet-et-reseaux-sociaux-ce-que-revelent-les-dernieres-statistiques-du-numerique-par-a-t-bah/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-05T15:03+00:00"
+    }
+   ],
+   "data": "5 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "zd42e77a3",
+   "sez": "mondo",
+   "titolo": "Gambia, due senegalesi arrestati a Banjul durante le presidenziali",
+   "orig": "Présidentielle en Gambie : deux Sénégalais arrêtés à Banjul, un ancien du BIC-GOUV et un journaliste",
+   "lead": "Due cittadini senegalesi, l’ex responsabile dell’unità media governativa Ibrahima Diallo e il giornalista Abdoulaye Dione, sono stati arrestati a Banjul sabato 5 dicembre durante le elezioni presidenziali in Gambia. Il fermo è avvenuto in un clima di forte tensione politica legato allo svolgimento della consultazione elettorale nel Paese confinante.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Seneweb",
+     "p": "XX",
+     "c": "Dakar",
+     "u": "https://www.seneweb.com/fr/news/Afrique/presidentielle-en-gambie-deux-senegalais-arretes-a-banjul-un-ancien-du-bic-gouv-et-un-journaliste_n_999005619.html",
+     "angolo": "",
+     "atlas": "Senegal",
+     "t": "2026-12-05T17:09+00:00"
+    },
+    {
+     "n": "Africaguinee",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://www.africaguinee.com/disparition-du-journaliste-habib-marouane-camara-deux-ans-apres-ou-en-est-lenquete/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-05T11:30+00:00"
+    }
+   ],
+   "data": "5 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "zbf5226cc",
+   "sez": "mondo",
+   "titolo": "Benin, Bio Tchané rieletto alla presidenza del Bloc républicain",
+   "orig": "Bénin : Bio Tchané réélu à la tête du Bloc républicain, voici les membres de sa nouvelle équipe",
+   "lead": "Abdoulaye Bio Tchané è stato confermato alla guida del Bloc républicain per un mandato quinquennale durante il primo congresso ordinario della formazione politica, svoltosi al Palazzo dei Congressi di Cotonou. L’assise ha contestualmente approvato la composizione del nuovo organo direttivo, costituito da diciannove esponenti incaricati di guidare il partito beninese.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "La Nouvelle Tribune",
+     "p": "XX",
+     "c": "Cotonou",
+     "u": "https://lanouvelletribune.info/2026/12/benin-bio-tchane-reelu-a-la-tete-du-bloc-republicain-voici-les-membres-de-sa-nouvelle-equipe/",
+     "angolo": "",
+     "atlas": "Benin",
+     "t": "2026-12-05T18:49+00:00"
+    },
+    {
+     "n": "Defimedia",
+     "p": "XX",
+     "c": "Port Louis",
+     "u": "https://defimedia.info/sommet-etats-unis-afrique-maurice-allison-hooker-la-tete-dune-delegation-americaine-de-48-membres",
+     "angolo": "",
+     "atlas": "Mauritius",
+     "t": "2026-12-05T20:36+04:00"
+    }
+   ],
+   "data": "5 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z890fff2e",
+   "sez": "mondo",
+   "titolo": "Germania, Sepp Müller eletto presidente della Cdu in Sassonia-Anhalt",
+   "orig": "Sepp Müller zum neuen CDU-Landesvorsitzenden gewählt in Sachsen-Anhalt",
+   "lead": "Il deputato Sepp Müller è stato eletto nuovo presidente regionale della Cdu in Sassonia-Anhalt durante il congresso del partito, superando le divisioni interne con una maggioranza molto risicata. L’elezione segna l’inizio di una riorganizzazione della dirigenza cristiano-democratica dopo il recente arretramento registrato alle ultime elezioni regionali tedesche.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Tagesschau",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.tagesschau.de/video/video-1695750.html",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-05T17:12+01:00"
+    },
+    {
+     "n": "Süddeutsche Zeitung",
+     "p": "DE",
+     "c": "Monaco",
+     "u": "https://www.sueddeutsche.de/politik/sachsen-anhalt-cdu-mueller-schulze-li.3590577",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-05T17:24+00:00"
+    },
+    {
+     "n": "Süddeutsche Zeitung",
+     "p": "DE",
+     "c": "Monaco",
+     "u": "https://www.sueddeutsche.de/politik/landtagswahlen-deutschland-sachsen-anhalt-abstimmung-vorsitzender-cdu-li.3590083",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-05T12:52+00:00"
+    },
+    {
+     "n": "FAZ",
+     "p": "DE",
+     "c": "Francoforte",
+     "u": "https://www.faz.net/aktuell/politik/inland/sepp-mueller-der-knapp-entschiedene-machtkampf-der-cdu-sachsen-anhalt-accg-201747784.html",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-05T17:05+00:00"
+    }
+   ],
+   "data": "5 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z6789e983",
+   "sez": "mondo",
+   "titolo": "Kenya, scontro politico tra Ruto e Gachagua sul bacino elettorale",
+   "orig": "Ruto to Gachagua: Voters will decide who is king",
+   "lead": "Il presidente keniota William Ruto ha sfidato apertamente l’ex vicepresidente Rigathi Gachagua durante un tour di sviluppo nelle contee di Meru e Tharaka Nithi, sostenendo che saranno soltanto gli elettori a stabilire le gerarchie politiche nella regione del Monte Kenya, mentre l’opposizione contesta le recenti nomine governative.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Daily Nation",
+     "p": "XX",
+     "c": "Nairobi",
+     "u": "https://nation.africa/kenya/news/politics/ruto-to-gachagua-voters-will-decide-who-is-king-11240728",
+     "angolo": "",
+     "atlas": "Kenya",
+     "t": "2026-12-05T17:31+00:00"
+    },
+    {
+     "n": "Citizen Digital",
+     "p": "XX",
+     "c": "Nairobi",
+     "u": "https://citizen.digital/article/president-ruto-dares-gachagua-to-political-showdown-in-mt-kenya-n395139",
+     "angolo": "",
+     "atlas": "Kenya",
+     "t": "2026-12-05T18:13+00:00"
+    },
+    {
+     "n": "Citizen Digital",
+     "p": "XX",
+     "c": "Nairobi",
+     "u": "https://citizen.digital/article/gachagua-dismisses-mudavadi-appointment-as-rutos-bid-to-woo-western-kenya-n395137",
+     "angolo": "",
+     "atlas": "Kenya",
+     "t": "2026-12-05T17:37+00:00"
+    },
+    {
+     "n": "Citizen Digital",
+     "p": "XX",
+     "c": "Nairobi",
+     "u": "https://citizen.digital/article/what-mudavadis-new-state-house-role-means-for-rutos-2027-game-plan-n395133",
+     "angolo": "",
+     "atlas": "Kenya",
+     "t": "2026-12-05T16:29+00:00"
+    },
+    {
+     "n": "The Standard (Kenya)",
+     "p": "XX",
+     "c": "Nairobi",
+     "u": "https://www.standardmedia.co.ke/article/2001563720/gachagua-questions-mudavadi-s-expanded-executive-office-role",
+     "angolo": "",
+     "atlas": "Kenya",
+     "t": "2026-12-05T18:31+03:00"
+    }
+   ],
+   "data": "5 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z6f27bad7",
+   "sez": "mondo",
+   "titolo": "Usa, giudice federale boccia la norma Trump sulla detenzione dei rifugiati",
+   "orig": "Judge strikes down Trump administration policy that allows detention of refugees in country legally",
+   "lead": "Un giudice federale degli Stati Uniti ha bocciato la politica dell’amministrazione guidata da Donald Trump che autorizzava la detenzione dei rifugiati legalmente presenti sul territorio nazionale. La sentenza del magistrato distrettuale Richard Stearns ha accolto parzialmente le istanze presentate da sei rifugiati e da due organizzazioni umanitarie.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "PBS NewsHour",
+     "p": "US",
+     "c": "Arlington",
+     "u": "https://www.pbs.org/newshour/politics/judge-strikes-down-trump-administration-policy-that-allows-detention-of-refugees-in-country-legally",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-05T11:49-05:00"
+    },
+    {
+     "n": "Billboard",
+     "p": "US",
+     "c": "Los Angeles",
+     "u": "https://www.billboard.com/music/music-news/judge-allows-kennedy-center-two-year-renovation-1236396242/",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-05T17:58+00:00"
+    }
+   ],
+   "data": "5 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "zce4960c3",
+   "sez": "mondo",
+   "titolo": "Aliyev subordina la pace al rientro degli azerbaigiani in Armenia",
+   "orig": "Aliyev ties ‘lasting peace’ to return of hundreds of thousands of ‘Western Azerbaijanis’ to Armenia",
+   "lead": "Il presidente azero Ilham Aliyev ha subordinato il raggiungimento di una pace duratura con l’Armenia al rientro di centinaia di migliaia di azerbaigiani in territorio armeno. La posizione è stata immediatamente respinta da Yerevan, che ha negato qualsiasi legame tra la sovranità armena e la narrativa promossa da Baku.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "OC Media",
+     "p": "XX",
+     "c": "Baku",
+     "u": "https://oc-media.org/aliyev-ties-lasting-peace-to-return-of-hundreds-of-thousands-of-western-azerbaijanis-to-armenia/",
+     "angolo": "",
+     "atlas": "Azerbaijan",
+     "t": "2026-12-05T09:17+00:00"
+    },
+    {
+     "n": "Trend",
+     "p": "XX",
+     "c": "Baku",
+     "u": "https://www.trend.az/azerbaijan/4254452.html",
+     "angolo": "",
+     "atlas": "Azerbaijan",
+     "t": "2026-12-05T20:15+04:00"
+    }
+   ],
+   "data": "5 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z79f5755e",
+   "sez": "mondo",
+   "titolo": "Sud Sudan, chiusa la registrazione elettorale con 3,5 milioni di iscritti",
+   "orig": "Renk areas left without voter registration as exercise closes",
+   "lead": "La Commissione elettorale nazionale del Sud Sudan ha chiuso le operazioni di registrazione con tre milioni e mezzo di cittadini iscritti in vista delle elezioni generali previste per febbraio 2027. Tuttavia, diverse aree della contea di Renk sono rimaste escluse dalle procedure, suscitando proteste tra la popolazione locale.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Radio Tamazuj",
+     "p": "XX",
+     "c": "Juba",
+     "u": "https://www.radiotamazuj.org/en/news/article/renk-areas-left-without-voter-registration-as-exercise-closes",
+     "angolo": "",
+     "atlas": "S. Sudan",
+     "t": "2026-12-05T17:45+00:00"
+    },
+    {
+     "n": "Radio Tamazuj",
+     "p": "XX",
+     "c": "Juba",
+     "u": "https://www.radiotamazuj.org/en/news/article/nec-closes-voter-registration-with-3-5-million-enrolled",
+     "angolo": "",
+     "atlas": "S. Sudan",
+     "t": "2026-12-05T15:49+00:00"
+    },
+    {
+     "n": "Eye Radio",
+     "p": "XX",
+     "c": "Juba",
+     "u": "https://eyeradio.org/jonglei-civil-society-groups-join-voter-registration-exercise-as-deadline-nears/?utm_source=rss&utm_medium=rss&utm_campaign=jonglei-civil-society-groups-join-voter-registration-exercise-as-deadline-nears",
+     "angolo": "",
+     "atlas": "S. Sudan",
+     "t": "2026-12-05T09:13+00:00"
+    }
+   ],
+   "data": "5 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z27a08713",
+   "sez": "mondo",
+   "titolo": "Paesi Bassi, addio alla scrittrice Margriet de Moor a 85 anni",
+   "orig": "Margriet de Moor (85), voor wie schrijven een late roeping was, overleden",
+   "lead": "La scrittrice olandese Margriet de Moor si è spenta all’età di ottantacinque anni, come annunciato dalla casa editrice De Bezige Bij. Affermatasi nel 1991 con il celebre romanzo «Eerst grijs dan wit dan blauw», l’autrice ha segnato la narrativa contemporanea dei Paesi Bassi con opere letterarie raffinate e complesse.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "NOS",
+     "p": "XX",
+     "c": "Hilversum",
+     "u": "https://nos.nl/l/2642436",
+     "angolo": "",
+     "atlas": "Netherlands",
+     "t": "2026-12-05T17:51+01:00"
+    },
+    {
+     "n": "NRC",
+     "p": "XX",
+     "c": "Rotterdam",
+     "u": "https://www.nrc.nl/nieuws/2026/12/05/als-iets-het-zeer-gevarieerde-oeuvre-van-margriet-de-moor-bijeenhoudt-dan-is-het-de-kunst-a4933808",
+     "angolo": "",
+     "atlas": "Netherlands",
+     "t": "2026-12-05T19:54+01:00"
+    }
+   ],
+   "data": "5 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "zf11c89d2",
+   "sez": "mondo",
+   "titolo": "Tunisia, il governo prepara misure per stimolare il rientro della diaspora",
+   "orig": "Tunisiens à l’étranger : quelles mesures pour faciliter le retour et stimuler l’investissement en Tunisie ?",
+   "lead": "La ministra delle Finanze tunisina Michket Slama Khaldi ha illustrato al Consiglio nazionale le iniziative varate dal governo per agevolare il rientro degli espatriati e incentivare i loro investimenti nell’economia del Paese. Il piano intende garantire condizioni dignitose ai connazionali che intendono ristabilirsi in Tunisia in via temporanea o definitiva.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "La Presse de Tunisie",
+     "p": "XX",
+     "c": "Tunisi",
+     "u": "https://www.lapresse.tn/2026/12/05/tunisiens-a-letranger-quelles-mesures-pour-faciliter-le-retour-et-stimuler-linvestissement-en-tunisie/",
+     "angolo": "",
+     "atlas": "Tunisia",
+     "t": "2026-12-05T16:58+00:00"
+    },
+    {
+     "n": "Kapitalis",
+     "p": "XX",
+     "c": "Tunisi",
+     "u": "https://kapitalis.com/tunisie/2026/12/05/tunisie-initiative-du-pnud-pour-faciliter-lacces-des-citoyens-a-la-justice/",
+     "angolo": "",
+     "atlas": "Tunisia",
+     "t": "2026-12-05T08:19+00:00"
+    }
+   ],
+   "data": "5 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z26f421af",
+   "sez": "prima",
+   "titolo": "Usa, audizione sul caso Huang tra dispositivi incustoditi e spionaggio",
+   "orig": "Quei 260 “non so” che inguaiano Huang: “Ha chiuso gli occhi”",
+   "lead": "I documenti relativi all’audizione del primo dicembre hanno rivelato le numerose reticenze del manager Huang riguardo alla gestione negligente di dispositivi elettronici riservati, lasciati incustoditi mentre frequentava una presunta spia straniera. Il dirigente ha affermato di aver agito confidando in un presunto via libera attribuito a Donald Trump.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/economia/2026/12/05/news/quei_260_non_so_che_inguaiano_huang_ha_chiuso_gli_occhi-425774979/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-05T17:28+00:00"
+    },
+    {
+     "n": "la Repubblica – Economia",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/economia/2026/12/05/news/quei_260_non_so_che_inguaiano_huang_ha_chiuso_gli_occhi-425774979/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-05T19:49+01:00"
+    }
+   ],
+   "data": "5 dic",
+   "ora": "20:09",
+   "uscita": "sera",
+   "sez_prima": "mondo",
+   "riempimento": true
+  },
+  {
+   "id": "za6dbc00e",
+   "sez": "mondo",
+   "titolo": "Germania, Brantner e Banaszak confermati alla guida dei Verdi",
+   "orig": "Franziska Brantner und Felix Banaszak als Grünenchefs wiedergewählt",
+   "lead": "I delegati del partito dei Verdi tedeschi hanno confermato con oltre l’ottanta per cento dei voti Franziska Brantner e Felix Banaszak alla guida della formazione ecologista. La rielezione, avvenuta durante il congresso nazionale, consolida la leadership della coppia presidenziale nel pieno delle discussioni programmatiche sulle future politiche fiscali e patrimoniali.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Der Spiegel",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.spiegel.de/politik/deutschland/franziska-brantner-als-gruenenchefin-wiedergewaehlt-a-12da6476-6bcd-4be3-a58a-499b2e3f7774#ref=rss",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-05T18:59+01:00"
+    },
+    {
+     "n": "FAZ",
+     "p": "DE",
+     "c": "Francoforte",
+     "u": "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-gruene-bestaetigen-banaszak-und-brantner-an-der-parteispitze-faz-110093143.html",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-05T18:41+00:00"
+    },
+    {
+     "n": "Tagesschau",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.tagesschau.de/video/video-1695744.html",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-05T17:09+01:00"
+    }
+   ],
+   "data": "5 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z8c59565c",
+   "sez": "mondo",
+   "titolo": "Bolivia, la difesa di Achacollo smentisce l'arresto: avanza l'asilo in Brasile",
+   "orig": "Defensa de exministra: “Es falso y temerario decir que Achacollo fue aprehendida”; tramita su refugio en Brasil",
+   "lead": "La difesa dell’ex ministra boliviana Nemesia Achacollo ha smentito la notizia del suo arresto, definendola infondata e precisando che la donna sta completando le pratiche per ottenere asilo in Brasile. Nel frattempo, il governo di La Paz ha annunciato accertamenti patrimoniali approfonditi sui beni accumulati dall’ex esponente dell’esecutivo di Morales.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "El Deber",
+     "p": "XX",
+     "c": "Santa Cruz",
+     "u": "https://eldeber.com.bo/pais/defensa-exministra-falso-temerario-decir-achacollo-fue-aprehendida-tramita-refugio-brasil_1796491149",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-05T17:19+00:00"
+    },
+    {
+     "n": "Opinión (Bolivia)",
+     "p": "XX",
+     "c": "La Paz",
+     "u": "https://www.opinion.com.bo/pais/defensa-achacollo-desmiente-captura-asegura-que-goza-refugio-brasil/202612051337331000098.html",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-05T13:37-04:00"
+    }
+   ],
+   "data": "5 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "zf7300314",
+   "sez": "ambiente",
+   "titolo": "Capo Verde, la copertura vegetale supera il 22% dall'indipendenza",
+   "orig": "Cobertura vegetal em Cabo Verde ultrapassa 22% desde a independência",
+   "lead": "Il governo di Capo Verde ha reso noto che la copertura vegetale dell’arcipelago ha superato il ventidue per cento del territorio dopo l’indipendenza, nonostante le gravi sfide poste da erosione, siccità e salinizzazione. L’annuncio è giunto in occasione della Giornata mondiale del suolo per valorizzare gli interventi di riforestazione.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Expresso das Ilhas",
+     "p": "XX",
+     "c": "Praia",
+     "u": "https://expressodasilhas.cv/pais/2026/12/05/cobertura-vegetal-em-cabo-verde-ultrapassa-22-desde-a-independencia/105830",
+     "angolo": "",
+     "atlas": "Cabo Verde",
+     "t": "2026-12-05T13:33+00:00"
+    },
+    {
+     "n": "A Nação",
+     "p": "XX",
+     "c": "Praia",
+     "u": "https://www.anacao.cv/noticia/2026/12/05/morreu-padre-campos-missionario-espiritano-em-cabo-verde-desde-1954/",
+     "angolo": "",
+     "atlas": "Cabo Verde",
+     "t": "2026-12-05T18:23+00:00"
+    }
+   ],
+   "data": "5 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "zd990d27c",
+   "sez": "economia",
+   "titolo": "Repubblica Ceca, il premier Babiš guida missione economica in Vietnam",
+   "orig": "PM Babiš leads large business delegation to Vietnam",
+   "lead": "Il primo ministro ceco Andrej Babiš si è recato in Vietnam a capo di un’importante delegazione economica e commerciale, con l’obiettivo di consolidare le relazioni bilaterali tra Praga e Hanoi e di favorire nuovi accordi imprenditoriali per l’industria del Paese esteuropeo. Lo riferisce Radio Prague International.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Radio Prague International",
+     "p": "XX",
+     "c": "Praga",
+     "u": "https://english.radio.cz/pm-babis-leads-large-business-delegation-vietnam-8904493",
+     "angolo": "",
+     "atlas": "Czechia",
+     "t": "2026-12-05T17:11+01:00"
+    }
+   ],
+   "data": "5 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "zc13c029e",
+   "sez": "mondo",
+   "titolo": "Lituania, Žemaitaitis annuncia la candidatura a sindaco di Vilnius",
+   "orig": "Žemaitaitis sieks Vilniaus mero posto",
+   "lead": "Il leader della formazione politica Nemuno aušra, Remigijus Žemaitaitis, ha annunciato ufficialmente sui canali social la propria candidatura alla carica di sindaco di Vilnius per le prossime elezioni amministrative. La discesa in campo del controverso politico apre la competizione per la guida della capitale lituana. Lo riferisce LRT.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "LRT",
+     "p": "XX",
+     "c": "Vilnius",
+     "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3135147/zemaitaitis-sieks-vilniaus-mero-posto",
+     "angolo": "",
+     "atlas": "Lithuania",
+     "t": "2026-12-05T19:33+02:00"
+    }
+   ],
+   "data": "5 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "za44f66b8",
+   "sez": "mondo",
+   "titolo": "Grecia, smantellata rete di falsificazione di documenti per migranti a Peristeri",
+   "orig": "Εξαρθρώθηκε κύκλωμα πλαστών εγγράφων για μετανάστες – Τρεις συλλήψεις αλλοδαπών, εργαστήριο με κρύπτη στο Περιστέρι",
+   "lead": "Tre cittadini siriani sono stati arrestati tra il 3 e il 4 dicembre 2026 a Peristeri, nei pressi di Atene, con l'accusa di far parte di una rete criminale attiva nel traffico illegale di migranti e nella falsificazione di documenti diretti verso l'Unione Europea. Lo riferisce ERT News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "ERT News",
+     "p": "XX",
+     "c": "Atene",
+     "u": "https://www.ertnews.gr/eidiseis/ellada/eksarthrothike-kykloma-plaston-eggrafon-gia-metanastes-treis-syllipseis-allodapon-ergastirio-me-krypti-sto-peristeri/",
+     "angolo": "",
+     "atlas": "Greece",
+     "t": "2026-12-05T18:56+00:00"
+    }
+   ],
+   "data": "5 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z21bce3e6",
+   "sez": "mondo",
+   "titolo": "Tensione nel Mar Egeo: droni turchi violano lo spazio aereo greco",
+   "orig": "Τρεις παραβιάσεις του εθνικού εναέριου χώρου από έξι τουρκικά UAV",
+   "lead": "Sei droni militari turchi hanno compiuto tre violazioni dello spazio aereo nazionale greco e sette violazioni delle regole di circolazione aerea nella FIR di Atene il 5 dicembre, sorvolando isolatamente il Mar Egeo nord-orientale, centrale e sud-orientale senza che si registrassero scontri diretti. Lo riferisce ERT News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "ERT News",
+     "p": "XX",
+     "c": "Atene",
+     "u": "https://www.ertnews.gr/eidiseis/ellada/treis-paraviaseis-tou-ethnikou-enaeriou-xorou-apo-eksi-tourkika-uav/",
+     "angolo": "",
+     "atlas": "Greece",
+     "t": "2026-12-05T18:52+00:00"
+    }
+   ],
+   "data": "5 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z900a81b0",
+   "sez": "mondo",
+   "titolo": "Grecia, sgominata banda dedita alla truffa con assegni falsificati",
+   "orig": "«Colpo Grosso»: Πώς στήθηκε η απάτη με τις 157 ακυρωμένες επιταγές – Αγνοούνται 813 ακόμη ακυρωμένα φύλλα",
+   "lead": "La Direzione contro il Crimine Organizzato in Grecia ha smantellato una rete criminale dedita alla circolazione di assegni falsi in tutto il Paese, arrestandone sei membri, tra cui diversi commercianti in Attica e Giannitsa, per una truffa legata a 157 assegni annullati e centinaia ancora dispersi. Lo riferisce ERT News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "ERT News",
+     "p": "XX",
+     "c": "Atene",
+     "u": "https://www.ertnews.gr/roi-idiseon/colpo-grosso-pos-stithike-i-apati-me-tis-157-akyromenes-epitages-agnoountai-813-akomi-akyromena-fylla/",
+     "angolo": "",
+     "atlas": "Greece",
+     "t": "2026-12-05T18:47+00:00"
+    }
+   ],
+   "data": "5 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "zeb3a2586",
+   "sez": "mondo",
+   "titolo": "Il premier nordmacedone Mickoski partecipa alla cena di gala del Forum di Doha",
+   "orig": "Премиерот Мицкоски присуствува на Гала вечерва во Доха: Во духот на пријателството, меѓусебното почитување и меѓународната соработка",
+   "lead": "Il primo ministro della Macedonia del Nord, Hristijan Mickoski, ha partecipato alla cena di gala organizzata a Doha nell'ambito del Forum internazionale nella capitale qatariota, sottolineando l'importanza dell'amicizia, del rispetto reciproco e della cooperazione internazionale tra i Paesi partecipanti all'evento. Lo riferisce MIA (inglese).",
+   "more": [],
+   "fonti": [
+    {
+     "n": "MIA (inglese)",
+     "p": "XX",
+     "c": "Skopje",
+     "u": "https://mia.mk/story/%D0%BF%D1%80%D0%B5%D0%BC%D0%B8%D0%B5%D1%80%D0%BE%D1%82-%D0%BC%D0%B8%D1%86%D0%BA%D0%BE%D1%81%D0%BA%D0%B8-%D0%BF%D1%80%D0%B8%D1%81%D1%83%D1%81%D1%82%D0%B2%D1%83%D0%B2%D0%B0-%D0%BD%D0%B0-%D0%B3%D0%B0%D0%BB%D0%B0-%D0%B2%D0%B5%D1%87%D0%B5%D1%80%D0%B2%D0%B0-%D0%B2%D0%BE-%D0%B4%D0%BE%D1%85%D0%B0-%D0%B2%D0%BE-%D0%B4%D1%83%D1%85%D0%BE%D1%82-%D0%BD%D0%B0-%D0%BF%D1%80%D0%B8%D1%98%D0%B0%D1%82%D0%B5%D0%BB%D1%81%D1%82%D0%B2%D0%BE%D1%82%D0%BE-%D0%BC%D0%B5%D1%93%D1%83%D1%81%D0%B5%D0%B1%D0%BD%D0%BE%D1%82%D0%BE-%D0%BF%D0%BE%D1%87%D0%B8%D1%82%D1%83%D0%B2%D0%B0%D1%9A%D0%B5-%D0%B8-%D0%BC%D0%B5%D1%93%D1%83%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%B0%D1%82%D0%B0-%D1%81%D0%BE%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0",
+     "angolo": "",
+     "atlas": "Macedonia",
+     "t": "2026-12-05T19:59+01:00"
+    }
+   ],
+   "data": "5 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z788e1fec",
+   "sez": "mondo",
+   "titolo": "La Santa Sede all'OSA: la libertà religiosa è fondamento della democrazia",
+   "orig": "La Santa Sede all'OSA: libertà religiosa, fondamento della democrazia",
+   "lead": "Intervenendo a Washington davanti al Consiglio permanente dell'Organizzazione degli Stati Americani, monsignor Juan Antonio Cruz Serrano ha ribadito la necessità di tutelare la libertà religiosa contro ogni discriminazione, evidenziando il contributo essenziale delle comunità di fede al bene comune e allo sviluppo umano. Lo riferisce Vatican News (italiano).",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Vatican News (italiano)",
+     "p": "XX",
+     "c": "Città del Vaticano",
+     "u": "https://www.vaticannews.va/it/vaticano/news/2026-12/osa-liberta-religiosa-americhe-diritti-umani-democrazia-santased.html",
+     "angolo": "",
+     "atlas": "Vatican",
+     "t": "2026-12-05T17:30+01:00"
+    }
+   ],
+   "data": "5 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z64ca799e",
+   "sez": "mondo",
+   "titolo": "Nigeria, il governatore Okpebholo smentisce il coinvolgimento nell'attacco a Peter Obi",
+   "orig": "Gov Okpebholo denies knowledge of attack on Peter Obi",
+   "lead": "Il governatore dello Stato nigeriano di Edo, Monday Okpebholo, ha smentito di essere a conoscenza di un presunto attacco ai danni del leader politico Peter Obi, precisando che quest'ultimo non lo aveva informato preventivamente della propria visita nel territorio statale prima di svolgere le attività politiche. Lo riferisce Premium Times.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Premium Times",
+     "p": "XX",
+     "c": "Abuja",
+     "u": "https://www.premiumtimesng.com/news/top-news/930356-gov-okpebholo-denies-knowledge-of-attack-on-peter-obi.html",
+     "angolo": "",
+     "atlas": "Nigeria",
+     "t": "2026-12-05T18:51+00:00"
+    },
+    {
+     "n": "Premium Times",
+     "p": "XX",
+     "c": "Abuja",
+     "u": "https://www.premiumtimesng.com/news/more-news/930352-okpebholo-swears-in-seven-judges-tasks-them-with-upholding-judicial-independence.html",
+     "angolo": "",
+     "atlas": "Nigeria",
+     "t": "2026-12-05T17:55+00:00"
+    }
+   ],
+   "data": "5 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z5da1b216",
+   "sez": "mondo",
+   "titolo": "Georgia, un giudice denuncia ritorsioni dopo l'abolizione del tribunale di Tetritskaro",
+   "orig": "Tetritskharo Judge Alleges Retaliation as District Court Where He Served is Abolished",
+   "lead": "Il giudice georgiano Vladimer Khutchua, noto per le sue posizioni distanti dal partito di governo Sogno Georgiano, ha denunciato ritorsioni politiche a seguito della decisione del Consiglio Superiore della Magistratura di abolire il Tribunale distrettuale di Tetritskaro, dove prestava servizio nell'ambito di una riorganizzazione giudiziaria. Lo riferisce Civil.ge.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Civil.ge",
+     "p": "XX",
+     "c": "Tbilisi",
+     "u": "https://civil.ge/archives/763083",
+     "angolo": "",
+     "atlas": "Georgia",
+     "t": "2026-12-05T17:32+00:00"
+    }
+   ],
+   "data": "5 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "zddc9bec2",
+   "sez": "mondo",
+   "titolo": "L'Ungheria invia i primi autobus donati all'Ucraina verso la città di Dnipro",
+   "orig": "Már Dnyipro felé tart az öt busz, amit Magyarország felajánlott Ukrajnának",
+   "lead": "Cinque dei trentaquattro autobus donati dall'Ungheria all'Ucraina sono in viaggio verso la città di Dnipro, nel quadro dell'iniziativa di assistenza intrapresa dalle autorità ungheresi per sostenere i trasporti e le infrastrutture locali ucraine danneggiate dal conflitto. Lo riferisce Telex English.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Telex English",
+     "p": "XX",
+     "c": "Budapest",
+     "u": "https://telex.hu/kulfold/2026/12/05/mar-dnyipro-fele-tart-az-ot-busz-amit-magyarorszag-felajanlott-ukrajnanak",
+     "angolo": "",
+     "atlas": "Hungary",
+     "t": "2026-12-05T19:07+01:00"
+    }
+   ],
+   "data": "5 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z6e5e79f8",
+   "sez": "ambiente",
+   "titolo": "Allarme specie invasive nel lago Városliget a Budapest",
+   "orig": "Akvaristák privát állatkertje: már piranha is felbukkant a Városligeti-tóban, és nem is ez a legnagyobb baj",
+   "lead": "Nel lago del parco Városliget a Budapest è stata rilevata la presenza di diverse specie acquatiche invasive, tra cui piranha, gamberi rossi della Louisiana e ciclidi africani, con impatti negativi sull'ecosistema locale e danni ad alcune infrastrutture sotterranee cittadine. Lo riferisce Telex English.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Telex English",
+     "p": "XX",
+     "c": "Budapest",
+     "u": "https://telex.hu/belfold/2026/12/05/budapest-varosligeti-to-rak-piranha-invaziv-faj",
+     "angolo": "",
+     "atlas": "Hungary",
+     "t": "2026-12-05T18:41+01:00"
+    }
+   ],
+   "data": "5 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z898b57d1",
+   "sez": "mondo",
+   "titolo": "Guerra elettronica in Ucraina, disturbati i segnali dei missili russi su Kiev",
+   "orig": "Cum au ajuns rachetele rusești să confunde Kievul cu Lima. Războiul electronic din Ucraina devine din ce în ce mai sofisticat",
+   "lead": "L'Ucraina sta intensificando l'impiego di avanzati sistemi di guerra elettronica per contrastare i continui attacchi aerei russi, riuscendo a deorientare i missili guidati avversari attraverso l'alterazione dei segnali di navigazione e depistandoli lontano dai bersagli strategici di Kiev. Lo riferisce HotNews.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "HotNews",
+     "p": "XX",
+     "c": "Bucarest",
+     "u": "https://hotnews.ro/cum-au-ajuns-rachetele-rusesti-sa-confunde-kievul-cu-lima-razboiul-electronic-din-ucraina-devine-din-ce-in-ce-mai-sofisticat-2423301",
+     "angolo": "",
+     "atlas": "Romania",
+     "t": "2026-12-05T18:51+00:00"
+    }
+   ],
+   "data": "5 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z7eb691ff",
+   "sez": "mondo",
+   "titolo": "Romania, proposto in Parlamento il divieto totale dei cellulari a scuola",
+   "orig": "Telefoanele în școli, interzise doar în timpul orelor sau de tot? Cum încearcă România și alte țări UE să țină elevii departe de ecrane",
+   "lead": "Un disegno di legge presentato al Parlamento rumeno propone di vietare totalmente l'uso dei telefoni cellulari all'interno delle scuole e dei licei, estendendo la proibizione anche durante le pause ricreative per contrastare la dipendenza da schermi tra gli studenti. Lo riferisce HotNews.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "HotNews",
+     "p": "XX",
+     "c": "Bucarest",
+     "u": "https://hotnews.ro/telefoanele-in-scoli-interzise-doar-in-timpul-orelor-sau-de-tot-cum-incearca-romania-si-alte-tari-ue-sa-tina-elevii-departe-de-ecrane-2421356",
+     "angolo": "",
+     "atlas": "Romania",
+     "t": "2026-12-05T18:10+00:00"
+    }
+   ],
+   "data": "5 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z9cafc86d",
+   "sez": "tech",
+   "titolo": "YouTube valuta lo stop alla monetizzazione dei brani generati con l'IA",
+   "orig": "YouTube vrea să impună restricții pentru muzica realizată cu ajutorul AI. Ce spun marile case de discuri",
+   "lead": "La piattaforma YouTube sta valutando l'introduzione di restrizioni volte a sospendere la monetizzazione dei brani musicali creati interamente con l'intelligenza artificiale, sviluppando contestualmente nuovi strumenti di rilevamento per identificare la clonazione vocale non autorizzata degli artisti. Lo riferisce HotNews.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "HotNews",
+     "p": "XX",
+     "c": "Bucarest",
+     "u": "https://hotnews.ro/youtube-vrea-sa-impuna-restrictii-pentru-muzica-realizata-cu-ajutorul-ai-solutie-sustinuta-de-marile-case-de-discuri-2423273",
+     "angolo": "",
+     "atlas": "Romania",
+     "t": "2026-12-05T17:55+00:00"
+    }
+   ],
+   "data": "5 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z1ec005b7",
+   "sez": "economia",
+   "titolo": "La Commissione Europea proroga il blocco all'esportazione di ovini dalla Romania",
+   "orig": "Comisia Europeană a prelungit interdicția de export de oi și capre vii din România",
+   "lead": "La Commissione Europea ha stabilito la proroga delle misure di prevenzione contro la diffusione di patologie veterinarie, confermando il divieto di esportazione di ovini e caprini vivi dalla Romania sia verso gli altri Stati membri dell'Unione Europea sia verso Paesi terzi. Lo riferisce HotNews.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "HotNews",
+     "p": "XX",
+     "c": "Bucarest",
+     "u": "https://hotnews.ro/comisia-europeana-a-prelungit-interdictia-de-export-de-oi-si-capre-vii-din-romania-2423269",
+     "angolo": "",
+     "atlas": "Romania",
+     "t": "2026-12-05T17:46+00:00"
+    }
+   ],
+   "data": "5 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "zad85acaf",
+   "sez": "economia",
+   "titolo": "Montenegro, timori per possibili licenziamenti di massa nel settore privato",
+   "orig": "Pojedini privrednici spremaju i do par stotina otkaza?",
+   "lead": "Secondo indiscrezioni diffuse in Montenegro, diversi imprenditori del Paese stanno pianificando centinaia di licenziamenti in diversi settori economici, proponendo al contempo ai propri dipendenti la sottoscrizione di allegati contrattuali per il passaggio a un orario di lavoro ridotto a metà tempo. Lo riferisce Vijesti.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Vijesti",
+     "p": "XX",
+     "c": "Podgorica",
+     "u": "https://www.vijesti.me/tv/emisije/839899/pojedini-privrednici-spremaju-i-do-par-stotina-otkaza",
+     "angolo": "",
+     "atlas": "Montenegro",
+     "t": "2026-12-05T19:40+01:00"
+    }
+   ],
+   "data": "5 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "zc2f17d6f",
+   "sez": "mondo",
+   "titolo": "Montenegro: la famiglia Slovinić fa causa al comune di Budva",
+   "orig": "Slovinići od Budve traže milione: Počeo spor porodice protiv...",
+   "lead": "La famiglia Slovinić ha avviato una causa legale contro il comune di Budva, chiedendo milioni di euro di risarcimento. Il tribunale di Cattaro ha accolto la richiesta modificata relativa all'accesso al cantiere, all'adempimento degli obblighi contrattuali, ai danni materiali e alla cancellazione delle ipoteche. Lo riferisce Vijesti.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Vijesti",
+     "p": "XX",
+     "c": "Podgorica",
+     "u": "https://www.vijesti.me/vijesti/drustvo/839895/slovinici-od-budve-traze-milione-poceo-spor-porodice-protiv-lokalne-uprave-i-drzave",
+     "angolo": "",
+     "atlas": "Montenegro",
+     "t": "2026-12-05T19:33+01:00"
+    }
+   ],
+   "data": "5 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "zcb90325e",
+   "sez": "mondo",
+   "titolo": "RD Congo: continuano i combattimenti ad un anno dall'accordo con il Ruanda",
+   "orig": "Un an après l'accord de paix entre le Rwanda et la RDC, les combats se poursuivent dans l'Est",
+   "lead": "Ad un anno dalla firma dell'accordo di pace tra Ruanda e Repubblica Democratica del Congo, promosso il 4 dicembre 2025 a Washington da Donald Trump con Félix Tshisekedi e Paul Kagame, i combattimenti proseguono nell'est congolese. L'intesa non è riuscita a fermare il conflitto nell'area orientale. Lo riferisce France 24.",
+   "more": [
+    "L'est della Repubblica Democratica del Congo è da decenni teatro di scontri armati tra diversi gruppi ribelli ed eserciti regolari, legati allo sfruttamento delle risorse minerarie e alle tensioni etniche e geopolitiche nell'area dei Grandi Laghi."
+   ],
+   "fonti": [
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261205-un-an-apr%C3%A8s-l-accord-de-paix-entre-le-rwanda-et-la-rdc-les-combats-se-poursuivent-dans-l-est",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-05T18:32+00:00"
+    }
+   ],
+   "data": "5 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z18f99648",
+   "sez": "mondo",
+   "titolo": "Estonia: soldati francesi impegnati nell'esercitazione NATO Pikne",
+   "orig": "Menace russe : la France participe à des exercices militaires en Estonie sous mandat de l'Otan",
+   "lead": "Il ministro degli Esteri francese Jean-Noël Barrot si è recato in Estonia per sostenere le truppe impegnate nelle esercitazioni NATO \"Pikne\". Le manovre di quattro giorni, che coinvolgono un migliaio di soldati francesi, estoni e britannici vicini a Kose, testano l'interoperabilità militare di fronte alla minaccia russa. Lo riferisce France 24.",
+   "more": [
+    "L'Estonia, Paese baltico confinante con la Russia e membro della NATO dal 2004, ospita regolarmente contingenti alleati per rafforzare la presenza deterrente dell'Alleanza Atlantica sul suo fianco orientale a seguito dell'aumento delle tensioni internazionali con Mosca."
+   ],
+   "fonti": [
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/vid%C3%A9o/20261205-menace-russe-la-france-participe-%C3%A0-des-exercices-militaires-en-estonie-sous-mandat-de-l-otan",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-05T17:28+00:00"
+    }
+   ],
+   "data": "5 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z4de74af5",
+   "sez": "mondo",
+   "titolo": "Israele: Eisenkot al lavoro per la formazione del nuovo governo",
+   "orig": "Israël va-t-il tourner la page Netanyahu ?",
+   "lead": "In Israele prosegue il tentativo di Gadi Eisenkot di formare un nuovo governo prima della scadenza fissata per domenica 6 dicembre. Lo sforzo politico punta a superare l'era del primo ministro Benjamin Netanyahu, mentre la stampa locale analizza le complesse trattative tra le varie forze parlamentari. Lo riferisce France 24.",
+   "more": [
+    "La politica israeliana attraversa una fase di forte instabilità esecutiva, caratterizzata da frammentazione parlamentare e da frequenti consultazioni per la formazione di coalizioni di governo in grado di ottenere la maggioranza alla Knesset."
+   ],
+   "fonti": [
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/vid%C3%A9o/20261205-isra%C3%ABl-va-t-il-tourner-la-page-netanyahu",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-05T16:14+00:00"
+    }
+   ],
+   "data": "5 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
    "id": "zede0501d",
    "sez": "dibattito",
    "titolo": "A Roma cortei per il clima e per la difesa della sanità pubblica",
@@ -106,6 +1060,15 @@ window.EDIZIONI["2026-12-05-sera"] = {
      "angolo": "",
      "atlas": "Germany",
      "t": "2026-12-05T13:45+00:00"
+    },
+    {
+     "n": "MIA (inglese)",
+     "p": "XX",
+     "c": "Skopje",
+     "u": "https://mia.mk/story/%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BA%D0%B0%D1%82%D0%B0-%D0%BD%D0%B0-%D0%BC%D0%B86-%D0%BC%D0%B5%D1%82%D1%80%D0%B5%D0%B2%D0%B5%D0%BB%D0%B8-%D0%BF%D1%80%D0%B5%D0%B4%D1%83%D0%BF%D1%80%D0%B5%D0%B4%D0%B8-%D0%BD%D0%B0-%D0%BA%D0%B0%D1%82%D0%B0%D1%81%D1%82%D1%80%D0%BE%D1%84%D0%B0%D0%BB%D0%BD%D0%B8-%D1%80%D0%B8%D0%B7%D0%B8%D1%86%D0%B8-%D0%BE%D0%B4-%D1%83%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%B0-%D0%BD%D0%B0-%D0%B2%D0%B5%D1%88%D1%82%D0%B0%D1%87%D0%BA%D0%B0%D1%82%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%BB%D0%B8%D0%B3%D0%B5%D0%BD%D1%86%D0%B8%D1%98%D0%B0",
+     "angolo": "",
+     "atlas": "Macedonia",
+     "t": "2026-12-05T19:23+01:00"
     }
    ],
    "data": "5 dic",
@@ -2311,6 +3274,24 @@ window.EDIZIONI["2026-12-05-sera"] = {
      "angolo": "",
      "atlas": "Paraguay",
      "t": "2026-12-05T18:45+00:00"
+    },
+    {
+     "n": "Vatican News (inglese)",
+     "p": "XX",
+     "c": "Città del Vaticano",
+     "u": "https://www.vaticannews.va/en/pope/news/2026-12/pope-concert-with-the-poor-beauty-music-jennifer-hudson-rome.html",
+     "angolo": "",
+     "atlas": "Vatican",
+     "t": "2026-12-05T19:30+01:00"
+    },
+    {
+     "n": "Vatican News (italiano)",
+     "p": "XX",
+     "c": "Città del Vaticano",
+     "u": "https://www.vaticannews.va/it/papa/news/2026-12/papa-leone-xiv-concerto-poveri.html",
+     "angolo": "",
+     "atlas": "Vatican",
+     "t": "2026-12-05T19:20+01:00"
     }
    ],
    "data": "5 dic",
@@ -2813,7 +3794,41 @@ window.EDIZIONI["2026-12-05-sera"] = {
   "zdb6018dd": "Riflettori puntati sulla possibile revisione delle regole nucleari di Teheran e sulle condizioni poste agli Stati Uniti.",
   "z4d93153d": "Fari accesi sull'allarme sociale e sanitario relativo ai casi tra le ragazze giovanissime.",
   "z3a7c8207": "Attenzione alle richieste delle famiglie per il rispetto immediato delle scarcerazioni promesse.",
-  "z7bb580e6": "Focus sull'opacità del fermo giudiziario e sul panico diffuso nella comunità etnica."
+  "z7bb580e6": "Focus sull'opacità del fermo giudiziario e sul panico diffuso nella comunità etnica.",
+  "zf5eb4e7b": "Lefaso.net mette in risalto il valore identitario dell'iscrizione Unesco e la vitalità della tradizione sui social network.",
+  "zd42e77a3": "Seneweb segue con apprensione l'arresto dei due connazionali durante la delicata tornata elettorale gambiana.",
+  "zbf5226cc": "La Nouvelle Tribune si concentra sui nuovi equilibri interni e sulla composizione della dirigenza del partito.",
+  "z890fff2e": "Tagesschau evidenzia la stretta vittoria elettorale di Müller e le persistenti tensioni interne alla Cdu regionale.",
+  "z6789e983": "Daily Nation mette a fuoco lo scontro diretto per il controllo politico del bacino elettorale del Monte Kenya.",
+  "z6f27bad7": "PBS NewsHour analizza l'impatto della decisione giudiziaria che limita i poteri federali sulla custodia dei rifugiati.",
+  "zce4960c3": "OC Media pone l'accento sullo scontro diplomatico attorno alle nuove condizioni poste da Baku per la pace.",
+  "z79f5755e": "Radio Tamazuj segnala le criticità organizzative e l'esclusione di intere comunità dal voto sud-sudanese.",
+  "z27a08713": "NOS rende omaggio alla carriera della celebre autrice olandese, ricordandone la vocazione letteraria tardiva.",
+  "zf11c89d2": "La Presse de Tunisie si concentra sulle strategie economiche governative per mobilitare i capitali della diaspora.",
+  "z26f421af": "la Repubblica sottolinea le omissioni e le contraddizioni emerse dalle deposizioni del manager sul caso di spionaggio.",
+  "za6dbc00e": "Der Spiegel evidenzia l'ampio consenso ottenuto dai due vertici per guidare la rinnovata linea dei Verdi.",
+  "z8c59565c": "El Deber mette in luce la battaglia legale e le indagini finanziarie che vedono coinvolta l'ex ministra.",
+  "zf7300314": "Expresso das Ilhas dà risalto ai progressi ecologici nazionali e alla salvaguardia delle risorse idriche e terriere.",
+  "zd990d27c": "Radio Prague International evidenzia la rilevanza strategica della missione commerciale guidata dal capo del governo.",
+  "zc13c029e": "LRT segue con attenzione la mossa politica del leader di Nemuno aušra nella capitale.",
+  "za44f66b8": "L'emittente pubblica greca pone l'accento sull'operazione di polizia contro il traffico transnazionale di migranti.",
+  "z21bce3e6": "La testata greca evidenzia i dettagli forniti dallo Stato Maggiore della Difesa sulle incursioni turche.",
+  "z900a81b0": "La testata greca sottolinea l'ampiezza delle perdite finanziarie e le indagini sul crimine finanziario.",
+  "zeb3a2586": "L'agenzia macedone evidenzia la presenza diplomatica e la partecipazione istituzionale del premier a Doha.",
+  "z788e1fec": "L'emittente vaticana sottolinea l'azione diplomatica della Santa Sede nella difesa dei diritti religiosi in America Latina.",
+  "z64ca799e": "La testata nigeriana riporta le dichiarazioni ufficiali e le tensioni politiche nello Stato di Edo.",
+  "z5da1b216": "La testata georgiana indipendente pone il focus sulle minacce all'indipendenza della magistratura nel Paese.",
+  "zddc9bec2": "La testata ungherese registra le azioni di aiuti materiali inviati da Budapest verso le aree urbane ucraine.",
+  "z6e5e79f8": "Il portale ungherese evidenzia le criticità ecologiche e urbane derivanti dal rilascio irresponsabile di animali esotici.",
+  "z898b57d1": "La testata rumena descrive le tattiche tecnologiche adottate dalle forze ucraine per sopperire alla scarsità di difesa aerea convenzionale.",
+  "z7eb691ff": "Il giornale rumeno segue il dibattito sulle regolamentazioni scolastiche nel Paese in confronto alle politiche europee.",
+  "z9cafc86d": "La testata analizza le decisioni delle piattaforme tecnologiche a tutela dell'industria discografica e del diritto d'autore.",
+  "z1ec005b7": "La testata rumena evidenzia l'impatto delle decisioni comunitarie sul settore zootecnico nazionale.",
+  "zad85acaf": "Il quotidiano montenegrino mette in guardia contro la precarizzazione del lavoro e il rischio di tagli occupazionali.",
+  "zc2f17d6f": "Il quotidiano montenegrino segue gli sviluppi della vertenza giudiziaria tra privati e l'amministrazione comunale di Budva.",
+  "zcb90325e": "L'emittente francese traccia un bilancio critico sulla tenuta dell'accordo diplomatico a dodici mesi dalla sua sottoscrizione.",
+  "z18f99648": "Il canale transalpino sottolinea l'impegno militare diretto della Francia nel rafforzamento della difesa della NATO sul fronte nord-orientale.",
+  "z4de74af5": "Il canale francese analizza le probabilità di successo dell'opposizione israeliana nel chiudere l'era politica guidata da Netanyahu."
  },
  "contesti": {
   "zdd17d443": "Nelle settimane scorse le forze di opposizione venezuelane hanno continuato a denunciare restrizioni arbitrarie alla libertà di movimento e aggressioni fisiche ai danni di comizi e cortei organizzati per contestare la legittimità elettorale e la gestione del potere chavista.",
@@ -2821,7 +3836,8 @@ window.EDIZIONI["2026-12-05-sera"] = {
   "z7a0566a4": "Nelle ultime settimane, il Libano ha registrato crescenti frizioni interne sul ruolo militare e politico di Hezbollah, indebolito dal conflitto con Israele e dalla perdita dei suoi vertici storici. La decisione delle autorità giudiziarie di aprire un fascicolo sul traffico di esplosivi ha innescato proteste dei sostenitori del gruppo sciita a Beirut. Di fronte alle pressioni dell'esecutivo e alle richieste di disarmo, il movimento ha deciso di serrare i ranghi sul piano istituzionale.",
   "zd04ecfeb": "Negli ultimi mesi le agenzie di intelligence occidentali hanno intensificato gli avvisi sulle minacce ibride, denunciando campagne di disinformazione e sabotaggi attribuiti a Mosca. La rapida evoluzione delle tecnologie di intelligenza artificiale applicate alla guerra cognitiva e al cyberspazio ha spinto i governi alleati a richiedere regole vincolanti e standard difensivi più stringenti, temendo un'escalation incontrollata nelle infrastrutture critiche e nei teatri di crisi internazionali.",
   "zeb7daeb8": "Dall'inizio dell'inverno la Russia ha intensificato gli attacchi aerei contro le città e le infrastrutture energetiche ucraine, provocando vittime civili e diffusi blackout. Con l'insediamento della nuova leadership europea guidata da Kaja Kallas, Bruxelles ha inasprito i toni contro Mosca, chiedendo conto delle violazioni del diritto internazionale e sostenendo ulteriori sanzioni e restrizioni diplomatiche, come la limitazione dei visti annunciata da Parigi per contrastare la presenza russa in Europa.",
-  "z44ae2224": "Le persistenti ostilità a Gaza e il pericolo di un allargamento regionale del conflitto hanno spinto i principali attori arabi e musulmani a cercare canali di de-escalation tra Washington e Teheran. Qatar e Pakistan hanno avviato contatti diplomatici discreti per facilitare il dialogo e prevenire incidenti nel Golfo. L'incontro del gruppo R-4 al Doha Forum consolida un fronte comune per favorire il cessate il fuoco e stabilizzare l'area."
+  "z44ae2224": "Le persistenti ostilità a Gaza e il pericolo di un allargamento regionale del conflitto hanno spinto i principali attori arabi e musulmani a cercare canali di de-escalation tra Washington e Teheran. Qatar e Pakistan hanno avviato contatti diplomatici discreti per facilitare il dialogo e prevenire incidenti nel Golfo. L'incontro del gruppo R-4 al Doha Forum consolida un fronte comune per favorire il cessate il fuoco e stabilizzare l'area.",
+  "z26f421af": "Negli ultimi giorni è emerso un delicato caso di sicurezza nazionale negli Stati Uniti attorno al manager Huang. L'inchiesta riguarda la gestione negligente di dispositivi elettronici riservati lasciati incustoditi, mentre il dirigente frequentava una persona sospettata di essere una spia straniera. I verbali dell'audizione testimoniano le sue reticenze e l'affermazione di aver agito con un presunto via libera di Donald Trump."
  },
  "cronologie": {
   "zdd17d443": [
@@ -2903,6 +3919,20 @@ window.EDIZIONI["2026-12-05-sera"] = {
     "Giorni scorsi",
     "Riunione formale del formato R-4 tra i ministri degli Esteri di Pakistan, Arabia Saudita, Turchia ed Egitto"
    ]
+  ],
+  "z26f421af": [
+   [
+    "1 dicembre",
+    "Audizione del manager Huang sulla gestione dei dispositivi riservati"
+   ],
+   [
+    "Nei giorni scorsi",
+    "Emersione delle reticenze sui contatti con la presunta spia straniera"
+   ],
+   [
+    "Oggi",
+    "Diffusione dei documenti ufficiali con i riferimenti al presunto benestare di Donald Trump"
+   ]
   ]
  },
  "confronti": {
@@ -2978,6 +4008,32 @@ window.EDIZIONI["2026-12-05-sera"] = {
     }
    ],
    "divergono": "Le testate scelgono angolazioni ampiamente diverse del medesimo evento. Dawn e Trend si focalizzano formalmente sul comunicato congiunto della riunione R-4 e sulla diplomazia multilaterale pakistana. The Express Tribune mette invece in primo piano il nodo difensivo e le polemiche sul dispiegamento di truppe pakistane in Arabia Saudita. PBS NewsHour inserisce la cornice nello scontro tra Stati Uniti e Iran, dando ampio risalto alle dichiarazioni di Araghchi e alle forti critiche dei leader internazionali verso Israele."
+  },
+  "zd04ecfeb": {
+   "voci": [
+    {
+     "n": "The Guardian",
+     "c": "Londra",
+     "p": "UK",
+     "t": "The Guardian descrive in modo dettagliato il discorso del capo dell'MI6 Blaise Metreweli sui \"rischi potenzialmente catastrofici\" dell'IA e la \"guerra cognitiva\" russa. Riporta la smentita di Sergei Lavrov su una presunta intercettazione, i dati sugli investimenti nell'IA e il commento dell'investitore Jaan Tallinn.",
+     "b": "a"
+    },
+    {
+     "n": "Deutsche Welle",
+     "c": "Bonn",
+     "p": "DE",
+     "t": "La voce della Germania, Deutsche Welle, si concentra sull'invito ad \"agire ora\" contro la minaccia dell'IA in armi chimiche o autonome. Riporta dettagliatamente le cifre delle perdite russe in Ucraina (oltre 600.000 morti) e le difficoltà economiche di Mosca, citando anche le tensioni con l'Iran.",
+     "b": "a"
+    },
+    {
+     "n": "MIA (inglese)",
+     "c": "Skopje",
+     "p": "XX",
+     "t": "La voce della Macedonia del Nord, MIA (inglese), riporta nel titolo che la direttrice dell'MI6 Metreweli ha avvertito dei \"rischi catastrofici\" legati all'uso dell'intelligenza artificiale. L'articolo non è leggibile a causa del paywall, quindi il giudizio è parziale.",
+     "b": "a"
+    }
+   ],
+   "divergono": "The Guardian e Deutsche Welle affrontano entrambe il discorso di Blaise Metreweli, ma con chiavi di lettura differenti. The Guardian evidenzia la regolamentazione dell'IA, le proposte al G20, la risposta del ministro russo Lavrov sulla presunta intercettazione e il parere dell'investitore Jaan Tallinn. Deutsche Welle mette invece in primo piano i rischi di armi autonome, chimiche e biologiche, approfondendo le stime sulle perdite militari russe (oltre 600.000 morti) e la crisi economica di Mosca, oltre a citare la situazione con l'Iran. MIA (inglese) è non valutabile integralmente per paywall."
   }
  },
  "luoghi": {
@@ -3654,6 +4710,241 @@ window.EDIZIONI["2026-12-05-sera"] = {
     "Burundi"
    ],
    "pt": []
+  },
+  "zf5eb4e7b": {
+   "n": "Ouagadougou",
+   "p": [
+    "Burkina Faso"
+   ],
+   "pt": []
+  },
+  "zd42e77a3": {
+   "n": "Banjul",
+   "p": [],
+   "pt": []
+  },
+  "zbf5226cc": {
+   "n": "Cotonou",
+   "p": [
+    "Benin"
+   ],
+   "pt": []
+  },
+  "z890fff2e": {
+   "n": "Sassonia-Anhalt",
+   "p": [
+    "Germany"
+   ],
+   "pt": []
+  },
+  "z6789e983": {
+   "n": "Meru",
+   "p": [
+    "Kenya"
+   ],
+   "pt": []
+  },
+  "z6f27bad7": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "zce4960c3": {
+   "n": "Baku",
+   "p": [
+    "Azerbaijan"
+   ],
+   "pt": []
+  },
+  "z79f5755e": {
+   "n": "Giuba",
+   "p": [
+    "S. Sudan"
+   ],
+   "pt": []
+  },
+  "z27a08713": {
+   "n": "Amsterdam",
+   "p": [
+    "Netherlands"
+   ],
+   "pt": []
+  },
+  "zf11c89d2": {
+   "n": "Tunisi",
+   "p": [
+    "Tunisia"
+   ],
+   "pt": []
+  },
+  "z26f421af": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "za6dbc00e": {
+   "n": "Berlino",
+   "p": [
+    "Germany"
+   ],
+   "pt": []
+  },
+  "z8c59565c": {
+   "n": "La Paz",
+   "p": [
+    "Bolivia"
+   ],
+   "pt": []
+  },
+  "zf7300314": {
+   "n": "Praia",
+   "p": [],
+   "pt": []
+  },
+  "zd990d27c": {
+   "n": "Hanoi",
+   "p": [
+    "Vietnam"
+   ],
+   "pt": []
+  },
+  "zc13c029e": {
+   "n": "Vilnius",
+   "p": [
+    "Lithuania"
+   ],
+   "pt": []
+  },
+  "za44f66b8": {
+   "n": "Peristeri",
+   "p": [
+    "Greece"
+   ],
+   "pt": []
+  },
+  "z21bce3e6": {
+   "n": "Mar Egeo",
+   "p": [
+    "Greece"
+   ],
+   "pt": []
+  },
+  "z900a81b0": {
+   "n": "Atene",
+   "p": [
+    "Greece"
+   ],
+   "pt": []
+  },
+  "zeb3a2586": {
+   "n": "Doha",
+   "p": [
+    "Qatar"
+   ],
+   "pt": []
+  },
+  "z788e1fec": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z64ca799e": {
+   "n": "Edo",
+   "p": [
+    "Nigeria"
+   ],
+   "pt": []
+  },
+  "z5da1b216": {
+   "n": "Tetritskaro",
+   "p": [
+    "Georgia"
+   ],
+   "pt": []
+  },
+  "zddc9bec2": {
+   "n": "Dnipro",
+   "p": [
+    "Ukraine"
+   ],
+   "pt": []
+  },
+  "z6e5e79f8": {
+   "n": "Budapest",
+   "p": [
+    "Hungary"
+   ],
+   "pt": []
+  },
+  "z898b57d1": {
+   "n": "Kiev",
+   "p": [
+    "Ukraine"
+   ],
+   "pt": []
+  },
+  "z7eb691ff": {
+   "n": "Bucarest",
+   "p": [
+    "Romania"
+   ],
+   "pt": []
+  },
+  "z9cafc86d": {
+   "n": "Bucarest",
+   "p": [
+    "Romania"
+   ],
+   "pt": []
+  },
+  "z1ec005b7": {
+   "n": "Bruxelles",
+   "p": [
+    "Belgium"
+   ],
+   "pt": []
+  },
+  "zad85acaf": {
+   "n": "Podgorica",
+   "p": [
+    "Montenegro"
+   ],
+   "pt": []
+  },
+  "zc2f17d6f": {
+   "n": "Budva",
+   "p": [
+    "Montenegro"
+   ],
+   "pt": []
+  },
+  "zcb90325e": {
+   "n": "Repubblica Democratica del Congo orientale",
+   "p": [
+    "Dem. Rep. Congo",
+    "Rwanda"
+   ],
+   "pt": []
+  },
+  "z18f99648": {
+   "n": "Kose",
+   "p": [
+    "Estonia"
+   ],
+   "pt": []
+  },
+  "z4de74af5": {
+   "n": "Gerusalemme",
+   "p": [
+    "Israel"
+   ],
+   "pt": []
   }
  },
  "rilievo": {
@@ -3753,7 +5044,41 @@ window.EDIZIONI["2026-12-05-sera"] = {
   "zdb6018dd": 2,
   "z4d93153d": 1,
   "z3a7c8207": 2,
-  "z7bb580e6": 1
+  "z7bb580e6": 1,
+  "zf5eb4e7b": 1,
+  "zd42e77a3": 1,
+  "zbf5226cc": 1,
+  "z890fff2e": 1,
+  "z6789e983": 1,
+  "z6f27bad7": 1,
+  "zce4960c3": 1,
+  "z79f5755e": 1,
+  "z27a08713": 1,
+  "zf11c89d2": 1,
+  "z26f421af": 2,
+  "za6dbc00e": 2,
+  "z8c59565c": 1,
+  "zf7300314": 1,
+  "zd990d27c": 1,
+  "zc13c029e": 1,
+  "za44f66b8": 1,
+  "z21bce3e6": 1,
+  "z900a81b0": 1,
+  "zeb3a2586": 1,
+  "z788e1fec": 1,
+  "z64ca799e": 1,
+  "z5da1b216": 1,
+  "zddc9bec2": 1,
+  "z6e5e79f8": 1,
+  "z898b57d1": 1,
+  "z7eb691ff": 1,
+  "z9cafc86d": 1,
+  "z1ec005b7": 1,
+  "zad85acaf": 1,
+  "zc2f17d6f": 1,
+  "zcb90325e": 1,
+  "z18f99648": 1,
+  "z4de74af5": 1
  },
  "video": {},
  "pillole": []
