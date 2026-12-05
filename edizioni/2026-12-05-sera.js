@@ -3,6 +3,63 @@ window.EDIZIONI["2026-12-05-sera"] = {
  "tipo": "sera",
  "news": [
   {
+   "id": "zee8398d2",
+   "sez": "prima",
+   "titolo": "Droga e aggressioni per calmare i minori in una comunità nel Brindisino, tre indagati",
+   "orig": "'Aggressioni e droga per calmare minori' in una comunità del Brindisino",
+   "lead": "Nel Brindisino tre persone sono state indagate per presunti abusi su minori ospitati in una comunità: si tratta del presidente della struttura, della coordinatrice e di un'operatrice. Secondo l'accusa, il presidente avrebbe somministrato droga ai ragazzi per tenerli calmi, e sarebbero avvenute anche aggressioni fisiche nei loro confronti. L'indagine riguarda il funzionamento interno della comunità e le modalità con cui venivano gestiti i minori affidati alla struttura.",
+   "more": [
+    "Le comunità per minori accolgono ragazzi allontanati dalle famiglie per decisione dei tribunali, spesso in situazioni di disagio o abbandono. La legge impone standard rigorosi su personale, gestione e tutela dei diritti degli ospiti; episodi di maltrattamento, se confermati, configurano gravi reati e portano alla chiusura o sospensione delle autorizzazioni della struttura."
+   ],
+   "fonti": [
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/aggressioni-e-droga-per-calmare-minori-in-una-comunita-del-brindisino_6e322e21-2a5c-424e-80fe-312026f67e2d.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-05T18:54+01:00"
+    },
+    {
+     "n": "Rai News",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.rainews.it/articoli/ultimora/droga-in-comunita-per-minori3-indagati-8fbe07ec-8918-4b62-9946-a158b8d08514.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-05T11:28+00:00"
+    }
+   ],
+   "data": "5 dic",
+   "ora": "20:22",
+   "uscita": "sera",
+   "sez_prima": "italia",
+   "riempimento": true
+  },
+  {
+   "id": "z78cd11bb",
+   "sez": "mondo",
+   "titolo": "Uomini armati uccidono almeno 30 persone in attacchi a villaggi della Nigeria centrale",
+   "orig": "Armed men kill at least 30 in village attacks in central Nigeria",
+   "lead": "Nello Stato nigeriano del Plateau, nella Nigeria centrale, uomini armati hanno attaccato diversi villaggi uccidendo almeno 30 persone. Secondo quanto riportato, migliaia di abitanti sarebbero fuggiti dalle proprie case per sottrarsi alla nuova ondata di violenza. L'episodio alimenta preoccupazioni per la sicurezza nella regione in vista delle prossime elezioni. Lo riferisce Al Jazeera.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-05T16:51+00:00"
+    }
+   ],
+   "data": "5 dic",
+   "ora": "20:22",
+   "uscita": "sera"
+  },
+  {
    "id": "zf5eb4e7b",
    "sez": "mondo",
    "titolo": "La parentela a scherzo del Sahel diventa patrimonio immateriale Unesco",
@@ -464,6 +521,24 @@ window.EDIZIONI["2026-12-05-sera"] = {
      "angolo": "",
      "atlas": "Bolivia",
      "t": "2026-12-05T13:37-04:00"
+    },
+    {
+     "n": "Brújula Digital",
+     "p": "XX",
+     "c": "La Paz",
+     "u": "https://brujuladigital.net/politica/paz-asegura-que-achacollo-zavaleta-y-ferreira-responderan-ante-la-justicia",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-04T21:05-04:00"
+    },
+    {
+     "n": "ABC Color",
+     "p": "XX",
+     "c": "Asunción",
+     "u": "https://www.abc.com.py/internacionales/2026/12/05/iran-asegura-que-no-se-doblegara-ante-eeuu-aunque-muera-de-hambre/",
+     "angolo": "",
+     "atlas": "Paraguay",
+     "t": "2026-12-05T11:20+00:00"
     }
    ],
    "data": "5 dic",
@@ -885,30 +960,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
    "uscita": "sera"
   },
   {
-   "id": "zcb90325e",
-   "sez": "mondo",
-   "titolo": "RD Congo: continuano i combattimenti ad un anno dall'accordo con il Ruanda",
-   "orig": "Un an après l'accord de paix entre le Rwanda et la RDC, les combats se poursuivent dans l'Est",
-   "lead": "Ad un anno dalla firma dell'accordo di pace tra Ruanda e Repubblica Democratica del Congo, promosso il 4 dicembre 2025 a Washington da Donald Trump con Félix Tshisekedi e Paul Kagame, i combattimenti proseguono nell'est congolese. L'intesa non è riuscita a fermare il conflitto nell'area orientale. Lo riferisce France 24.",
-   "more": [
-    "L'est della Repubblica Democratica del Congo è da decenni teatro di scontri armati tra diversi gruppi ribelli ed eserciti regolari, legati allo sfruttamento delle risorse minerarie e alle tensioni etniche e geopolitiche nell'area dei Grandi Laghi."
-   ],
-   "fonti": [
-    {
-     "n": "France 24",
-     "p": "XX",
-     "c": "Parigi",
-     "u": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261205-un-an-apr%C3%A8s-l-accord-de-paix-entre-le-rwanda-et-la-rdc-les-combats-se-poursuivent-dans-l-est",
-     "angolo": "",
-     "atlas": "France",
-     "t": "2026-12-05T18:32+00:00"
-    }
-   ],
-   "data": "5 dic",
-   "ora": "20:09",
-   "uscita": "sera"
-  },
-  {
    "id": "z18f99648",
    "sez": "mondo",
    "titolo": "Estonia: soldati francesi impegnati nell'esercitazione NATO Pikne",
@@ -955,41 +1006,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
    "data": "5 dic",
    "ora": "20:09",
    "uscita": "sera"
-  },
-  {
-   "id": "z7a0566a4",
-   "sez": "prima",
-   "titolo": "Hezbollah annuncia un movimento politico per difendere la propria esistenza",
-   "orig": "Hezbollah says it is launching political movement to defend its existence",
-   "lead": "Il movimento libanese Hezbollah ha annunciato l'avvio di una campagna politica con l'obiettivo di difendere la propria sopravvivenza, a seguito di giorni di accese manifestazioni organizzate dai propri sostenitori. Il segretario generale Naim Qassem ha espresso dure critiche verso l'esecutivo di Beirut, soprattutto dopo il trasferimento al Consiglio giudiziario di un fascicolo relativo a carichi di esplosivi. Qassem ha inoltre dichiarato che le mobilitazioni di piazza proseguiranno, segnalando un netto aumento della tensione istituzionale nel panorama politico del Libano.",
-   "more": [
-    "Hezbollah è un'organizzazione politica e paramilitare sciita fondata in Libano negli anni Ottanta, dotata di una forte rappresentanza parlamentare e di una milizia autonoma. I suoi rapporti con le istituzioni statali libanesi e le forze politiche rivali sono da tempo segnati da forti contrasti sulla gestione della sicurezza e sull'indipendenza delle decisioni giudiziarie e militari nazionali."
-   ],
-   "fonti": [
-    {
-     "n": "BBC News",
-     "p": "UK",
-     "c": "Londra",
-     "u": "https://www.bbc.co.uk/news/articles/cklyezl0e366o",
-     "angolo": "",
-     "atlas": "United Kingdom",
-     "t": "2026-12-05T18:55+00:00"
-    },
-    {
-     "n": "Al Jazeera",
-     "p": "QA",
-     "c": "Doha",
-     "u": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups",
-     "angolo": "",
-     "atlas": "Qatar",
-     "t": "2026-12-05T17:15+00:00"
-    }
-   ],
-   "data": "5 dic",
-   "ora": "20:05",
-   "uscita": "sera",
-   "sez_prima": "mondo",
-   "riempimento": true
   },
   {
    "id": "z757831c4",
@@ -1652,6 +1668,15 @@ window.EDIZIONI["2026-12-05-sera"] = {
      "angolo": "",
      "atlas": "United States of America",
      "t": "2026-12-05T11:30-05:00"
+    },
+    {
+     "n": "Focus",
+     "p": "IT",
+     "c": "Milano",
+     "u": "https://www.focus.it/scienza/spazio/due-miliardi-di-stelle-23-buchi-neri-e-un-mondo-con-due-soli-ecco-cosa-c-e-nel-nuovo-scrigno-di-gaia",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-05T12:00+01:00"
     }
    ],
    "data": "5 dic",
@@ -2229,30 +2254,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
     }
    ],
    "data": "",
-   "ora": "20:05",
-   "uscita": "sera"
-  },
-  {
-   "id": "z3b88f565",
-   "sez": "economia",
-   "titolo": "Flotta mercantile, gli Emirati Arabi Uniti entrano tra i primi dieci Paesi al mondo",
-   "orig": "UAE breaks into world's top 10 for merchant fleet ownership capacity in 2026",
-   "lead": "Gli Emirati Arabi Uniti sono entrati nella graduatoria delle prime dieci nazioni al mondo per capacità di possesso della flotta mercantile in vista del 2026. Il risultato consolida il ruolo del Paese del Golfo come polo strategico di rilievo nel commercio marittimo globale e nella gestione delle rotte cargo internazionali, confermando l'espansione e gli investimenti nelle infrastrutture portuali e nelle flotte commerciali registrati negli ultimi anni. Lo riferisce Gulf News.",
-   "more": [
-    "Il posizionamento strategico tra Europa, Asia e Africa ha spinto le monarchie del Golfo a puntare pesantemente sulla logistica marittima, espandendo hub navali all'avanguardia per diversificare le entrate economiche rispetto al settore tradizionale degli idrocarburi."
-   ],
-   "fonti": [
-    {
-     "n": "Gulf News",
-     "p": "XX",
-     "c": "Dubai",
-     "u": "https://gulfnews.com/business/uae-breaks-into-worlds-top-10-for-merchant-fleet-ownership-capacity-in-2026-1.500772577",
-     "angolo": "",
-     "atlas": "United Arab Emirates",
-     "t": "2026-12-05T20:36+04:00"
-    }
-   ],
-   "data": "5 dic",
    "ora": "20:05",
    "uscita": "sera"
   },
@@ -2971,7 +2972,7 @@ window.EDIZIONI["2026-12-05-sera"] = {
   },
   {
    "id": "z44ae2224",
-   "sez": "prima",
+   "sez": "mondo",
    "titolo": "Medio Oriente: quattro Paesi arabi e musulmani sostengono la mediazione Islamabad-Doha",
    "orig": "Pakistan, Saudi Arabia, Turkiye, Egypt reaffirm support for US-Iran mediation efforts",
    "lead": "A margine del Doha Forum, i ministri degli Esteri di Pakistan, Arabia Saudita, Turchia ed Egitto hanno tenuto la settima riunione del formato R-4 per discutere le tensioni regionali, compresa la crisi a Gaza e nel Golfo. Al termine dell'incontro bilaterale, i quattro Paesi hanno riaffermato il pieno sostegno agli sforzi di mediazione portati avanti congiuntamente da Islamabad e Doha per favorire il dialogo tra Stati Uniti e Iran. I governi hanno sottolineato la ferma volontà di rafforzare il coordinamento diplomatico condiviso.",
@@ -3014,50 +3015,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
      "angolo": "",
      "atlas": "United States of America",
      "t": "2026-12-05T12:03-05:00"
-    }
-   ],
-   "data": "5 dic",
-   "ora": "20:05",
-   "uscita": "sera",
-   "sez_prima": "mondo",
-   "riempimento": true
-  },
-  {
-   "id": "zc8f65580",
-   "sez": "dibattito",
-   "titolo": "Francia: a Vannes il banchetto del Canon divise la città tra sostenitori e cortei antifascisti",
-   "orig": "«C’est dommage que ça mobilise autant de forces de l’ordre, ça va trop loin» : à Vannes, un banquet du Canon français festif mais sous haute tension",
-   "lead": "A Vannes quasi tremila persone si sono radunate per il banchetto del \"Canon français\", promosso da un'azienda collegata al miliardario di destra Pierre-Édouard Stérin. La manifestazione è stata contestata da movimenti e collettivi locali che rifiutano l'influenza dell'estrema destra nella cultura bretone. Le forze dell'ordine hanno schierato ingenti reparti per separare le due fazioni, conducendo oltre mille controlli preventivi. Chi ha preso parte all'evento ha difeso il carattere festivo e tradizionale dell'iniziativa, mentre gli oppositori hanno denunciato l'uso politico delle tradizioni popolari.",
-   "more": [
-    "Il confronto tocca il confine tra la valorizzazione delle tradizioni gastronomiche locali e la loro appropriazione ideologica da parte di formazioni politiche conservatrici. In Francia il ruolo di investitori e fondazioni vicine alla destra radicale nel finanziare eventi culturali suscita frequenti mobilitazioni da parte di organizzazioni civiche e partiti progressisti."
-   ],
-   "fonti": [
-    {
-     "n": "Le Figaro",
-     "p": "XX",
-     "c": "Parigi",
-     "u": "https://www.lefigaro.fr/nantes/c-est-dommage-que-ca-mobilise-autant-de-forces-de-l-ordre-ca-va-trop-loin-a-vannes-un-banquet-du-canon-francais-festif-mais-sous-haute-tension-20261205",
-     "angolo": "",
-     "atlas": "France",
-     "t": "2026-12-05T19:05+01:00"
-    },
-    {
-     "n": "Libération",
-     "p": "XX",
-     "c": "Parigi",
-     "u": "https://www.liberation.fr/societe/mobilisation-contre-le-canon-francais-a-vannes-on-est-la-parce-quon-ne-veut-pas-que-ce-genre-de-propos-violents-se-banalisent-20261205_4FNHPRD3WNHC3EQ2ZWDAWHVNHQ/",
-     "angolo": "",
-     "atlas": "France",
-     "t": "2026-12-05T18:15+00:00"
-    },
-    {
-     "n": "Le Matin Algérie",
-     "p": "XX",
-     "c": "Algeri",
-     "u": "https://lematindalgerie.com/france-algerie-huit-passages-pour-comprendre-une-relation-sous-tension-ii/",
-     "angolo": "",
-     "atlas": "Algeria",
-     "t": "2026-12-04T17:29+00:00"
     }
    ],
    "data": "5 dic",
@@ -3277,6 +3234,24 @@ window.EDIZIONI["2026-12-05-sera"] = {
      "angolo": "",
      "atlas": "Moldova",
      "t": "2026-12-03T12:38+00:00"
+    },
+    {
+     "n": "Moscow Times",
+     "p": "XX",
+     "c": "Amsterdam (in esilio)",
+     "u": "https://www.themoscowtimes.com/2026/12/05/kremlin-says-it-wants-europeans-to-clarify-position-on-ukraine-talks-a812460",
+     "angolo": "",
+     "atlas": "Russia",
+     "t": "2026-12-05T15:15+00:00"
+    },
+    {
+     "n": "The Straits Times",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.straitstimes.com/world/europe/kremlin-says-it-wants-europeans-to-clarify-their-position-on-ukraine-talks-state-media-report",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-05T21:09+08:00"
     }
    ],
    "data": "5 dic",
@@ -3670,6 +3645,24 @@ window.EDIZIONI["2026-12-05-sera"] = {
      "angolo": "",
      "atlas": "Lebanon",
      "t": "2026-12-05T16:02+02:00"
+    },
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/cklyezl0e366o",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-05T18:55+00:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-05T17:15+00:00"
     }
    ],
    "data": "5 dic",
@@ -4987,28 +4980,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
    "uscita": "17"
   },
   {
-   "id": "z2dbc6cc5",
-   "sez": "mondo",
-   "titolo": "Incidente a una petroliera al largo di Fujairah negli Emirati Arabi",
-   "orig": "UKMTO reports tanker 'incident' off UAE's Fujairah",
-   "lead": "L'organismo britannico per la sicurezza dei trasporti marittimi, United Kingdom Maritime Trade Operations (UKMTO), ha segnalato un incidente di sicurezza che ha coinvolto una nave cisterna all'ancora a dieci miglia nautiche dal porto emiratino di Fujairah. Secondo le prime informazioni comunicate dall'ente di monitoraggio, non si registrano al momento vittime o feriti tra i membri dell'equipaggio dell'imbarcazione, mentre si attendono ulteriori aggiornamenti sulle cause dell'accaduto. Lo riferisce Middle East Eye.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "Middle East Eye",
-     "p": "XX",
-     "c": "Londra",
-     "u": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-reports-tanker-incident-uaes-fujairah",
-     "angolo": "",
-     "atlas": "",
-     "t": "2026-12-05T12:52+00:00"
-    }
-   ],
-   "data": "5 dic",
-   "ora": "17:06",
-   "uscita": "17"
-  },
-  {
    "id": "zf3243857",
    "sez": "economia",
    "titolo": "Crisi di Hormuz, il Qatar denuncia perdite miliardarie e ritardi sul GNL",
@@ -5323,37 +5294,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
    "uscita": "17"
   },
   {
-   "id": "zcc9f7533",
-   "sez": "mondo",
-   "titolo": "Mosca chiede chiarimenti agli europei sui colloqui per l'Ucraina",
-   "orig": "Kremlin Says It Wants Europeans to Clarify Position on Ukraine Talks",
-   "lead": "Il Cremlino ha fatto sapere che i Paesi europei devono chiarire la propria posizione riguardo ai negoziati sul conflitto in Ucraina prima di poter valutare qualsiasi cambiamento nel formato dei colloqui. Le dichiarazioni del portavoce Dmitry Peskov sono giunte dopo la diffusione di una presunta trascrizione di una conversazione tra i vertici di Regno Unito e Francia sulla necessità di proseguire lo sforzo bellico, elemento che secondo le autorità russe richiede un esplicito posizionamento diplomatico da parte dei governi continentali.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "Moscow Times",
-     "p": "XX",
-     "c": "Amsterdam (in esilio)",
-     "u": "https://www.themoscowtimes.com/2026/12/05/kremlin-says-it-wants-europeans-to-clarify-position-on-ukraine-talks-a812460",
-     "angolo": "",
-     "atlas": "Russia",
-     "t": "2026-12-05T15:15+00:00"
-    },
-    {
-     "n": "The Straits Times",
-     "p": "XX",
-     "c": "Singapore",
-     "u": "https://www.straitstimes.com/world/europe/kremlin-says-it-wants-europeans-to-clarify-their-position-on-ukraine-talks-state-media-report",
-     "angolo": "",
-     "atlas": "Singapore",
-     "t": "2026-12-05T21:09+08:00"
-    }
-   ],
-   "data": "5 dic",
-   "ora": "17:06",
-   "uscita": "17"
-  },
-  {
    "id": "z59617b46",
    "sez": "mondo",
    "titolo": "La Cina trasferisce in detenzione penale lo studioso statunitense Min Zin",
@@ -5471,6 +5411,24 @@ window.EDIZIONI["2026-12-05-sera"] = {
      "angolo": "",
      "atlas": "Iraq",
      "t": "2026-12-05T17:39+03:00"
+    },
+    {
+     "n": "Gulf News",
+     "p": "XX",
+     "c": "Dubai",
+     "u": "https://gulfnews.com/business/uae-breaks-into-worlds-top-10-for-merchant-fleet-ownership-capacity-in-2026-1.500772577",
+     "angolo": "",
+     "atlas": "United Arab Emirates",
+     "t": "2026-12-05T20:36+04:00"
+    },
+    {
+     "n": "Middle East Eye",
+     "p": "XX",
+     "c": "Londra",
+     "u": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-reports-tanker-incident-uaes-fujairah",
+     "angolo": "",
+     "atlas": "",
+     "t": "2026-12-05T12:52+00:00"
     }
    ],
    "data": "5 dic",
@@ -5716,7 +5674,7 @@ window.EDIZIONI["2026-12-05-sera"] = {
   },
   {
    "id": "z0db7b05b",
-   "sez": "mondo",
+   "sez": "prima",
    "titolo": "Ucraina, l'Ue avverte Mosca: possibili crimini di guerra",
    "orig": "EU: Russische Angriffe in Ukraine womöglich Kriegsverbrechen",
    "lead": "L'Unione europea ha condannato i raid russi sistematici contro la popolazione civile e le infrastrutture in Ucraina, definendoli potenziali crimini di guerra.",
@@ -5900,7 +5858,7 @@ window.EDIZIONI["2026-12-05-sera"] = {
   },
   {
    "id": "z82f270da",
-   "sez": "italia",
+   "sez": "prima",
    "titolo": "Cybersicurezza, l'Acn scrive a uffici pubblici e aziende: aggiornate la protezione",
    "orig": "IA, l’Agenzia per la cybersicurezza scrive a uffici pubblici e aziende: “Cambiate protezione”",
    "lead": "L'Agenzia per la cybersicurezza nazionale (Acn) ha scritto a uffici pubblici e aziende italiane chiedendo di aggiornare i sistemi di protezione dei dati, segnalando rischi legati all'intelligenza artificiale e ai futuri computer quantistici. Secondo Repubblica sono a rischio dati di aziende, cittadini e anche segreti di Stato. L'Agenzia ha indicato quattro raccomandazioni per accelerare il passaggio a nuovi sistemi di crittografia più sicuri. Lo riferisce la Repubblica.",
@@ -5938,7 +5896,9 @@ window.EDIZIONI["2026-12-05-sera"] = {
    ],
    "data": "5 dic",
    "ora": "12:37",
-   "uscita": "13"
+   "uscita": "13",
+   "sez_prima": "italia",
+   "riempimento": true
   },
   {
    "id": "zda6bbef3",
@@ -6757,30 +6717,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
    "uscita": "13"
   },
   {
-   "id": "zf66ccab3",
-   "sez": "spazio",
-   "titolo": "Gaia: la mappa di due miliardi di stelle rivela 23 buchi neri",
-   "orig": "Gaia: due miliardi di stelle e 23 buchi neri",
-   "lead": "L'Agenzia spaziale europea (ESA) ha rilasciato oltre 400 terabyte di dati dalla missione Gaia, che ha censito due miliardi di stelle e individuato 23 buchi neri nella Via Lattea, tra cui il più massiccio mai osservato, pari a 37 volte la massa del Sole. I nuovi dati includono anche un censimento di migliaia di pianeti giganti. La missione, secondo Focus, rappresenta una svolta nella mappatura della nostra galassia.",
-   "more": [
-    "Gaia è una missione dell'ESA lanciata nel 2013 con l'obiettivo di mappare con precisione le posizioni, i movimenti e le caratteristiche di miliardi di stelle della Via Lattea. I dati raccolti permettono agli astronomi di studiare la struttura della galassia, la sua evoluzione e di scoprire oggetti nascosti come i buchi neri, individuati attraverso l'effetto gravitazionale che esercitano sulle stelle vicine."
-   ],
-   "fonti": [
-    {
-     "n": "Focus",
-     "p": "IT",
-     "c": "Milano",
-     "u": "https://www.focus.it/scienza/spazio/due-miliardi-di-stelle-23-buchi-neri-e-un-mondo-con-due-soli-ecco-cosa-c-e-nel-nuovo-scrigno-di-gaia",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-05T12:00+01:00"
-    }
-   ],
-   "data": "5 dic",
-   "ora": "12:37",
-   "uscita": "13"
-  },
-  {
    "id": "z0d0fb459",
    "sez": "mondo",
    "titolo": "Ucraina, spesa record per deputati nel bilancio mentre mancano fondi per i soldati",
@@ -7315,6 +7251,33 @@ window.EDIZIONI["2026-12-05-sera"] = {
      "angolo": "",
      "atlas": "France",
      "t": "2026-12-05T06:22+00:00"
+    },
+    {
+     "n": "Le Figaro",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lefigaro.fr/nantes/c-est-dommage-que-ca-mobilise-autant-de-forces-de-l-ordre-ca-va-trop-loin-a-vannes-un-banquet-du-canon-francais-festif-mais-sous-haute-tension-20261205",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-05T19:05+01:00"
+    },
+    {
+     "n": "Libération",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.liberation.fr/societe/mobilisation-contre-le-canon-francais-a-vannes-on-est-la-parce-quon-ne-veut-pas-que-ce-genre-de-propos-violents-se-banalisent-20261205_4FNHPRD3WNHC3EQ2ZWDAWHVNHQ/",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-05T18:15+00:00"
+    },
+    {
+     "n": "Le Matin Algérie",
+     "p": "XX",
+     "c": "Algeri",
+     "u": "https://lematindalgerie.com/france-algerie-huit-passages-pour-comprendre-une-relation-sous-tension-ii/",
+     "angolo": "",
+     "atlas": "Algeria",
+     "t": "2026-12-04T17:29+00:00"
     }
    ],
    "data": "5 dic",
@@ -7655,6 +7618,15 @@ window.EDIZIONI["2026-12-05-sera"] = {
      "angolo": "",
      "atlas": "Dem. Rep. Congo",
      "t": "2026-12-05T11:06+00:00"
+    },
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261205-un-an-apr%C3%A8s-l-accord-de-paix-entre-le-rwanda-et-la-rdc-les-combats-se-poursuivent-dans-l-est",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-05T18:32+00:00"
     }
    ],
    "data": "5 dic",
@@ -7826,39 +7798,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
    "uscita": "13"
   },
   {
-   "id": "z7d32d4c4",
-   "sez": "mondo",
-   "titolo": "Bolivia, il presidente Paz: Achacollo, Zavaleta e Ferreira risponderanno davanti alla giustizia",
-   "orig": "Paz asegura que Achacollo, Zavaleta y Ferreira responderán ante la justicia",
-   "lead": "Il presidente boliviano Paz si è espresso sull'arresto dell'ex ministra dello Sviluppo Rurale Achacollo, nel caso «Fondioc», e sui procedimenti contro gli ex ministri della Difesa Zavaleta e Ferreira nel caso «Radares», assicurando che tutti risponderanno davanti alla giustizia. Lo riferisce Brújula Digital.",
-   "more": [
-    "In Bolivia diversi ex funzionari di governo sono coinvolti in inchieste giudiziarie legate a presunti casi di corruzione nella gestione di fondi pubblici e appalti, episodi che alimentano il dibattito politico interno sulla trasparenza delle amministrazioni precedenti."
-   ],
-   "fonti": [
-    {
-     "n": "Brújula Digital",
-     "p": "XX",
-     "c": "La Paz",
-     "u": "https://brujuladigital.net/politica/paz-asegura-que-achacollo-zavaleta-y-ferreira-responderan-ante-la-justicia",
-     "angolo": "",
-     "atlas": "Bolivia",
-     "t": "2026-12-04T21:05-04:00"
-    },
-    {
-     "n": "ABC Color",
-     "p": "XX",
-     "c": "Asunción",
-     "u": "https://www.abc.com.py/internacionales/2026/12/05/iran-asegura-que-no-se-doblegara-ante-eeuu-aunque-muera-de-hambre/",
-     "angolo": "",
-     "atlas": "Paraguay",
-     "t": "2026-12-05T11:20+00:00"
-    }
-   ],
-   "data": "5 dic",
-   "ora": "12:37",
-   "uscita": "13"
-  },
-  {
    "id": "zd05c65c9",
    "sez": "dibattito",
    "titolo": "Burundi, persistono violenze contro le donne nonostante alcuni progressi",
@@ -8018,7 +7957,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
   "z6a6f96a0": "La testata dà voce a ricercatori e sostenitori che chiedono più attenzione agli effetti negativi persistenti.",
   "ze65f61ec": "La testata evidenzia l'obiettivo di inclusione e accessibilità del nuovo giardino sensoriale.",
   "zb5146b26": "Orizzonte Scuola segnala l'incertezza sulla distribuzione dei posti e sull'utilità della specializzazione sostegno per i futuri concorsi.",
-  "zf66ccab3": "Focus sottolinea la portata rivoluzionaria dei nuovi dati per la mappa della Via Lattea.",
   "z0d0fb459": "Il Messaggero contrappone l'aumento di spesa per il Parlamento alla carenza di fondi per i militari.",
   "za2c94578": "L'Aiea fornisce un aggiornamento istituzionale e tecnico sulla situazione nucleare in Ucraina.",
   "za70997f4": "OndaRock riporta la rivelazione di Madonna emersa durante una conversazione con Sabrina Carpenter.",
@@ -8051,7 +7989,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
   "zec17faa0": "Il Philippine Daily Inquirer riporta l'episodio dal punto di vista della Guardia costiera filippina",
   "z815086f1": "Haaretz riporta la richiesta iraniana di garanzie e risarcimenti come condizione per il dialogo",
   "zf6c59b7a": "The Baltic Times riporta la posizione del governo lettone contraria all'accoglienza di migranti rilocati",
-  "z7d32d4c4": "Brújula Digital riporta le dichiarazioni del presidente sui procedimenti giudiziari in corso",
   "zd05c65c9": "Iwacu riporta un bilancio contrastato tra progressi locali e persistenza delle violenze",
   "z21a05503": "Folha de S.Paulo inquadra la proposta nel contesto delle tensioni diplomatiche tra Brasile e USA",
   "zc3942da6": "La Nación riporta i dati della Bolsa de Comercio di Rosario sulle riserve d'acqua insufficienti",
@@ -8103,7 +8040,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
   "z99364cb1": "Il Sole 24 Ore illustra l'attivazione della piattaforma informatica per le agevolazioni sul carburante agricolo nel Lazio.",
   "z250db6f3": "Egypt Independent evidenzia i dubbi sull'efficacia delle restrizioni commerciali statunitensi verso la tecnologia cinese.",
   "z91742559": "The Astana Times pone l'accento sull'impatto dei rischi geopolitici sulle decisioni dei mercati e degli investitori.",
-  "z2dbc6cc5": "Middle East Eye riporta l'allerta di sicurezza marittima diffusa dall'agenzia britannica vicino alle coste degli Emirati.",
   "zf3243857": "Euronews concentra l'attenzione sui danni economici e sui ritardi infrastrutturali sofferti dal settore energetico qatarino.",
   "z085bce0f": "Sarajevo Times sottolinea le trattative diplomatiche per espandere i collegamenti aerei diretti tra Sarajevo e la Francia.",
   "z6268c485": "Gabonreview valorizza l'impegno multilaterale per rafforzare la sicurezza dei bacini idrici condivisi in Africa centrale.",
@@ -8112,7 +8048,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
   "z007a4c9d": "ERR News rimarca l'impegno comune tra i governi baltici e Parigi a difesa della sicurezza europea.",
   "z2c370b5a": "Daily News Tanzania valorizza l'iniziativa di dialogo tra rappresentanti giovanili e funzionari governativi a Dodoma.",
   "zecb76e9b": "The Kyiv Independent e The Guardian mettono in rilievo la gravità dell'attacco contro famiglie radunate in piazza per le festività.",
-  "zcc9f7533": "The Moscow Times sottolinea la richiesta del Cremlino di trasparenza politica prima di modificare le trattative.",
   "z59617b46": "Hong Kong Free Press evidenzia la richiesta di intervento diplomatico statunitense per il caso del ricercatore arrestato.",
   "z33c122a0": "Agência Brasil mette a fuoco la copertura in diretta di una storica celebrazione del samba carioca.",
   "z6170dd2a": "The Hindu riporta le accuse del leader dell'opposizione sull'uso delle riforme istituzionali per fini di parte.",
@@ -8126,7 +8061,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
   "z970d6052": "La Tercera evidenzia la coincidenza temporale tra le dichiarazioni di Trump e il lancio di volantini sull'Avana.",
   "z0db7b05b": "FAZ mette in risalto le difficoltà delle difese aeree di Kiev dinanzi ai nuovi sistemi russi di puntamento.",
   "z4394b713": "Rai News mette in rilievo la versione ufficiale diramata dal Centro nucleare russo dopo le verifiche interne.",
-  "z7a0566a4": "Le testate mettono in rilievo lo scontro tra la dirigenza di Hezbollah e il governo centrale libanese.",
   "z32f5e4e6": "Rai News si concentra sull'annuncio economico della presidente del Consiglio in occasione dell'evento politico di partito.",
   "zdd17d443": "I quotidiani dell'America Latina evidenziano l'atto di violenza politica contro la leader oppositrice durante un evento religioso.",
   "zbce2938b": "Le testate internazionali sottolineano la convergenza delle due grandi aziende per proteggere la rete globale da attacchi informatici avanzati.",
@@ -8169,7 +8103,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
   "zd75efe7e": "L'emittente sottolinea la rimonta dell'Académica nella ripresa dopo lo svantaggio iniziale.",
   "zc239c85b": "Il quotidiano mette in rilievo i progressi registrati dalle autorità di Kiev nel contrasto alla corruzione sistemica.",
   "z34de00f4": "La rivista enfatizza il trasporto dei marsupiali come riserva alimentare viva durante le migrazioni marittime dell'antichità.",
-  "z3b88f565": "Il giornale evidenzia l'ingresso degli Emirati nel ristretto gruppo delle principali potenze della marina mercantile globale.",
   "z968a1a3c": "La pubblicazione mette in risalto il giro d'affari delle società che vendono metriche non dimostrate a migliaia di periodici.",
   "zec80a12e": "La testata pone l'accento sulla firma dell'intesa e sul supporto taiwanese alla formazione specialistica del personale medico del Belize.",
   "z3930cbc3": "Il quotidiano valorizza il ritrovamento e la pubblicazione dei documenti d'archivio del proprio fondatore.",
@@ -8200,7 +8133,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
   "z9821a01c": "Spazio all'alleanza commerciale e tecnologica a sostegno delle infrastrutture sportive ugandesi.",
   "z0bc92b54": "Rilievo concorde sull'allontanamento definitivo della minaccia di chiusura dei siti produttivi.",
   "z44ae2224": "Attenzione all'iniziativa diplomatica coordinata per allentare la crisi tra Stati Uniti e Iran.",
-  "zc8f65580": "Le cronache contrappongono il clima festoso del banchetto alle tensioni di piazza e all'ampio dispositivo di polizia.",
   "zca31c76b": "Sottolineata la straordinaria impresa sportiva e il nuovo primato cronometrico su ghiaccio.",
   "z7321caf5": "Luce sul messaggio di solidarietà e accoglienza portato dalla cantante nell'evento papale.",
   "zacfcb317": "Denuncia dell'indottrinamento e dell'impiego formativo bellico sui minori nei territori contesi.",
@@ -8246,9 +8178,10 @@ window.EDIZIONI["2026-12-05-sera"] = {
   "z1ec005b7": "La testata rumena evidenzia l'impatto delle decisioni comunitarie sul settore zootecnico nazionale.",
   "zad85acaf": "Il quotidiano montenegrino mette in guardia contro la precarizzazione del lavoro e il rischio di tagli occupazionali.",
   "zc2f17d6f": "Il quotidiano montenegrino segue gli sviluppi della vertenza giudiziaria tra privati e l'amministrazione comunale di Budva.",
-  "zcb90325e": "L'emittente francese traccia un bilancio critico sulla tenuta dell'accordo diplomatico a dodici mesi dalla sua sottoscrizione.",
   "z18f99648": "Il canale transalpino sottolinea l'impegno militare diretto della Francia nel rafforzamento della difesa della NATO sul fronte nord-orientale.",
-  "z4de74af5": "Il canale francese analizza le probabilità di successo dell'opposizione israeliana nel chiudere l'era politica guidata da Netanyahu."
+  "z4de74af5": "Il canale francese analizza le probabilità di successo dell'opposizione israeliana nel chiudere l'era politica guidata da Netanyahu.",
+  "zee8398d2": "ANSA riporta le accuse a carico di presidente, coordinatrice e operatrice della comunità.",
+  "z78cd11bb": "Al Jazeera sottolinea l'impatto sugli sfollati e i timori per la sicurezza in vista delle elezioni."
  },
  "contesti": {
   "z6c58d9b5": "Nei giorni scorsi la contea di Orange, in California, aveva votato per togliere il nome di John Wayne dall'aeroporto locale, a causa delle sue dichiarazioni razziste del 1971 riemerse di recente. La decisione aveva suscitato reazioni politiche, con Trump che aveva criticato la scelta della contea.",
@@ -8265,9 +8198,11 @@ window.EDIZIONI["2026-12-05-sera"] = {
   "z4394b713": "L'allarme è scattato all'interno della città chiusa di Sarov, storico cuore della ricerca atomica e dell'arsenale strategico di Mosca, a seguito di una violenta deflagrazione in uno dei laboratori. La riservatezza imposta dalle autorità russe aveva inizialmente alimentato timori di un possibile sabotaggio o di un raid con droni, portando analisti internazionali e agenzie a monitorare con estrema attenzione i parametri di sicurezza e le radiazioni del sito.",
   "zdd17d443": "Nelle settimane scorse le forze di opposizione venezuelane hanno continuato a denunciare restrizioni arbitrarie alla libertà di movimento e aggressioni fisiche ai danni di comizi e cortei organizzati per contestare la legittimità elettorale e la gestione del potere chavista.",
   "z0bc92b54": "Nelle scorse settimane le tensioni all'interno del gruppo tedesco erano aumentate a causa dei piani aziendali di riduzione delle spese operative. L'ipotesi ventilata di tagliare stabilimenti storici sul suolo nazionale aveva sollevato la mobilitazione dei sindacati e forti allarmi per la tenuta occupazionale nel settore manifatturiero.",
-  "z7a0566a4": "Nelle ultime settimane, il Libano ha registrato crescenti frizioni interne sul ruolo militare e politico di Hezbollah, indebolito dal conflitto con Israele e dalla perdita dei suoi vertici storici. La decisione delle autorità giudiziarie di aprire un fascicolo sul traffico di esplosivi ha innescato proteste dei sostenitori del gruppo sciita a Beirut. Di fronte alle pressioni dell'esecutivo e alle richieste di disarmo, il movimento ha deciso di serrare i ranghi sul piano istituzionale.",
   "z44ae2224": "Le persistenti ostilità a Gaza e il pericolo di un allargamento regionale del conflitto hanno spinto i principali attori arabi e musulmani a cercare canali di de-escalation tra Washington e Teheran. Qatar e Pakistan hanno avviato contatti diplomatici discreti per facilitare il dialogo e prevenire incidenti nel Golfo. L'incontro del gruppo R-4 al Doha Forum consolida un fronte comune per favorire il cessate il fuoco e stabilizzare l'area.",
-  "z26f421af": "Negli ultimi giorni è emerso un delicato caso di sicurezza nazionale negli Stati Uniti attorno al manager Huang. L'inchiesta riguarda la gestione negligente di dispositivi elettronici riservati lasciati incustoditi, mentre il dirigente frequentava una persona sospettata di essere una spia straniera. I verbali dell'audizione testimoniano le sue reticenze e l'affermazione di aver agito con un presunto via libera di Donald Trump."
+  "z26f421af": "Negli ultimi giorni è emerso un delicato caso di sicurezza nazionale negli Stati Uniti attorno al manager Huang. L'inchiesta riguarda la gestione negligente di dispositivi elettronici riservati lasciati incustoditi, mentre il dirigente frequentava una persona sospettata di essere una spia straniera. I verbali dell'audizione testimoniano le sue reticenze e l'affermazione di aver agito con un presunto via libera di Donald Trump.",
+  "zee8398d2": "Nei giorni scorsi sono emerse le prime indiscrezioni su un'indagine della magistratura relativa a una comunità per minori nel Brindisino, dove operatori e responsabili sono sospettati di aver gestito in modo illecito e violento i ragazzi affidati alla struttura. Le indagini, condotte da Carabinieri e Procura, si sono basate su testimonianze e riscontri interni, portando all'iscrizione nel registro degli indagati del presidente, della coordinatrice e di un'operatrice della comunità.",
+  "z0db7b05b": "Nelle ultime settimane la Russia ha intensificato gli attacchi missilistici e con drone contro le città ucraine e le infrastrutture energetiche, colpendo in piena stagione invernale centrali elettriche e impianti del riscaldamento con l'obiettivo di piegare la resistenza civile. Le autorità ucraine hanno denunciato vittime tra i civili e danni estesi, mentre i leader europei hanno più volte chiesto a Mosca di cessare i bombardamenti indiscriminati, minacciando nuove sanzioni e sollecitando indagini internazionali sui crimini di guerra.",
+  "z82f270da": "Da tempo gli esperti di sicurezza informatica avvertono che lo sviluppo dell'intelligenza artificiale e dei futuri computer quantistici renderà vulnerabili gli attuali sistemi di crittografia, esponendo dati sensibili di Stati, aziende e cittadini. L'Agenzia per la cybersicurezza nazionale ha monitorato questi scenari seguendo le linee guida internazionali sulla transizione verso algoritmi post-quantistici, elaborando raccomandazioni operative da diffondere a enti pubblici e imprese italiane per anticipare i rischi futuri."
  },
  "cronologie": {
   "z6c58d9b5": [
@@ -8454,20 +8389,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
     "Azienda e rappresentanze sindacali firmano l'intesa che garantisce la continuità di tutte le fabbriche tedesche."
    ]
   ],
-  "z7a0566a4": [
-   [
-    "Novembre 2024",
-    "Entrata in vigore dell'accordo di cessate il fuoco tra Israele e Hezbollah"
-   ],
-   [
-    "Inizio dicembre 2024",
-    "Il governo di Beirut trasmette alla magistratura il fascicolo sui carichi di esplosivi"
-   ],
-   [
-    "Giorni scorsi",
-    "Mobilitazioni di piazza dei sostenitori di Hezbollah a Beirut contro le misure governative"
-   ]
-  ],
   "z44ae2224": [
    [
     "Novembre 2024",
@@ -8494,6 +8415,52 @@ window.EDIZIONI["2026-12-05-sera"] = {
    [
     "Oggi",
     "Diffusione dei documenti ufficiali con i riferimenti al presunto benestare di Donald Trump"
+   ]
+  ],
+  "zee8398d2": [
+   [
+    "Settimane scorse",
+    "Avvio delle indagini su segnalazioni relative alla gestione della comunità"
+   ],
+   [
+    "Giorni scorsi",
+    "Raccolta di testimonianze dei minori ospitati e riscontri documentali"
+   ],
+   [
+    "5 dicembre",
+    "Iscrizione nel registro degli indagati di presidente, coordinatrice e operatrice"
+   ]
+  ],
+  "z0db7b05b": [
+   [
+    "Novembre",
+    "Nuova ondata di attacchi russi su reti elettriche ucraine"
+   ],
+   [
+    "Fine novembre",
+    "Blackout prolungati in diverse città ucraine durante l'inverno"
+   ],
+   [
+    "Inizio dicembre",
+    "Vertice Ue sulle sanzioni e sul sostegno militare a Kiev"
+   ],
+   [
+    "5 dicembre",
+    "Bruxelles denuncia possibili crimini di guerra russi"
+   ]
+  ],
+  "z82f270da": [
+   [
+    "Ultimi mesi",
+    "Studi internazionali sulla minaccia quantistica alla crittografia attuale"
+   ],
+   [
+    "Novembre",
+    "Acn elabora quattro raccomandazioni per la transizione crittografica"
+   ],
+   [
+    "5 dicembre",
+    "Invio della comunicazione a uffici pubblici e aziende italiane"
    ]
   ]
  },
@@ -8789,6 +8756,91 @@ window.EDIZIONI["2026-12-05-sera"] = {
     }
    ],
    "divergono": "Le testate scelgono angolazioni ampiamente diverse del medesimo evento. Dawn e Trend si focalizzano formalmente sul comunicato congiunto della riunione R-4 e sulla diplomazia multilaterale pakistana. The Express Tribune mette invece in primo piano il nodo difensivo e le polemiche sul dispiegamento di truppe pakistane in Arabia Saudita. PBS NewsHour inserisce la cornice nello scontro tra Stati Uniti e Iran, dando ampio risalto alle dichiarazioni di Araghchi e alle forti critiche dei leader internazionali verso Israele."
+  },
+  "z0db7b05b": {
+   "voci": [
+    {
+     "n": "FAZ",
+     "c": "Francoforte",
+     "p": "DE",
+     "t": "Articolo molto ampio sugli attacchi russi su Kiev: cita il ministro dell'Energia Shmyhal (40 attacchi in tre giorni), il sindaco Klitschko e analisti militari su drone 'Geran-5' con navigazione ottica 'Susanin'. Parla di Kiev come possibile 'terreno di test' per l'IA militare russa.",
+     "b": "a"
+    },
+    {
+     "n": "Rai News",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Giudizio parziale: solo titolo e occhiello disponibili. Riporta la dichiarazione dell'Alto rappresentante Ue Kaja Kallas su possibili 'crimini di guerra' russi.",
+     "b": "t"
+    },
+    {
+     "n": "Expresso das Ilhas",
+     "c": "Praia",
+     "p": "XX",
+     "t": "Si concentra sull'annuncio del ministro francese Barrot: dimezzamento dei visti turistici russi nel 2027 e controlli rafforzati su diplomatici, citato durante una visita a Narva, Estonia. Fonte: AFP.",
+     "b": "a"
+    },
+    {
+     "n": "la Repubblica",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Giudizio parziale: solo titolo e occhiello disponibili. Cita Kallas sui 'crimini di guerra' e un attacco drone a Zaporizhzhia con cinque feriti vicino a un albero di Natale, più l'annuncio francese sui visti.",
+     "b": "t"
+    }
+   ],
+   "divergono": "Le testate trattano aspetti diversi della stessa giornata di notizie: FAZ si concentra esclusivamente sulla situazione militare a Kiev e sulle nuove tecnologie dei drone russi, senza menzionare le accuse Ue di crimini di guerra. Expresso das Ilhas isola la misura francese sui visti, mentre la Repubblica la combina con l'accusa di Kallas e l'attacco a Zaporizhzhia, non citato da altre testate. Rai News e Repubblica sono leggibili solo parzialmente."
+  },
+  "z82f270da": {
+   "voci": [
+    {
+     "n": "la Repubblica",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Giudizio parziale: solo titolo e occhiello leggibili. Parla di un allarme dell'Agenzia per la cybersicurezza su dati a rischio per aziende, cittadini e 'segreti dello Stato', con quattro raccomandazioni.",
+     "b": "t"
+    },
+    {
+     "n": "ANSA",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Articolo esteso: riporta l'invito dell'Acn (citando il direttore Andrea Quacivi) ad adottare crittografia post-quantistica, richiamando l'allarme della Nsa americana sulla tattica 'harvest now, decrypt later' e dichiarazioni del ministro Crosetto sui rischi cyber. Elenca le quattro azioni raccomandate.",
+     "b": "a"
+    },
+    {
+     "n": "Rai News",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Giudizio parziale: solo titolo e occhiello disponibili. Riporta l'invito dell'Agenzia cyber a 'rafforzare i sistemi digitali' dopo precedenti allarmi, senza dettagli ulteriori.",
+     "b": "t"
+    }
+   ],
+   "divergono": "ANSA è la fonte più completa e aggiunge elementi assenti altrove: cita l'appello delle big tech americane (Apple, Google, OpenAI, Anthropic), le parole del ministro Crosetto sulla guerra ibrida e casi concreti come attacchi a Inps e alla catena del freddo in Europa. La Repubblica e Rai News, leggibili solo parzialmente, non permettono un confronto puntuale su questi dettagli."
+  },
+  "zbeebe3e0": {
+   "voci": [
+    {
+     "n": "Al Jazeera",
+     "c": "Doha",
+     "p": "QA",
+     "t": "Il primo articolo riporta l'appello del premier qatarino al dialogo come «coraggio dei saggi» e cita Guterres sulla «questione palestinese» e il rispetto del diritto di Teheran all'arricchimento. Dà spazio anche a Fidan (Turchia) e al ministro norvegese sul disimpegno USA. Resta la voce del Qatar su temi diplomatici generali.",
+     "b": "t"
+    },
+    {
+     "n": "Gulf News",
+     "c": "Dubai",
+     "p": "XX",
+     "t": "Articolo molto ampio e cronachistico, costruito per aggiornamenti successivi: riporta l'abbattimento di un F-16 USA vicino allo Stretto di Hormuz, attacchi Houthi contro Riyadh e Aramco, dichiarazioni di Araghchi che accusa Israele di essere «il fattore principale» della guerra. Cita fonti multiple: IRGC, UKMTO, coalizione saudita, Washington Post, Trump. Mescola il forum di Doha con cronaca militare in tempo reale.",
+     "b": "a"
+    },
+    {
+     "n": "Al Jazeera",
+     "c": "Doha",
+     "p": "QA",
+     "t": "Giudizio parziale: solo titolo e occhiello disponibili, che riferiscono l'idea del premier qatarino secondo cui la diplomazia richiede «coraggio» e non è segno di debolezza.",
+     "b": "t"
+    }
+   ],
+   "divergono": "Gulf News amplia enormemente il contesto, intrecciando il forum di Doha con eventi militari (abbattimento F-16, attacchi Houthi, sequestro di un drone navale, attacco a una petroliera), assenti nei testi di Al Jazeera forniti. Gulf News attribuisce ad Araghchi accuse dirette a Israele come responsabile della guerra, mentre Al Jazeera si concentra sull'appello generico al dialogo del premier qatarino senza menzionare accuse specifiche. Le fonti citate differiscono: Gulf News cita IRGC, UKMTO, coalizione saudita e Trump, mentre Al Jazeera cita solo Guterres, Fidan e il ministro norvegese Eide."
   }
  },
  "luoghi": {
@@ -8978,13 +9030,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
    "n": "Italia",
    "p": [
     "Italy"
-   ],
-   "pt": []
-  },
-  "zf66ccab3": {
-   "n": "Monaco",
-   "p": [
-    "Germany"
    ],
    "pt": []
   },
@@ -9207,13 +9252,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
    "n": "Riga",
    "p": [
     "Latvia"
-   ],
-   "pt": []
-  },
-  "z7d32d4c4": {
-   "n": "La Paz",
-   "p": [
-    "Bolivia"
    ],
    "pt": []
   },
@@ -9572,13 +9610,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
    ],
    "pt": []
   },
-  "z2dbc6cc5": {
-   "n": "Fujairah",
-   "p": [
-    "United Arab Emirates"
-   ],
-   "pt": []
-  },
   "zf3243857": {
    "n": "Doha",
    "p": [
@@ -9632,13 +9663,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
    "n": "Zaporizhzhia",
    "p": [
     "Ukraine"
-   ],
-   "pt": []
-  },
-  "zcc9f7533": {
-   "n": "Mosca",
-   "p": [
-    "Russia"
    ],
    "pt": []
   },
@@ -9732,13 +9756,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
    "n": "Sarov",
    "p": [
     "Russia"
-   ],
-   "pt": []
-  },
-  "z7a0566a4": {
-   "n": "Beirut",
-   "p": [
-    "Lebanon"
    ],
    "pt": []
   },
@@ -10032,13 +10049,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
    ],
    "pt": []
   },
-  "z3b88f565": {
-   "n": "Dubai",
-   "p": [
-    "United Arab Emirates"
-   ],
-   "pt": []
-  },
   "z968a1a3c": {
    "n": "Washington",
    "p": [
@@ -10245,13 +10255,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
    "n": "Doha",
    "p": [
     "Qatar"
-   ],
-   "pt": []
-  },
-  "zc8f65580": {
-   "n": "Vannes",
-   "p": [
-    "France"
    ],
    "pt": []
   },
@@ -10568,14 +10571,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
    ],
    "pt": []
   },
-  "zcb90325e": {
-   "n": "Repubblica Democratica del Congo orientale",
-   "p": [
-    "Dem. Rep. Congo",
-    "Rwanda"
-   ],
-   "pt": []
-  },
   "z18f99648": {
    "n": "Kose",
    "p": [
@@ -10589,13 +10584,27 @@ window.EDIZIONI["2026-12-05-sera"] = {
     "Israel"
    ],
    "pt": []
+  },
+  "zee8398d2": {
+   "n": "Brindisi",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z78cd11bb": {
+   "n": "Plateau State",
+   "p": [
+    "Nigeria"
+   ],
+   "pt": []
   }
  },
  "rilievo": {
   "z757831c4": 1,
   "ze19c009f": 1,
   "z8ed48061": 1,
-  "z82f270da": 2,
+  "z82f270da": 3,
   "zcff45beb": 1,
   "zda6bbef3": 1,
   "zdcef174c": 1,
@@ -10619,7 +10628,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
   "z6a6f96a0": 1,
   "ze65f61ec": 1,
   "zb5146b26": 1,
-  "zf66ccab3": 2,
   "z0d0fb459": 1,
   "za2c94578": 1,
   "za70997f4": 1,
@@ -10652,7 +10660,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
   "zec17faa0": 1,
   "z815086f1": 2,
   "zf6c59b7a": 1,
-  "z7d32d4c4": 1,
   "zd05c65c9": 1,
   "z21a05503": 1,
   "zc3942da6": 1,
@@ -10704,7 +10711,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
   "z99364cb1": 1,
   "z250db6f3": 1,
   "z91742559": 1,
-  "z2dbc6cc5": 1,
   "zf3243857": 1,
   "z085bce0f": 1,
   "z6268c485": 1,
@@ -10713,11 +10719,10 @@ window.EDIZIONI["2026-12-05-sera"] = {
   "z007a4c9d": 1,
   "z2c370b5a": 1,
   "zecb76e9b": 2,
-  "zcc9f7533": 1,
   "z59617b46": 1,
   "z33c122a0": 1,
   "z6170dd2a": 1,
-  "z24dda936": 1,
+  "z24dda936": 2,
   "ze12cec8f": 1,
   "z02c2d6a9": 1,
   "z5be210dd": 2,
@@ -10727,7 +10732,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
   "z970d6052": 1,
   "z0db7b05b": 2,
   "z4394b713": 2,
-  "z7a0566a4": 2,
   "z32f5e4e6": 1,
   "zdd17d443": 2,
   "zbce2938b": 2,
@@ -10746,7 +10750,7 @@ window.EDIZIONI["2026-12-05-sera"] = {
   "zb6909240": 1,
   "zd237d45d": 1,
   "zf815583c": 1,
-  "z37d7b5a3": 1,
+  "z37d7b5a3": 2,
   "zde190d6f": 1,
   "zd9861cf7": 1,
   "z29aa0b8f": 2,
@@ -10770,7 +10774,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
   "zd75efe7e": 1,
   "zc239c85b": 1,
   "z34de00f4": 1,
-  "z3b88f565": 1,
   "z968a1a3c": 1,
   "zec80a12e": 1,
   "z3930cbc3": 1,
@@ -10801,13 +10804,12 @@ window.EDIZIONI["2026-12-05-sera"] = {
   "z9821a01c": 1,
   "z0bc92b54": 1,
   "z44ae2224": 2,
-  "zc8f65580": 2,
   "zca31c76b": 2,
   "z7321caf5": 2,
   "zacfcb317": 2,
   "z8195bf6a": 2,
   "zeea4cfe6": 1,
-  "z49005fee": 1,
+  "z49005fee": 2,
   "z7606906e": 1,
   "z1a99f06a": 2,
   "zd59d1ee3": 1,
@@ -10828,7 +10830,7 @@ window.EDIZIONI["2026-12-05-sera"] = {
   "zf11c89d2": 1,
   "z26f421af": 2,
   "za6dbc00e": 2,
-  "z8c59565c": 1,
+  "z8c59565c": 2,
   "zf7300314": 1,
   "zd990d27c": 1,
   "zc13c029e": 1,
@@ -10847,9 +10849,10 @@ window.EDIZIONI["2026-12-05-sera"] = {
   "z1ec005b7": 1,
   "zad85acaf": 1,
   "zc2f17d6f": 1,
-  "zcb90325e": 1,
   "z18f99648": 1,
-  "z4de74af5": 1
+  "z4de74af5": 1,
+  "zee8398d2": 2,
+  "z78cd11bb": 1
  },
  "video": {},
  "pillole": []
