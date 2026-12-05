@@ -102,30 +102,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
    "uscita": "17"
   },
   {
-   "id": "zd010b2e7",
-   "sez": "mondo",
-   "titolo": "Forti piogge allagano oltre 22.000 tende nella Striscia di Gaza",
-   "orig": "Jerusalem Daily: 22,000 tents flooded in Gaza",
-   "lead": "Una violenta ondata di maltempo invernale ha colpito la Striscia di Gaza, provocando l'allagamento di oltre ventiduemila tende e rendendole completamente inabitabili. La situazione meteorologica avversa pone a grave rischio quasi un milione di sfollati palestinesi, esposti alle inondazioni e al fango nelle aree adibite a rifugio di emergenza lungo tutta la regione costiera. Il deterioramento delle condizioni atmosferiche ha aggravato le già estreme difficoltà quotidiane vissute dalle famiglie prive di ripari stabili. Lo riferisce Al Jazeera.",
-   "more": [
-    "Le infrastrutture idriche, fognarie e di smaltimento delle acque reflue nella Striscia di Gaza risultano gravemente compromesse o distrutte a causa del conflitto. Con l'arrivo della stagione invernale, le piogge intense trasformano rapidamente gli accampamenti improvvisati in acquitrini, aumentando in modo esponenziale il rischio di ipotermia e il contagio di malattie infettive tra la popolazione sfollata."
-   ],
-   "fonti": [
-    {
-     "n": "Al Jazeera",
-     "p": "QA",
-     "c": "Doha",
-     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/jerusalem-daily-22000-tents-flooded-in-gaza",
-     "angolo": "",
-     "atlas": "Qatar",
-     "t": "2026-12-05T14:15+00:00"
-    }
-   ],
-   "data": "5 dic",
-   "ora": "17:06",
-   "uscita": "17"
-  },
-  {
    "id": "zcc824b26",
    "sez": "mondo",
    "titolo": "Crisi senza precedenti a Gaza: i municipi dichiarano lo stato di disastro per il maltempo",
@@ -2357,37 +2333,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
    "riempimento": true
   },
   {
-   "id": "z2283ba6b",
-   "sez": "mondo",
-   "titolo": "Doha Forum, il premier del Qatar: «La diplomazia è coraggio, non debolezza»",
-   "orig": "Qatar’s PM says diplomacy requires courage not weakness at Doha Forum",
-   "lead": "All'apertura del Doha Forum, il primo ministro del Qatar ha difeso il valore del dialogo negoziale per risolvere le crisi internazionali, ribadendo l'impegno di mediazione tra Stati Uniti e Iran. Dal vertice, le Nazioni Unite hanno riaffermato che la pace regionale richiede la nascita dello Stato palestinese.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "Al Jazeera",
-     "p": "QA",
-     "c": "Doha",
-     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/qatars-pm-says-diplomacy-requires-courage-not-weakness-at-doha-forum",
-     "angolo": "",
-     "atlas": "Qatar",
-     "t": "2026-12-05T12:44+00:00"
-    },
-    {
-     "n": "Euronews",
-     "p": "XX",
-     "c": "Lione",
-     "u": "https://www.euronews.com/2026/12/05/qatar-and-partners-are-doing-everything-we-can-to-push-peace-process-as-doha-forum-opens",
-     "angolo": "",
-     "atlas": "",
-     "t": "2026-12-05T12:59+01:00"
-    }
-   ],
-   "data": "5 dic",
-   "ora": "17:06",
-   "uscita": "17"
-  },
-  {
    "id": "z757831c4",
    "sez": "economia",
    "titolo": "Il boss di Geely: la guerra dei prezzi delle auto elettriche cinesi arriva in Gran Bretagna",
@@ -2438,6 +2383,15 @@ window.EDIZIONI["2026-12-05-sera"] = {
      "angolo": "",
      "atlas": "Qatar",
      "t": "2026-12-05T10:54+00:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/jerusalem-daily-22000-tents-flooded-in-gaza",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-05T14:15+00:00"
     }
    ],
    "data": "5 dic",
@@ -4083,6 +4037,24 @@ window.EDIZIONI["2026-12-05-sera"] = {
      "angolo": "",
      "atlas": "United Arab Emirates",
      "t": "2026-12-05T06:44+04:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/qatars-pm-says-diplomacy-requires-courage-not-weakness-at-doha-forum",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-05T12:44+00:00"
+    },
+    {
+     "n": "Euronews",
+     "p": "XX",
+     "c": "Lione",
+     "u": "https://www.euronews.com/2026/12/05/qatar-and-partners-are-doing-everything-we-can-to-push-peace-process-as-doha-forum-opens",
+     "angolo": "",
+     "atlas": "",
+     "t": "2026-12-05T12:59+01:00"
     }
    ],
    "data": "5 dic",
@@ -4608,7 +4580,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
   "ze60678b4": "Al Jazeera evidenzia il passaggio dei tifosi inglesi a forme di azione diretta con il blocco materiale della squadra.",
   "z9928a595": "la Repubblica focalizza l'attenzione sulla nuova fase dell'indagine pavese che coinvolge i vertici del reparto scientifico dei Carabinieri.",
   "z44d645a8": "Al Jazeera rimarca l'appello della diplomazia di Teheran per una composizione diplomatica unitamente alla riaffermazione del diritto alla difesa.",
-  "zd010b2e7": "Al Jazeera documenta l'impatto distruttivo delle tempeste invernali sul sistema precario degli accampamenti dei rifugiati.",
   "zcc824b26": "L'agenzia ANSA richiama l'appello internazionale per la riapertura dei transiti e la mobilitazione dei Paesi limitrofi.",
   "zad52fe24": "Al Jazeera pone in primo piano il rischio concreto di un conflitto civile aperto a seguito della decisione statale sul disarmo.",
   "z2d3fe201": "BBC News mette a confronto le preoccupazioni degli investitori dell'industria tech con le valutazioni operative dei servizi di sicurezza.",
@@ -4675,8 +4646,7 @@ window.EDIZIONI["2026-12-05-sera"] = {
   "z2dc7d026": "Le Figaro analizza il confronto acceso tra Lisnard e Villepin sulle riforme dello Stato francese.",
   "z970d6052": "La Tercera evidenzia la coincidenza temporale tra le dichiarazioni di Trump e il lancio di volantini sull'Avana.",
   "z0db7b05b": "FAZ mette in risalto le difficoltà delle difese aeree di Kiev dinanzi ai nuovi sistemi russi di puntamento.",
-  "z4394b713": "Rai News mette in rilievo la versione ufficiale diramata dal Centro nucleare russo dopo le verifiche interne.",
-  "z2283ba6b": "Al Jazeera pone l'accento sulla rivendicazione del ruolo diplomatico qatariota nei principali dossier mediorientali."
+  "z4394b713": "Rai News mette in rilievo la versione ufficiale diramata dal Centro nucleare russo dopo le verifiche interne."
  },
  "contesti": {
   "z6c58d9b5": "Nei giorni scorsi la contea di Orange, in California, aveva votato per togliere il nome di John Wayne dall'aeroporto locale, a causa delle sue dichiarazioni razziste del 1971 riemerse di recente. La decisione aveva suscitato reazioni politiche, con Trump che aveva criticato la scelta della contea.",
@@ -5550,11 +5520,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
    ],
    "pt": []
   },
-  "zd010b2e7": {
-   "n": "Gaza",
-   "p": [],
-   "pt": []
-  },
   "zcc824b26": {
    "n": "Gaza",
    "p": [],
@@ -6023,13 +5988,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
     "Russia"
    ],
    "pt": []
-  },
-  "z2283ba6b": {
-   "n": "Doha",
-   "p": [
-    "Qatar"
-   ],
-   "pt": []
   }
  },
  "rilievo": {
@@ -6101,7 +6059,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
   "ze60678b4": 2,
   "z9928a595": 2,
   "z44d645a8": 1,
-  "zd010b2e7": 1,
   "zcc824b26": 1,
   "zad52fe24": 2,
   "z2d3fe201": 3,
@@ -6168,8 +6125,7 @@ window.EDIZIONI["2026-12-05-sera"] = {
   "z2dc7d026": 1,
   "z970d6052": 1,
   "z0db7b05b": 2,
-  "z4394b713": 2,
-  "z2283ba6b": 1
+  "z4394b713": 2
  },
  "video": {},
  "pillole": []
