@@ -1,1 +1,1 @@
-window.COLLEGAMENTI = Object.assign(window.COLLEGAMENTI||{}, {});
+window.COLLEGAMENTI = Object.assign(window.COLLEGAMENTI||{}, {"z6778b259":[["2026-12-04","zac1d3153","4 dic","Tiger Woods ultimo nel suo ritorno al golf dopo oltre due anni"],["2026-12-01-sera","z688583c4","1 dic","Golf: Tiger Woods torna alle gare e riflette sui cambiamenti del circuito LIV"]],"z99c7c438":[["2026-12-03-sera","zc38f72ee","3 dic","Nigeria, il presidente Tinubu sollecita azioni per l'economia creativa"]]});
