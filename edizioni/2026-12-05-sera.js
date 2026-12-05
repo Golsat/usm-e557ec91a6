@@ -101,22 +101,7 @@ window.EDIZIONI["2026-12-05-sera"] = {
      "angolo": "",
      "atlas": "Italy",
      "t": "2026-12-05T08:57+00:00"
-    }
-   ],
-   "data": "5 dic",
-   "ora": "12:37",
-   "uscita": "13"
-  },
-  {
-   "id": "z12df6788",
-   "sez": "italia",
-   "titolo": "Acn: 'Rafforzare i sistemi digitali protetti da crittografia'",
-   "orig": "Il richiamo dell'Agenzia nazionale: 'Rafforzare i sistemi digitali protetti da crittografia'",
-   "lead": "L'Agenzia per la cybersicurezza nazionale (Acn) ha invitato la pubblica amministrazione e le imprese italiane a rafforzare i sistemi digitali protetti da crittografia, davanti alle minacce poste dall'intelligenza artificiale e dai futuri computer quantistici. Lo riporta l'ANSA, secondo cui l'Agenzia ha sollecitato un'attivazione rapida per prevenire possibili insidie alla sicurezza dei dati. Lo riferisce l'ANSA.",
-   "more": [
-    "I computer quantistici potrebbero in futuro violare gli attuali sistemi di crittografia che proteggono dati sensibili. Per questo esperti e agenzie di sicurezza raccomandano di adottare per tempo algoritmi più resistenti, soprattutto per le infrastrutture pubbliche e strategiche."
-   ],
-   "fonti": [
+    },
     {
      "n": "ANSA",
      "p": "IT",
@@ -2249,7 +2234,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
   "ze19c009f": "Al Jazeera riporta l'allarme dell'Oms sulla diffusione della meningite nei campi allagati.",
   "z8ed48061": "Al Jazeera documenta l'impatto della guerra sull'istruzione degli studenti di Taiz.",
   "z82f270da": "Repubblica sottolinea il rischio per i segreti di Stato oltre che per aziende e cittadini.",
-  "z12df6788": "L'ANSA riporta l'appello dell'Agenzia a Pa e imprese per contrastare le insidie di IA e computer quantistici.",
   "zcff45beb": "Deutsche Welle riporta l'appello del ministro tedesco in vista del suo viaggio asiatico.",
   "zda6bbef3": "NPR descrive come le città stiano trattando i tagli al Medicaid come un'emergenza.",
   "zdcef174c": "NPR propone racconti personali legati alla festa di Hanukkah.",
@@ -2539,13 +2523,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
    "pt": []
   },
   "z82f270da": {
-   "n": "Roma",
-   "p": [
-    "Italy"
-   ],
-   "pt": []
-  },
-  "z12df6788": {
    "n": "Roma",
    "p": [
     "Italy"
@@ -2997,7 +2974,6 @@ window.EDIZIONI["2026-12-05-sera"] = {
   "ze19c009f": 1,
   "z8ed48061": 1,
   "z82f270da": 2,
-  "z12df6788": 2,
   "zcff45beb": 1,
   "zda6bbef3": 1,
   "zdcef174c": 1,
