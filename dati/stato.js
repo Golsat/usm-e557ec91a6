@@ -1,1 +1,1 @@
-window.STATO = {"giorno": "2026-12-06", "uscita": "17", "nome": "Aggiornamento delle 17", "fase": "in_corso", "dettaglio": "ondata 1 di 1", "notizie": 194, "agg": "2026-12-06T17:04:56+01:00", "prossima": "alle 20:00"};
+window.STATO = {"giorno": "2026-12-06", "uscita": "17", "nome": "Aggiornamento delle 17", "fase": "completata", "dettaglio": "", "notizie": 191, "agg": "2026-12-06T17:07:42+01:00", "prossima": "alle 20:00"};
