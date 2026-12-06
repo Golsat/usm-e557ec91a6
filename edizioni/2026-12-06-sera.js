@@ -104,30 +104,6 @@ window.EDIZIONI["2026-12-06-sera"] = {
    "uscita": "17"
   },
   {
-   "id": "z02405750",
-   "sez": "italia",
-   "titolo": "Draghi: l'Ue deve uscire dall'immobilismo",
-   "orig": "Ue, Draghi: “Uscire da immobilismo, vecchio mondo è scomparso ma la partita è ancora aperta”",
-   "lead": "L'ex premier Mario Draghi è intervenuto sul futuro dell'Unione Europea, sostenendo la necessità di superare l'attuale fase di immobilismo politico. Secondo Draghi, il vecchio assetto mondiale è ormai scomparso ma la partita per il nuovo ordine resta ancora apertissima. L'ex presidente della Bce ha aggiunto che i valori europei non vanno considerati una semplice eredità del passato, ma un progetto da costruire e difendere attivamente. Lo riferisce la Repubblica.",
-   "more": [
-    "Mario Draghi, ex presidente della Banca Centrale Europea e già premier italiano, ha guidato un rapporto sulla competitività europea commissionato dall'Unione Europea. Le sue analisi sono spesso considerate un riferimento nel dibattito sulle riforme economiche e politiche necessarie per rafforzare l'Ue in un contesto geopolitico in trasformazione."
-   ],
-   "fonti": [
-    {
-     "n": "la Repubblica",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.repubblica.it/economia/2026/12/06/news/ue_draghi_uscire_da_immobilismo_vecchio_mondo_e_scomparso_ma_la_partita_e_ancora_aperta-425776315/",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-06T12:01+00:00"
-    }
-   ],
-   "data": "6 dic",
-   "ora": "17:04",
-   "uscita": "17"
-  },
-  {
    "id": "z076dff01",
    "sez": "sport",
    "titolo": "Ceccon in crisi dopo l'ultimo posto ai mondiali di Pechino",
@@ -237,6 +213,24 @@ window.EDIZIONI["2026-12-06-sera"] = {
      "angolo": "",
      "atlas": "Iraq",
      "t": "2026-12-06T17:57+03:00"
+    },
+    {
+     "n": "Citizen Digital",
+     "p": "XX",
+     "c": "Nairobi",
+     "u": "https://citizen.digital/article/iran-says-women-can-have-motorbike-licences-must-wear-hijabs-n395172",
+     "angolo": "",
+     "atlas": "Kenya",
+     "t": "2026-12-06T15:34+00:00"
+    },
+    {
+     "n": "Prothom Alo (inglese)",
+     "p": "XX",
+     "c": "Dacca",
+     "u": "https://en.prothomalo.com/international/middle-east/63o2ieqoii",
+     "angolo": "",
+     "atlas": "Bangladesh",
+     "t": "2026-12-06T14:51+00:00"
     }
    ],
    "data": "6 dic",
@@ -813,7 +807,7 @@ window.EDIZIONI["2026-12-06-sera"] = {
   },
   {
    "id": "zf195f962",
-   "sez": "tech",
+   "sez": "mondo",
    "titolo": "Il produttore ucraino di drone che non si nasconde sottoterra",
    "orig": "Why this Ukrainian drone maker won’t go underground",
    "lead": "Il Kyiv Independent ha intervistato Oleksii Babenko, fondatore e amministratore delegato di Vyriy Industries, uno dei maggiori produttori ucraini di drone, sul modo in cui l'Ucraina si prepara a un nuovo inverno di attacchi russi. Babenko ha parlato dello sviluppo di drone capaci di contrastare i Shahed a propulsione jet e della riduzione della dipendenza dell'azienda da componenti cinesi. Lo riferisce The Kyiv Independent.",
@@ -1703,39 +1697,6 @@ window.EDIZIONI["2026-12-06-sera"] = {
    "uscita": "17"
   },
   {
-   "id": "zd47ddb2d",
-   "sez": "mondo",
-   "titolo": "Zelensky: \"Putin mostra chi detta l'agenda\" dopo l'esclusione dal G20",
-   "orig": "'Putin is showing who sets the agenda': Zelensky responds to G20 meeting snub",
-   "lead": "Il presidente ucraino Volodymyr Zelensky ha commentato a Newsmax la sua esclusione dall'incontro del G20 previsto per il 14-15 dicembre, affermando che Putin sta mostrando chi stabilisce l'agenda degli eventi internazionali. Zelensky ha detto che sarebbe stato pronto a incontrare Putin se fosse stato invitato alla riunione. Lo riferisce The Kyiv Independent.",
-   "more": [
-    "Il G20 riunisce le maggiori economie mondiali per discutere temi economici e politici globali. La partecipazione o esclusione di leader da questi vertici può avere un peso simbolico importante nei rapporti diplomatici, specialmente in un contesto di guerra come quello russo-ucraino."
-   ],
-   "fonti": [
-    {
-     "n": "The Kyiv Independent",
-     "p": "XX",
-     "c": "Kyiv",
-     "u": "https://kyivindependent.com/putin-is-showing-who-sets-the-agenda-zelensky-responds-to-g20-meeting-snub-2/",
-     "angolo": "",
-     "atlas": "Ukraine",
-     "t": "2026-12-06T14:32+00:00"
-    },
-    {
-     "n": "FrontPage Africa",
-     "p": "XX",
-     "c": "Monrovia",
-     "u": "https://frontpageafricaonline.com/history-at-the-un-once-on-the-councils-agenda-liberia-now-sets-it/",
-     "angolo": "",
-     "atlas": "Liberia",
-     "t": "2026-12-04T07:20+00:00"
-    }
-   ],
-   "data": "6 dic",
-   "ora": "17:04",
-   "uscita": "17"
-  },
-  {
    "id": "z05ec8699",
    "sez": "mondo",
    "titolo": "La Cina valuta con cautela un possibile incontro tra Trump e Kim Jong Un",
@@ -1888,37 +1849,6 @@ window.EDIZIONI["2026-12-06-sera"] = {
      "angolo": "",
      "atlas": "Costa Rica",
      "t": "2026-12-06T15:20+00:00"
-    }
-   ],
-   "data": "6 dic",
-   "ora": "17:04",
-   "uscita": "17"
-  },
-  {
-   "id": "z6213e327",
-   "sez": "mondo",
-   "titolo": "Iran: donne possono guidare moto con obbligo di hijab",
-   "orig": "Iran says women can have motorbike licences, must wear hijabs",
-   "lead": "L'Iran consente alle donne di ottenere la patente di guida per motociclette a condizione di rispettare quattro requisiti, incluso l'obbligo di indossare il velo conforme alle leggi religiose del paese. Lo riferisce Citizen Digital.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "Citizen Digital",
-     "p": "XX",
-     "c": "Nairobi",
-     "u": "https://citizen.digital/article/iran-says-women-can-have-motorbike-licences-must-wear-hijabs-n395172",
-     "angolo": "",
-     "atlas": "Kenya",
-     "t": "2026-12-06T15:34+00:00"
-    },
-    {
-     "n": "Prothom Alo (inglese)",
-     "p": "XX",
-     "c": "Dacca",
-     "u": "https://en.prothomalo.com/international/middle-east/63o2ieqoii",
-     "angolo": "",
-     "atlas": "Bangladesh",
-     "t": "2026-12-06T14:51+00:00"
     }
    ],
    "data": "6 dic",
@@ -2176,6 +2106,15 @@ window.EDIZIONI["2026-12-06-sera"] = {
      "angolo": "",
      "atlas": "Italy",
      "t": "2026-12-06T12:40+01:00"
+    },
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/economia/2026/12/06/news/ue_draghi_uscire_da_immobilismo_vecchio_mondo_e_scomparso_ma_la_partita_e_ancora_aperta-425776315/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-06T12:01+00:00"
     }
    ],
    "data": "6 dic",
@@ -3131,6 +3070,24 @@ window.EDIZIONI["2026-12-06-sera"] = {
      "angolo": "",
      "atlas": "Benin",
      "t": "2026-12-06T07:41+00:00"
+    },
+    {
+     "n": "The Kyiv Independent",
+     "p": "XX",
+     "c": "Kyiv",
+     "u": "https://kyivindependent.com/putin-is-showing-who-sets-the-agenda-zelensky-responds-to-g20-meeting-snub-2/",
+     "angolo": "",
+     "atlas": "Ukraine",
+     "t": "2026-12-06T14:32+00:00"
+    },
+    {
+     "n": "FrontPage Africa",
+     "p": "XX",
+     "c": "Monrovia",
+     "u": "https://frontpageafricaonline.com/history-at-the-un-once-on-the-councils-agenda-liberia-now-sets-it/",
+     "angolo": "",
+     "atlas": "Liberia",
+     "t": "2026-12-04T07:20+00:00"
     }
    ],
    "data": "6 dic",
@@ -3905,7 +3862,6 @@ window.EDIZIONI["2026-12-06-sera"] = {
   "zed0d2e88": "Al Jazeera riporta il numero dei feriti negli scontri in corso",
   "z11edc239": "Al Jazeera mette in evidenza le versioni contraddittorie fornite dall'Iran sull'episodio",
   "z4cef1fc6": "la Repubblica evidenzia le divisioni interne alla coalizione su Ucraina e Ponte sullo Stretto",
-  "z02405750": "la Repubblica riporta le dichiarazioni di Draghi sul futuro dell'Unione Europea",
   "z076dff01": "la Repubblica riporta le parole di autocritica di Ceccon dopo il risultato deludente",
   "z237665e9": "ANSA riporta la linea investigativa della Procura di Pavia sui rapporti del testimone",
   "zf5f0ac88": "Rai News riporta l'esito della gara e la composizione del podio",
@@ -3959,13 +3915,11 @@ window.EDIZIONI["2026-12-06-sera"] = {
   "z6f89420e": "Al Jazeera sottolinea le posizioni filo-israeliane della nuova ministra, mentre SVT Nyheter riporta l'episodio di sicurezza alla sua abitazione.",
   "z1088933e": "Vatican News e ANSA riportano l'appello del Papa per la protezione dei civili in Ucraina e gli aiuti a Gaza.",
   "z1d0a7eb5": "CBC News sottolinea il carattere record degli arrivi recenti nonostante la pericolosità della rotta.",
-  "zd47ddb2d": "The Kyiv Independent riporta la reazione di Zelensky alla propria esclusione dal vertice G20.",
   "z05ec8699": "NK News e South China Morning Post analizzano gli interessi cinesi dietro la visita di Kim Jong Un a Pechino.",
   "za0ac05e6": "VRT NWS evidenzia l'iniziativa come primo esempio di riconoscimento pubblico del percorso di integrazione a Geraardsbergen.",
   "z8dc9ade6": "La testata senegalese enfatizza l'impatto economico della riforma sui giovani migranti",
   "z0918ddfc": "Financial Times evidenzia il paradosso tra transizione energetica e logiche di mercato dell'industria fossile",
   "z020d0456": "Fox News enfatizza il presunto utilizzo militare di strutture civili da parte di Hamas",
-  "z6213e327": "Citizen Digital riporta il compromesso tra diritti di mobilità e vincoli religiosi imposti dalle normative iraniane",
   "ze8e0726b": "The Straits Times sottolinea le violazioni di diritti procedurali e le tensioni intorno al sistema di detenzione amministrativa",
   "ze87befef": "Cyprus Mail evidenzia l'impatto della minaccia informatica sulla supply chain portuale africana",
   "zeb0e6559": "Brújula Digital diffonde alert meteo per orientare la popolazione locale",
@@ -4521,13 +4475,6 @@ window.EDIZIONI["2026-12-06-sera"] = {
    ],
    "pt": []
   },
-  "z02405750": {
-   "n": "Roma",
-   "p": [
-    "Italy"
-   ],
-   "pt": []
-  },
   "z076dff01": {
    "n": "Pechino",
    "p": [
@@ -4893,13 +4840,6 @@ window.EDIZIONI["2026-12-06-sera"] = {
    ],
    "pt": []
   },
-  "zd47ddb2d": {
-   "n": "Kyiv",
-   "p": [
-    "Ukraine"
-   ],
-   "pt": []
-  },
   "z05ec8699": {
    "n": "Pechino",
    "p": [
@@ -4933,13 +4873,6 @@ window.EDIZIONI["2026-12-06-sera"] = {
    "n": "Gaza",
    "p": [
     "Palestine"
-   ],
-   "pt": []
-  },
-  "z6213e327": {
-   "n": "Iran",
-   "p": [
-    "Iran"
    ],
    "pt": []
   },
@@ -5055,7 +4988,6 @@ window.EDIZIONI["2026-12-06-sera"] = {
   "zed0d2e88": 1,
   "z11edc239": 1,
   "z4cef1fc6": 1,
-  "z02405750": 1,
   "z076dff01": 1,
   "z237665e9": 1,
   "zf5f0ac88": 1,
@@ -5109,13 +5041,11 @@ window.EDIZIONI["2026-12-06-sera"] = {
   "z6f89420e": 2,
   "z1088933e": 2,
   "z1d0a7eb5": 1,
-  "zd47ddb2d": 1,
   "z05ec8699": 1,
   "za0ac05e6": 1,
   "z8dc9ade6": 1,
   "z0918ddfc": 1,
   "z020d0456": 1,
-  "z6213e327": 1,
   "ze8e0726b": 1,
   "ze87befef": 1,
   "zeb0e6559": 1,
