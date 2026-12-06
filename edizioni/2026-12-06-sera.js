@@ -3,6 +3,749 @@ window.EDIZIONI["2026-12-06-sera"] = {
  "tipo": "sera",
  "news": [
   {
+   "id": "z08f57c9a",
+   "sez": "prima",
+   "titolo": "Zelensky accusa Trump di volerlo escludere dal G20, mentre Putin insiste sui suoi obiettivi",
+   "orig": "Zelensky accusa Trump. “Non mi vuole al G20”",
+   "lead": "Il presidente ucraino Volodymyr Zelensky ha accusato Donald Trump di non volerlo al vertice del G20. Nel contempo, il presidente russo Vladimir Putin ha rivendicato che la Russia supererà le sfide attuali non solo sul campo di battaglia e raggiungerà tutti i propri risultati prefissati nell'invasione dell'Ucraina.",
+   "more": [
+    "Mentre sul piano diplomatico emergono indiscrezioni riguardo a discussioni europee su un possibile quadro negoziale con revoca graduale delle sanzioni, i leader continuano a confrontarsi duramente sulle condizioni di partecipazione ai forum globali e sulla futura risoluzione del conflitto."
+   ],
+   "fonti": [
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/esteri/2026/12/06/news/zelensky_accusa_trump_g20_putin_guerra_continua-425776833/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-06T17:55+00:00"
+    },
+    {
+     "n": "la Repubblica – Esteri",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/esteri/2026/12/06/news/zelensky_accusa_trump_g20_putin_guerra_continua-425776833/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-06T19:56+01:00"
+    }
+   ],
+   "data": "6 dic",
+   "ora": "20:20",
+   "uscita": "sera",
+   "sez_prima": "mondo",
+   "riempimento": true
+  },
+  {
+   "id": "z440b156e",
+   "sez": "mondo",
+   "titolo": "Pakistan, attacco al cantiere di Reko Diq: il ministro accusa i servizi segreti indiani",
+   "orig": "'RAW was the mastermind': Naqvi says India behind attack on Reko Diq mining project camp",
+   "lead": "Il ministro dell'Interno pachistano Mohsin Naqvi ha accusato l'agenzia d'intelligence indiana RAW di aver pianificato l'attacco contro il campo minerario di Reko Diq. L'attentato, condotto con duemila chili di esplosivo militare su un veicolo, ha provocato la morte di un militare, cinque civili e tre stranieri.",
+   "more": [
+    "Naqvi ha sostenuto che l'India utilizzi il territorio afghano per destabilizzare il Belucistan, mettendo in guardia la comunità internazionale dal rischio di gravi attentati e annunciando che Islamabad chiederà ai membri del Consiglio di Sicurezza dell'ONU di bandire l'Esercito di Liberazione del Belucistan."
+   ],
+   "fonti": [
+    {
+     "n": "Dawn",
+     "p": "XX",
+     "c": "Karachi",
+     "u": "https://www.dawn.com/news/2049428/raw-was-the-mastermind-naqvi-says-india-behind-attack-on-reko-diq-mining-project-camp",
+     "angolo": "",
+     "atlas": "Pakistan",
+     "t": "2026-12-06T23:03+05:00"
+    },
+    {
+     "n": "The Express Tribune",
+     "p": "XX",
+     "c": "Karachi",
+     "u": "https://tribune.com.pk/story/2644202/raw-directly-involved-in-planning-reko-diq-attack-says-naqvi",
+     "angolo": "",
+     "atlas": "Pakistan",
+     "t": "2026-12-06T10:49+05:00"
+    }
+   ],
+   "data": "6 dic",
+   "ora": "20:20",
+   "uscita": "sera"
+  },
+  {
+   "id": "z1a0e3350",
+   "sez": "mondo",
+   "titolo": "Ghana, la Chiesa presbiteriana esorta il presidente Mahama a ignorare le profezie sul terzo mandato",
+   "orig": "Ignore third-term prophecies, Presby Moderator tells Mahama",
+   "lead": "Il moderatore della Chiesa presbiteriana del Ghana, Abraham Nana Opare Kwakye, ha esortato il presidente John Dramani Mahama a ignorare gli inviti di alcuni pastori a cercare un terzo mandato presidenziale. Il leader religioso lo ha invitato a concentrarsi unicamente sulla conclusione del proprio mandato.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "3News",
+     "p": "XX",
+     "c": "Accra",
+     "u": "https://3news.com/news/politics/presby-moderator-mahama-third-term-prophecies",
+     "angolo": "",
+     "atlas": "Ghana",
+     "t": "2026-12-06T18:02+00:00"
+    },
+    {
+     "n": "MyJoyOnline",
+     "p": "XX",
+     "c": "Accra",
+     "u": "https://www.myjoyonline.com/it-is-not-of-god-presby-moderator-tells-mahama-to-ignore-wrong-third-term-prophecies/",
+     "angolo": "",
+     "atlas": "Ghana",
+     "t": "2026-12-06T16:06+00:00"
+    }
+   ],
+   "data": "6 dic",
+   "ora": "20:20",
+   "uscita": "sera"
+  },
+  {
+   "id": "zd2e29d2e",
+   "sez": "mondo",
+   "titolo": "Guyana Francese, rimpatriate otto spoglie di antenati indigeni kali'na e arawak",
+   "orig": "Guyane : la restitution des ancêtres kali’nas et arawaks « n’est pas la fin d’un long processus », mais le début d’un combat pour la reconnaissance des peuples autochtones",
+   "lead": "Otto spoglie di nativi americani kali'na e arawak sono state declassate dalle collezioni del Musée de l'Homme e rimpatriate in Guyana Francese per essere inumate secondo la tradizione. Per i leader delle comunità autoctone, la restituzione rappresenta una tappa verso un più ampio riconoscimento politico e dei loro diritti storici.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Le Monde",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lemonde.fr/politique/article/2026/12/06/guyane-la-restitution-des-ancetres-kali-nas-et-arawaks-n-est-pas-la-fin-d-un-long-processus-mais-le-debut-d-un-combat-pour-la-reconnaissance-des-peuples-autochtones_6818838_823448.html",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-06T17:13+01:00"
+    },
+    {
+     "n": "Le Figaro",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lefigaro.fr/actualite-france/le-deni-et-le-tabou-restent-tres-puissants-un-an-apres-le-debut-du-scandale-du-periscolaire-le-combat-des-familles-continue-20261206",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-06T19:30+01:00"
+    }
+   ],
+   "data": "6 dic",
+   "ora": "20:20",
+   "uscita": "sera"
+  },
+  {
+   "id": "z51b018db",
+   "sez": "mondo",
+   "titolo": "Sorteggio Euro 2028: le avversarie della Germania si conosceranno dopo la Nations League",
+   "orig": "Auslosung der EM-Qualifikation: Warum Deutschlands Gegner erst Ende März feststehen",
+   "lead": "I gironi di qualificazione per Euro 2028 sono stati sorteggiati, ma la Germania e le altre nazionali di prima fascia conosceranno i loro avversari definitivi solo alla fine di marzo. La composizione precisa dipenderà infatti dall'esito dei quarti di finale di Nations League previsti a fine marzo.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Der Spiegel",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.spiegel.de/sport/fussball/auslosung-der-em-qualifikation-warum-deutschlands-gegner-erst-ende-maerz-feststehen-a-d47a30ec-6230-4e44-932e-487f4b03f2fc#ref=rss",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-06T19:01+01:00"
+    },
+    {
+     "n": "FAZ",
+     "p": "DE",
+     "c": "Francoforte",
+     "u": "https://www.faz.net/aktuell/sport/fussball/em-qualifikation-auf-das-dfb-team-warten-wales-oder-die-tuerkei-201750313.html",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-06T18:08+00:00"
+    }
+   ],
+   "data": "6 dic",
+   "ora": "20:20",
+   "uscita": "sera"
+  },
+  {
+   "id": "zac49c802",
+   "sez": "mondo",
+   "titolo": "Lituania, il Forum per i diritti umani denuncia ostacoli e insicurezza per i minori transgender",
+   "orig": "Ekspertė: visuomenės nuostatos translyčiams vaikams kuria nesaugią erdvę",
+   "lead": "In Lituania non è regolamentata alcuna transizione medica per minori tranne il blocco ormonale della pubertà, che i medici tendono comunque a evitare di prescrivere. Secondo il Forum nazionale per i diritti umani, le famiglie incontrano gravi difficoltà anche nelle scuole per ottenere il riconoscimento del nome d'elezione. Lo riferisce LRT.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "LRT",
+     "p": "XX",
+     "c": "Vilnius",
+     "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3127389/eksperte-visuomenes-nuostatos-translyciams-vaikams-kuria-nesaugia-erdve",
+     "angolo": "",
+     "atlas": "Lithuania",
+     "t": "2026-12-06T20:40+02:00"
+    }
+   ],
+   "data": "6 dic",
+   "ora": "20:20",
+   "uscita": "sera"
+  },
+  {
+   "id": "zc86be51b",
+   "sez": "mondo",
+   "titolo": "Spagna, aereo leggero con tre persone a bordo precipita in mare al largo della Galizia",
+   "orig": "Prie Ispanijos krantų į jūrą nukrito lengvasis lėktuvas su trimis žmonėmis",
+   "lead": "I soccorsi spagnoli sono intervenuti per cercare un aereo leggero precipitato in mare al largo della costa della Galizia, nella parte nord-occidentale della Spagna. A bordo del velivolo si trovavano tre persone al momento dell'incidente, secondo quanto comunicato dalle autorità locali. Lo riferisce LRT.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "LRT",
+     "p": "XX",
+     "c": "Vilnius",
+     "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3136132/prie-ispanijos-krantu-i-jura-nukrito-lengvasis-lektuvas-su-trimis-zmonemis",
+     "angolo": "",
+     "atlas": "Lithuania",
+     "t": "2026-12-06T20:11+02:00"
+    }
+   ],
+   "data": "6 dic",
+   "ora": "20:20",
+   "uscita": "sera"
+  },
+  {
+   "id": "z5e0807b5",
+   "sez": "salute",
+   "titolo": "Sindrome alfa-gal: aumentano le diagnosi dell'allergia alla carne rossa provocata da zecche",
+   "orig": "The quest to understand a tick-borne allergy to red meat",
+   "lead": "Le diagnosi di sindrome alfa-gal, un'allergia alla carne rossa potenzialmente letale trasmessa dalle punture di zecca, continuano a crescere in modo rilevante. Nonostante le indagini scientifiche avviate dopo la comparsa della patologia, molti meccanismi biologici della patologia restano tuttora inspiegati dai ricercatori. Lo riferisce PBS NewsHour.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "PBS NewsHour",
+     "p": "US",
+     "c": "Arlington",
+     "u": "https://www.pbs.org/newshour/health/the-quest-to-understand-a-tick-borne-allergy-to-red-meat",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-06T13:55-05:00"
+    }
+   ],
+   "data": "6 dic",
+   "ora": "20:20",
+   "uscita": "sera"
+  },
+  {
+   "id": "zbbeda44a",
+   "sez": "salute",
+   "titolo": "Nauru impone il test dell'HIV agli arrivi dalle Fiji, l'OMS si oppone",
+   "orig": "WHO warns against mandatory HIV testing for Pacific travellers",
+   "lead": "L'Organizzazione Mondiale della Sanità si è espressa contro l'obbligo dei test per l'HIV imposti ai viaggiatori nel Pacifico. La presa di posizione dell'agenzia ONU segue l'ordinanza sanitaria introdotta da Nauru il primo dicembre, che prevede test obbligatori per chiunque arrivi nel Paese provenendo dalle isole Fiji. Lo riferisce RNZ.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "RNZ",
+     "p": "XX",
+     "c": "Wellington",
+     "u": "https://www.rnz.co.nz/news/pacific/3057993/who-warns-against-mandatory-hiv-testing-for-pacific-travellers",
+     "angolo": "",
+     "atlas": "New Zealand",
+     "t": "2026-12-07T07:44+13:00"
+    }
+   ],
+   "data": "6 dic",
+   "ora": "20:20",
+   "uscita": "sera"
+  },
+  {
+   "id": "z426eb052",
+   "sez": "mondo",
+   "titolo": "Isole Marianne Settentrionali, l'ex governatore Ralph Torres torna in carica dopo il ballottaggio",
+   "orig": "Former CNMI governor returns to office after runoff victory",
+   "lead": "L'ex governatore Ralph Torres ha vinto il ballottaggio ed è tornato alla guida delle Isole Marianne Settentrionali. La sua rielezione avviene in una fase complessa per il territorio statunitense, impegnato a risanare la propria economia a seguito della distruzione causata da diversi tifoni quest'anno. Lo riferisce RNZ.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "RNZ",
+     "p": "XX",
+     "c": "Wellington",
+     "u": "https://www.rnz.co.nz/news/pacific/3057994/former-cnmi-governor-returns-to-office-after-runoff-victory",
+     "angolo": "",
+     "atlas": "New Zealand",
+     "t": "2026-12-07T07:42+13:00"
+    }
+   ],
+   "data": "6 dic",
+   "ora": "20:20",
+   "uscita": "sera"
+  },
+  {
+   "id": "zd118c8f6",
+   "sez": "mondo",
+   "titolo": "Nuova Zelanda, allarme per la distribuzione illegale di bustine di nicotina ad Auckland",
+   "orig": "‘Vaping crisis 2.0’ fears as nicotine pouches appear to be sold illegally",
+   "lead": "Un'inchiesta di RNZ ha rivelato la presunta distribuzione illegale di sacchetti di nicotina da un ufficio di Auckland, alimentando i timori di una nuova ondata legata alle dipendenze simile alla crisi dello svapo. Le autorità neozelandesi hanno precisato che tale attività commerciale non rispetta le norme di legge. Lo riferisce RNZ.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "RNZ",
+     "p": "XX",
+     "c": "Wellington",
+     "u": "https://www.rnz.co.nz/news/health/3055874/vaping-crisis-2-point-0-fears-as-nicotine-pouches-appear-to-be-sold-illegally",
+     "angolo": "",
+     "atlas": "New Zealand",
+     "t": "2026-12-07T07:05+13:00"
+    }
+   ],
+   "data": "6 dic",
+   "ora": "20:20",
+   "uscita": "sera"
+  },
+  {
+   "id": "z14052344",
+   "sez": "mondo",
+   "titolo": "Grecia, scontri e lanci di lacrimogeni a Salonicco al corteo per Alexis Grigoropoulos",
+   "orig": "Θεσσαλονίκη: Ένταση μετά το τέλος της πορείας για την επέτειο της δολοφονίας Γρηγορόπουλου",
+   "lead": "Alcuni manifestanti hanno incendiato cassonetti e lanciato razzi contro la polizia, che ha risposto impiegando gas lacrimogeni, rendendo necessario l'intervento delle forze antincendio per estinguere i roghi. Lo riferisce ERT News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "ERT News",
+     "p": "XX",
+     "c": "Atene",
+     "u": "https://www.ertnews.gr/ert3/thessaloniki-entasi-meta-to-telos-tis-poreias-gia-tin-epeteio-tis-dolofonias-grigoropoulou/",
+     "angolo": "",
+     "atlas": "Greece",
+     "t": "2026-12-06T18:37+00:00"
+    },
+    {
+     "n": "ERT News",
+     "p": "XX",
+     "c": "Atene",
+     "u": "https://www.ertnews.gr/eidiseis/xiliades-stous-dromous-me-synthima-ayti-i-nyxta-einai-tou-aleksi-gia-tin-epeteio-dolofonias-tou-grigoropoulou/",
+     "angolo": "",
+     "atlas": "Greece",
+     "t": "2026-12-06T18:13+00:00"
+    }
+   ],
+   "data": "6 dic",
+   "ora": "20:20",
+   "uscita": "sera"
+  },
+  {
+   "id": "z192d6fdb",
+   "sez": "mondo",
+   "titolo": "Leone XIV alla parrocchia di Sant'Eligio: camminare insieme per far fiorire i deserti",
+   "orig": "Pope Leo at Rome Parish: Walking together to make the deserts of the city bloom",
+   "lead": "Durante la sua terza visita pastorale d'Avvento a Roma, Papa Leone XIV ha fatto tappa nella parrocchia di Sant'Eligio, a est della capitale. Davanti alla comunità locale, il Papa ha rivolto un appello a prendersi cura delle persone più vulnerabili e a trasformare ogni desolazione in solidarietà e giustizia. Lo riferisce Vatican News (inglese).",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Vatican News (inglese)",
+     "p": "XX",
+     "c": "Città del Vaticano",
+     "u": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-walking-together-to-make-the-deserts-of-the-city-bloom.html",
+     "angolo": "",
+     "atlas": "Vatican",
+     "t": "2026-12-06T18:00+01:00"
+    },
+    {
+     "n": "Vatican News (italiano)",
+     "p": "XX",
+     "c": "Città del Vaticano",
+     "u": "https://www.vaticannews.va/it/papa/news/2026-12/leone-xiv-sant-eligio-parrocchia-avvento-roma-periferia-lunghezz.html",
+     "angolo": "",
+     "atlas": "Vatican",
+     "t": "2026-12-06T17:21+01:00"
+    }
+   ],
+   "data": "6 dic",
+   "ora": "20:20",
+   "uscita": "sera"
+  },
+  {
+   "id": "zcf034dd4",
+   "sez": "mondo",
+   "titolo": "Papa Leone a Sant'Eligio: abbraccio a 4 mila fedeli nella periferia di Roma",
+   "orig": "Leone a Sant'Eligio, la parrocchia dove nessuno è lasciato \"fuori\" o \"da solo\"",
+   "lead": "Papa Leone XIV ha visitato la parrocchia di Sant'Eligio nella periferia orientale di Roma, accolto da circa quattromila fedeli radunati sotto due tensostrutture. Il Pontefice ha incontrato malati, bambini e volontari, sottolineando l'importanza di non lasciare nessuno indietro in contesti periferici spesso privi dei servizi essenziali per la comunità. Lo riferisce Vatican News (italiano).",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Vatican News (italiano)",
+     "p": "XX",
+     "c": "Città del Vaticano",
+     "u": "https://www.vaticannews.va/it/papa/news/2026-12/papa-leone-xiv-visita-pastorale-parrocchia-sant-eligio.html",
+     "angolo": "",
+     "atlas": "Vatican",
+     "t": "2026-12-06T18:30+01:00"
+    },
+    {
+     "n": "Vatican News (inglese)",
+     "p": "XX",
+     "c": "Città del Vaticano",
+     "u": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-rome-parish-advent-young-people-council-peace-elderly.html",
+     "angolo": "",
+     "atlas": "Vatican",
+     "t": "2026-12-06T18:24+01:00"
+    }
+   ],
+   "data": "6 dic",
+   "ora": "20:20",
+   "uscita": "sera"
+  },
+  {
+   "id": "z4e68a8c9",
+   "sez": "mondo",
+   "titolo": "Fiji: la Commissione giudiziaria sollecita maggiore sicurezza per i corpi di reato",
+   "orig": "JSC calls for tighter security in court exhibit rooms",
+   "lead": "La Commissione per i servizi giudiziari delle Fiji ha sollecitato l'adozione di misure di sicurezza più rigorose nei locali dei tribunali destinati alla conservazione dei reperti probatori. Durante la riunione conclusiva del 2026, l'organismo ha ribadito la necessità di custodire adeguatamente le prove giudiziarie per garantirne l'integrità. Lo riferisce FBC News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "FBC News",
+     "p": "XX",
+     "c": "Suva",
+     "u": "https://www.fbcnews.com.fj/news/jsc-calls-for-tighter-security-in-court-exhibit-rooms/",
+     "angolo": "",
+     "atlas": "Fiji",
+     "t": "2026-12-06T18:07+00:00"
+    }
+   ],
+   "data": "6 dic",
+   "ora": "20:20",
+   "uscita": "sera"
+  },
+  {
+   "id": "z5a470ca0",
+   "sez": "mondo",
+   "titolo": "Fiji: nuova legge frena le dimissioni del personale militare essenziale",
+   "orig": "New military law tightens rules on resignations",
+   "lead": "Il Parlamento delle Fiji ha approvato una riforma legislativa che impone severe restrizioni alle dimissioni dei membri delle forze armate impiegati in ruoli strategici. In base al nuovo provvedimento, il personale in servizio permanente potrà essere obbligato a rimanere nei ranghi militari fino a due anni dopo aver presentato la rinuncia. Lo riferisce FBC News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "FBC News",
+     "p": "XX",
+     "c": "Suva",
+     "u": "https://www.fbcnews.com.fj/news/new-military-law-tightens-rules-on-resignations/",
+     "angolo": "",
+     "atlas": "Fiji",
+     "t": "2026-12-06T18:06+00:00"
+    }
+   ],
+   "data": "6 dic",
+   "ora": "20:20",
+   "uscita": "sera"
+  },
+  {
+   "id": "zbef9f0e7",
+   "sez": "mondo",
+   "titolo": "Guerra in Ucraina: raid delle forze di Kiev su fabbrica di esplosivi russa",
+   "orig": "Ukraine war latest: Ukraine strikes key Russian explosives factory, military arsenal in Nizhny Novgorod",
+   "lead": "Lo Stato Maggiore ucraino ha confermato di aver colpito una fabbrica strategica di esplosivi e un deposito di munizioni nella regione russa di Nižnij Novgorod. Fonti di Kiev segnalano inoltre raid contro impianti chimici nell'oblast di Tver e sabotaggi partigiani alla rete elettrica di una base militare in Crimea. Lo riferisce The Kyiv Independent.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "The Kyiv Independent",
+     "p": "XX",
+     "c": "Kyiv",
+     "u": "https://kyivindependent.com/ukraine-war-latest-ukraine-strikes-key-russian-explosives-factory-military-arsenal-in-nizhny-novgorod/",
+     "angolo": "",
+     "atlas": "Ukraine",
+     "t": "2026-12-06T17:46+00:00"
+    }
+   ],
+   "data": "6 dic",
+   "ora": "20:20",
+   "uscita": "sera"
+  },
+  {
+   "id": "z0a788121",
+   "sez": "salute",
+   "titolo": "Nigeria: l'Ncdc avverte che la sensibilizzazione sull'antibiotico-resistenza non basta",
+   "orig": "AMR awareness won’t suffice without access to healthcare – NCDC",
+   "lead": "Il Centro per il controllo delle malattie della Nigeria ha avvertito che le campagne informative sull'antibiotico-resistenza risulteranno inefficaci senza investimenti nell'accesso alle cure mediche. Per l'agenzia sanitaria, promuovere la consapevolezza pubblica deve andare di pari passo con strutture sanitarie in grado di consentire diagnosi corrette e trattamenti adeguati. Lo riferisce Premium Times.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Premium Times",
+     "p": "XX",
+     "c": "Abuja",
+     "u": "https://www.premiumtimesng.com/news/top-news/930519-amr-awareness-wont-suffice-without-access-to-healthcare-ncdc.html",
+     "angolo": "",
+     "atlas": "Nigeria",
+     "t": "2026-12-06T17:31+00:00"
+    }
+   ],
+   "data": "6 dic",
+   "ora": "20:20",
+   "uscita": "sera"
+  },
+  {
+   "id": "zec7907a8",
+   "sez": "ambiente",
+   "titolo": "Nigeria: il governatore dello Stato di Jigawa promette il recupero della diga di Dagwalo",
+   "orig": "Jigawa governor pledges to rehabilitate Dagwalo Dam next year to boost irrigation",
+   "lead": "Il governatore dello Stato nigeriano di Jigawa ha annunciato che nel corso del prossimo anno verrà completata la riabilitazione della diga di Dagwalo per potenziare i sistemi d'irrigazione. Il progetto mira ad aumentare la produttività del settore agricolo locale e a migliorare le condizioni economiche delle comunità rurali. Lo riferisce Premium Times.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Premium Times",
+     "p": "XX",
+     "c": "Abuja",
+     "u": "https://www.premiumtimesng.com/promoted/930516-jigawa-governor-pledges-to-rehabilitate-dagwalo-dam-next-year-to-boost-irrigation.html",
+     "angolo": "",
+     "atlas": "Nigeria",
+     "t": "2026-12-06T17:25+00:00"
+    }
+   ],
+   "data": "6 dic",
+   "ora": "20:20",
+   "uscita": "sera"
+  },
+  {
+   "id": "zeeb4f557",
+   "sez": "mondo",
+   "titolo": "Nigeria: il candidato Adebayo promette istruzione gratuita e benzina calmierata",
+   "orig": "2027: Despite court ruling on SDP ticket, Adebayo promises free education, N200 petrol",
+   "lead": "In vista delle elezioni generali del 2027 in Nigeria, il leader politico Adewole Adebayo ha promesso istruzione gratuita e benzina a prezzo calmierato durante un incontro a Jalingo, nello Stato di Taraba. L'annuncio programmatico giunge nonostante le recenti controversie legali sulla leadership interna del partito Sdp. Lo riferisce Premium Times.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Premium Times",
+     "p": "XX",
+     "c": "Abuja",
+     "u": "https://www.premiumtimesng.com/news/top-news/930512-2027-despite-court-ruling-on-sdp-ticket-adebayo-promises-free-education-n200-petrol.html",
+     "angolo": "",
+     "atlas": "Nigeria",
+     "t": "2026-12-06T16:25+00:00"
+    }
+   ],
+   "data": "6 dic",
+   "ora": "20:20",
+   "uscita": "sera"
+  },
+  {
+   "id": "z9586208c",
+   "sez": "mondo",
+   "titolo": "Sudafrica: l'Anc perde consensi e si apre una fase d'incertezza politica",
+   "orig": "ANALYSIS: The ANC is losing its grip — and South African politics is changing",
+   "lead": "La tenuta della coalizione di governo in Sudafrica appare sempre più precaria a causa del progressivo indebolimento dell'African National Congress. L'instabilità nelle amministrazioni metropolitane, il possibile riavvicinamento con il movimento di Jacob Zuma e le tensioni sulla futura successione interna stanno ridefinendo gli equilibri politici nazionali. Lo riferisce Daily Maverick.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Daily Maverick",
+     "p": "XX",
+     "c": "Città del Capo",
+     "u": "https://www.dailymaverick.co.za/article/2026-12-06-the-anc-is-losing-its-grip-and-south-african-politics-is-changing/",
+     "angolo": "",
+     "atlas": "South Africa"
+    }
+   ],
+   "data": "",
+   "ora": "20:20",
+   "uscita": "sera"
+  },
+  {
+   "id": "z9d616136",
+   "sez": "mondo",
+   "titolo": "Sudafrica: l'iniziativa Estelle's Buckets combatte la fame infantile durante le vacanze",
+   "orig": "BUCKETS OF NUTRITION: ‘Estelle’s Buckets’ help Missionvale families weather holiday hunger as R580 grant falls short",
+   "lead": "Nel distretto di Missionvale, l'iniziativa solidale Estelle's Buckets offre pacchi di generi alimentari a famiglie vulnerabili per contrastare l'aumento della malnutrizione infantile durante le vacanze scolastiche. I sussidi statali da 580 rand risultano insufficienti a coprire i bisogni primari una volta interrotte le mense scolastiche ordinarie. Lo riferisce Daily Maverick.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Daily Maverick",
+     "p": "XX",
+     "c": "Città del Capo",
+     "u": "https://www.dailymaverick.co.za/article/2026-12-06-estelles-buckets-help-missionvale-families-weather-holiday-hunger-as-r580-grant-falls-short/",
+     "angolo": "",
+     "atlas": "South Africa"
+    }
+   ],
+   "data": "",
+   "ora": "20:20",
+   "uscita": "sera"
+  },
+  {
+   "id": "z3491bb9d",
+   "sez": "mondo",
+   "titolo": "Sudafrica: la nuova amministrazione di Nelson Mandela Bay punta a risolvere la crisi burocratica",
+   "orig": "BIG DECISIONS: New Nelson Mandela Bay mayor aims to cut ties with suspended city manager",
+   "lead": "Il nuovo sindaco di Nelson Mandela Bay, Retief Odendaal, ha annunciato l'intenzione di chiudere la sospensione triennale della direttrice municipale Noxolo Nqwazi, costata finora 8 milioni di rand. La nuova coalizione al governo locale considera la nomina dei vertici amministrativi un passo decisivo per migliorare i servizi pubblici essenziali. Lo riferisce Daily Maverick.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Daily Maverick",
+     "p": "XX",
+     "c": "Città del Capo",
+     "u": "https://www.dailymaverick.co.za/article/2026-12-06-new-nelson-mandela-bay-mayor-aims-to-cut-ties-with-suspended-city-manager/",
+     "angolo": "",
+     "atlas": "South Africa"
+    }
+   ],
+   "data": "",
+   "ora": "20:20",
+   "uscita": "sera"
+  },
+  {
+   "id": "zf26f8d68",
+   "sez": "mondo",
+   "titolo": "Sudafrica: respinto il ricorso dell'ex ufficiale Paul Scheepers, si avvicina il carcere",
+   "orig": "FRONTS AND FAKES: Convicted ex-cop Paul Scheepers, who debugged DA cellphones, faces jail as court rejects challenge",
+   "lead": "In Sudafrica la magistratura ha respinto il tentativo dell'ex ufficiale d'intelligence Paul Scheepers di far riesaminare le condanne a suo carico per frode e riciclaggio di denaro. Scheepers, coinvolto in una vicenda decennale legata a presunte attività d'intercettazione politica, si trova ora a un passo dalla condanna definitiva al carcere. Lo riferisce Daily Maverick.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Daily Maverick",
+     "p": "XX",
+     "c": "Città del Capo",
+     "u": "https://www.dailymaverick.co.za/article/2026-12-06-convicted-ex-cop-paul-scheepers-who-debugged-da-cellphones-faces-jail-as-court-rejects-challenge/",
+     "angolo": "",
+     "atlas": "South Africa"
+    }
+   ],
+   "data": "",
+   "ora": "20:20",
+   "uscita": "sera"
+  },
+  {
+   "id": "zcabef0c4",
+   "sez": "mondo",
+   "titolo": "Sudan: oltre 50 mila famiglie sfollate nello Stato del Nilo Azzurro",
+   "orig": "Emergency Lawyers: ‘50,000 families displaced in Sudan’s Blue Nile state’",
+   "lead": "Oltre cinquantamila nuclei familiari sono stati costretti ad abbandonare le proprie abitazioni in quattro diverse località dello Stato del Nilo Azzurro, nel sud del Sudan. A denunciare la drammatica ondata di sfollamenti e l'aggravarsi della crisi umanitaria è stato il comitato indipendente degli Avvocati di emergenza. Lo riferisce Dabanga.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Dabanga",
+     "p": "XX",
+     "c": "Amsterdam",
+     "u": "https://www.dabangasudan.org/en/all-news/article/emergency-lawyers-50000-families-displaced-in-sudans-blue-nile-state",
+     "angolo": "",
+     "atlas": "Sudan",
+     "t": "2026-12-06T17:12+00:00"
+    }
+   ],
+   "data": "6 dic",
+   "ora": "20:20",
+   "uscita": "sera"
+  },
+  {
+   "id": "z70ed932d",
+   "sez": "economia",
+   "titolo": "Romania: fondi Ue prioritari per stimolare le fusioni volontarie dei comuni",
+   "orig": "Noi măsuri de stimulare a comasărilor voluntare ale comunelor. Guvernul vrea să le asigure acces preferențial la fonduri UE",
+   "lead": "Il governo romeno intende garantire l'accesso preferenziale ai fondi dell'Unione europea per le località che scelgono la fusione volontaria. Lo ha dichiarato il ministro degli Investimenti e dei Progetti europei Alexandru-Mihai Ghigiu, confermando contatti avviati con la Commissione europea per il prossimo quadro di bilancio comunitario. Lo riferisce HotNews.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "HotNews",
+     "p": "XX",
+     "c": "Bucarest",
+     "u": "https://hotnews.ro/noi-masuri-de-stimulare-a-comasarilor-voluntare-ale-comunelor-guvernul-vrea-sa-le-asigure-acces-preferential-la-fonduri-ue-2424011",
+     "angolo": "",
+     "atlas": "Romania",
+     "t": "2026-12-06T18:51+00:00"
+    }
+   ],
+   "data": "6 dic",
+   "ora": "20:20",
+   "uscita": "sera"
+  },
+  {
+   "id": "zb8ceee46",
+   "sez": "mondo",
+   "titolo": "Marinaio romeno ferito dopo l'attacco a una petroliera negli Emirati Arabi",
+   "orig": "Marinar român rănit după ce petrolierul „Andromeda” a fost lovit de un proiectil într-un port din Emirate. Precizările MAE",
+   "lead": "Un membro dell'equipaggio di nazionalità romena è rimasto ferito a bordo della petroliera Andromeda, colpita da un proiettile mentre si trovava all'ancora vicino al porto di Fujairah, negli Emirati Arabi Uniti. L'imbarcazione era impegnata in operazioni di carico nel Golfo di Oman prima dell'impatto. Lo riferisce HotNews.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "HotNews",
+     "p": "XX",
+     "c": "Bucarest",
+     "u": "https://hotnews.ro/marinar-roman-ranit-dupa-ce-petrolierul-andromeda-a-fost-lovit-de-un-proiectil-intr-un-port-din-emirate-precizarile-mae-2423994",
+     "angolo": "",
+     "atlas": "Romania",
+     "t": "2026-12-06T18:10+00:00"
+    }
+   ],
+   "data": "6 dic",
+   "ora": "20:20",
+   "uscita": "sera"
+  },
+  {
+   "id": "z93607735",
+   "sez": "mondo",
+   "titolo": "Ucraina, Zelensky avverte: la Russia prepara raid per causare un blackout totale",
+   "orig": "Zelenski se teme că Rusia vrea să provoace un blackout în întreaga Ucraină",
+   "lead": "La Russia sta preparando nuovi bombardamenti per paralizzare la rete logistica ed energetica ucraina e provocare un blackout generale durante le festività natalizie. L'allarme è stato lanciato domenica dal presidente ucraino Volodymyr Zelensky, mentre proseguono i timori per la tenuta delle infrastrutture civili sottoposte a costanti raid aerei. Lo riferisce HotNews.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "HotNews",
+     "p": "XX",
+     "c": "Bucarest",
+     "u": "https://hotnews.ro/zelenski-se-teme-ca-rusia-vrea-sa-provoace-un-blackout-in-intreaga-ucraina-2423993",
+     "angolo": "",
+     "atlas": "Romania",
+     "t": "2026-12-06T18:09+00:00"
+    },
+    {
+     "n": "The Kyiv Independent",
+     "p": "XX",
+     "c": "Kyiv",
+     "u": "https://kyivindependent.com/ukraine-destroyed-29-russian-warplanes-in-2026-zelensky-says/",
+     "angolo": "",
+     "atlas": "Ukraine",
+     "t": "2026-12-06T16:05+00:00"
+    }
+   ],
+   "data": "6 dic",
+   "ora": "20:20",
+   "uscita": "sera"
+  },
+  {
+   "id": "zc5379615",
+   "sez": "mondo",
+   "titolo": "Romania, mozione di sfiducia contro il ministro della Difesa per i missili all'Ucraina",
+   "orig": "AUR depune moțiune simplă împotriva ministrului Apărării. Subiectul rachetelor Patriot livrate către Ucraina, printre reproșurile care i se aduc lui Oprea",
+   "lead": "Il partito romeno di opposizione AUR ha annunciato una mozione parlamentare contro il ministro della Difesa Ştefan-Radu Oprea, chiedendone le dimissioni. La forza politica contesta in particolare le dichiarazioni relative a una possibile fornitura di missili Patriot all'Ucraina e i ritardi accumulati nell'ammodernamento dei sistemi difensivi nazionali. Lo riferisce HotNews.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "HotNews",
+     "p": "XX",
+     "c": "Bucarest",
+     "u": "https://hotnews.ro/aur-depune-motiune-simpla-impotriva-ministrului-apararii-subiectul-rachetelor-patriot-livrate-catre-ucraina-printre-reprosurile-care-i-se-aduc-lui-oprea-2423967",
+     "angolo": "",
+     "atlas": "Romania",
+     "t": "2026-12-06T17:46+00:00"
+    }
+   ],
+   "data": "6 dic",
+   "ora": "20:20",
+   "uscita": "sera"
+  },
+  {
+   "id": "z68912125",
+   "sez": "mondo",
+   "titolo": "Groenlandia, il piano segreto della Guerra Fredda per missili nucleari sotto il ghiaccio",
+   "orig": "Planul bizar al SUA de a construi o bază uriașă de rachete nucleare în calota glaciară a Groenlandei. Danemarca nu a știut nimic",
+   "lead": "Negli anni della Guerra Fredda gli Stati Uniti avviarono la costruzione di una base militare sotterranea nella calotta glaciale della Groenlandia, con l'obiettivo di ospitare rampe di lancio per missili nucleari all'insaputa della Danimarca. Le tecnologie sviluppate allora vengono ora riesaminate per l'esplorazione spaziale. Lo riferisce HotNews.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "HotNews",
+     "p": "XX",
+     "c": "Bucarest",
+     "u": "https://hotnews.ro/planul-bizar-al-sua-de-a-construi-o-baza-uriasa-de-rachete-nucleare-in-calota-glaciara-a-groenlandei-danemarca-nu-a-stiut-nimic-2423211",
+     "angolo": "",
+     "atlas": "Romania",
+     "t": "2026-12-06T17:34+00:00"
+    }
+   ],
+   "data": "6 dic",
+   "ora": "20:20",
+   "uscita": "sera"
+  },
+  {
    "id": "zf5325c32",
    "sez": "prima",
    "titolo": "Chuck Schumer lascerà il Senato degli Stati Uniti al termine del mandato nel 2028",
@@ -107,39 +850,6 @@ window.EDIZIONI["2026-12-06-sera"] = {
    "riempimento": true
   },
   {
-   "id": "z74709cf0",
-   "sez": "sport",
-   "titolo": "Qualificazioni a Euro 2028: l'Italia pesca Bosnia, Albania, Finlandia e Andorra",
-   "orig": "L’Italia ritrova la Bosnia nelle qualificazioni Euro 2028. Nel girone Albania, Finlandia e Andorra",
-   "lead": "Il sorteggio svoltosi a Belfast ha definito il girone dell'Italia per le qualificazioni al campionato europeo di calcio del 2028. La nazionale azzurra ritroverà la Bosnia ed Erzegovina, avversaria recente negli spareggi, e dovrà affrontare anche Albania, Finlandia e Andorra. Il cammino della selezione italiana inizierà nel mese di marzo. Il sorteggio in Irlanda del Nord ha consentito all'Italia di evitare alcune delle formazioni più insidiose collocate nelle fasce inferiori, tra cui spiccavano Svezia e Svizzera.",
-   "more": [
-    "I campionati europei di calcio del 2028 si svolgeranno nel Regno Unito e in Irlanda. La fase di qualificazione raggruppa le nazionali continentali in gironi all'italiana con gare di andata e ritorno."
-   ],
-   "fonti": [
-    {
-     "n": "la Repubblica",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.repubblica.it/sport/calcio/nazionale/2026/12/06/news/italia_bosnia_albania_finlandia_andorra_girone_qualificazione_europei-425776881/",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-06T18:20+00:00"
-    },
-    {
-     "n": "Rai News",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.rainews.it/articoli/ultimora/qualificazioni-euro2028-il-girone-dellitalia-f19209cf-6bf6-4ae2-abe1-29994579c9a0.html",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-06T18:07+00:00"
-    }
-   ],
-   "data": "6 dic",
-   "ora": "20:07",
-   "uscita": "sera"
-  },
-  {
    "id": "ze9183696",
    "sez": "prima",
    "titolo": "Mario Draghi ad Amburgo: \"L'Europa resta fragile a causa della sua inazione\"",
@@ -240,6 +950,33 @@ window.EDIZIONI["2026-12-06-sera"] = {
      "angolo": "",
      "atlas": "Qatar",
      "t": "2026-12-06T18:38+00:00"
+    },
+    {
+     "n": "Iran International",
+     "p": "XX",
+     "c": "Londra (in esilio)",
+     "u": "https://www.iranintl.com/202612066469",
+     "angolo": "",
+     "atlas": "Iran",
+     "t": "2026-12-06T18:30+00:00"
+    },
+    {
+     "n": "MIA (inglese)",
+     "p": "XX",
+     "c": "Skopje",
+     "u": "https://mia.mk/story/%D1%82%D0%BE%D1%82%D0%B5%D0%BD%D1%85%D0%B5%D0%BC-%D0%B8-%D0%B0%D1%80%D1%81%D0%B5%D0%BD%D0%B0%D0%BB-%D1%80%D0%B5%D0%BC%D0%B8%D0%B7%D0%B8%D1%80%D0%B0%D0%B0-%D0%B2%D0%BE-%D0%B4%D0%B5%D1%80%D0%B1%D0%B8%D1%82%D0%BE-%D0%BD%D0%B0-%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B5%D0%BD-%D0%BB%D0%BE%D0%BD%D0%B4%D0%BE%D0%BD",
+     "angolo": "",
+     "atlas": "Macedonia",
+     "t": "2026-12-06T19:59+01:00"
+    },
+    {
+     "n": "Rai News",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.rainews.it/articoli/ultimora/serie-a-14-turno-lazio-atalanta-2-2-0eae8499-46e1-4c84-af4d-1d33825677c1.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-06T16:10+00:00"
     }
    ],
    "data": "6 dic",
@@ -264,30 +1001,6 @@ window.EDIZIONI["2026-12-06-sera"] = {
      "angolo": "",
      "atlas": "Italy",
      "t": "2026-12-06T18:08+01:00"
-    }
-   ],
-   "data": "6 dic",
-   "ora": "20:07",
-   "uscita": "sera"
-  },
-  {
-   "id": "z9a18cf8b",
-   "sez": "sport",
-   "titolo": "Serie A: pareggio per 2-2 tra Lazio e Atalanta all'Olimpico nel quattordicesimo turno",
-   "orig": "Serie A, 14° turno: Lazio-Atalanta 2-2",
-   "lead": "Allo stadio Olimpico la Lazio ha pareggiato 2-2 in rimonta contro l'Atalanta nell'incontro valido per la quattordicesima giornata del campionato di Serie A. I biancocelesti, che hanno riabbracciato i propri sostenitori sugli spalti, non sono riusciti a completare il sorpasso sulla formazione orobica guidata dall'ex tecnico Maurizio Sarri, mancando l'opportunità di allungare in graduatoria prima della sfida del derby cittadino. Il confronto ha regalato diverse emozioni e ha visto le due formazioni dividersi la posta in palio al termine dei novanta minuti. Lo riferisce Rai News.",
-   "more": [
-    "Il campionato di Serie A vive attorno alla quattordicesima giornata una fase cruciale con una classifica molto corta nelle prime posizioni a ridosso della pausa invernale."
-   ],
-   "fonti": [
-    {
-     "n": "Rai News",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.rainews.it/articoli/ultimora/serie-a-14-turno-lazio-atalanta-2-2-0eae8499-46e1-4c84-af4d-1d33825677c1.html",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-06T16:10+00:00"
     }
    ],
    "data": "6 dic",
@@ -467,6 +1180,15 @@ window.EDIZIONI["2026-12-06-sera"] = {
      "angolo": "",
      "atlas": "Singapore",
      "t": "2026-12-07T01:25+08:00"
+    },
+    {
+     "n": "HotNews",
+     "p": "XX",
+     "c": "Bucarest",
+     "u": "https://hotnews.ro/un-avion-guvernamental-al-sua-tocmai-a-aterizat-la-moscova-cine-a-efectuat-in-trecut-o-astfel-de-vizita-neanuntata-2424007",
+     "angolo": "",
+     "atlas": "Romania",
+     "t": "2026-12-06T18:35+00:00"
     }
    ],
    "data": "6 dic",
@@ -608,6 +1330,24 @@ window.EDIZIONI["2026-12-06-sera"] = {
      "angolo": "",
      "atlas": "eSwatini",
      "t": "2026-12-06T16:42+00:00"
+    },
+    {
+     "n": "MIA (inglese)",
+     "p": "XX",
+     "c": "Skopje",
+     "u": "https://mia.mk/story/%D0%B2%D0%BE-%D0%B2%D0%B5%D0%BB%D0%B8%D0%BA%D0%B0-%D0%B1%D1%80%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D1%98%D0%B0-%D0%B7%D0%B0-%D0%B5%D0%B4%D0%B5%D0%BD-%D0%B4%D0%B5%D0%BD-%D0%BF%D1%80%D0%B5%D0%BA%D1%83-%D0%BB%D0%B0%D0%BC%D0%B0%D0%BD%D1%88-%D0%BF%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%B3%D0%BD%D0%B0%D0%BB%D0%B5-823-%D0%BC%D0%B8%D0%B3%D1%80%D0%B0%D0%BD%D1%82%D0%B8",
+     "angolo": "",
+     "atlas": "Macedonia",
+     "t": "2026-12-06T18:33+01:00"
+    },
+    {
+     "n": "ERT News",
+     "p": "XX",
+     "c": "Atene",
+     "u": "https://www.ertnews.gr/eidiseis/diethni/europol-eksarthrothike-kykloma-diakinisis-metanaston-sti-magxi/",
+     "angolo": "",
+     "atlas": "Greece",
+     "t": "2026-12-06T18:38+00:00"
     }
    ],
    "data": "6 dic",
@@ -1086,7 +1826,7 @@ window.EDIZIONI["2026-12-06-sera"] = {
   },
   {
    "id": "z8e87f81f",
-   "sez": "prima",
+   "sez": "mondo",
    "titolo": "Ligue des champions CAF, pareggi e sconfitte nella seconda giornata dei gironi",
    "orig": "Ligue des champions : l’Espérance dévoile son onze de départ face au FC Nouadhibou",
    "lead": "Nel fine settimana si sono disputate le gare della seconda giornata della fase a gironi della Ligue des champions africana. L'Espérance Sportive de Tunis ha comunicato la propria formazione iniziale per la sfida contro i mauritani del FC Nouadhibou. In Camerun, La Colombe du Sud ha conquistato il suo primo punto nel girone pareggiando contro la formazione tanzaniana del Simba SC. A Conakry, i guineani dell'Horoya AC hanno invece subito una pesante sconfitta casalinga, cedendo per 3-0 davanti agli egiziani del Pyramids FC.",
@@ -1150,9 +1890,7 @@ window.EDIZIONI["2026-12-06-sera"] = {
    ],
    "data": "6 dic",
    "ora": "20:07",
-   "uscita": "sera",
-   "sez_prima": "mondo",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "zf7a804fc",
@@ -2786,6 +3524,60 @@ window.EDIZIONI["2026-12-06-sera"] = {
      "angolo": "",
      "atlas": "Croatia",
      "t": "2026-12-06T17:50+00:00"
+    },
+    {
+     "n": "Vijesti",
+     "p": "XX",
+     "c": "Podgorica",
+     "u": "https://www.vijesti.me/sport/fudbal/840004/sokoli-se-vracaju-u-belfast-crna-gora-sa-holandijom-ili-portugalom-sjevernom-irskom-luksemburgom-i-litvanijom",
+     "angolo": "",
+     "atlas": "Montenegro",
+     "t": "2026-12-06T17:30+01:00"
+    },
+    {
+     "n": "RTÉ News",
+     "p": "XX",
+     "c": "Dublino",
+     "u": "https://www.rte.ie/sport/soccer/2026/1206/1601887-ireland-to-face-spain-or-france-in-euro-2028-qualifiers/",
+     "angolo": "",
+     "atlas": "Ireland",
+     "t": "2026-12-06T17:47+00:00"
+    },
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/sport/calcio/nazionale/2026/12/06/news/italia_bosnia_albania_finlandia_andorra_girone_qualificazione_europei-425776881/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-06T18:20+00:00"
+    },
+    {
+     "n": "Rai News",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.rainews.it/articoli/ultimora/qualificazioni-euro2028-il-girone-dellitalia-f19209cf-6bf6-4ae2-abe1-29994579c9a0.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-06T18:07+00:00"
+    },
+    {
+     "n": "Telex English",
+     "p": "XX",
+     "c": "Budapest",
+     "u": "https://telex.hu/sport/2026/12/06/2028-europa-bajnoki-selejtezo-sorsolas",
+     "angolo": "",
+     "atlas": "Hungary",
+     "t": "2026-12-06T18:47+01:00"
+    },
+    {
+     "n": "MIA (inglese)",
+     "p": "XX",
+     "c": "Skopje",
+     "u": "https://mia.mk/story/%D0%BC%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D1%82%D0%B5-%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D0%B5%D1%80%D0%B8-%D1%81%D0%BE-%D0%BF%D0%BE%D1%80%D0%B0%D0%B7%D0%B5%D0%BD%D0%B8%D0%BE%D1%82-%D0%BE%D0%B4-%D1%88%D0%BF%D0%B0%D0%BD%D0%B8%D1%98%D0%B0-%E2%80%93-%D1%84%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%98%D0%B0-%D0%B2%D0%BE-%D0%BA%D0%B2%D0%B0%D0%BB%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8%D1%82%D0%B5-%D0%B7%D0%B0-%D0%B5%D0%B2%D1%80%D0%BE2028",
+     "angolo": "",
+     "atlas": "Macedonia",
+     "t": "2026-12-06T18:54+01:00"
     }
    ],
    "data": "6 dic",
@@ -2888,6 +3680,15 @@ window.EDIZIONI["2026-12-06-sera"] = {
      "angolo": "",
      "atlas": "Qatar",
      "t": "2026-12-06T18:25+00:00"
+    },
+    {
+     "n": "ERT News",
+     "p": "XX",
+     "c": "Atene",
+     "u": "https://www.ertnews.gr/eidiseis/diethni/h-lepen-oramatizetai-mia-anagennisi-kai-theorei-oti-italia-gallia-kai-ispania-tha-dosoun-nea-othisi-stin-eyropi/",
+     "angolo": "",
+     "atlas": "Greece",
+     "t": "2026-12-06T18:08+00:00"
     }
    ],
    "data": "6 dic",
@@ -2950,13 +3751,11 @@ window.EDIZIONI["2026-12-06-sera"] = {
  "sguardi": {
   "zf5325c32": "BBC News evidenzia il momento del passaggio di consegne e la lunghissima carriera politica di Schumer iniziata negli anni Settanta.",
   "z9bbe1b77": "BBC News pone l'accento sulla rigida clausola imposta dalle forze dell'ordine circa il rispetto dell'obbligo del velo islamico.",
-  "z74709cf0": "la Repubblica mette in risalto il nuovo confronto con la Bosnia e l'aver evitato squadre pericolose come Svizzera e Svezia.",
   "ze9183696": "ANSA focalizza l'attenzione sulla denuncia dell'immobilismo europeo e sulla necessità di tradurre i valori comunitari in progetti concreti.",
   "z99e15eec": "BBC News punta i riflettori sulle denunce del direttore generale dell'Oms circa il blocco della risposta sanitaria.",
   "zcfab5a2f": "Al Jazeera mette in risalto la frequenza dei disastri idrogeologici a un anno dalle alluvioni che avevano flagellato Sumatra.",
   "za59265e4": "Al Jazeera pone l'accento sulla battuta d'arresto dell'Arsenal nella volata per il campionato dopo il gol del pari di Gabriel.",
   "zaf6dfd9a": "ANSA mette in rilievo la fermezza del capo dello Stato nel denunciare le infrazioni alle tutele umanitarie nei conflitti bellici.",
-  "z9a18cf8b": "Rai News sottolinea la rimonta laziale davanti ai tifosi e l'incrocio con l'ex allenatore in vista del prossimo derby.",
   "z7544ea8e": "Deutsche Welle sottolinea il duplice binario tra la missione diplomatica a Londra e il pesante bilancio dei raid a Zaporižžja.",
   "ze4781e54": "Agência Brasil evidenzia la novità storica della finale in gara secca disputata sul campo neutro di Brasilia.",
   "zf4758acb": "The Moscow Times mette in evidenza la totale segretezza del volo e l'assenza di visite istituzionali preventivamente concordate.",
@@ -3041,7 +3840,37 @@ window.EDIZIONI["2026-12-06-sera"] = {
   "z9f360c9e": "La stampa sportiva internazionale esamina gli incroci emersi dall'urna per le principali formazioni europee.",
   "zee2a9a60": "Il quotidiano filippino pone l'accento sul superamento del tetto storico di acquisti all'estero e sull'incremento delle riserve.",
   "z7f0f8d73": "I media italiani mettono in luce i passaggi chiave dell'intervento di Le Pen contro le politiche europee sul clima e l'islamismo.",
-  "zca141dac": "I quotidiani boliviani sottolineano la ritrattazione del ministro e le sue contestazioni contro le accuse ricevute prima dell'addio."
+  "zca141dac": "I quotidiani boliviani sottolineano la ritrattazione del ministro e le sue contestazioni contro le accuse ricevute prima dell'addio.",
+  "z08f57c9a": "La testata evidenzia l'attrito diplomatico tra la leadership ucraina e Donald Trump, accostandolo alle dichiarazioni belliche di Mosca.",
+  "z440b156e": "I media pachistani puntano con decisione il dito contro l'India, descritta come mandante diretta dell'attacco condotto con esplosivi militari.",
+  "z1a0e3350": "I media ghanesi riportano il fermo intervento delle autorità religiose locali a difesa dei limiti ai mandati presidenziali.",
+  "zd2e29d2e": "La testata francese sottolinea la valenza politica e di giustizia storica dell'avvenimento per le comunità native.",
+  "z51b018db": "La stampa tedesca esamina la bizzarra procedura del sorteggio dell'UEFA che rinvia la definizione del girone della selezione nazionale.",
+  "zac49c802": "Il servizio si concentra sulla mancata regolamentazione legislativa e sull'impatto psicologico ed educativo vissuto dai minori.",
+  "zc86be51b": "Il notiziario lituano riporta in sintesi l'operazione di emergenza per il velivolo inabissatosi in territorio spagnolo.",
+  "z5e0807b5": "L'emittente statunitense illustra le difficoltà della comunità medico-scientifica di fronte a un'infezione complessa e in espansione.",
+  "zbbeda44a": "L'emittente neozelandese evidenzia il contrasto tra le rigide misure sanitarie locali e gli standard dell'agenzia delle Nazioni Unite.",
+  "z426eb052": "La testata descrive il ritorno al potere dell'ex governatore legandolo alle pesanti sfide di ricostruzione economica dell'arcipelago.",
+  "zd118c8f6": "L'emittente conduce un'inchiesta investigativa mettendo in luce i rischi di vuoti normativi e illegalità nel commercio della nicotina.",
+  "z14052344": "Il servizio descrive gli incidenti urbani e i conseguenti interventi di contenimento della polizia al termine del corteo.",
+  "z192d6fdb": "La redazione estera vaticana mette in rilievo le indicazioni pastorali per risanare le periferie urbane.",
+  "zcf034dd4": "L'organo d'informazione della Santa Sede racconta il calore dell'accoglienza popolare nella borgata romana.",
+  "z4e68a8c9": "L'emittente radiotelevisiva figiana documenta le deliberazioni istituzionali volte a tutelare l'amministrazione della giustizia.",
+  "z5a470ca0": "La testata di Suva illustra l'impatto della normativa sul mantenimento delle competenze chiave nell'esercito nazionale.",
+  "zbef9f0e7": "Il quotidiano ucraino elenca i successi delle operazioni aeree e dei sabotaggi condotti in territorio russo.",
+  "z0a788121": "Il quotidiano nigeriano sottolinea la necessità di collegare le politiche sanitarie preventive a investimenti strutturali.",
+  "zec7907a8": "La testata nigeriana riporta gli impegni delle autorità locali per sostenere l'agricoltura e le risorse idriche.",
+  "zeeb4f557": "La testata indipendente di Abuja evidenzia le promesse elettorali dell'esponente politico a fronte delle dispute giuridiche pendenti.",
+  "z9586208c": "Il giornale sudafricano analizza la crisi dell'Anc e le crescenti crepe che minacciano la stabilità della coalizione.",
+  "z9d616136": "La testata di Città del Capo richiama l'attenzione sulle carenze del welfare pubblico di fronte alla povertà minorile.",
+  "z3491bb9d": "Il quotidiano sudafricano analizza i costi e gli ostacoli politici che bloccano la gestione amministrativa municipale.",
+  "zf26f8d68": "Il giornale sudafricano segue gli sviluppi giudiziari di una controversa inchiesta che ha intrecciato apparati di sicurezza e politica.",
+  "zcabef0c4": "L'emittente indipendente sudanese con sede all'estero documenta l'impatto dei conflitti civili sulle popolazioni locali.",
+  "z70ed932d": "Attenzione alle riforme amministrative interne della Romania e ai finanziamenti europei.",
+  "zb8ceee46": "Copertura degli incidenti marittimi e della sicurezza dei cittadini romeni all'estero.",
+  "z93607735": "Focus sulla vulnerabilità della rete energetica ucraina in vista della stagione invernale.",
+  "zc5379615": "Attenzione alle polemiche dell'opposizione sulla gestione delle forniture militari a Kiev.",
+  "z68912125": "Curiosità storica per le operazioni militari statunitensi e i loro risvolti tecnologici."
  },
  "contesti": {
   "zf5325c32": "Schumer era stato appena rieletto alla guida dei senatori democratici la scorsa settimana, superando i dubbi dell'ala più a sinistra del partito sul rinnovo della leadership.",
@@ -3052,7 +3881,8 @@ window.EDIZIONI["2026-12-06-sera"] = {
   "z7ea66585": "Nel mese di settembre la commissione aveva emanato il verdetto di colpevolezza, pubblicando inizialmente soltanto una sintesi ridotta delle motivazioni.",
   "ze9183696": "A settembre Mario Draghi ha presentato alla Commissione europea il suo dettagliato rapporto sulla competitività continentale, sollecitando investimenti comuni fino a 800 miliardi l'anno per sventare l'arretramento economico rispetto a Stati Uniti e Cina. Nelle settimane successive il piano ha incontrato resistenze tra diverse cancellerie, paralizzate da divisioni sul debito e incertezze politiche interne. L'ex premier ha così colto l'occasione del premio ad Amburgo per ribadire la necessità di riforme coraggiose.",
   "z8e87f81f": "Dopo la conclusione dei turni preliminari di qualificazione in autunno, le sedici squadre superstiti hanno inaugurato la fase a gironi della massima competizione continentale africana. Nel primo turno di fine novembre i club avevano delineato i primi equilibri, tra conferme delle storiche potenze nordafricane e sorprese dell'Africa subsahariana. La seconda giornata ha subito messo sotto pressione formazioni blasonate e debuttanti, costrette a muovere la classifica per evitare l'eliminazione anticipata dai rispettivi gironi.",
-  "z7f0f8d73": "Dopo il voto europeo di giugno e la costituzione a Strasburgo del gruppo dei Patrioti per l'Europa, Marine Le Pen ha cercato nuove sponde per coordinare l'opposizione alla Commissione europea. Nonostante l'appartenenza a due famiglie politiche differenti rispetto a Fratelli d'Italia, guidato da Giorgia Meloni e incardinato nei Conservatori europei, il dialogo tra le due leader è proseguito. La presenza al Circo Massimo sugella un asse pragmatico contro il Green Deal e le politiche migratorie comunitarie."
+  "z7f0f8d73": "Dopo il voto europeo di giugno e la costituzione a Strasburgo del gruppo dei Patrioti per l'Europa, Marine Le Pen ha cercato nuove sponde per coordinare l'opposizione alla Commissione europea. Nonostante l'appartenenza a due famiglie politiche differenti rispetto a Fratelli d'Italia, guidato da Giorgia Meloni e incardinato nei Conservatori europei, il dialogo tra le due leader è proseguito. La presenza al Circo Massimo sugella un asse pragmatico contro il Green Deal e le politiche migratorie comunitarie.",
+  "z08f57c9a": "Secondo la stampa internazionale e italiana, le tensioni diplomatiche sul conflitto ucraino sono cresciute a seguito delle dichiarazioni di Donald Trump su un rapido accordo di pace. Mentre Kiev teme pressioni per concessioni territoriali o una marginalizzazione nei vertici globali, Mosca ha ribadito la volontà di perseguire integralmente gli obiettivi dell'invasione, intensificando la pressione militare lungo il fronte orientale e respingendo compromessi contrari ai propri interessi strategici."
  },
  "cronologie": {
   "zf5325c32": [
@@ -3162,6 +3992,20 @@ window.EDIZIONI["2026-12-06-sera"] = {
     "Metà dicembre",
     "Intervento di Marine Le Pen come ospite internazionale alla kermesse di Atreju"
    ]
+  ],
+  "z08f57c9a": [
+   [
+    "Novembre 2024",
+    "Rielezione di Donald Trump e avvio del dibattito internazionale su una possibile tregua forzata"
+   ],
+   [
+    "Inizio 2025",
+    "Dichiarazioni del Cremlino che confermano le condizioni territoriali e politiche per qualsiasi negoziato"
+   ],
+   [
+    "Febbraio 2025",
+    "Crescono le discussioni sulla composizione e l'agenda dei vertici multilaterali come il G20"
+   ]
   ]
  },
  "confronti": {
@@ -3270,6 +4114,46 @@ window.EDIZIONI["2026-12-06-sera"] = {
     }
    ],
    "divergono": "Le testate divergono anzitutto sulla presenza stessa del leader: Al Jazeera, nel solo sommario disponibile, colloca Zelensky a Kiev per la Giornata dell'esercito, omettendo il viaggio. Tra chi riporta la missione a Londra, The Kyiv Independent la lega direttamente al vertice parlamentare della Piattaforma di Crimea e all'addestramento futuro in Canada e Stati Uniti. Diversamente, RTÉ News mette al centro l'incontro a Downing Street con il premier Andy Burnham e dettaglia l'impegno finanziario britannico di 35,5 miliardi di sterline. Deutsche Welle e RTÉ News inseriscono inoltre l'evento nel quadro dei bombardamenti in corso e delle stime d'intelligence sui costi russi."
+  },
+  "z7f0f8d73": {
+   "voci": [
+    {
+     "n": "Rai News",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Poiché l'articolo non è leggibile, il giudizio è parziale. Rai News offre un resoconto neutro e puramente informativo dell'intervento di Marine Le Pen ad Atreju. Mette al centro la dichiarazione fiduciosa della leader francese sulla futura nascita di una «nuova e grande Europa» fondata sul «Rinascimento europeo».",
+     "b": "t"
+    },
+    {
+     "n": "BBC News",
+     "c": "Londra",
+     "p": "UK",
+     "t": "BBC News adotta un tono analitico e informativo, inquadrando l'intervento di Le Pen nella corsa alle presidenziali del 2027. Riporta l'analisi del politologo Gianluca Passarelli, esamina il doppio binario diplomatico di Giorgia Meloni e segnala la mancata partecipazione del partito tedesco AfD all'evento.",
+     "b": "a"
+    },
+    {
+     "n": "Al Jazeera",
+     "c": "Doha",
+     "p": "QA",
+     "t": "Non essendo accessibile il testo, il giudizio è parziale. Al Jazeera sceglie una cornice puramente informativa e generale, ponendo l'attenzione esclusiva sull'aumento dei consensi elettorali dei partiti di destra nell'Unione europea. Non cita l'evento di Atreju né il discorso di Marine Le Pen.",
+     "b": "t"
+    },
+    {
+     "n": "ERT News",
+     "c": "Atene",
+     "p": "XX",
+     "t": "Con approccio informativo, ERT News evidenzia i riferimenti culturali del discorso di Le Pen, citando le radici «greco-romane» e l'invenzione di Gutenberg. Riporta inoltre le parole della leader contro l'«oscurantismo» e l'«uniformità» di Bruxelles, valorizzando l'asse politico tra Italia, Francia e Spagna.",
+     "b": "a"
+    },
+    {
+     "n": "ANSA",
+     "c": "Roma",
+     "p": "IT",
+     "t": "ANSA documenta in modo cronachistico e neutro gli attacchi di Le Pen alla tecnocrazia europea e alla «follia green». L'agenzia elenca dettagliatamente le autorità italiane presenti in prima fila e dedica ampio spazio al discorso di Matteo Salvini, che invoca una «santa alleanza» contro il fanatismo.",
+     "b": "a"
+    }
+   ],
+   "divergono": "Le testate divergono anzitutto sulla cronologia elettorale: BBC News fissa le presidenziali francesi nel 2027, mentre ERT News indica il «prossimo aprile». Sul piano dei contenuti, BBC News sviluppa un'analisi geopolitica sulle divisioni tra i gruppi parlamentari a Bruxelles e sull'esclusione di AfD, citando un politologo. ANSA si focalizza invece sulla scena politica italiana, dedicando ampio spazio all'intervento di Matteo Salvini sulla Lega Santa, del tutto omesso dalle altre fonti. ERT News è l'unica a riportare le metafore storiche di Le Pen su Gutenberg e l'eredità greco-romana, mentre Al Jazeera si limita a inquadrare genericamente l'ascesa della destra continentale."
   }
  },
  "luoghi": {
@@ -3284,13 +4168,6 @@ window.EDIZIONI["2026-12-06-sera"] = {
    "n": "Teheran",
    "p": [
     "Iran"
-   ],
-   "pt": []
-  },
-  "z74709cf0": {
-   "n": "Belfast",
-   "p": [
-    "United Kingdom"
    ],
    "pt": []
   },
@@ -3323,13 +4200,6 @@ window.EDIZIONI["2026-12-06-sera"] = {
    "pt": []
   },
   "zaf6dfd9a": {
-   "n": "Roma",
-   "p": [
-    "Italy"
-   ],
-   "pt": []
-  },
-  "z9a18cf8b": {
    "n": "Roma",
    "p": [
     "Italy"
@@ -3926,24 +4796,235 @@ window.EDIZIONI["2026-12-06-sera"] = {
     "Bolivia"
    ],
    "pt": []
+  },
+  "z08f57c9a": {
+   "n": "Roma",
+   "p": [
+    "Italy",
+    "Ukraine",
+    "Russia"
+   ],
+   "pt": []
+  },
+  "z440b156e": {
+   "n": "Reko Diq",
+   "p": [
+    "Pakistan"
+   ],
+   "pt": []
+  },
+  "z1a0e3350": {
+   "n": "Kumasi",
+   "p": [
+    "Ghana"
+   ],
+   "pt": []
+  },
+  "zd2e29d2e": {
+   "n": "Guyana Francese",
+   "p": [
+    "France"
+   ],
+   "pt": []
+  },
+  "z51b018db": {
+   "n": "Amburgo",
+   "p": [
+    "Germany"
+   ],
+   "pt": []
+  },
+  "zac49c802": {
+   "n": "Vilnius",
+   "p": [
+    "Lithuania"
+   ],
+   "pt": []
+  },
+  "zc86be51b": {
+   "n": "Galizia",
+   "p": [
+    "Spain"
+   ],
+   "pt": []
+  },
+  "z5e0807b5": {
+   "n": "Arlington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "zbbeda44a": {
+   "n": "Nauru",
+   "p": [
+    "Nauru",
+    "Fiji"
+   ],
+   "pt": []
+  },
+  "z426eb052": {
+   "n": "Saipan",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "zd118c8f6": {
+   "n": "Auckland",
+   "p": [
+    "New Zealand"
+   ],
+   "pt": []
+  },
+  "z14052344": {
+   "n": "Salonicco",
+   "p": [
+    "Greece"
+   ],
+   "pt": []
+  },
+  "z192d6fdb": {
+   "n": "Roma",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "zcf034dd4": {
+   "n": "Roma",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z4e68a8c9": {
+   "n": "Suva",
+   "p": [
+    "Fiji"
+   ],
+   "pt": []
+  },
+  "z5a470ca0": {
+   "n": "Suva",
+   "p": [
+    "Fiji"
+   ],
+   "pt": []
+  },
+  "zbef9f0e7": {
+   "n": "Nižnij Novgorod",
+   "p": [
+    "Russia"
+   ],
+   "pt": []
+  },
+  "z0a788121": {
+   "n": "Abuja",
+   "p": [
+    "Nigeria"
+   ],
+   "pt": []
+  },
+  "zec7907a8": {
+   "n": "Jigawa",
+   "p": [
+    "Nigeria"
+   ],
+   "pt": []
+  },
+  "zeeb4f557": {
+   "n": "Jalingo",
+   "p": [
+    "Nigeria"
+   ],
+   "pt": []
+  },
+  "z9586208c": {
+   "n": "Città del Capo",
+   "p": [
+    "South Africa"
+   ],
+   "pt": []
+  },
+  "z9d616136": {
+   "n": "Gqeberha",
+   "p": [
+    "South Africa"
+   ],
+   "pt": []
+  },
+  "z3491bb9d": {
+   "n": "Gqeberha",
+   "p": [
+    "South Africa"
+   ],
+   "pt": []
+  },
+  "zf26f8d68": {
+   "n": "Città del Capo",
+   "p": [
+    "South Africa"
+   ],
+   "pt": []
+  },
+  "zcabef0c4": {
+   "n": "Al Damazin",
+   "p": [
+    "Sudan"
+   ],
+   "pt": []
+  },
+  "z70ed932d": {
+   "n": "Bistrița",
+   "p": [
+    "Romania"
+   ],
+   "pt": []
+  },
+  "zb8ceee46": {
+   "n": "Fujairah",
+   "p": [
+    "United Arab Emirates"
+   ],
+   "pt": []
+  },
+  "z93607735": {
+   "n": "Kiev",
+   "p": [
+    "Ukraine"
+   ],
+   "pt": []
+  },
+  "zc5379615": {
+   "n": "Bucarest",
+   "p": [
+    "Romania"
+   ],
+   "pt": []
+  },
+  "z68912125": {
+   "n": "Groenlandia",
+   "p": [
+    "Greenland"
+   ],
+   "pt": []
   }
  },
  "rilievo": {
   "zf5325c32": 3,
   "z9bbe1b77": 3,
-  "z74709cf0": 2,
   "ze9183696": 2,
   "z99e15eec": 1,
   "zcfab5a2f": 1,
-  "za59265e4": 1,
+  "za59265e4": 2,
   "zaf6dfd9a": 1,
-  "z9a18cf8b": 1,
   "z7544ea8e": 2,
   "ze4781e54": 2,
-  "zf4758acb": 1,
+  "zf4758acb": 2,
   "z098394f4": 2,
   "zf3974ecb": 1,
-  "z90f4f1ba": 1,
+  "z90f4f1ba": 2,
   "zbf75bb0b": 2,
   "za575d440": 1,
   "zeb482e7a": 1,
@@ -4019,10 +5100,40 @@ window.EDIZIONI["2026-12-06-sera"] = {
   "za8a2dab4": 1,
   "zf19d76b4": 1,
   "z1283d30e": 1,
-  "z9f360c9e": 1,
+  "z9f360c9e": 2,
   "zee2a9a60": 1,
   "z7f0f8d73": 3,
-  "zca141dac": 2
+  "zca141dac": 2,
+  "z08f57c9a": 2,
+  "z440b156e": 1,
+  "z1a0e3350": 1,
+  "zd2e29d2e": 1,
+  "z51b018db": 1,
+  "zac49c802": 1,
+  "zc86be51b": 1,
+  "z5e0807b5": 1,
+  "zbbeda44a": 1,
+  "z426eb052": 1,
+  "zd118c8f6": 1,
+  "z14052344": 1,
+  "z192d6fdb": 2,
+  "zcf034dd4": 2,
+  "z4e68a8c9": 1,
+  "z5a470ca0": 1,
+  "zbef9f0e7": 1,
+  "z0a788121": 1,
+  "zec7907a8": 1,
+  "zeeb4f557": 1,
+  "z9586208c": 1,
+  "z9d616136": 1,
+  "z3491bb9d": 1,
+  "zf26f8d68": 1,
+  "zcabef0c4": 1,
+  "z70ed932d": 1,
+  "zb8ceee46": 1,
+  "z93607735": 2,
+  "zc5379615": 1,
+  "z68912125": 1
  },
  "video": {},
  "pillole": []
