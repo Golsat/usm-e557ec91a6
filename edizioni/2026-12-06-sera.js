@@ -186,39 +186,6 @@ window.EDIZIONI["2026-12-06-sera"] = {
    "uscita": "13"
   },
   {
-   "id": "z06ccac35",
-   "sez": "dibattito",
-   "titolo": "Sanità, lavoratori in piazza a Roma per chiedere più risorse nella manovra",
-   "orig": "Sanitari in piazza a Roma \"vogliamo risorse aggiuntive in manovra\"",
-   "lead": "Oltre 60 organizzazioni sindacali e professionali del settore sanitario hanno manifestato a Roma per chiedere risorse aggiuntive per la sanità pubblica nella legge di bilancio. Secondo quanto riportato da Il Fatto Quotidiano, medici, infermieri, biologi, operatori sanitari e studenti hanno denunciato condizioni di lavoro difficili, con fino a 250 ore di straordinari all'anno, l'equivalente di un mese e mezzo di lavoro aggiuntivo, e pazienti sempre più anziani e con bisogni complessi da assistere. Il ministro della Salute Orazio Schillaci ha risposto che l'attenzione verso gli operatori del settore ha sempre guidato l'azione del governo.",
-   "more": [
-    "La sanità pubblica italiana affronta da anni carenze di personale e risorse, aggravate dall'invecchiamento della popolazione e dall'aumento della domanda di assistenza. Le manovre di bilancio definiscono ogni anno quante risorse lo Stato destina alla sanità, un tema di scontro frequente tra sindacati del settore e governo, soprattutto riguardo a stipendi, organici e condizioni di lavoro del personale."
-   ],
-   "fonti": [
-    {
-     "n": "San Marino RTV",
-     "p": "XX",
-     "c": "San Marino",
-     "u": "https://www.sanmarinortv.sm/news/italia-c7/sanitari-in-piazza-a-roma-vogliamo-risorse-aggiuntive-in-manovra-a299481",
-     "angolo": "",
-     "atlas": "San Marino",
-     "t": "2026-12-05T05:52+01:00"
-    },
-    {
-     "n": "Il Fatto Quotidiano",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.ilfattoquotidiano.it/2026/12/06/sciopero-sanita-pubblica-manifestazione-roma-notizie/8594448/",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-06T10:44+00:00"
-    }
-   ],
-   "data": "6 dic",
-   "ora": "12:33",
-   "uscita": "13"
-  },
-  {
    "id": "z311480df",
    "sez": "prima",
    "titolo": "Qualificazioni Europei 2028, l'Italia in prima fascia: sorteggiate le avversarie",
@@ -877,7 +844,7 @@ window.EDIZIONI["2026-12-06-sera"] = {
   },
   {
    "id": "z016d196c",
-   "sez": "viaggi",
+   "sez": "economia",
    "titolo": "Voli aerei alle stelle per le feste, fino a 561 euro per Catania",
    "orig": "Boom dei prezzi dei biglietti aerei per le feste, fino a 561 euro per andare a Catania",
    "lead": "I prezzi dei biglietti aerei per le festività natalizie sono in forte aumento in Italia, con tariffe che per andare a Catania possono arrivare a 561 euro, secondo ANSA. L'incremento dei prezzi non riflette il calo del costo dei carburanti registrato a novembre. La testata invita i viaggiatori a prestare attenzione agli extracosti applicati dalle compagnie low cost nella prenotazione dei voli per le feste. Lo riferisce ANSA.",
@@ -1740,7 +1707,6 @@ window.EDIZIONI["2026-12-06-sera"] = {
   "zeea806f9": "BBC News riporta la posizione della nuova proprietà del progetto Acorn sulla necessità della cattura del carbonio.",
   "z9cf7b171": "RTÉ News sottolinea la conquista del titolo da parte di Dunne dopo l'uscita di scena del rivale.",
   "z9fb604b0": "Il Post segnala che i fondi pubblici per gli studentati avrebbero favorito soprattutto i privati.",
-  "z06ccac35": "Il Fatto Quotidiano riporta le richieste dei lavoratori sanitari in piazza, mentre il ministro Schillaci rivendica l'attenzione del governo al settore.",
   "z311480df": "la Repubblica evidenzia la posizione favorevole dell'Italia nel sorteggio dei gironi.",
   "z5a3bf10b": "Euronews riporta i risultati di uno studio sulla presenza di geni di resistenza antibiotica nei sedimenti di acque dolci.",
   "zcf6386e0": "IPN segnala l'aumento dei collegamenti aerei verso Praga per le festività.",
@@ -1906,13 +1872,6 @@ window.EDIZIONI["2026-12-06-sera"] = {
    "n": "Abu Dhabi",
    "p": [
     "United Arab Emirates"
-   ],
-   "pt": []
-  },
-  "z06ccac35": {
-   "n": "Roma",
-   "p": [
-    "Italy"
    ],
    "pt": []
   },
@@ -2225,7 +2184,6 @@ window.EDIZIONI["2026-12-06-sera"] = {
   "zeea806f9": 1,
   "z9cf7b171": 1,
   "z9fb604b0": 1,
-  "z06ccac35": 1,
   "z311480df": 2,
   "z5a3bf10b": 1,
   "zcf6386e0": 1,
