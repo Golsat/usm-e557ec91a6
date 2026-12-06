@@ -142,7 +142,7 @@ window.EDIZIONI["2026-12-06"] = {
   },
   {
    "id": "z84711b12",
-   "sez": "tech",
+   "sez": "mondo",
    "titolo": "La presunta spia cinese Alice Huang avrebbe chiesto a Jensen Huang un lavoro in Nvidia",
    "orig": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
    "lead": "Negli Stati Uniti, il deputato democratico Gregory Meeks ha rivelato che Alice Huang, sospettata di essere una spia cinese, avrebbe chiesto a Jensen Huang, amministratore delegato di Nvidia, un posto di lavoro nell'azienda. La rivelazione arriva prima di un'ulteriore testimonianza di Jensen Huang prevista per giovedì davanti al Congresso. Lo riferisce BBC News.",
@@ -1532,7 +1532,7 @@ window.EDIZIONI["2026-12-06"] = {
   },
   {
    "id": "z437db3bc",
-   "sez": "mondo",
+   "sez": "economia",
    "titolo": "Previsioni banche investimento divergono su crescita Corea del Sud 2027",
    "orig": "Global IB forecasts for S. Korea's 2027 growth range from 2.9 pct to 4.2 pct",
    "lead": "Le banche d'investimento globali divergono significativamente nelle previsioni di crescita economica della Corea del Sud per il 2027, con stime che variano dal 2,9% al 4,2 percento, riflettendo incertezze economiche mondiali. Lo riferisce Yonhap.",
