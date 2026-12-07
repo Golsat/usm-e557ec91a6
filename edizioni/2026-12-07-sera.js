@@ -643,7 +643,7 @@ window.EDIZIONI["2026-12-07-sera"] = {
   },
   {
    "id": "z57b7ecc2",
-   "sez": "ambiente",
+   "sez": "mondo",
    "titolo": "Gli ex direttori: i tagli al personale dello zoo di Tallinn mettono a rischio animali e visitatori",
    "orig": "Tallinn Zoo layoffs endanger animals, visitors and staff, former directors warn",
    "lead": "Due ex direttori dello zoo di Tallinn, Mati Kaal e Tiit Maran, hanno avvertito che i cambiamenti nell'organico dello zoo stanno mettendo a rischio la sicurezza di personale e visitatori, oltre alla salute degli animali. Lo riferisce ERR News.",
@@ -1371,56 +1371,6 @@ window.EDIZIONI["2026-12-07-sera"] = {
    "uscita": "13"
   },
   {
-   "id": "z48597d67",
-   "sez": "prima",
-   "titolo": "Israele, il giuramento del nuovo governo rinviato a dopo giovedì",
-   "orig": "Israele, giuramento governo dopo giovedì",
-   "lead": "In Israele continuano le trattative con i partiti ultraortodossi mentre il giuramento del nuovo governo è stato posticipato a dopo giovedì. Secondo Rai News e Sky TG24, domenica il generale Gadi Eisenkot ha annunciato al presidente Isaac Herzog la formazione del 38esimo governo israeliano, descritto come un esecutivo di emergenza e di minoranza, senza Benjamin Netanyahu. La comunicazione ufficiale allo speaker della Knesset è prevista nella giornata di oggi, mentre secondo i media israeliani la fiducia parlamentare non arriverà prima di giovedì, in attesa dell'esito dei negoziati con i partiti religiosi.",
-   "more": [
-    "In Israele, dopo elezioni o crisi di governo, il presidente affida a un leader il compito di formare un nuovo esecutivo, che deve poi ottenere la fiducia della Knesset, il parlamento israeliano. I partiti ultraortodossi hanno tradizionalmente un peso significativo nelle coalizioni di governo israeliane, spesso condizionando le trattative su temi come il servizio militare obbligatorio e i finanziamenti pubblici alle istituzioni religiose."
-   ],
-   "fonti": [
-    {
-     "n": "Rai News",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.rainews.it/articoli/ultimora/-israele-giuramento-governo-dopo-giovedi-f221db0b-095a-431d-b5dc-1dfb20c24a62.html",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-07T08:59+00:00"
-    },
-    {
-     "n": "Sky TG24",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://tg24.sky.it/mondo/2026/12/07/eisenkot-nuovo-governo-israele-news",
-     "angolo": "",
-     "atlas": "Italy"
-    },
-    {
-     "n": "la Repubblica",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.repubblica.it/esteri/2026/12/07/news/israele_leva_e_finanziamenti_l_ultimo_negoziato_eisenkot-ortodossi_per_far_partire_il_governo-425777952/",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-07T09:42+00:00"
-    },
-    {
-     "n": "la Repubblica – Esteri",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.repubblica.it/esteri/2026/12/07/news/israele_leva_e_finanziamenti_l_ultimo_negoziato_eisenkot-ortodossi_per_far_partire_il_governo-425777952/?rss",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-07T10:59+01:00"
-    }
-   ],
-   "data": "7 dic",
-   "ora": "12:35",
-   "uscita": "13"
-  },
-  {
    "id": "zfdcc9b96",
    "sez": "salute",
    "titolo": "L'Agenzia europea per i medicinali pubblica la prima analisi UE sull'uso di antimicrobici per specie animale",
@@ -1520,7 +1470,7 @@ window.EDIZIONI["2026-12-07-sera"] = {
   },
   {
    "id": "z9fc12bd8",
-   "sez": "ambiente",
+   "sez": "mondo",
    "titolo": "Il presidente indonesiano Prabowo promette di risolvere il problema dei rifiuti in tre anni",
    "orig": "Prabowo targets resolution of waste problem within three years",
    "lead": "Il presidente dell'Indonesia Prabowo Subianto ha inaugurato un impianto di produzione di energia dai rifiuti (PSEL) nel villaggio di Keramasan, a Palembang, nella provincia di Sumatra Meridionale. Nell'occasione il capo dello Stato ha annunciato l'obiettivo di risolvere il problema della gestione dei rifiuti nel paese entro tre anni. L'impianto rappresenta parte della strategia indonesiana per affrontare l'accumulo di rifiuti urbani attraverso la conversione in energia. Lo riferisce Antara News.",
@@ -2021,66 +1971,6 @@ window.EDIZIONI["2026-12-07-sera"] = {
    "uscita": "13"
   },
   {
-   "id": "z3f2a2c1a",
-   "sez": "mondo",
-   "titolo": "La Malesia rimanda in Myanmar migliaia di migranti nonostante la guerra in corso",
-   "orig": "Malaysia sends migrants back to war-torn Myanmar",
-   "lead": "La Malesia ha avviato un secondo round di rimpatri verso il Myanmar, paese dilaniato dalla guerra civile, con circa 1.500 migranti imbarcati su navi della marina birmana dirette verso un futuro incerto nel paese governato dai militari. Le autorità malesi avevano promesso di garantire la sicurezza dei rimpatriati, ma secondo le organizzazioni per i diritti umani la promessa non è stata rispettata con chiarezza. Convogli di polizia hanno scortato gli autobus fino al punto di partenza.",
-   "more": [
-    "Dal colpo di stato militare del 2021 il Myanmar è attraversato da un conflitto civile diffuso tra l'esercito e numerosi gruppi armati di opposizione; le organizzazioni umanitarie segnalano da anni i rischi per i migranti rimpatriati forzatamente in un paese dove continuano scontri e violenze."
-   ],
-   "fonti": [
-    {
-     "n": "Al Jazeera",
-     "p": "QA",
-     "c": "Doha",
-     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar",
-     "angolo": "",
-     "atlas": "Qatar",
-     "t": "2026-12-07T06:18+00:00"
-    },
-    {
-     "n": "The Irrawaddy",
-     "p": "XX",
-     "c": "Yangon (in esilio)",
-     "u": "https://www.irrawaddy.com/news/burma/malaysia-starts-second-round-of-repatriations-to-myanmar.html",
-     "angolo": "",
-     "atlas": "Myanmar",
-     "t": "2026-12-07T07:03+00:00"
-    },
-    {
-     "n": "Myanmar Now",
-     "p": "XX",
-     "c": "Yangon",
-     "u": "https://myanmar-now.org/en/news/malaysia-starts-second-round-of-repatriations-to-myanmar/",
-     "angolo": "",
-     "atlas": "Myanmar",
-     "t": "2026-12-07T07:07+00:00"
-    },
-    {
-     "n": "Myanmar Now",
-     "p": "XX",
-     "c": "Yangon",
-     "u": "https://myanmar-now.org/en/news/malaysia-presses-ahead-with-myanmar-migrant-returns-despite-concerns/",
-     "angolo": "",
-     "atlas": "Myanmar",
-     "t": "2026-12-04T04:45+00:00"
-    },
-    {
-     "n": "Daily Tribune (Bahrein)",
-     "p": "XX",
-     "c": "Manama",
-     "u": "https://www.newsofbahrain.com/en/article/malaysia-begins-second-repatriation-of-1450-myanmar-migrants",
-     "angolo": "",
-     "atlas": "Bahrain",
-     "t": "2026-12-07T11:21+00:00"
-    }
-   ],
-   "data": "7 dic",
-   "ora": "12:35",
-   "uscita": "13"
-  },
-  {
    "id": "z46b5ff53",
    "sez": "dibattito",
    "titolo": "Nei Paesi Bassi i possessori di batterie domestiche non pagheranno più la doppia tassa energetica",
@@ -2498,7 +2388,6 @@ window.EDIZIONI["2026-12-07-sera"] = {
   "zda4af81a": "The Japan Times evidenzia la strategia di NTT di cercare partner finanziari per sostenere l'espansione internazionale.",
   "z82d85e7f": "Agência Brasil racconta l'impegno di vittime e familiari per preservare documenti utili a chiarire i crimini del regime militare.",
   "zc4b769e5": "Kun.uz riporta l'iniziativa come un passo per rafforzare la cooperazione economica regionale in Asia centrale.",
-  "z48597d67": "Rai News e Sky TG24 seguono le trattative per la formazione del governo senza Netanyahu.",
   "zfdcc9b96": "L'EMA presenta il rapporto come un passo avanti nella sorveglianza europea sull'uso di antimicrobici per specie animale.",
   "z66c9bb9c": "Club of Mozambique segnala la partecipazione della premier mozambicana a un forum energetico continentale.",
   "z1847ada9": "ANSA elenca le personalità presenti e segnala l'assenza di Mattarella, mentre Repubblica racconta la regia dell'opera e l'organizzazione cittadina dell'evento.",
@@ -2517,7 +2406,6 @@ window.EDIZIONI["2026-12-07-sera"] = {
   "ze72dd402": "Politico, citato da Meduza e Kyiv Independent, descrive il meccanismo di revoca graduale come opzione in fase di elaborazione a Bruxelles.",
   "ze33fb7b4": "Turkish Minute, The Straits Times e Croatia Week riportano gli orari precisi della chiusura e della riapertura dell'aeroporto.",
   "z3f7bbe6d": "NPR riporta la posizione del parlamentare come reazione alla diffusione dell'uso dell'IA nella stesura legislativa.",
-  "z3f2a2c1a": "Al Jazeera, The Irrawaddy e Myanmar Now evidenziano i rischi per i migranti rimandati in un paese in guerra.",
   "z46b5ff53": "NOS riporta la decisione del governo come soluzione a un problema fiscale emerso con la fine del vecchio sistema di compensazione.",
   "zf91bd132": "Vatican News e ANSA riportano l'annuncio ufficiale della Sala Stampa vaticana sulle date del viaggio.",
   "z1b9d7fa4": "ERR News riporta la valutazione del generale estone sulle difficoltà russe di reclutamento.",
@@ -2534,7 +2422,6 @@ window.EDIZIONI["2026-12-07-sera"] = {
   "z20d59eb0": "Negli ultimi anni il Manchester City è stato oggetto di un'inchiesta della Premier League su oltre cento presunte violazioni finanziarie, con il club che ha sempre negato gli addebiti mentre la commissione indipendente ha condotto l'istruttoria.",
   "z844a8a48": "Dalla ripresa del conflitto a Gaza nell'ottobre 2023 e con l'invasione russa dell'Ucraina dal 2022, i due fronti bellici hanno registrato un progressivo inasprimento, con crescente ricorso a drone e tecnologie militari avanzate. Mattarella ha più volte richiamato al diritto internazionale umanitario, intervenendo in diverse occasioni per sollecitare tregue, corridoi umanitari e il rispetto delle corti internazionali come CPI e CIG.",
   "z1f8dce53": "Da mesi l'Ucraina conduce attacchi contro la flotta russa nel Mar Nero e in altri scenari, mentre i rapporti con l'Italia e il Regno Unito restano centrali nel sostegno a Kiev. Giorgia Meloni ha mantenuto una linea di appoggio militare e diplomatico all'Ucraina, mentre cresce l'attenzione verso presunte minacce ibride russe contro infrastrutture finanziarie occidentali, in un contesto di tensione crescente tra Mosca e i paesi NATO.",
-  "z48597d67": "Dopo mesi di crisi politica e le dimissioni di Netanyahu, Israele ha attraversato una fase di trattative per formare un nuovo esecutivo. Il generale Gadi Eisenkot ha ricevuto l'incarico di tentare la formazione di un governo di emergenza senza Netanyahu, aprendo negoziati complessi con i partiti ultraortodossi per garantirsi i voti necessari alla fiducia parlamentare.",
   "z20db688a": "Il governo di Anutin Charnvirakul, salito al potere dopo turbolenze politiche in Thailandia, è stato oggetto di crescenti critiche dell'opposizione riguardo alla gestione del potere e a presunte irregolarità nelle elezioni del Senato del 2024. Le accuse si sono intensificate nelle ultime settimane, portando alla presentazione formale di una mozione di sfiducia contro il premier e diversi membri del suo governo."
  },
  "cronologie": {
@@ -2568,24 +2455,6 @@ window.EDIZIONI["2026-12-07-sera"] = {
    [
     "7 dicembre 2025",
     "Intervista di Zelensky al Telegraph sulle relazioni con Meloni e Regno Unito"
-   ]
-  ],
-  "z48597d67": [
-   [
-    "Settimane precedenti",
-    "Crisi di governo e ricerca di una nuova maggioranza"
-   ],
-   [
-    "Domenica",
-    "Eisenkot annuncia a Herzog la formazione del 38° governo"
-   ],
-   [
-    "Oggi",
-    "Comunicazione ufficiale allo speaker della Knesset"
-   ],
-   [
-    "Giovedì (attesa)",
-    "Voto di fiducia parlamentare"
    ]
   ],
   "z20db688a": [
@@ -2683,39 +2552,6 @@ window.EDIZIONI["2026-12-07-sera"] = {
     }
    ],
    "divergono": "Rai News e BBC News/RTÉ News mettono al centro l'avvertimento di Zelensky sull'odio russo verso il Regno Unito e la minaccia ai mercati finanziari, mentre Meduza e The Kyiv Independent si concentrano invece sulla richiesta di estendere l'ombrello nucleare britannico all'Ucraina, aspetto non menzionato da BBC e RTÉ. The Kyiv Independent aggiunge dettagli militari sul campo (attacco a Izium, perdite russe) assenti nelle altre testate. RTÉ cita inoltre il direttore CIA Ratcliffe sullo \"stallo strategico\", non presente altrove."
-  },
-  "z48597d67": {
-   "voci": [
-    {
-     "n": "Rai News",
-     "c": "Roma",
-     "p": "IT",
-     "t": "Articolo non leggibile per intero: solo titolo e occhiello disponibili. Il giudizio è parziale. Si segnala il rinvio del giuramento e trattative in corso con gli ultraortodossi.",
-     "b": "t"
-    },
-    {
-     "n": "Sky TG24",
-     "c": "Roma",
-     "p": "IT",
-     "t": "Riporta l'annuncio di Eisenkot a Herzog della formazione del 38esimo governo, definito \"di emergenza e di minoranza\", senza Netanyahu. Indica che il voto di fiducia non arriverà prima di giovedì, per trattative con Ebraismo Unito, e cita la polemica tra Katz ed Eisenkot su un presunto attacco congiunto Usa-Israele all'Iran.",
-     "b": "a"
-    },
-    {
-     "n": "la Repubblica",
-     "c": "Roma",
-     "p": "IT",
-     "t": "Articolo non leggibile per intero: solo titolo e occhiello disponibili. Il giudizio è parziale. L'occhiello indica che la trattativa con i partiti Haredim (Haredi United Torah Judaism e Shas, 7 e 6 seggi) sarebbe decisiva per la fiducia alla Knesset.",
-     "b": "t"
-    },
-    {
-     "n": "la Repubblica – Esteri",
-     "c": "Roma",
-     "p": "IT",
-     "t": "Articolo non leggibile per intero: solo titolo e occhiello disponibili, identici alla versione precedente. Il giudizio è parziale.",
-     "b": "t"
-    }
-   ],
-   "divergono": "Solo Sky TG24 offre un testo completo, con dettagli ampi su governo di minoranza, nomine previste (Eisenkot premier, Liberman Difesa, Lapid Esteri) e la polemica Katz-Eisenkot sull'Iran, assente nelle altre fonti. Rai News e le due versioni di la Repubblica forniscono solo titolo e occhiello: questi ultimi pongono l'accento sulla trattativa con i partiti ultraortodossi (Haredi United Torah Judaism e Shas) e sui loro seggi, aspetto non quantificato da Sky TG24."
   }
  },
  "luoghi": {
@@ -2997,13 +2833,6 @@ window.EDIZIONI["2026-12-07-sera"] = {
    ],
    "pt": []
   },
-  "z48597d67": {
-   "n": "Gerusalemme",
-   "p": [
-    "Israel"
-   ],
-   "pt": []
-  },
   "zfdcc9b96": {
    "n": "Unione europea",
    "p": [],
@@ -3128,13 +2957,6 @@ window.EDIZIONI["2026-12-07-sera"] = {
    ],
    "pt": []
   },
-  "z3f2a2c1a": {
-   "n": "Myanmar",
-   "p": [
-    "Myanmar"
-   ],
-   "pt": []
-  },
   "z46b5ff53": {
    "n": "Paesi Bassi",
    "p": [
@@ -3255,7 +3077,6 @@ window.EDIZIONI["2026-12-07-sera"] = {
   "zda4af81a": 1,
   "z82d85e7f": 1,
   "zc4b769e5": 1,
-  "z48597d67": 2,
   "zfdcc9b96": 1,
   "z66c9bb9c": 1,
   "z1847ada9": 2,
@@ -3274,7 +3095,6 @@ window.EDIZIONI["2026-12-07-sera"] = {
   "ze72dd402": 2,
   "ze33fb7b4": 2,
   "z3f7bbe6d": 1,
-  "z3f2a2c1a": 2,
   "z46b5ff53": 1,
   "zf91bd132": 1,
   "z1b9d7fa4": 1,
