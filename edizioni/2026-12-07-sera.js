@@ -2206,7 +2206,7 @@ window.EDIZIONI["2026-12-07-sera"] = {
   },
   {
    "id": "za79f8997",
-   "sez": "mondo",
+   "sez": "tech",
    "titolo": "FNB celebra 15 anni di innovazione digitale africana",
    "orig": "FNB marks 15 years of backing African app innovation",
    "lead": "FNB celebra 15 anni di sostegno all'innovazione tecnologica africana con i premi App of the Year Awards. La piattaforma di rewards per i giovani Zlto è stata nominata vincitrice assoluta. L'iniziativa si concentra ora sulla promozione dei talenti di sviluppatori in tutto il continente africano. Lo riferisce Mail & Guardian.",
