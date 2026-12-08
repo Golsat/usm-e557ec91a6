@@ -1308,7 +1308,7 @@ window.EDIZIONI["2026-12-08"] = {
   },
   {
    "id": "z9b6c2e67",
-   "sez": "ingegneria",
+   "sez": "cultura",
    "titolo": "La sfera disco di Miami definita 'missione compiuta' dal suo creatore",
    "orig": "Christopher Joshua Benton calls Miami disco ball \"mission accomplished\"",
    "lead": "L'artista Christopher Joshua Benton ha collaborato con lo studio di architettura Cutwork per realizzare l'installazione Lore Supreme, una sfera a disco diventata virale durante la settimana dell'arte di Miami. L'opera si ispira alla migrazione globale della musica club nera. Benton ha definito il risultato una 'missione compiuta', sottolineando il successo dell'installazione come punto di incontro tra arte, musica e architettura durante uno degli eventi culturali più seguiti della città. Lo riferisce Dezeen.",
@@ -1401,7 +1401,7 @@ window.EDIZIONI["2026-12-08"] = {
   },
   {
    "id": "zd75f0545",
-   "sez": "economia",
+   "sez": "mondo",
    "titolo": "Figi, nuovo servizio di trasporto per persone con disabilità",
    "orig": "Accessible transport for persons with disabilities",
    "lead": "A Figi è stato lanciato Care Mobility, un nuovo servizio di trasporto dedicato alle persone con disabilità, che si aggiunge ad altri tre veicoli già attivi. Il servizio funziona su prenotazione e permetterà agli utenti di spostarsi verso ospedali e altri luoghi lungo l'area di Suva. L'iniziativa punta a rendere più accessibili gli spostamenti quotidiani per le persone con disabilità, colmando una lacuna nei trasporti locali. Lo riferisce FBC News.",
@@ -1434,7 +1434,7 @@ window.EDIZIONI["2026-12-08"] = {
   },
   {
    "id": "za9e9a1ff",
-   "sez": "cultura",
+   "sez": "musica",
    "titolo": "A Johannesburg un festival jazz punta sui giovani talenti",
    "orig": "CHANGE MAKER: UManyano Lwe Jazz – The Joburg festival betting on young talent and live performance",
    "lead": "A Johannesburg, Zukiswa White ha creato il festival UManyano Lwe Jazz con l'obiettivo di promuovere giovani talenti musicali e portare la musica dal vivo a un pubblico più ampio. L'iniziativa si concentra sulla valorizzazione di artisti emergenti nel panorama jazz locale, offrendo loro visibilità e opportunità di esibirsi dal vivo. Il festival rappresenta un tentativo di rinnovare la scena musicale sudafricana puntando su nuove generazioni di musicisti. Lo riferisce Daily Maverick.",
@@ -1642,7 +1642,7 @@ window.EDIZIONI["2026-12-08"] = {
   },
   {
    "id": "zd88b24b1",
-   "sez": "economia",
+   "sez": "mondo",
    "titolo": "Indonesia, pronto il lancio della protezione sociale digitale",
    "orig": "Indonesia finalizes preparations for Digital Social Protection launch",
    "lead": "Il ministero degli Affari Sociali indonesiano, guidato da Saifullah Yusuf, ha finalizzato i preparativi per il lancio di un sistema di Protezione Sociale Digitale, pensato per migliorare la precisione nel targeting degli aiuti e l'efficienza del budget pubblico. L'iniziativa punta a rendere più efficace la distribuzione delle risorse destinate ai programmi sociali, sfruttando strumenti digitali per individuare meglio i beneficiari. Lo riferisce Antara News.",
