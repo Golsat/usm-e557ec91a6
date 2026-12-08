@@ -1,1 +1,1 @@
-window.COLLEGAMENTI = Object.assign(window.COLLEGAMENTI||{}, {});
+window.COLLEGAMENTI = Object.assign(window.COLLEGAMENTI||{}, {"z46e25784":[["2026-12-07-sera","z4735dcfa","7 dic","Aggiudicata all'asta ad Abu Dhabi la celebre giacca di Michael Jackson per 'Thriller'"]],"z64d70c97":[["2026-12-05-sera","z718b0853","5 dic","Saxony-Anhalt, l'AfD vicina a conquistare la guida del governo regionale"]],"z6c0d8d6b":[["2026-12-05","z47afb409","5 dic","Cricket, l'allenatore australiano McDonald non esclude il richiamo di Bancroft in Test nonostante il caso sandpaper"]]});
