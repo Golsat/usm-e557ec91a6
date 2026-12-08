@@ -624,6 +624,24 @@ window.EDIZIONI["2026-12-08-sera"] = {
      "angolo": "",
      "atlas": "Singapore",
      "t": "2026-12-08T14:31+08:00"
+    },
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/esteri/2026/12/08/news/mistero_viaggi_a_mosca_volo_usa_che_catturo_maduro_ipotesi_visita_capo_fbi_patel-425780240/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-08T10:25+00:00"
+    },
+    {
+     "n": "la Repubblica – Esteri",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/esteri/2026/12/08/news/mistero_viaggi_a_mosca_volo_usa_che_catturo_maduro_ipotesi_visita_capo_fbi_patel-425780240/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-08T12:04+01:00"
     }
    ],
    "data": "8 dic",
@@ -1112,39 +1130,6 @@ window.EDIZIONI["2026-12-08-sera"] = {
    "uscita": "13",
    "sez_prima": "italia",
    "riempimento": true
-  },
-  {
-   "id": "z41138e5f",
-   "sez": "mondo",
-   "titolo": "Voli misteriosi a Mosca legati al caso Maduro: ipotesi di una visita del capo dell'FBI Patel",
-   "orig": "I viaggi misteriosi a Mosca del volo Usa che catturò Maduro: l’ipotesi di una visita del capo dell’Fbi Patel",
-   "lead": "Un Boeing del governo degli Stati Uniti è atterrato a Mosca per la seconda volta in due giorni, alimentando l'ipotesi di una visita del direttore dell'FBI Kash Patel legata al caso dell'ex presidente venezuelano Nicolás Maduro, catturato dagli Stati Uniti. Il portavoce del Cremlino Dmitri Peskov ha rifiutato di commentare i movimenti del volo. Tra le ipotesi circolate vi è quella di un possibile scambio di detenuti tra Washington e Mosca, ma il silenzio ufficiale alimenta la tesi di un'operazione segreta in corso. Lo riferisce la Repubblica.",
-   "more": [
-    "I rapporti tra Stati Uniti e Russia restano tesi a causa della guerra in Ucraina, ma i due paesi hanno in passato condotto scambi di prigionieri tramite canali diplomatici riservati. La cattura di Maduro da parte degli Stati Uniti rappresenta un evento di rilievo internazionale per gli equilibri in America Latina."
-   ],
-   "fonti": [
-    {
-     "n": "la Repubblica",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.repubblica.it/esteri/2026/12/08/news/mistero_viaggi_a_mosca_volo_usa_che_catturo_maduro_ipotesi_visita_capo_fbi_patel-425780240/",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-08T10:25+00:00"
-    },
-    {
-     "n": "la Repubblica – Esteri",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.repubblica.it/esteri/2026/12/08/news/mistero_viaggi_a_mosca_volo_usa_che_catturo_maduro_ipotesi_visita_capo_fbi_patel-425780240/?rss",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-08T12:04+01:00"
-    }
-   ],
-   "data": "8 dic",
-   "ora": "12:35",
-   "uscita": "13"
   },
   {
    "id": "z3d362a7c",
@@ -2484,7 +2469,6 @@ window.EDIZIONI["2026-12-08-sera"] = {
   "zfba0062c": "Rolling Stone Italia riporta le parole di Ronnie Wood sui piani della band per un futuro tour.",
   "z5f66c577": "L'OMS denuncia l'impatto delle violenze armate sulla risposta sanitaria all'epidemia di Ebola in Congo.",
   "z475d3704": "ANSA documenta la tradizionale cerimonia dei vigili del fuoco per l'Immacolata a Roma.",
-  "z41138e5f": "La Repubblica segnala i misteriosi voli governativi statunitensi a Mosca legati al caso Maduro.",
   "z3d362a7c": "Il Financial Times riporta la probabile rinuncia dell'UE ai nuovi oneri sul carbonio per i voli.",
   "za7b11af8": "The Guardian riporta il sostegno delle federazioni dell'Asia orientale a Infantino per la presidenza FIFA.",
   "z05bf3829": "Mimi Mefo Info analizza l'impatto del nuovo bilancio camerunese sulle famiglie.",
@@ -2864,13 +2848,6 @@ window.EDIZIONI["2026-12-08-sera"] = {
    ],
    "pt": []
   },
-  "z41138e5f": {
-   "n": "Mosca",
-   "p": [
-    "Russia"
-   ],
-   "pt": []
-  },
   "z3d362a7c": {
    "n": "Unione Europea",
    "p": [],
@@ -3160,7 +3137,6 @@ window.EDIZIONI["2026-12-08-sera"] = {
   "zfba0062c": 1,
   "z5f66c577": 2,
   "z475d3704": 2,
-  "z41138e5f": 2,
   "z3d362a7c": 1,
   "za7b11af8": 2,
   "z05bf3829": 1,
