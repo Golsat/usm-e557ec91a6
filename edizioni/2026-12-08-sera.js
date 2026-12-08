@@ -171,7 +171,7 @@ window.EDIZIONI["2026-12-08-sera"] = {
   },
   {
    "id": "z29b909b7",
-   "sez": "mondo",
+   "sez": "organizzazioni",
    "titolo": "Consiglio di Sicurezza ONU chiede fine degli attacchi agli ospedali in guerra",
    "orig": "UN Security Council demands end to attacks on hospitals in war",
    "lead": "Il Consiglio di Sicurezza delle Nazioni Unite ha approvato una risoluzione che condanna gli attacchi contro ospedali e personale medico nei conflitti in corso. Tredici dei membri del Consiglio hanno votato a favore, mentre Stati Uniti e Russia si sono astenuti. La risoluzione chiede che le parti in guerra pongano fine alle violenze contro le strutture sanitarie. Lo riferisce Al Jazeera.",
@@ -1360,39 +1360,6 @@ window.EDIZIONI["2026-12-08-sera"] = {
      "angolo": "",
      "atlas": "Colombia",
      "t": "2026-12-08T00:56-05:00"
-    }
-   ],
-   "data": "8 dic",
-   "ora": "17:06",
-   "uscita": "17"
-  },
-  {
-   "id": "za441230a",
-   "sez": "mondo",
-   "titolo": "Germania, l'AfD rompe il cordone sanitario e ottiene il primo governo regionale",
-   "orig": "La ultraderechista AfD rompe el cordón sanitario y conquista su primer Gobierno regional en Alemania",
-   "lead": "L'ultradestra tedesca AfD ha rotto il cordone sanitario e conquistato il suo primo governo regionale in Germania grazie ai voti segreti di almeno cinque deputati di altre formazioni. L'elezione rappresenta una frattura negli assetti di isolamento dell'estrema destra finora mantenuti. Lo riferisce El Mundo.",
-   "more": [
-    "Il cordone sanitario tra i principali partiti, accordo informale di non collaborazione con l'AfD dal 2017, rappresentava l'ultimo argine al rafforzamento dell'estrema destra in Germania. Questo cedimento segnala una possibile evoluzione dello scenario politico tedesco verso maggiore frammentazione politica."
-   ],
-   "fonti": [
-    {
-     "n": "El Mundo",
-     "p": "XX",
-     "c": "Madrid",
-     "u": "https://www.elmundo.es/internacional/2026/12/08/6b17cff9e9cf4a91588b456d.html",
-     "angolo": "",
-     "atlas": "Spain",
-     "t": "2026-12-08T16:42+01:00"
-    },
-    {
-     "n": "Clarín",
-     "p": "XX",
-     "c": "Buenos Aires",
-     "u": "https://www.clarin.com/mundo/estrella-tiktok-primer-gobernador-ultraderecha-ascenso-amable-ulrich-siegmund-alemania_0_oXqzoTAuO3.html",
-     "angolo": "",
-     "atlas": "Argentina",
-     "t": "2026-12-08T15:24+00:00"
     }
    ],
    "data": "8 dic",
@@ -4011,7 +3978,6 @@ window.EDIZIONI["2026-12-08-sera"] = {
   "z47c353d9": "Iwacu scandaglia i profili e i percorsi politici dei candidati in competizione per la presidenza burundese.",
   "z0d7ffb3c": "14ymedio, dal suo angolo d'osservazione dall'estero, critica la strategia di liberalizzazione finanziaria del governo cubano come eccessivamente ambiziosa.",
   "z6a666956": "Confidencial riporta le dichiarazioni della CIA sui piani statunitensi relativi ai regimi latino-americani avversari.",
-  "za441230a": "El Mundo evidenzia la rottura del consenso anti-estremista e il primo accesso dell'AfD agli strumenti esecutivi regionali tedeschi.",
   "zfca5ce2e": "El Deber documenta le condizioni del rilascio ospedaliero di un personaggio coinvolto in operazioni delle forze antidroga boliviane.",
   "zd7f490cd": "Monaco Matin informa i lettori e i viaggiatori sulle necessarie misure di viabilità per la manutenzione delle arterie stradali internazionali."
  },
@@ -5089,13 +5055,6 @@ window.EDIZIONI["2026-12-08-sera"] = {
    ],
    "pt": []
   },
-  "za441230a": {
-   "n": "Germania",
-   "p": [
-    "Germany"
-   ],
-   "pt": []
-  },
   "zfca5ce2e": {
    "n": "Concepción",
    "p": [
@@ -5223,7 +5182,6 @@ window.EDIZIONI["2026-12-08-sera"] = {
   "z47c353d9": 1,
   "z0d7ffb3c": 1,
   "z6a666956": 1,
-  "za441230a": 1,
   "zfca5ce2e": 1,
   "zd7f490cd": 1
  },
