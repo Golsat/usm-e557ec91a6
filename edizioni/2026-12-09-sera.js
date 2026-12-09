@@ -839,6 +839,33 @@ window.EDIZIONI["2026-12-09-sera"] = {
      "angolo": "",
      "atlas": "Italy",
      "t": "2026-12-09T08:29+01:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-09T09:51+00:00"
+    },
+    {
+     "n": "Haaretz",
+     "p": "XX",
+     "c": "Tel Aviv",
+     "u": "https://www.haaretz.com/israel-news/israel-politics/2026-12-09/ty-article/.premium/knesset-speaker-says-eisenkots-government-is-set-to-be-sworn-in-thursday/000001a2-5993-d619-adb3-7d9be76a0000",
+     "angolo": "",
+     "atlas": "Israel",
+     "t": "2026-12-09T08:56+02:00"
+    },
+    {
+     "n": "Middle East Eye",
+     "p": "XX",
+     "c": "Londra",
+     "u": "https://www.middleeasteye.net/live-blog/live-blog-update/israels-eisenkot-faces-confidence-vote-thursday",
+     "angolo": "",
+     "atlas": "",
+     "t": "2026-12-09T11:20+00:00"
     }
    ],
    "data": "9 dic",
@@ -1958,75 +1985,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
    "uscita": "13"
   },
   {
-   "id": "z94468099",
-   "sez": "mondo",
-   "titolo": "Dopo l'elezione di Siegmund, la Saxe-Anhalt diventa modello per la futura politica dell'AfD",
-   "orig": "Nach Siegmund-Wahl: \"AfD wird in Sachsen-Anhalt ein Modell sehen\"",
-   "lead": "L'elezione del politico di estrema destra Ulrich Siegmund a capo del governo della Saxe-Anhalt, primo caso di questo tipo in Germania dal 1945, viene letta da esperti come una svolta storica che potrebbe trasformare il Land in un modello per la futura strategia nazionale dell'AfD. La co-presidente del partito, Alice Weidel, ha annunciato drastici tagli alla spesa pubblica nella regione, mentre la CDU è attraversata da polemiche interne sul possibile ruolo di alcuni suoi deputati nell'elezione del nuovo governatore. Il leader democristiano Friedrich Merz è accusato dai Verdi di non aver reagito adeguatamente. Lo riferiscono Tagesschau, Der Spiegel e Süddeutsche Zeitung.",
-   "more": [
-    "L'AfD (Alternative für Deutschland) è un partito di destra radicale nato nel 2013, cresciuto negli ultimi anni soprattutto nei Länder dell'ex Germania orientale; la sua ascesa al governo regionale della Saxe-Anhalt rappresenta un evento politico senza precedenti nella Germania del dopoguerra, segnando un possibile cambiamento negli equilibri politici nazionali."
-   ],
-   "fonti": [
-    {
-     "n": "Tagesschau",
-     "p": "DE",
-     "c": "Amburgo",
-     "u": "https://www.tagesschau.de/inland/innenpolitik/afd-ministerpraesident-sachsen-anhalt-folgen-100.html",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-09T08:37+01:00"
-    },
-    {
-     "n": "Der Spiegel",
-     "p": "DE",
-     "c": "Amburgo",
-     "u": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ist-ulrich-siegmund-wirklich-der-erste-rechtsextreme-regierungschef-seit-hitler-a-40bbc909-d088-4e2f-a4b6-f491c71a2647#ref=rss",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-09T12:13+01:00"
-    },
-    {
-     "n": "Der Spiegel",
-     "p": "DE",
-     "c": "Amburgo",
-     "u": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-und-die-folgen-die-selbstzerstoerung-der-cdu-kommentar-a-d98d14a2-8458-4c37-8a78-171a25ae3263#ref=rss",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-09T12:06+01:00"
-    },
-    {
-     "n": "Tagesschau",
-     "p": "DE",
-     "c": "Amburgo",
-     "u": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-09T11:20+01:00"
-    },
-    {
-     "n": "Süddeutsche Zeitung",
-     "p": "DE",
-     "c": "Monaco",
-     "u": "https://www.sueddeutsche.de/meinung/cdu-mike-mohring-afd-regierung-sachsen-anhalt-li.3593179",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-09T11:19+00:00"
-    },
-    {
-     "n": "Süddeutsche Zeitung",
-     "p": "DE",
-     "c": "Monaco",
-     "u": "https://www.sueddeutsche.de/politik/sachsen-anhalt-wahl-2026-live-news-banaszak-kritik-merz-afd-li.3591920",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-09T10:53+00:00"
-    }
-   ],
-   "data": "9 dic",
-   "ora": "12:35",
-   "uscita": "13"
-  },
-  {
    "id": "z27b6e718",
    "sez": "organizzazioni",
    "titolo": "Il Consiglio di sicurezza dell'ONU discute del traffico di droga in Africa",
@@ -2131,48 +2089,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
      "angolo": "",
      "atlas": "Australia",
      "t": "2026-12-09T21:11+11:00"
-    }
-   ],
-   "data": "9 dic",
-   "ora": "12:35",
-   "uscita": "13"
-  },
-  {
-   "id": "z18c40371",
-   "sez": "mondo",
-   "titolo": "La Knesset vota la fiducia al nuovo governo Eisenkot",
-   "orig": "Israel’s Knesset to hold confidence vote on new Eisenkot government",
-   "lead": "Il parlamento israeliano, la Knesset, è chiamato giovedì a votare la fiducia al nuovo governo guidato dall'ex capo dell'esercito Gadi Eisenkot, che succederebbe a Benjamin Netanyahu. L'esito del voto potrebbe dipendere da un solo deputato, dopo giorni di tese trattative tra i partiti. Secondo fonti citate da Haaretz, il partito di Eisenkot e l'Unione della Torah ebraica sarebbero vicini a un accordo, mentre Shas resterebbe fuori dalla coalizione. Lo riferiscono Al Jazeera, Haaretz e Middle East Eye.",
-   "more": [
-    "Gadi Eisenkot è un ex capo di stato maggiore dell'esercito israeliano entrato in politica dopo aver lasciato il servizio militare; la formazione di governi di coalizione in Israele richiede spesso trattative complesse tra numerosi partiti, data la frammentazione del sistema parlamentare israeliano basato sulla proporzionale."
-   ],
-   "fonti": [
-    {
-     "n": "Al Jazeera",
-     "p": "QA",
-     "c": "Doha",
-     "u": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government",
-     "angolo": "",
-     "atlas": "Qatar",
-     "t": "2026-12-09T09:51+00:00"
-    },
-    {
-     "n": "Haaretz",
-     "p": "XX",
-     "c": "Tel Aviv",
-     "u": "https://www.haaretz.com/israel-news/israel-politics/2026-12-09/ty-article/.premium/knesset-speaker-says-eisenkots-government-is-set-to-be-sworn-in-thursday/000001a2-5993-d619-adb3-7d9be76a0000",
-     "angolo": "",
-     "atlas": "Israel",
-     "t": "2026-12-09T08:56+02:00"
-    },
-    {
-     "n": "Middle East Eye",
-     "p": "XX",
-     "c": "Londra",
-     "u": "https://www.middleeasteye.net/live-blog/live-blog-update/israels-eisenkot-faces-confidence-vote-thursday",
-     "angolo": "",
-     "atlas": "",
-     "t": "2026-12-09T11:20+00:00"
     }
    ],
    "data": "9 dic",
@@ -2670,10 +2586,8 @@ window.EDIZIONI["2026-12-09-sera"] = {
   "z655ecbcf": "Premium Times sottolinea la presenza di star internazionali all'evento nigeriano.",
   "zba36e21b": "Le testate australiane e internazionali documentano la reazione contrastante del pubblico verso Cummins.",
   "z03968a97": "La Tercera riporta le dichiarazioni di González al suo ritorno in Venezuela dopo l'esilio.",
-  "z94468099": "I media tedeschi definiscono l'elezione una svolta storica e mettono sotto accusa la gestione della CDU.",
   "z27b6e718": "UN News riporta i contenuti del dibattito al Consiglio di sicurezza sul traffico di droga in Africa.",
   "zfa018723": "Le testate australiane celebrano la prestazione del debuttante Clayton nel giorno segnato anche dai fischi a Cummins.",
-  "z18c40371": "Le testate israeliane e mediorientali seguono con attenzione l'esito incerto del voto di fiducia.",
   "za83f87c7": "Radio Okapi riporta la valutazione del governo congolese sulla presenza del gruppo armato FDLR.",
   "ze6c05d49": "Lefaso.net riporta l'annuncio del governo sulle misure di sicurezza per fine anno.",
   "z400a66a1": "Vatican News riporta la catechesi del Papa sul ruolo dei vescovi nella Chiesa.",
@@ -2690,7 +2604,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
  },
  "contesti": {
   "ze1ef824a": "La Corea del Nord non effettuava test missilistici da circa un mese, in un contesto di intensa attività diplomatica regionale. Pyongyang ha continuato a sviluppare il proprio programma di missili a corto raggio nonostante le sanzioni internazionali, mentre Seoul e Tokyo monitoravano costantemente la situazione lungo il confine marittimo, in vista di importanti vertici diplomatici tra le potenze regionali.",
-  "z94468099": "Nei giorni precedenti si erano susseguite trattative tese tra i partiti del Land per formare un nuovo governo dopo il voto regionale, con l'AfD in posizione di forza. La possibile elezione di un capo di governo dell'AfD aveva già suscitato allarme tra gli altri partiti tedeschi, compresa la CDU guidata da Friedrich Merz, divisa su come affrontare la situazione.",
   "z9d8dbfbf": "Gli attacchi statunitensi alle infrastrutture energetiche iraniane hanno aggravato la crisi del gas già presente nel paese, mentre un'epidemia influenzale si diffondeva tra la popolazione. I leader iraniani avevano già avvertito dei rischi di un inverno particolarmente difficile, con tagli programmati e razionamenti energetici che hanno colpito famiglie e industrie nelle settimane precedenti.",
   "za04f489f": "Da mesi Trump esercita pressioni sulla Federal Reserve per ottenere tassi di interesse più bassi, criticando pubblicamente il presidente Jerome Powell e il board. Il braccio di ferro si è intensificato con nomine di alleati nel board e dichiarazioni sempre più dirette, mentre la Fed ha proseguito il proprio percorso di politica monetaria indipendente basato sui dati sull'inflazione.",
   "ze9ff38c4": "Dopo settimane di trattative politiche a seguito della formazione della nuova coalizione, i negoziati con i partiti ultraortodossi si sono protratti fino alle ultime ore, rallentando l'insediamento del nuovo esecutivo israeliano. Il presidente della Knesset ha infine fissato la data per la seduta plenaria straordinaria necessaria al giuramento del nuovo governo.",
@@ -2698,16 +2611,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
   "zb7c61aab": "Negli ultimi anni gli Stati Uniti hanno registrato una persistente carenza di abitazioni, aggravata da costi dei materiali, manodopera e terreni in costante aumento. Tassi di interesse elevati e normative locali restrittive hanno ulteriormente frenato la nuova edilizia, rendendo l'acquisto della casa sempre meno accessibile per famiglie a basso e medio reddito in tutto il paese."
  },
  "cronologie": {
-  "z94468099": [
-   [
-    "2026-12-08",
-    "Ulrich Siegmund viene eletto capo del governo della Saxe-Anhalt per l'AfD"
-   ],
-   [
-    "2026-12-09",
-    "Weidel annuncia tagli alla spesa, la CDU accusata di aver favorito l'elezione"
-   ]
-  ],
   "z9d8dbfbf": [
    [
     "Novembre 2026",
@@ -3249,13 +3152,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
    ],
    "pt": []
   },
-  "z94468099": {
-   "n": "Magdeburgo",
-   "p": [
-    "Germany"
-   ],
-   "pt": []
-  },
   "z27b6e718": {
    "n": "New York",
    "p": [
@@ -3267,13 +3163,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
    "n": "Perth",
    "p": [
     "Australia"
-   ],
-   "pt": []
-  },
-  "z18c40371": {
-   "n": "Gerusalemme",
-   "p": [
-    "Israel"
    ],
    "pt": []
   },
@@ -3426,10 +3315,8 @@ window.EDIZIONI["2026-12-09-sera"] = {
   "z655ecbcf": 1,
   "zba36e21b": 2,
   "z03968a97": 1,
-  "z94468099": 1,
   "z27b6e718": 1,
   "zfa018723": 2,
-  "z18c40371": 2,
   "za83f87c7": 1,
   "ze6c05d49": 1,
   "z400a66a1": 1,
