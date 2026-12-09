@@ -465,6 +465,15 @@ window.EDIZIONI["2026-12-09-sera"] = {
      "angolo": "",
      "atlas": "Israel",
      "t": "2026-12-09T18:31+02:00"
+    },
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/vid%C3%A9o/20261209-la-col%C3%A8re-du-hezbollah-%C3%A9clate-dans-la-rue-grands-axes-bloqu%C3%A9s-%C3%A0-beyrouth",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-09T10:11+00:00"
     }
    ],
    "data": "9 dic",
@@ -2380,30 +2389,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
    "uscita": "sera"
   },
   {
-   "id": "zf6d743ee",
-   "sez": "spazio",
-   "titolo": "Accordo tra Italia e Nasa per realizzare il primo habitat umano sulla Luna",
-   "orig": "Italy strikes deal with Nasa to build first home for humans on the moon",
-   "lead": "L'Agenzia Spaziale Italiana e la Nasa hanno firmato un'intesa di cooperazione per progettare e sviluppare il primo modulo pressurizzato destinato a ospitare esseri umani sulla superficie lunare. L'iniziativa rappresenta il primo grande accordo di collaborazione siglato dall'agenzia statunitense dall'annuncio dei piani per edificare strutture stabili sul satellite naturale. La presidente del Consiglio Giorgia Meloni ha definito il patto un traguardo significativo per l'industria aerospaziale nazionale. Lo riferisce The Guardian.",
-   "more": [
-    "La realizzazione di basi abitate sulla Luna rientra negli obiettivi internazionali di esplorazione spaziale a lungo termine, finalizzati a consentire la permanenza prolungata di astronauti e a testare tecnologie avanzate per future missioni verso Marte, basandosi sulla pressurizzazione e sul supporto vitale autonomo."
-   ],
-   "fonti": [
-    {
-     "n": "The Guardian",
-     "p": "UK",
-     "c": "Londra",
-     "u": "https://www.theguardian.com/world/2026/dec/09/italy-build-first-homes-humans-moon-nasa-deal",
-     "angolo": "",
-     "atlas": "United Kingdom",
-     "t": "2026-12-09T17:07+00:00"
-    }
-   ],
-   "data": "9 dic",
-   "ora": "20:05",
-   "uscita": "sera"
-  },
-  {
    "id": "z27d93112",
    "sez": "mondo",
    "titolo": "Navi Pillay ritiene quasi certo un processo ai leader israeliani per Gaza",
@@ -3799,6 +3784,15 @@ window.EDIZIONI["2026-12-09-sera"] = {
      "angolo": "",
      "atlas": "Italy",
      "t": "2026-12-09T19:53+01:00"
+    },
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/sito/notizie/politica/2026/12/09/la-casa-bianca-esclude-avvenire-dal-g20-di-miami_1773fb80-a00e-495b-a769-dd6237da93c4.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-09T12:08+01:00"
     }
    ],
    "data": "9 dic",
@@ -7689,30 +7683,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
    "uscita": "13"
   },
   {
-   "id": "z42182f6c",
-   "sez": "italia",
-   "titolo": "Avvenire denuncia la propria esclusione dal G20 di Miami da parte della Casa Bianca",
-   "orig": "'La Casa Bianca esclude Avvenire dal G20 di Miami'",
-   "lead": "Il quotidiano Avvenire ha reso noto di essere stato escluso dalla Casa Bianca dalla copertura del G20 di Miami, informandone Palazzo Chigi e la Farnesina. Secondo l'ANSA, il giornale ha denunciato pubblicamente l'esclusione senza che siano stati forniti ulteriori dettagli sulle motivazioni della decisione statunitense. La vicenda coinvolge i rapporti tra la testata italiana e le autorità americane in vista del summit. Lo riferisce ANSA.",
-   "more": [
-    "Il G20 è il principale forum di cooperazione economica tra le maggiori economie mondiali, e l'accesso dei media ai summit internazionali segue di norma procedure di accredito gestite dal paese ospitante, in questo caso gli Stati Uniti, che organizzano l'evento a Miami."
-   ],
-   "fonti": [
-    {
-     "n": "ANSA",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.ansa.it/sito/notizie/politica/2026/12/09/la-casa-bianca-esclude-avvenire-dal-g20-di-miami_1773fb80-a00e-495b-a769-dd6237da93c4.html",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-09T12:08+01:00"
-    }
-   ],
-   "data": "9 dic",
-   "ora": "12:35",
-   "uscita": "13"
-  },
-  {
    "id": "z5c6f446e",
    "sez": "italia",
    "titolo": "Google rivela le ricerche più popolari degli italiani nel 2026",
@@ -7886,6 +7856,15 @@ window.EDIZIONI["2026-12-09-sera"] = {
      "angolo": "",
      "atlas": "Tanzania",
      "t": "2026-12-09T10:46+00:00"
+    },
+    {
+     "n": "The Guardian",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.theguardian.com/world/2026/dec/09/italy-build-first-homes-humans-moon-nasa-deal",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-09T17:07+00:00"
     }
    ],
    "data": "9 dic",
@@ -8521,30 +8500,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
      "angolo": "",
      "atlas": "Italy",
      "t": "2026-12-09T11:00+00:00"
-    }
-   ],
-   "data": "9 dic",
-   "ora": "12:35",
-   "uscita": "13"
-  },
-  {
-   "id": "z51a934b3",
-   "sez": "mondo",
-   "titolo": "A Beirut i sostenitori di Hezbollah bloccano le strade in segno di protesta",
-   "orig": "La colère du Hezbollah éclate dans la rue, grands axes bloqués à Beyrouth",
-   "lead": "Sostenitori di Hezbollah hanno bloccato mercoledì mattina le principali strade di Beirut e della sua periferia, la prima dimostrazione di forza di questa portata da quando il movimento pro-iraniano è entrato in confronto con le autorità libanesi che ne chiedono il disarmo. Lo riferisce France 24.",
-   "more": [
-    "Da anni le autorità libanesi, sotto pressione internazionale, chiedono il disarmo di Hezbollah, considerato da alcuni Stati un'organizzazione terroristica ma presente anche in Parlamento. Il movimento rivendica le armi come necessarie alla difesa del Libano da Israele."
-   ],
-   "fonti": [
-    {
-     "n": "France 24",
-     "p": "XX",
-     "c": "Parigi",
-     "u": "https://www.france24.com/fr/vid%C3%A9o/20261209-la-col%C3%A8re-du-hezbollah-%C3%A9clate-dans-la-rue-grands-axes-bloqu%C3%A9s-%C3%A0-beyrouth",
-     "angolo": "",
-     "atlas": "France",
-     "t": "2026-12-09T10:11+00:00"
     }
    ],
    "data": "9 dic",
@@ -9990,7 +9945,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
   "z8f36f6d1": "Al Jazeera mette in luce il paradosso tra un raccolto abbondante e la crescente dipendenza del Pakistan dalle importazioni di grano.",
   "zb9e32d6a": "La Repubblica sottolinea che l'esonero di Allegri sarebbe soltanto rimandato, non scongiurato, nonostante la vittoria.",
   "z5f52cccf": "La Repubblica evidenzia il contrasto tra le prestazioni opache di Dybala e quelle più incisive dei difensori della Roma.",
-  "z42182f6c": "ANSA riporta la denuncia di Avvenire sull'esclusione dal G20 e la segnalazione alle istituzioni italiane competenti.",
   "z5c6f446e": "ANSA elenca i temi e i nomi che hanno dominato le ricerche online degli italiani durante l'anno.",
   "z69730842": "Rai News sottolinea il basso numero di giovani che si considerano certi di restare in Italia nei prossimi anni.",
   "zd7853524": "Deutsche Welle interroga gli esperti sulla capacità del G20 di superare le divisioni geopolitiche e produrre risultati concreti.",
@@ -10015,7 +9969,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
   "z52bbc909": "la testata vaticana riporta il discorso del Papa ai giuristi.",
   "zca9608e3": "la testata musicale segnala la pubblicazione di un live d'archivio del chitarrista britannico.",
   "z417cbe8b": "la testata di viaggi propone la meta tra le destinazioni da visitare in Liguria.",
-  "z51a934b3": "la testata francese documenta la mobilitazione dei sostenitori del movimento.",
   "z23b5b770": "la testata riporta l'autocritica del vertice Ferrari sulla presentazione del modello.",
   "z653278a8": "entrambe le testate riportano l'apertura di Cricket Australia verso possibili scuse.",
   "zf16f126c": "la testata moldava riporta l'incursione nello spazio aereo e il ritrovamento dei detriti.",
@@ -10127,7 +10080,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
   "za11894c2": "La radio centrafricana documenta le rivendicazioni dell'opposizione nel dialogo nazionale.",
   "z466b198e": "The Guardian pone l'accento sulla furiosa smentita di Merz e sulla minaccia di espulsioni all'interno della Cdu.",
   "zbc29c312": "BBC News evidenzia la gravità dei dati personali e previdenziali sottratti durante l'incursione informatica.",
-  "zf6d743ee": "The Guardian pone l'accento sulla portata storica dell'accordo bilaterale tra Roma e Washington.",
   "z27d93112": "Al Jazeera mette in luce la convinzione dell'ex funzionaria ONU sull'inevitabilità di un processo internazionale.",
   "zf85cf2a7": "Al Jazeera documenta i danni materiali e le conseguenze fisiche subite dai civili nel raid mattutino.",
   "z96b1b354": "la Repubblica segnala il collegamento tra i movimenti del velivolo governativo americano e le dichiarazioni russe.",
@@ -11017,13 +10969,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
    ],
    "pt": []
   },
-  "z42182f6c": {
-   "n": "Miami",
-   "p": [
-    "United States of America"
-   ],
-   "pt": []
-  },
   "z5c6f446e": {
    "n": "Roma",
    "p": [
@@ -11187,13 +11132,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
    "n": "Liguria",
    "p": [
     "Italy"
-   ],
-   "pt": []
-  },
-  "z51a934b3": {
-   "n": "Beirut",
-   "p": [
-    "Lebanon"
    ],
    "pt": []
   },
@@ -11961,14 +11899,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
    "n": "Londra",
    "p": [
     "United Kingdom"
-   ],
-   "pt": []
-  },
-  "zf6d743ee": {
-   "n": "Roma",
-   "p": [
-    "Italy",
-    "United States of America"
    ],
    "pt": []
   },
@@ -13104,7 +13034,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
   "z8f36f6d1": 1,
   "zb9e32d6a": 1,
   "z5f52cccf": 1,
-  "z42182f6c": 1,
   "z5c6f446e": 1,
   "z69730842": 1,
   "zd7853524": 1,
@@ -13129,7 +13058,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
   "z52bbc909": 1,
   "zca9608e3": 1,
   "z417cbe8b": 1,
-  "z51a934b3": 1,
   "z23b5b770": 1,
   "z653278a8": 2,
   "zf16f126c": 1,
@@ -13241,7 +13169,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
   "za11894c2": 1,
   "z466b198e": 3,
   "zbc29c312": 1,
-  "zf6d743ee": 1,
   "z27d93112": 1,
   "zf85cf2a7": 1,
   "z96b1b354": 2,
