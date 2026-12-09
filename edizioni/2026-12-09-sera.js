@@ -3,6 +3,75 @@ window.EDIZIONI["2026-12-09-sera"] = {
  "tipo": "sera",
  "news": [
   {
+   "id": "z31dde202",
+   "sez": "sport",
+   "titolo": "I Bravos venezuelani rischiano l'eliminazione dopo aver chiuso primi nel 2025",
+   "orig": "Bravos contra las cuerdas: de clasificar primeros en 2025 a quedar al borde de la eliminación",
+   "lead": "La squadra venezuelana dei Bravos, allenata da Henry Blanco, si trova a un passo dall'eliminazione dal round robin del campionato dopo aver concluso al primo posto nella stagione 2025. La squadra non è ancora matematicamente fuori dalla competizione, ma la situazione è definita critica. Il crollo di rendimento arriva a distanza di un solo anno dal miglior risultato della regular season. Lo riferisce El Nacional.",
+   "more": [
+    "Il campionato venezuelano di baseball invernale è una delle leghe più seguite dei Caraibi e funge da vivaio per molti giocatori che militano nelle leghe professionistiche nordamericane. Il round robin determina quali squadre accedono alla fase finale, rendendo ogni partita decisiva per la qualificazione."
+   ],
+   "fonti": [
+    {
+     "n": "El Nacional",
+     "p": "XX",
+     "c": "Caracas",
+     "u": "https://www.elnacional.com/2026/12/bravos-contra-las-cuerdas-de-clasificar-primeros-en-2025-a-quedar-al-borde-de-la-eliminacion/",
+     "angolo": "",
+     "atlas": "Venezuela",
+     "t": "2026-12-09T18:36+00:00"
+    },
+    {
+     "n": "El Deber",
+     "p": "XX",
+     "c": "Santa Cruz",
+     "u": "https://eldeber.com.bo/santa-cruz/operativos-simultaneos-capturan-menos-6-sujetos-vinculados-rescate-frustrado-junior-almeida_1796836018",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-09T17:06+00:00"
+    },
+    {
+     "n": "El Universo",
+     "p": "XX",
+     "c": "Guayaquil",
+     "u": "https://eluniverso.com/politica/ejecutivo/entre-1300-y-2970-millones-se-lavarian-por-ano-en-ecuador-uafe-presenta-evaluacion-nacional-de-riesgos-20222025-y-fortalece-lucha-contra-este-delito-nota/",
+     "angolo": "",
+     "atlas": "Ecuador",
+     "t": "2026-12-09T18:30+00:00"
+    },
+    {
+     "n": "Diario Libre",
+     "p": "XX",
+     "c": "Santo Domingo",
+     "u": "https://www.diariolibre.com/actualidad/sucesos/2026/12/09/policia-rescata-a-tres-ninos-de-vehiculo-en-intento-de-incendio/3744445",
+     "angolo": "",
+     "atlas": "Dominican Rep.",
+     "t": "2026-12-09T12:02+00:00"
+    },
+    {
+     "n": "A Nação",
+     "p": "XX",
+     "c": "Praia",
+     "u": "https://www.anacao.cv/noticia/2026/12/08/policia-nacional-regista-418-detencoes-em-flagrante-delito-durante-o-mes-de-novembro/",
+     "angolo": "",
+     "atlas": "Cabo Verde",
+     "t": "2026-12-08T17:27+00:00"
+    },
+    {
+     "n": "Opinión (Bolivia)",
+     "p": "XX",
+     "c": "La Paz",
+     "u": "https://www.opinion.com.bo/policial/policia-secuestra-tres-vehiculos-galpon-operativos-caso-almeida/202612091423011000246.html",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-09T14:23-04:00"
+    }
+   ],
+   "data": "9 dic",
+   "ora": "20:34",
+   "uscita": "sera"
+  },
+  {
    "id": "zabdbe97a",
    "sez": "economia",
    "titolo": "Israele trova l'accordo su un bilancio della difesa da 334 miliardi di dollari",
@@ -540,6 +609,15 @@ window.EDIZIONI["2026-12-09-sera"] = {
      "angolo": "",
      "atlas": "Belize",
      "t": "2026-12-09T18:18+00:00"
+    },
+    {
+     "n": "NPR",
+     "p": "US",
+     "c": "Washington",
+     "u": "https://www.npr.org/2026/12/09/nx-s1-6053937/supreme-court-third-country-deportation",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-09T05:00-05:00"
     }
    ],
    "data": "9 dic",
@@ -785,7 +863,7 @@ window.EDIZIONI["2026-12-09-sera"] = {
   },
   {
    "id": "z21210116",
-   "sez": "prima",
+   "sez": "mondo",
    "titolo": "Azerbaigian: il leader dell'opposizione Karimli condannato a diciassette anni di carcere",
    "orig": "Azerbaijan opposition leader Karimli sentenced to 17 years in prison",
    "lead": "Un tribunale di Baku ha condannato a diciassette anni di reclusione il leader dell'opposizione azera Ali Karimli, da oltre un anno detenuto nelle carceri del Paese. Lo storico oppositore del presidente Ilham Aliyev ha denunciato la totale falsità delle accuse formulate a suo carico, dichiarando che il procedimento penale è stato costruito ad arte dal potere statale per punire le sue critiche al regime e che la pesante condanna rischia di comprometterne la sopravvivenza. Le organizzazioni a tutela dei diritti umani denunciano la repressione del dissenso politico nel Paese caucasico.",
@@ -832,9 +910,7 @@ window.EDIZIONI["2026-12-09-sera"] = {
    ],
    "data": "9 dic",
    "ora": "20:15",
-   "uscita": "sera",
-   "sez_prima": "mondo",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "z29bdb6c7",
@@ -2192,13 +2268,92 @@ window.EDIZIONI["2026-12-09-sera"] = {
      "angolo": "",
      "atlas": "Germany",
      "t": "2026-12-09T16:42+00:00"
+    },
+    {
+     "n": "Tagesschau",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.tagesschau.de/wirtschaft/konjunktur/afd-sachsen-anhalt-wirtschaft-100.html",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-09T15:59+01:00"
+    },
+    {
+     "n": "Der Spiegel",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.spiegel.de/wirtschaft/soziales/sachsen-anhalt-die-menschen-haben-jetzt-das-zeichen-bekommen-dass-man-sie-loswerden-will-a-53871d8f-5030-4cbf-b86e-d6fdabb8785a#ref=rss",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-09T16:29+01:00"
+    },
+    {
+     "n": "Der Spiegel",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.spiegel.de/wissenschaft/mensch/afd-regierung-in-sachsen-anhalt-dfg-denkt-ueber-exil-optionen-fuer-wissenschaftler-nach-a-d0eb9d7e-8eec-4641-ae94-8867192aa609#ref=rss",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-09T16:20+01:00"
+    },
+    {
+     "n": "Tagesschau",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-09T16:55+01:00"
+    },
+    {
+     "n": "Tagesschau",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-110.html",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-09T10:41+01:00"
+    },
+    {
+     "n": "Süddeutsche Zeitung",
+     "p": "DE",
+     "c": "Monaco",
+     "u": "https://www.sueddeutsche.de/politik/friedrich-merz-ulrich-siegmund-afd-cdu-spd-bundesregierung-li.3593388",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-09T14:11+00:00"
+    },
+    {
+     "n": "Süddeutsche Zeitung",
+     "p": "DE",
+     "c": "Monaco",
+     "u": "https://www.sueddeutsche.de/wirtschaft/afd-sachsen-anhalt-wirtschaft-unternehmen-populismus-li.3592841",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-09T10:29+00:00"
+    },
+    {
+     "n": "Der Standard",
+     "p": "XX",
+     "c": "Vienna",
+     "u": "https://www.derstandard.at/story/3000000353148/aoc-will-2028-nicht-us-praesidentin-werden-warum-das-gut-fuer-die-linke-ist?ref=rss",
+     "angolo": "",
+     "atlas": "Austria",
+     "t": "2026-12-09T09:06+00:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/9/thousands-protest-afds-historic-rise-to-power-in-german-state",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-09T10:26+00:00"
     }
    ],
    "data": "9 dic",
    "ora": "20:05",
-   "uscita": "sera",
-   "sez_prima": "mondo",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "zbc29c312",
@@ -3189,48 +3344,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
    "uscita": "sera"
   },
   {
-   "id": "z012b5058",
-   "sez": "economia",
-   "titolo": "Bolivia: accordo sul prezzo variabile del diesel a 17,90 bolivianos",
-   "orig": "Gálvez: precio del diésel seguirá fluctuante, acuerdo optimiza los costos de importación y distribución",
-   "lead": "Il governo boliviano ha raggiunto un'intesa con gli autotrasportatori fissando il prezzo del diesel a 17,90 bolivianos al litro, confermando che la tariffa rimarrà variabile e non congelata. La misura sarà formalizzata entro venerdì tramite l'aggiornamento del Decreto Supremo 5716 per ottimizzare i costi legati all'importazione e alla distribuzione del carburante. L'accordo non ha però dissipato le tensioni politiche e territoriali: dal dipartimento di Santa Cruz emergono critiche e richieste di ridurre il costo fino a 14,90 bolivianos, segnalando la persistenza di blocchi stradali.",
-   "more": [
-    "La gestione dei prezzi dei carburanti è un nodo economico centrale in molti Paesi sudamericani, dove le importazioni pesano sulle finanze statali e i sussidi pubblici sono difficili da mantenere. Le variazioni delle tariffe del diesel impattano direttamente sui costi logistici e di trasporto merci, scatenando spesso mobilitazioni da parte delle organizzazioni di categoria."
-   ],
-   "fonti": [
-    {
-     "n": "Brújula Digital",
-     "p": "XX",
-     "c": "La Paz",
-     "u": "https://brujuladigital.net/economia/galvez-precio-del-diesel-seguira-fluctuante-acuerdo-optimiza-los-costos-de-importacion-y-distribucion",
-     "angolo": "",
-     "atlas": "Bolivia",
-     "t": "2026-12-09T13:49-04:00"
-    },
-    {
-     "n": "El Deber",
-     "p": "XX",
-     "c": "Santa Cruz",
-     "u": "https://eldeber.com.bo/santa-cruz/jp-velasco-insiste-bajar-diesel-bs-14-90-gobierno-no-logro-acuerdo-todo-transporte_1796839166",
-     "angolo": "",
-     "atlas": "Bolivia",
-     "t": "2026-12-09T17:59+00:00"
-    },
-    {
-     "n": "Opinión (Bolivia)",
-     "p": "XX",
-     "c": "La Paz",
-     "u": "https://www.opinion.com.bo/pais/gobierno-ratifica-precio-variable-diesel-descarta-congelarlo/202612091218371000241.html",
-     "angolo": "",
-     "atlas": "Bolivia",
-     "t": "2026-12-09T12:18-04:00"
-    }
-   ],
-   "data": "9 dic",
-   "ora": "20:05",
-   "uscita": "sera"
-  },
-  {
    "id": "zd73d508e",
    "sez": "musica",
    "titolo": "Consequence e Flood pubblicano le classifiche musicali del 2026",
@@ -3468,48 +3581,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
      "angolo": "",
      "atlas": "United States of America",
      "t": "2026-12-09T13:00-05:00"
-    }
-   ],
-   "data": "9 dic",
-   "ora": "20:05",
-   "uscita": "sera"
-  },
-  {
-   "id": "z736a5863",
-   "sez": "economia",
-   "titolo": "Francia: il Senato approva la manovra 2027, Lecornu verso la fiducia",
-   "orig": "EN DIRECT, budget 2027 : le Sénat a adopté le projet de loi de finances, après l’avoir profondément remanié",
-   "lead": "Il Senato francese ha approvato il progetto di legge di bilancio dello Stato per il 2027, licenziando un testo profondamente modificato rispetto alla versione originaria. Il primo ministro Sébastien Lecornu si prepara a ricorrere all'articolo 49.3 della Costituzione per far avanzare i conti pubblici, dopo aver già posto la questione di fiducia sulla prima parte del bilancio della previdenza sociale. La mossa del capo del governo ha innescato due mozioni di censura da parte delle opposizioni di sinistra, la cui discussione parlamentare è fissata per venerdì mattina.",
-   "more": [
-    "Il governo transalpino deve conciliare l'obiettivo di contenere il deficit pubblico entro la soglia del 5% del PIL con l'assenza di una maggioranza assoluta all'Assemblea Nazionale. Il ricorso allo strumento costituzionale del 49.3 consente di approvare le leggi finanziarie senza voto immediato, esponendo però l'esecutivo al rischio concreto di caduta in caso di approvazione di una mozione di sfiducia."
-   ],
-   "fonti": [
-    {
-     "n": "Le Monde",
-     "p": "XX",
-     "c": "Parigi",
-     "u": "https://www.lemonde.fr/politique/live/2026/12/09/en-direct-budget-2027-le-senat-debute-le-vote-solennel-sur-le-projet-de-loi-de-finances_6819389_823448.html",
-     "angolo": "",
-     "atlas": "France",
-     "t": "2026-12-09T17:32+01:00"
-    },
-    {
-     "n": "Le Figaro",
-     "p": "XX",
-     "c": "Parigi",
-     "u": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-edouard-philippe-livre-david-lisnard-sondage-marine-le-pen-censure-20261209",
-     "angolo": "",
-     "atlas": "France",
-     "t": "2026-12-09T19:36+01:00"
-    },
-    {
-     "n": "Libération",
-     "p": "XX",
-     "c": "Parigi",
-     "u": "https://www.liberation.fr/economie/budget-2027-entre-menaces-de-censure-et-degradation-de-la-situation-economique-le-gouvernement-cherche-encore-des-milliards-20261209_37FRHHRXMFCUBA2J65VZ32EATM/",
-     "angolo": "",
-     "atlas": "France",
-     "t": "2026-12-09T18:25+00:00"
     }
    ],
    "data": "9 dic",
@@ -3946,30 +4017,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
      "angolo": "",
      "atlas": "Italy",
      "t": "2026-12-09T17:51+00:00"
-    }
-   ],
-   "data": "9 dic",
-   "ora": "20:05",
-   "uscita": "sera"
-  },
-  {
-   "id": "z712c2954",
-   "sez": "tech",
-   "titolo": "L'Australia sanziona TikTok: prima multa dopo il divieto dei social ai minori",
-   "orig": "A TikTok az első techcég, amit megbüntettek Ausztráliában a gyerekek közösségi oldalas tiltása óta",
-   "lead": "TikTok è la prima impresa tecnologica a ricevere una sanzione finanziaria in Australia dopo l'introduzione delle nuove restrizioni governative che vietano l'accesso alle piattaforme social da parte dei bambini. Il provvedimento punitivo è stato adottato dalle autorità dopo che la società non ha consegnato una serie di documenti ufficiali richiesti dallo Stato nell'ambito dei controlli sulla conformità alle norme di tutela dei minori online. Lo riferisce Telex English.",
-   "more": [
-    "L'Australia ha approvato leggi rigorose per limitare l'uso dei social network tra gli adolescenti e i bambini, obbligando le piattaforme a verificare l'età degli utenti e a collaborare attivamente con gli organi di vigilanza statali."
-   ],
-   "fonti": [
-    {
-     "n": "Telex English",
-     "p": "XX",
-     "c": "Budapest",
-     "u": "https://telex.hu/techtud/2026/12/09/ausztralia-tiktok-kozossegi-media-tiltas-buntetes",
-     "angolo": "",
-     "atlas": "Hungary",
-     "t": "2026-12-09T19:58+01:00"
     }
    ],
    "data": "9 dic",
@@ -4475,30 +4522,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
      "angolo": "",
      "atlas": "Macedonia",
      "t": "2026-12-09T19:56+01:00"
-    }
-   ],
-   "data": "9 dic",
-   "ora": "20:05",
-   "uscita": "sera"
-  },
-  {
-   "id": "z8b612e32",
-   "sez": "sport",
-   "titolo": "Champions League: il Porto affronta il Liverpool ad Anfield",
-   "orig": "Liga dos Campeões. Liverpool-FC Porto",
-   "lead": "Il Porto è impegnato ad Anfield contro il Liverpool per la sesta giornata della fase a girone unico della Champions League. La squadra portoghese affronta la trasferta inglese in una delle tappe determinanti per il prosieguo del proprio cammino nel massimo torneo continentale per club, con il calcio d'inizio fissato alle ore venti di Lisbona. Entrambe le formazioni cercano punti preziosi per migliorare il proprio posizionamento in classifica e avvicinarsi alla qualificazione per la fase a eliminazione diretta. Lo riferisce RTP.",
-   "more": [
-    "La nuova formula della UEFA Champions League prevede un girone unico con classifica complessiva che determina gli accessi diretti agli ottavi di finale e gli spareggi, rendendo ogni incontro decisivo per la graduatoria generale rispetto alla tradizionale suddivisione in piccoli gruppi da quattro squadre."
-   ],
-   "fonti": [
-    {
-     "n": "RTP",
-     "p": "XX",
-     "c": "Lisbona",
-     "u": "https://www.rtp.pt/noticias/desporto/liga-dos-campeoes-liverpool-fc-porto_e1784339",
-     "angolo": "",
-     "atlas": "Portugal",
-     "t": "2026-12-09T18:45+00:00"
     }
    ],
    "data": "9 dic",
@@ -5035,54 +5058,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
    "uscita": "17"
   },
   {
-   "id": "z0698d053",
-   "sez": "mondo",
-   "titolo": "Il parlamento israeliano abroga la legge sulle nomine giudiziarie voluta da Netanyahu",
-   "orig": "Israel’s Knesset repeals Netanyahu-backed law on judicial appointments",
-   "lead": "Il Knesset, il parlamento israeliano, ha approvato una legge che cancella una misura chiave introdotta dal primo ministro Benjamin Netanyahu sulle nomine giudiziarie. Il provvedimento segna un passo indietro rispetto alla contestata riforma giudiziaria che aveva diviso il paese negli ultimi anni. La votazione arriva in un momento di tensioni politiche interne a Israele. Lo riferisce Al Jazeera.",
-   "more": [
-    "La riforma giudiziaria promossa dal governo di Netanyahu nel 2023 mirava a ridurre i poteri della Corte Suprema israeliana e ad aumentare il controllo politico sulle nomine dei giudici, provocando mesi di proteste di massa nel paese prima che lo scoppio della guerra a Gaza ne spostasse l'attenzione."
-   ],
-   "fonti": [
-    {
-     "n": "Al Jazeera",
-     "p": "QA",
-     "c": "Doha",
-     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-clip-israel-knesset-repeals-netanyahu-judicial-selection-law",
-     "angolo": "",
-     "atlas": "Qatar",
-     "t": "2026-12-09T13:51+00:00"
-    }
-   ],
-   "data": "9 dic",
-   "ora": "17:05",
-   "uscita": "17"
-  },
-  {
-   "id": "z57a5ab2a",
-   "sez": "mondo",
-   "titolo": "La Corte Suprema USA valuta la politica di deportazione di Trump",
-   "orig": "'We are outside of society,' says deportee as U.S. Supreme Court weighs Trump policy",
-   "lead": "La Corte Suprema degli Stati Uniti si prepara a decidere sulla legittimità di una politica dell'amministrazione Trump che prevede la deportazione di migranti verso paesi con cui non hanno legami precedenti. Un deportato ha descritto la propria condizione come l'essere 'fuori dalla società', mentre le associazioni per i diritti degli immigrati denunciano il rischio di torture e abusi in questi paesi terzi. Lo riferisce NPR.",
-   "more": [
-    "Le deportazioni verso paesi terzi, diversi da quello di origine del migrante, sono state oggetto di crescenti critiche legali negli Stati Uniti, perché possono esporre le persone a condizioni di detenzione o violenza in nazioni con cui non hanno alcun legame, aggravando il rischio di violazioni dei diritti umani."
-   ],
-   "fonti": [
-    {
-     "n": "NPR",
-     "p": "US",
-     "c": "Washington",
-     "u": "https://www.npr.org/2026/12/09/nx-s1-6053937/supreme-court-third-country-deportation",
-     "angolo": "",
-     "atlas": "United States of America",
-     "t": "2026-12-09T05:00-05:00"
-    }
-   ],
-   "data": "9 dic",
-   "ora": "17:05",
-   "uscita": "17"
-  },
-  {
    "id": "zbbdc508d",
    "sez": "prima",
    "titolo": "Andrew Tate accusato di quattro nuovi reati sessuali contro una minorenne",
@@ -5443,6 +5418,15 @@ window.EDIZIONI["2026-12-09-sera"] = {
      "angolo": "",
      "atlas": "Czechia",
      "t": "2026-12-09T09:05+00:00"
+    },
+    {
+     "n": "RTP",
+     "p": "XX",
+     "c": "Lisbona",
+     "u": "https://www.rtp.pt/noticias/desporto/liga-dos-campeoes-liverpool-fc-porto_e1784339",
+     "angolo": "",
+     "atlas": "Portugal",
+     "t": "2026-12-09T18:45+00:00"
     }
    ],
    "data": "9 dic",
@@ -6378,6 +6362,33 @@ window.EDIZIONI["2026-12-09-sera"] = {
      "angolo": "",
      "atlas": "France",
      "t": "2026-12-08T17:44+01:00"
+    },
+    {
+     "n": "Le Monde",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lemonde.fr/politique/live/2026/12/09/en-direct-budget-2027-le-senat-debute-le-vote-solennel-sur-le-projet-de-loi-de-finances_6819389_823448.html",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-09T17:32+01:00"
+    },
+    {
+     "n": "Le Figaro",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-edouard-philippe-livre-david-lisnard-sondage-marine-le-pen-censure-20261209",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-09T19:36+01:00"
+    },
+    {
+     "n": "Libération",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.liberation.fr/economie/budget-2027-entre-menaces-de-censure-et-degradation-de-la-situation-economique-le-gouvernement-cherche-encore-des-milliards-20261209_37FRHHRXMFCUBA2J65VZ32EATM/",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-09T18:25+00:00"
     }
    ],
    "data": "9 dic",
@@ -6735,102 +6746,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
      "angolo": "",
      "atlas": "Mauritius",
      "t": "2026-12-09T17:36+04:00"
-    }
-   ],
-   "data": "9 dic",
-   "ora": "17:05",
-   "uscita": "17"
-  },
-  {
-   "id": "zcc73d20f",
-   "sez": "dibattito",
-   "titolo": "In Germania si discute degli effetti economici del governo AfD in Saxony-Anhalt",
-   "orig": "Sachsen-Anhalt: Was die AfD-Regierung für die Wirtschaft bedeutet",
-   "lead": "Dopo l'elezione del primo ministro-presidente di AfD in un Land tedesco, in Saxony-Anhalt, esperti economici avvertono di possibili conseguenze negative per un'economia regionale già in difficoltà. Secondo il capo dell'istituto economico IW, Michael Hüther, lavoratori qualificati stranieri e investitori potrebbero evitare la regione, e con essi l'intera Germania. L'AfD punta a ridurre la migrazione privilegiando manodopera 'nazionale'. L'ex cancelliera Angela Merkel ha definito l'elezione una 'svolta nella storia' della Repubblica federale. Lo riferiscono Tagesschau, Der Spiegel e Süddeutsche Zeitung.",
-   "more": [
-    "Alternative für Deutschland (AfD) è un partito di destra nazionalista che ha ottenuto crescenti consensi in Germania, specialmente nei Länder orientali. Diversi osservatori temono che politiche migratorie più restrittive possano aggravare la carenza di manodopera qualificata in settori già in difficoltà, mentre il partito sostiene che privilegiare lavoratori nazionali rafforzi l'economia locale."
-   ],
-   "fonti": [
-    {
-     "n": "Tagesschau",
-     "p": "DE",
-     "c": "Amburgo",
-     "u": "https://www.tagesschau.de/wirtschaft/konjunktur/afd-sachsen-anhalt-wirtschaft-100.html",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-09T15:59+01:00"
-    },
-    {
-     "n": "Der Spiegel",
-     "p": "DE",
-     "c": "Amburgo",
-     "u": "https://www.spiegel.de/wirtschaft/soziales/sachsen-anhalt-die-menschen-haben-jetzt-das-zeichen-bekommen-dass-man-sie-loswerden-will-a-53871d8f-5030-4cbf-b86e-d6fdabb8785a#ref=rss",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-09T16:29+01:00"
-    },
-    {
-     "n": "Der Spiegel",
-     "p": "DE",
-     "c": "Amburgo",
-     "u": "https://www.spiegel.de/wissenschaft/mensch/afd-regierung-in-sachsen-anhalt-dfg-denkt-ueber-exil-optionen-fuer-wissenschaftler-nach-a-d0eb9d7e-8eec-4641-ae94-8867192aa609#ref=rss",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-09T16:20+01:00"
-    },
-    {
-     "n": "Tagesschau",
-     "p": "DE",
-     "c": "Amburgo",
-     "u": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-09T16:55+01:00"
-    },
-    {
-     "n": "Tagesschau",
-     "p": "DE",
-     "c": "Amburgo",
-     "u": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-110.html",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-09T10:41+01:00"
-    },
-    {
-     "n": "Süddeutsche Zeitung",
-     "p": "DE",
-     "c": "Monaco",
-     "u": "https://www.sueddeutsche.de/politik/friedrich-merz-ulrich-siegmund-afd-cdu-spd-bundesregierung-li.3593388",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-09T14:11+00:00"
-    },
-    {
-     "n": "Süddeutsche Zeitung",
-     "p": "DE",
-     "c": "Monaco",
-     "u": "https://www.sueddeutsche.de/wirtschaft/afd-sachsen-anhalt-wirtschaft-unternehmen-populismus-li.3592841",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-09T10:29+00:00"
-    },
-    {
-     "n": "Der Standard",
-     "p": "XX",
-     "c": "Vienna",
-     "u": "https://www.derstandard.at/story/3000000353148/aoc-will-2028-nicht-us-praesidentin-werden-warum-das-gut-fuer-die-linke-ist?ref=rss",
-     "angolo": "",
-     "atlas": "Austria",
-     "t": "2026-12-09T09:06+00:00"
-    },
-    {
-     "n": "Al Jazeera",
-     "p": "QA",
-     "c": "Doha",
-     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/9/thousands-protest-afds-historic-rise-to-power-in-german-state",
-     "angolo": "",
-     "atlas": "Qatar",
-     "t": "2026-12-09T10:26+00:00"
     }
    ],
    "data": "9 dic",
@@ -8030,6 +7945,15 @@ window.EDIZIONI["2026-12-09-sera"] = {
      "angolo": "",
      "atlas": "United Kingdom",
      "t": "2026-12-09T09:34+00:00"
+    },
+    {
+     "n": "Telex English",
+     "p": "XX",
+     "c": "Budapest",
+     "u": "https://telex.hu/techtud/2026/12/09/ausztralia-tiktok-kozossegi-media-tiltas-buntetes",
+     "angolo": "",
+     "atlas": "Hungary",
+     "t": "2026-12-09T19:58+01:00"
     }
    ],
    "data": "9 dic",
@@ -8991,6 +8915,33 @@ window.EDIZIONI["2026-12-09-sera"] = {
      "angolo": "",
      "atlas": "Bolivia",
      "t": "2026-12-08T21:56-04:00"
+    },
+    {
+     "n": "Brújula Digital",
+     "p": "XX",
+     "c": "La Paz",
+     "u": "https://brujuladigital.net/economia/galvez-precio-del-diesel-seguira-fluctuante-acuerdo-optimiza-los-costos-de-importacion-y-distribucion",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-09T13:49-04:00"
+    },
+    {
+     "n": "El Deber",
+     "p": "XX",
+     "c": "Santa Cruz",
+     "u": "https://eldeber.com.bo/santa-cruz/jp-velasco-insiste-bajar-diesel-bs-14-90-gobierno-no-logro-acuerdo-todo-transporte_1796839166",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-09T17:59+00:00"
+    },
+    {
+     "n": "Opinión (Bolivia)",
+     "p": "XX",
+     "c": "La Paz",
+     "u": "https://www.opinion.com.bo/pais/gobierno-ratifica-precio-variable-diesel-descarta-congelarlo/202612091218371000241.html",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-09T12:18-04:00"
     }
    ],
    "data": "9 dic",
@@ -10105,10 +10056,8 @@ window.EDIZIONI["2026-12-09-sera"] = {
   "za8b98c39": "La testata quantifica l'impatto in 14.000 viaggiatori coinvolti negli aeroporti giapponesi.",
   "z381c8539": "La testata sottolinea la decisione autonoma del giocatore e il precedente malore del 2021.",
   "z523211f1": "La testata descrive l'episodio come una contestazione diretta a un panel di esperti del settore della difesa.",
-  "z0698d053": "La testata inquadra il voto come un'inversione rispetto a una misura simbolo della riforma giudiziaria di Netanyahu.",
   "z2e20c890": "Deutsche Welle analizza i limiti e le potenzialità degli strumenti digitali rispetto alla fiducia degli elettori nigeriani.",
   "z07f1c77c": "Deutsche Welle valuta le ripercussioni del risultato elettorale sulla ripresa dei negoziati a palazzo di Vetro.",
-  "z57a5ab2a": "La testata dà voce a un deportato e alle organizzazioni che denunciano il rischio di abusi.",
   "zbbdc508d": "Le testate riportano in modo uniforme le nuove accuse formulate dai pubblici ministeri britannici.",
   "zda907c75": "El Mundo sottolinea la contraddizione tra la crescita dei voti al PP e l'assenza di rappresentanza istituzionale nella zona.",
   "ze8ce9839": "La testata dà voce alle preoccupazioni dei residenti locali sulla sicurezza.",
@@ -10155,7 +10104,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
   "z2b7944f0": "The Kyiv Independent cita un'inchiesta Bloomberg sugli acquisti russi di tecnologia cinese",
   "z9c9432c3": "The Times of Central Asia raccoglie le lamentele dei passeggeri sui nuovi treni",
   "z0afb3e23": "France 24 riporta l'accusa di plagio contro lo scrittore premiato con il Goncourt",
-  "zcc73d20f": "Tagesschau e Der Spiegel raccolgono le preoccupazioni degli economisti sul governo AfD",
   "zd64b5e6a": "Radio Prague International riporta l'accusa dell'organizzazione anticorruzione",
   "zea30ee62": "Rappler riporta la richiesta della Corte Suprema a Maria Ressa di giustificare il viaggio",
   "z8c77d37d": "Dawn riporta la versione ufficiale pakistana sui presunti attacchi aerei afghani",
@@ -10203,7 +10151,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
   "zeb2a573b": "La testata libica mette in luce l'entità del debito accumulato dal Paese verso i vettori internazionali secondo la IATA.",
   "zc8184ead": "La testata evidenzia il contrasto tra l'approvazione scientifica comunitaria della polvere Solein e la protesta sindacale agricola a Bruxelles.",
   "z0b5b1c7a": "La testata britannica pone l'accento sul primato nordamericano di resistenza sismica della struttura lignea a nido d'ape.",
-  "z012b5058": "I quotidiani boliviani sottolineano la natura variabile del prezzo stabilito e la contestazione che prosegue nel territorio di Santa Cruz.",
   "zd73d508e": "La fonte italiana segnala i verdetti dei bilanci critici delle testate internazionali dedicati alle migliori pubblicazioni sonore del 2026.",
   "z6e8b40d1": "I quotidiani britannici mettono in risalto l'orizzonte temporale decennale necessario per ridurre le bollette ai livelli europei e l'assenza di nuovi aiuti immediati.",
   "zb41f3689": "L'istituzione comunitaria sottolinea il valore storico del trattato all'interno della strategia europea di diversificazione degli scambi globali.",
@@ -10213,7 +10160,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
   "zfa0a34b9": "La testata newyorkese presenta i piatti di maggiore successo che hanno segnato la cucina di casa nell'ultimo anno.",
   "z6b55ac61": "La testata scolastica italiana si sofferma sull'analisi dell'impatto educativo della riduzione di prezzo dei manuali digitali.",
   "zbcd8003b": "Il portale specializzato mette a fuoco la data e la sede dell'esordio nelle sale americane del lungometraggio d'animazione.",
-  "z736a5863": "I quotidiani parigini evidenziano il testo pesantemente rimaneggiato dai senatori e l'imminente banco di prova parlamentare per Lecornu.",
   "z108d1ee3": "Le testate mettono in rilievo il colpo d'occhio desolante del PalaCalafiore e le difficoltà nell'attirare spettatori all'evento sportivo.",
   "z0780241c": "La rivista di architettura punta i riflettori sui progetti condominiali francesi capaci di operare a impatto termico zero.",
   "z4abedcb6": "L'avviso ufficiale illustra le tempistiche, le sessioni aperte al pubblico e i punti all'ordine del giorno delle due giornate ministeriali.",
@@ -10230,7 +10176,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
   "zd28805c9": "I media keniani mettono in luce sia il mancato arrivo del senatore sia i timori per l'ordine pubblico allo scalo.",
   "z664c5de6": "L'agenzia spaziale statunitense illustra l'esito visivo e tecnico del sorvolo terrestre eseguito dalla sonda per raggiungere Giove.",
   "z09e33883": "La pubblicazione musicale sottolinea il ritorno discografico della band scozzese e l'annuncio dei concerti nel Regno Unito.",
-  "z712c2954": "Il giornale mette in risalto il primato della sanzione a TikTok per mancata cooperazione con le autorità australiane.",
   "z0bafaae8": "Il quotidiano di Seul fa luce sulla frode editoriale legata alla creazione di un traduttore fittizio per mascherare l'uso dell'IA.",
   "z147c7e98": "La testata celebra il decennale della China Room e il successo degli scambi culturali sull'architettura palladiana.",
   "z89465c5c": "La testata scolastica riassume le scadenze e le decisioni dei singoli enti territoriali per la pausa invernale.",
@@ -10251,7 +10196,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
   "zbdfa0f8c": "Science (AAAS) mette in risalto il coordinamento e le abilità tecniche mostrate dai primi antenati umani nel macellare grandi animali.",
   "ze7bc9905": "Medical Xpress sottolinea come il nuovo algoritmo valuti il contesto territoriale complessivo e non solo la vicinanza chilometrica del mezzo.",
   "zdc601339": "Moscow Times evidenzia la cattura del cittadino ricercato su mandato internazionale da parte delle autorità nella capitale russa.",
-  "z8b612e32": "RTP presenta la trasferta del Porto sul campo del Liverpool valida per il torneo europeo per club.",
   "z2afa7f7c": "Euronews mette in luce il tributo tributato in Armenia alla carriera e alle contaminazioni musicali di Tolibkhon Shakhidi.",
   "ze4feccb6": "Medical Xpress illustra l'invenzione di un bendaggio capace di convertire il movimento in elettricità per curare i tessuti.",
   "z84e01158": "The Kyiv Independent evidenzia le contestazioni sui presunti legami d'affari in Crimea e la smentita del deputato ucraino.",
@@ -10340,7 +10284,8 @@ window.EDIZIONI["2026-12-09-sera"] = {
   "z72afadfe": "Il giornale indipendente documenta la crescente pressione giudiziaria esercitata da Mosca sui corrispondenti della stampa estera.",
   "ze9759673": "Il quotidiano ucraino denuncia le violazioni del diritto internazionale e i danni inflitti alla popolazione civile.",
   "zaa1cbd9d": "La fonte ucraina registra con preoccupazione i segnali di rallentamento nelle forniture militari da parte dei partner NATO.",
-  "z5cb812ea": "Il media di Kyiv sottolinea il ruolo cruciale della società civile nel contrastare le resistenze istituzionali anticorruzione."
+  "z5cb812ea": "Il media di Kyiv sottolinea il ruolo cruciale della società civile nel contrastare le resistenze istituzionali anticorruzione.",
+  "z31dde202": "El Nacional evidenzia il forte contrasto tra il primato ottenuto nella stagione 2025 e l'attuale rischio di eliminazione per i Bravos."
  },
  "contesti": {
   "ze1ef824a": "La Corea del Nord non effettuava test missilistici da circa un mese, in un contesto di intensa attività diplomatica regionale. Pyongyang ha continuato a sviluppare il proprio programma di missili a corto raggio nonostante le sanzioni internazionali, mentre Seoul e Tokyo monitoravano costantemente la situazione lungo il confine marittimo, in vista di importanti vertici diplomatici tra le potenze regionali.",
@@ -10353,11 +10298,9 @@ window.EDIZIONI["2026-12-09-sera"] = {
   "z6c4380ff": "Negli ultimi mesi il governo Lecornu ha affrontato ripetute tensioni parlamentari sul bilancio, con il Rassemblement National che ha posto più volte condizioni per il proprio sostegno e le opposizioni di sinistra pronte a presentare mozioni di censura contro le misure economiche e sociali proposte dall'esecutivo.",
   "z0b38c74e": "Negli ultimi mesi lo Stretto di Hormuz è stato teatro di crescenti tensioni, con attacchi e incidenti a danno di petroliere e un aumento della presenza militare statunitense per garantire la libertà di navigazione, mentre l'Iran ha più volte rivendicato un ruolo di controllo e coordinamento sul traffico marittimo nell'area.",
   "za43a0d64": "Nelle ultime settimane Zelensky ha espresso crescenti frustrazioni verso gli Stati Uniti, accusando l'amministrazione Trump di eccessiva vicinanza alle posizioni russe nei negoziati di pace e lamentando una scarsa considerazione del ruolo ucraino nei vertici internazionali, mentre Washington continua a spingere per un cessate il fuoco.",
-  "zcc73d20f": "Nei giorni scorsi il parlamento regionale di Saxony-Anhalt ha eletto un ministro-presidente di AfD, un fatto definito storico da diversi osservatori politici tedeschi. La notizia ha riacceso il dibattito nazionale su un possibile procedimento di scioglimento del partito, mentre economisti e accademici hanno espresso preoccupazione per le conseguenze economiche e per la libertà della ricerca scientifica nella regione.",
   "ze8ce9839": "La fabbrica di drone militari situata a Semley, nel Regno Unito, ha presentato richieste di espansione delle proprie strutture produttive per aumentare la capacità di fabbricazione. Nei giorni scorsi i residenti hanno iniziato a manifestare preoccupazioni riguardo alla sicurezza della zona, rivolgendo domande alle autorità locali, che fino ad ora non hanno fornito risposte dettagliate o rassicurazioni formali sulla questione.",
   "z8c1adaa1": "Dieci anni fa Adama Barrow sconfisse a sorpresa il lungo regime di Yahya Jammeh, segnando una svolta democratica per il Gambia. Da allora Barrow si è consolidato al potere, vincendo successivi mandati. Il 5 dicembre si sono svolte nuove elezioni presidenziali, con Barrow candidato alla riconferma. Nei giorni successivi sono arrivati i risultati e le congratulazioni dell'Unione Africana per la sua vittoria.",
   "zd3a35938": "Dall'inizio dell'invasione russa dell'Ucraina nel 2022, centinaia di migliaia di ucraini si sono rifugiati in Polonia, creando una delle più grandi comunità di migranti del paese. Negli anni successivi sono emerse tensioni sociali legate a risorse, lavoro e integrazione. Ricercatori hanno condotto un ampio studio su migliaia di cittadini polacchi e ucraini per misurare gli atteggiamenti reciproci, i cui risultati sono stati pubblicati nei giorni scorsi.",
-  "z736a5863": "Nelle ultime settimane il governo francese ha cercato faticosamente coperture per svariati miliardi di euro per blindare la manovra finanziaria 2027, tra pressioni contrapposte delle opposizioni di destra e di sinistra e tensioni sulla riforma delle detrazioni fiscali per i pensionati.",
   "z108d1ee3": "La città calabrese era stata scelta per ospitare la prestigiosa kermesse di fine stagione dei migliori giovani del tennis mondiale, schierando al via otto dei talenti emergenti più in vista della scena internazionale.",
   "z466b198e": "Nelle scorse settimane le elezioni regionali in Sassonia-Anhalt hanno registrato un forte avanzamento dell'estrema destra di Alternative für Deutschland. La successiva votazione nel parlamento locale ha portato a sorpresa Ulrich Siegmund alla presidenza del Land con voti favorevoli superiori ai seggi della sola AfD, scatenando durissime polemiche e il sospetto che franchi tiratori della Cdu abbiano violato il tradizionale «cordone sanitario» contro l'estremismo politico.",
   "z97cdf11b": "Nei giorni scorsi diversi governi e organizzazioni non governative africane hanno intensificato le iniziative per contrastare la violenza di genere, in risposta a drammatici dati sui maltrattamenti e sui matrimoni precoci. Attraverso conferenze regionali, riforme legislative e l'introduzione di strumenti digitali di denuncia e assistenza rapida per le vittime, si è aperta una mobilitazione congiunta sostenuta anche dalle agenzie internazionali a tutela dei diritti umani.",
@@ -10498,20 +10441,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
     "Zelensky critica la mancata partecipazione al G20 di Miami"
    ]
   ],
-  "zcc73d20f": [
-   [
-    "2026-12-07",
-    "Il parlamento di Saxony-Anhalt elegge un ministro-presidente di AfD"
-   ],
-   [
-    "2026-12-08",
-    "Merkel definisce l'elezione una 'svolta nella storia' della Germania"
-   ],
-   [
-    "2026-12-09",
-    "Economisti avvertono sui rischi per investimenti e manodopera qualificata"
-   ]
-  ],
   "ze8ce9839": [
    [
     "Settimane scorse",
@@ -10556,20 +10485,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
    [
     "Giorni scorsi",
     "Pubblicazione dello studio su ostilità reciproche"
-   ]
-  ],
-  "z736a5863": [
-   [
-    "Martedì",
-    "Lecornu pone la fiducia sull'articolo liminare del bilancio della previdenza sociale; la sinistra deposita due mozioni di censura."
-   ],
-   [
-    "Mercoledì",
-    "Il Senato approva con ampie modifiche il disegno di legge di bilancio dello Stato per il 2027."
-   ],
-   [
-    "Venerdì ore 9",
-    "L'Assemblea Nazionale esamina e vota le mozioni di censura presentate contro il governo."
    ]
   ],
   "z108d1ee3": [
@@ -11031,6 +10946,32 @@ window.EDIZIONI["2026-12-09-sera"] = {
     }
    ],
    "divergono": "Le testate si differenziano per angolatura e contesto. la Repubblica parte dall'annuncio del servizio Svr russo su un vertice di dirigenti esteri di «Paesi ostili». Al contrario, Meduza, Il Fatto Quotidiano e ANSA si concentrano sulle rivelazioni di Axios relative al solo capo dell'Fbi Patel. ANSA inserisce la visita nella cornice delle tensioni diplomatiche tra Stati Uniti e Ucraina e delle trattative di pace, tralasciando i dettagli logistici. Il Fatto Quotidiano approfondisce invece gli scali aerei e i precedenti utilizzi del Boeing per il trasporto di prigionieri eccellenti, mentre Meduza evidenzia la richiesta Usa a Kiev di evitare raid su Mosca durante la missione."
+  },
+  "zd3a35938": {
+   "voci": [
+    {
+     "n": "Notes from Poland",
+     "c": "Varsavia",
+     "p": "XX",
+     "t": "L'articolo riporta lo studio del Mieroszewski Centre: il 50% degli ucraini in Polonia denuncia ostilità legate alla nazionalità, il 43% ha paura di parlare ucraino in pubblico. Cita dati su reati d'odio (+30%), opinioni reciproche in peggioramento e questioni storiche come le stragi dell'UPA. Riporta anche cali nel sostegno polacco all'ingresso di Kiev in UE e NATO.",
+     "b": "a"
+    },
+    {
+     "n": "The Guardian",
+     "c": "Londra",
+     "p": "UK",
+     "t": "L'articolo non riguarda la notizia indicata: tratta di uno studio scientifico su come i cavalli produrrebbero energia tramite composti solforati simili a quelli dei gas intestinali, citando ricercatori della Vanderbilt University.",
+     "b": "a"
+    },
+    {
+     "n": "Asia-Plus",
+     "c": "Dushanbe",
+     "p": "XX",
+     "t": "Il testo non è leggibile: disponibili solo titolo e occhiello su uno studio IFC riguardante l'uso dei prestiti da parte delle piccole imprese in Tagikistan. Il giudizio è quindi parziale.",
+     "b": "t"
+    }
+   ],
+   "divergono": "Le testate fornite non permettono un confronto reale sulla notizia: solo Notes from Poland tratta effettivamente il tema delle tensioni polacco-ucraine, con dati dettagliati su ostilità, reati d'odio e questioni storiche. The Guardian riguarda un argomento completamente diverso (fisiologia equina) e Asia-Plus un altro ancora (prestiti alle PMI in Tagikistan), di cui si conosce solo titolo e occhiello. Non emergono quindi divergenze valutabili sullo stesso fatto."
   }
  },
  "luoghi": {
@@ -11527,13 +11468,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
    ],
    "pt": []
   },
-  "z0698d053": {
-   "n": "Gerusalemme",
-   "p": [
-    "Israel"
-   ],
-   "pt": []
-  },
   "z2e20c890": {
    "n": "Abuja",
    "p": [
@@ -11545,13 +11479,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
    "n": "Nicosia",
    "p": [
     "Cyprus"
-   ],
-   "pt": []
-  },
-  "z57a5ab2a": {
-   "n": "Washington",
-   "p": [
-    "United States of America"
    ],
    "pt": []
   },
@@ -11872,13 +11799,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
    "n": "Parigi",
    "p": [
     "France"
-   ],
-   "pt": []
-  },
-  "zcc73d20f": {
-   "n": "Saxony-Anhalt",
-   "p": [
-    "Germany"
    ],
    "pt": []
   },
@@ -12211,13 +12131,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
    ],
    "pt": []
   },
-  "z012b5058": {
-   "n": "La Paz",
-   "p": [
-    "Bolivia"
-   ],
-   "pt": []
-  },
   "zd73d508e": {
    "n": "Roma",
    "p": [
@@ -12278,13 +12191,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
    "n": "New York",
    "p": [
     "United States of America"
-   ],
-   "pt": []
-  },
-  "z736a5863": {
-   "n": "Parigi",
-   "p": [
-    "France"
    ],
    "pt": []
   },
@@ -12397,13 +12303,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
    "n": "Londra",
    "p": [
     "United Kingdom"
-   ],
-   "pt": []
-  },
-  "z712c2954": {
-   "n": "Canberra",
-   "p": [
-    "Australia"
    ],
    "pt": []
   },
@@ -12544,13 +12443,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
    "n": "Mosca",
    "p": [
     "Russia"
-   ],
-   "pt": []
-  },
-  "z8b612e32": {
-   "n": "Liverpool",
-   "p": [
-    "United Kingdom"
    ],
    "pt": []
   },
@@ -13196,6 +13088,13 @@ window.EDIZIONI["2026-12-09-sera"] = {
     "Ukraine"
    ],
    "pt": []
+  },
+  "z31dde202": {
+   "n": "Venezuela",
+   "p": [
+    "Venezuela"
+   ],
+   "pt": []
   }
  },
  "rilievo": {
@@ -13271,10 +13170,8 @@ window.EDIZIONI["2026-12-09-sera"] = {
   "za8b98c39": 1,
   "z381c8539": 2,
   "z523211f1": 1,
-  "z0698d053": 2,
   "z2e20c890": 1,
   "z07f1c77c": 1,
-  "z57a5ab2a": 2,
   "zbbdc508d": 2,
   "zda907c75": 1,
   "ze8ce9839": 2,
@@ -13310,7 +13207,7 @@ window.EDIZIONI["2026-12-09-sera"] = {
   "z932bef82": 1,
   "z3b2562d6": 1,
   "z81d8d673": 1,
-  "z6c4380ff": 1,
+  "z6c4380ff": 2,
   "z0d1835fa": 1,
   "zad015067": 1,
   "z7dc213b7": 1,
@@ -13321,7 +13218,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
   "z2b7944f0": 1,
   "z9c9432c3": 1,
   "z0afb3e23": 2,
-  "zcc73d20f": 2,
   "zd64b5e6a": 1,
   "zea30ee62": 2,
   "z8c77d37d": 1,
@@ -13343,7 +13239,7 @@ window.EDIZIONI["2026-12-09-sera"] = {
   "z0bde8978": 1,
   "z81497121": 1,
   "za11894c2": 1,
-  "z466b198e": 2,
+  "z466b198e": 3,
   "zbc29c312": 1,
   "zf6d743ee": 1,
   "z27d93112": 1,
@@ -13369,7 +13265,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
   "zeb2a573b": 1,
   "zc8184ead": 1,
   "z0b5b1c7a": 1,
-  "z012b5058": 2,
   "zd73d508e": 1,
   "z6e8b40d1": 2,
   "zb41f3689": 1,
@@ -13379,7 +13274,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
   "zfa0a34b9": 1,
   "z6b55ac61": 1,
   "zbcd8003b": 1,
-  "z736a5863": 1,
   "z108d1ee3": 2,
   "z0780241c": 1,
   "z4abedcb6": 1,
@@ -13396,7 +13290,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
   "zd28805c9": 1,
   "z664c5de6": 1,
   "z09e33883": 1,
-  "z712c2954": 2,
   "z0bafaae8": 1,
   "z147c7e98": 1,
   "z89465c5c": 1,
@@ -13417,7 +13310,6 @@ window.EDIZIONI["2026-12-09-sera"] = {
   "zbdfa0f8c": 2,
   "ze7bc9905": 1,
   "zdc601339": 2,
-  "z8b612e32": 1,
   "z2afa7f7c": 1,
   "ze4feccb6": 1,
   "z84e01158": 1,
@@ -13506,7 +13398,8 @@ window.EDIZIONI["2026-12-09-sera"] = {
   "z72afadfe": 1,
   "ze9759673": 1,
   "zaa1cbd9d": 1,
-  "z5cb812ea": 1
+  "z5cb812ea": 1,
+  "z31dde202": 1
  },
  "video": {},
  "pillole": []
