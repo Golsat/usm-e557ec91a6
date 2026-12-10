@@ -407,7 +407,7 @@ window.EDIZIONI["2026-12-10"] = {
   },
   {
    "id": "z6b571f5c",
-   "sez": "economia",
+   "sez": "mondo",
    "titolo": "Il Mali aumenta il budget della Difesa a 685,5 miliardi di franchi CFA per il 2027",
    "orig": "Mali : le budget de la Défense porté à 685,5 milliards de FCFA en 2027",
    "lead": "Il governo del Mali prevede di destinare 685,5 miliardi di franchi CFA al ministero della Difesa e dei Veterani per il 2027, un aumento del 5,2% rispetto ai fondi rivisti del 2026. L'incremento arriva in un contesto di intensificazione delle operazioni militari contro i gruppi armati attivi nel paese e di rafforzamento della sicurezza. Lo riferisce Le Soleil.",
@@ -431,7 +431,7 @@ window.EDIZIONI["2026-12-10"] = {
   },
   {
    "id": "z5476f827",
-   "sez": "economia",
+   "sez": "italia",
    "titolo": "Imu precompilata: avvio sperimentale in 2mila Comuni italiani dal saldo 2027",
    "orig": "Casa, così l’Imu diventa precompilata: partenza in 2mila Comuni dal saldo 2027",
    "lead": "L'Imu diventerà precompilata, seguendo la strada già aperta dalla dichiarazione dei redditi. La sperimentazione partirà in oltre 2mila Comuni italiani a partire dal secondo semestre 2027, limitata ai contribuenti persone fisiche. La misura punta a semplificare il calcolo e il pagamento dell'imposta municipale sugli immobili. Lo riferisce Il Sole 24 Ore.",
