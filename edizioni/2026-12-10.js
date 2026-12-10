@@ -3,6 +3,835 @@ window.EDIZIONI["2026-12-10"] = {
  "tipo": "mattino",
  "news": [
   {
+   "id": "z3b365d66",
+   "sez": "spazio",
+   "titolo": "La sonda Chandra della Nasa confronta la coppia di buchi neri più vicina mai vista",
+   "orig": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
+   "lead": "Gli astronomi hanno trovato prove dirette dell'esistenza della coppia di buchi neri supermassicci più vicina tra loro mai osservata nell'universo giovane, grazie all'osservatorio a raggi X Chandra della Nasa. I due corpi celesti si troverebbero a soli 570 anni luce di distanza l'uno dall'altro, la separazione più piccola mai confermata a quella distanza cosmica. La ricerca è stata pubblicata mercoledì. Lo riferisce Nasa.",
+   "more": [
+    "I buchi neri supermassicci si trovano al centro delle galassie e, quando due galassie si fondono, le loro coppie di buchi neri possono avvicinarsi progressivamente fino a fondersi a loro volta, generando onde gravitazionali. Osservare coppie così vicine nell'universo primordiale aiuta a capire come si formano le galassie e come evolvono questi oggetti estremi nel tempo cosmico."
+   ],
+   "fonti": [
+    {
+     "n": "Nasa",
+     "p": "US",
+     "c": "Washington",
+     "u": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-09T19:46+00:00"
+    },
+    {
+     "n": "Phys.org – Spazio",
+     "p": "US",
+     "c": "Douglas",
+     "u": "https://phys.org/news/2026-12-chandra-black-hole-pair.html",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-09T18:00-05:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "07:55",
+   "uscita": "mattino"
+  },
+  {
+   "id": "ze69838fa",
+   "sez": "economia",
+   "titolo": "L'autorità irlandese lancia una consultazione per ridurre le bollette energetiche",
+   "orig": "CCPC launch consultation on reducing energy bills",
+   "lead": "La Competition and Consumer Protection Commission (CCPC) irlandese ha avviato una consultazione pubblica su possibili misure per ridurre le bollette energetiche di famiglie e imprese. L'iniziativa, annunciata a Dublino, punta a raccogliere proposte e pareri sulle modalità con cui contenere i costi dell'energia nel paese. Lo riferisce RTÉ News.",
+   "more": [
+    "Le bollette energetiche sono salite in molti paesi europei negli ultimi anni a causa di crisi geopolitiche e fluttuazioni dei mercati dell'energia. Le autorità di regolamentazione, come la CCPC in Irlanda, hanno il compito di proteggere i consumatori monitorando prezzi e condizioni di fornitura, e spesso avviano consultazioni per valutare nuove politiche."
+   ],
+   "fonti": [
+    {
+     "n": "RTÉ News",
+     "p": "XX",
+     "c": "Dublino",
+     "u": "https://www.rte.ie/news/2026/1210/1602383-cpcc-energy/",
+     "angolo": "",
+     "atlas": "Ireland",
+     "t": "2026-12-10T00:00+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "07:55",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z4fbf0a9e",
+   "sez": "salute",
+   "titolo": "L'OMS segnala un nuovo aumento della malaria dopo un decennio di calo",
+   "orig": "Pourquoi le paludisme progresse à nouveau après une décennie de recul",
+   "lead": "L'Organizzazione mondiale della sanità (OMS) ha pubblicato mercoledì il suo rapporto annuale sulla malaria, malattia parassitaria trasmessa dalle zanzare nei paesi tropicali. Nonostante dieci anni di progressi, il rapporto segnala un aumento preoccupante dei casi e dei decessi, legato a finanziamenti insufficienti e a una crescente resistenza ai trattamenti. Nel 2026 sono stati registrati 634.000 decessi per la malattia. Lo riferisce France 24.",
+   "more": [
+    "La malaria è una malattia causata da parassiti trasmessi dalla puntura di zanzare infette, diffusa soprattutto nelle regioni tropicali di Africa, Asia e America Latina. Negli ultimi decenni campagne globali di prevenzione e cura ne avevano ridotto l'incidenza, ma tagli ai finanziamenti e resistenza ai farmaci rischiano di vanificare parte dei progressi ottenuti."
+   ],
+   "fonti": [
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/afrique/20261210-pourquoi-le-paludisme-progresse-%C3%A0-nouveau-apr%C3%A8s-une-d%C3%A9cennie-de-recul",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-10T06:15+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "07:55",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z19bf9b2f",
+   "sez": "ambiente",
+   "titolo": "Cosa si perde quando scompaiono le praterie di Busia, in Kenya",
+   "orig": "Biodiversity landscape: What is at stake when Busia grasslands disappear",
+   "lead": "A Busia, in Kenya, la scomparsa delle praterie naturali sta avendo conseguenze dirette sulla vita delle comunità locali, dall'orto domestico al recinto del bestiame fino alla tavola delle famiglie. L'articolo descrive come il degrado di questi paesaggi, ricchi di biodiversità, si riflette su attività quotidiane legate all'agricoltura e all'allevamento. Lo riferisce Citizen Digital.",
+   "more": [
+    "Le praterie sono ecosistemi fondamentali per il pascolo del bestiame e per la biodiversità vegetale e animale; la loro perdita, spesso dovuta a espansione agricola, urbanizzazione o cambiamento climatico, riduce le risorse disponibili per le comunità rurali che dipendono da queste aree per sussistenza e sicurezza alimentare."
+   ],
+   "fonti": [
+    {
+     "n": "Citizen Digital",
+     "p": "XX",
+     "c": "Nairobi",
+     "u": "https://citizen.digital/article/biodiversity-landscape-what-is-at-stake-when-busia-grasslands-disappear-n395400",
+     "angolo": "",
+     "atlas": "Kenya",
+     "t": "2026-12-10T05:36+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "07:55",
+   "uscita": "mattino"
+  },
+  {
+   "id": "zcae18c8f",
+   "sez": "adolescenti",
+   "titolo": "L'UNESCO chiede agli insegnanti idee ed esperienze per rivedere le raccomandazioni sul loro status",
+   "orig": "Insegnanti, l’UNESCO chiede idee ed esperienze per rivedere le Raccomandazioni sullo status dei docenti: questionario online in 10 minuti, scadenza il 24 dicembre",
+   "lead": "L'UNESCO e l'Organizzazione internazionale del lavoro (OIL) hanno lanciato un questionario online destinato agli insegnanti di ogni regione e contesto, per raccogliere esperienze e proposte in vista della revisione delle Raccomandazioni sullo status dei docenti. Il questionario richiede circa dieci minuti per essere completato e resterà disponibile fino al 24 dicembre. Lo riferisce Orizzonte Scuola.",
+   "more": [
+    "Le Raccomandazioni sullo status dei docenti, adottate decenni fa da UNESCO e OIL, stabiliscono standard internazionali su condizioni di lavoro, formazione e diritti degli insegnanti. Periodiche revisioni, basate anche su consultazioni dirette con i docenti, servono ad adeguare questi principi ai cambiamenti del sistema scolastico globale."
+   ],
+   "fonti": [
+    {
+     "n": "Orizzonte Scuola",
+     "p": "IT",
+     "c": "Italia",
+     "u": "https://www.orizzontescuola.it/insegnanti-lunesco-chiede-idee-ed-esperienze-per-rivedere-le-raccomandazioni-sullo-status-dei-docenti-questionario-online-in-10-minuti-scadenza-il-24-dicembre/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-09T20:30+00:00"
+    }
+   ],
+   "data": "9 dic",
+   "ora": "07:55",
+   "uscita": "mattino",
+   "sub": "scuola"
+  },
+  {
+   "id": "z64d0a697",
+   "sez": "dibattito",
+   "titolo": "Il dibattito sul riarmo europeo e le dinamiche politiche nei vari paesi",
+   "orig": "Perché trovo fuorviante tutto il dibattito sul riarmo europeo",
+   "lead": "In Europa si discute del riarmo europeo in un contesto segnato da recenti svolte politiche: la vittoria della destra estrema in Spagna e, in Germania, l'ascesa di Afd, che per la prima volta dal 1945 conquista il governo di un Land, la Sassonia-Anhalt. Secondo l'autore dell'articolo pubblicato da Il Fatto Quotidiano, il dibattito sul riarmo si intreccia con queste dinamiche politiche interne ai singoli paesi, generando un confronto definito fuorviante e poco chiaro tra le diverse posizioni in campo.",
+   "more": [
+    "Il riarmo europeo è un tema al centro del confronto politico nell'Unione europea, legato a tensioni internazionali e alla richiesta di maggiore autonomia militare del continente. Il dibattito si intreccia spesso con le elezioni nei singoli paesi membri, dove forze politiche di diverso orientamento usano il tema per posizionarsi, come nel caso recente di Spagna e Germania."
+   ],
+   "fonti": [
+    {
+     "n": "Il Fatto Quotidiano",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ilfattoquotidiano.it/2026/12/10/crisi-europa-destra-estrema-riarmo-commento/8597239/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-10T05:08+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "07:55",
+   "uscita": "mattino"
+  },
+  {
+   "id": "zbe5fb731",
+   "sez": "prima",
+   "titolo": "Mounk: la destra approfitta dell'incapacità dei partiti tedeschi di rinnovarsi",
+   "orig": "Mounk: “La destra approfitta dell’incapacità dei partiti di rinnovare la Germania”",
+   "lead": "L'analista Yascha Mounk sostiene, in un'intervista pubblicata da la Repubblica, che la destra in Germania sta approfittando dell'incapacità dei partiti tradizionali di rinnovare il paese. Secondo Mounk, il modello tedesco non è riuscito a evolversi e questo sta avendo un costo politico, mentre servirebbero idee nuove e coraggio per difendere i valori democratici. L'intervista arriva nel contesto della recente ascesa politica delle forze di destra in Germania.",
+   "more": [
+    "In Germania si discute da tempo della crescita elettorale dei partiti di destra, in particolare Afd, che ha recentemente conquistato per la prima volta dal 1945 il governo di un Land, la Sassonia-Anhalt. Analisti come Mounk collegano questo fenomeno alla difficoltà dei partiti tradizionali di adattarsi ai cambiamenti sociali ed economici del paese."
+   ],
+   "fonti": [
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/esteri/2026/12/10/news/yascha_mounk_intervista_afd_germania_ulrich_siegmund_sassonia-anhalt-425783620/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-09T23:01+00:00"
+    },
+    {
+     "n": "la Repubblica – Esteri",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/esteri/2026/12/10/news/yascha_mounk_intervista_afd_germania_ulrich_siegmund_sassonia-anhalt-425783620/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-10T00:01+01:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "07:55",
+   "uscita": "mattino",
+   "sez_prima": "mondo",
+   "riempimento": true
+  },
+  {
+   "id": "z3846c5d1",
+   "sez": "economia",
+   "titolo": "Hong Kong, le imprese ottimiste sulle prospettive economiche per il 2027",
+   "orig": "HK businesses broadly optimistic on 2027 outlook",
+   "lead": "Le aziende di Hong Kong si mostrano complessivamente ottimiste riguardo alle prospettive economiche della città per il 2027, nonostante una moderazione nel potenziale di crescita, secondo un sondaggio annuale della Hong Kong General Chamber of Commerce. La camera di commercio prevede che il PIL della città crescerà del 3% nel 2027, in calo rispetto al 4,9% stimato per il 2026, con forte fatturato atteso nei settori IT e telecomunicazioni e un aumento del 4% delle vendite al dettaglio. Lo riferisce RTHK.",
+   "more": [
+    "Hong Kong è uno dei principali centri finanziari asiatici e la sua economia è sensibile alle dinamiche del commercio globale e della Cina continentale. I sondaggi delle camere di commercio locali vengono usati come indicatore della fiducia delle imprese e aiutano a orientare le previsioni economiche ufficiali della città."
+   ],
+   "fonti": [
+    {
+     "n": "RTHK",
+     "p": "XX",
+     "c": "Hong Kong",
+     "u": "https://news.rthk.hk/rthk/en/component/k2/1881012-20261210.htm",
+     "angolo": "",
+     "atlas": "China",
+     "t": "2026-12-10T13:45+08:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "07:55",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z0f35a6ff",
+   "sez": "sport",
+   "titolo": "La Formula E lancia un programma per avvicinare le donne alla guida in gara",
+   "orig": "Formula E launches programme to get female drivers into race seats",
+   "lead": "La Formula E ha presentato un nuovo programma dedicato a identificare e sviluppare talenti femminili nel motorsport, con l'obiettivo di rimuovere le barriere strutturali ed economiche che ostacolano l'accesso delle donne ai livelli più alti della competizione. L'iniziativa punta a favorire l'ingresso di piloti donne nei sedili di gara. Lo riferisce Citizen Digital.",
+   "more": [
+    "Il motorsport ad alti livelli, incluse la Formula 1 e la Formula E, resta un ambito a fortissima predominanza maschile. Negli ultimi anni diverse categorie hanno lanciato programmi e competizioni dedicate per favorire la crescita di piloti donne, affrontando ostacoli economici e di accesso alle strutture di formazione professionale."
+   ],
+   "fonti": [
+    {
+     "n": "Citizen Digital",
+     "p": "XX",
+     "c": "Nairobi",
+     "u": "https://citizen.digital/article/formula-e-launches-programme-to-get-female-drivers-into-race-seats-n395393",
+     "angolo": "",
+     "atlas": "Kenya",
+     "t": "2026-12-10T06:19+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "07:55",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z12c465bc",
+   "sez": "salute",
+   "titolo": "Autorità statunitensi alle prese con il rompicapo della vigilanza sull'IA in sanità",
+   "orig": "STAT+: White House, FDA, and state officials wrestle with ‘puzzle’ of health AI oversight",
+   "lead": "Funzionari della Casa Bianca, della FDA e di alcuni stati americani hanno riconosciuto pubblicamente la confusione esistente su chi debba regolamentare gli strumenti di intelligenza artificiale autonoma usati in ambito sanitario negli Stati Uniti. Durante un confronto istituzionale non sono state proposte soluzioni immediate al problema, che riguarda la definizione delle responsabilità tra livello federale e statale. Lo riferisce STAT.",
+   "more": [
+    "L'uso crescente di intelligenza artificiale in medicina, per diagnosi o gestione dei pazienti, pone interrogativi su chi debba vigilare sulla sicurezza di questi strumenti. Negli Stati Uniti la FDA regola dispositivi e farmaci, ma gli strumenti di IA autonoma sollevano questioni nuove che coinvolgono anche le autorità statali, creando sovrapposizioni di competenze non ancora risolte."
+   ],
+   "fonti": [
+    {
+     "n": "STAT",
+     "p": "US",
+     "c": "Boston",
+     "u": "https://www.statnews.com/2026/12/09/white-house-fda-state-officials-wrestle-over-health-ai-oversight/?utm_campaign=rss",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-09T19:41+00:00"
+    }
+   ],
+   "data": "9 dic",
+   "ora": "07:55",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z1e2a879f",
+   "sez": "dibattito",
+   "titolo": "Pensioni, in discussione la rivalutazione piena fino a 3.059 euro nella Manovra 2027",
+   "orig": "Pensioni, rivalutazione piena fino a 3.059 euro: quanto si recupera con l'emendamento salva-tagli e chi ci guadagna",
+   "lead": "In Italia è in corso la discussione parlamentare sulla rivalutazione delle pensioni, che secondo quanto emerso in Commissione Bilancio potrebbe risultare meno penalizzante di quanto previsto inizialmente dalla Manovra 2027. Resta sul tavolo una proposta, descritta come emendamento salva-tagli, che prevede la rivalutazione piena fino a un importo di 3.059 euro. Il testo è ancora in fase di esame e non è stata approvata una versione definitiva. Lo riferisce Il Messaggero.",
+   "more": [
+    "La rivalutazione delle pensioni, o perequazione, serve ad adeguare gli importi degli assegni all'inflazione, per mantenerne il potere d'acquisto nel tempo. Nelle manovre finanziarie italiane il governo stabilisce ogni anno le percentuali di aumento in base alle fasce di importo, bilanciando tutela dei pensionati e sostenibilità della spesa pubblica."
+   ],
+   "fonti": [
+    {
+     "n": "Il Messaggero",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ilmessaggero.it/economia/schede/pensioni_rivalutazione_piena_piu_alta_importi_emendamento_osnato-9940682.html",
+     "angolo": "",
+     "atlas": "Italy"
+    }
+   ],
+   "data": "",
+   "ora": "07:55",
+   "uscita": "mattino"
+  },
+  {
+   "id": "zb5a1232d",
+   "sez": "organizzazioni",
+   "titolo": "L'AIEA completa una missione di consulenza sulla protezione fisica nucleare in Thailandia",
+   "orig": "IAEA Completes International Physical Protection Advisory Service Mission in Thailand",
+   "lead": "L'Agenzia internazionale per l'energia atomica (AIEA) ha completato una missione del proprio International Physical Protection Advisory Service in Thailandia. La missione aveva l'obiettivo di valutare e fornire consulenza sulle misure di protezione fisica adottate dal paese per la sicurezza dei materiali e delle installazioni nucleari. Lo riferisce l'AIEA.",
+   "more": [
+    "L'AIEA, agenzia delle Nazioni Unite con sede a Vienna, promuove l'uso pacifico dell'energia nucleare e ne supervisiona la sicurezza a livello internazionale. Le missioni di consulenza sulla protezione fisica aiutano i paesi membri a rafforzare le misure contro furti o sabotaggi di materiali nucleari, in linea con gli standard internazionali di sicurezza."
+   ],
+   "fonti": [
+    {
+     "n": "Agenzia internazionale per l'energia atomica (Aiea)",
+     "p": "XX",
+     "c": "Vienna",
+     "u": "http://www.iaea.org/newscenter/pressreleases/iaea-completes-international-physical-protection-advisory-service-mission-in-thailand",
+     "angolo": "",
+     "atlas": ""
+    }
+   ],
+   "data": "",
+   "ora": "07:55",
+   "uscita": "mattino"
+  },
+  {
+   "id": "zc6e0f10c",
+   "sez": "tech",
+   "titolo": "OpenAI rivela quanta acqua ed elettricità consuma ChatGPT",
+   "orig": "OpenAI reveals extent of ChatGPT's water, electricity consumption",
+   "lead": "OpenAI ha reso noti i dati sul consumo di acqua ed elettricità legato all'uso di ChatGPT, rivelando che una domanda media al chatbot consuma tanta elettricità quanto poco più di due minuti di televisione accesa. La diffusione di questi dati arriva mentre cresce l'attenzione pubblica sull'impatto ambientale dei grandi modelli di intelligenza artificiale. Lo riferisce CNA.",
+   "more": [
+    "I modelli di intelligenza artificiale generativa come ChatGPT richiedono enormi infrastrutture di calcolo, basate su data center che consumano grandi quantità di energia elettrica e acqua per il raffreddamento dei server. La crescita dell'uso di questi strumenti ha portato aziende come OpenAI a pubblicare dati sul proprio impatto energetico e ambientale."
+   ],
+   "fonti": [
+    {
+     "n": "CNA",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.channelnewsasia.com/world/openai-chatgpt-artificial-intelligence-data-centre-water-electricity-consumption-6675746",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-10T13:34+08:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "07:55",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z80420969",
+   "sez": "sport",
+   "titolo": "FIFPRO denuncia forti disparità nel calcio femminile in vista del Mondiale 2027",
+   "orig": "FIFPRO highlights glaring disparities in women’s soccer ahead of 2027 World Cup",
+   "lead": "Il sindacato internazionale dei calciatori FIFPRO ha evidenziato gravi disparità tra le nazionali di calcio femminile in vista del Mondiale 2027, con le squadre delle nazioni più forti che godono di vantaggi significativi nella preparazione ai grandi torneo, mentre altre affrontano difficoltà anche nell'organizzazione più basilare. La denuncia arriva da un funzionario della FIFPRO citato dalla testata. Lo riferisce The Japan Times.",
+   "more": [
+    "Il calcio femminile ha visto una crescita di investimenti e visibilità negli ultimi anni, ma restano forti differenze tra le federazioni più ricche, capaci di garantire strutture e risorse alle proprie nazionali, e quelle con minori mezzi economici. Organismi come FIFPRO, che rappresenta i calciatori a livello mondiale, denunciano periodicamente queste disparità in vista dei grandi torneo internazionali."
+   ],
+   "fonti": [
+    {
+     "n": "The Japan Times",
+     "p": "XX",
+     "c": "Tokyo",
+     "u": "https://www.japantimes.co.jp/sports/2026/12/10/soccer/fifpro-womens-soccer-gulf/",
+     "angolo": "",
+     "atlas": "Japan",
+     "t": "2026-12-10T13:18+09:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "07:55",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z72437c30",
+   "sez": "salute",
+   "titolo": "La FDA approva Gazyva per il trattamento del lupus eritematoso sistemico negli adulti",
+   "orig": "FDA approves Gazyva for adults with systemic lupus erythematosus",
+   "lead": "L'agenzia statunitense del farmaco FDA ha approvato Gazyva (obinutuzumab), prodotto da Genentech, per il trattamento del lupus eritematoso sistemico di grado moderato-severo negli adulti già in terapia standard. L'approvazione amplia le opzioni terapeutiche disponibili per i pazienti affetti da questa malattia autoimmune cronica. Lo riferisce Medical Xpress.",
+   "more": [
+    "Il lupus eritematoso sistemico è una malattia autoimmune cronica in cui il sistema immunitario attacca per errore i tessuti del corpo, causando danni a pelle, articolazioni, reni e altri organi. Le terapie biologiche come Gazyva agiscono modulando specifiche cellule del sistema immunitario, offrendo un'opzione aggiuntiva quando le cure standard non sono sufficienti a controllare la malattia."
+   ],
+   "fonti": [
+    {
+     "n": "Medical Xpress",
+     "p": "US",
+     "c": "Douglas",
+     "u": "https://medicalxpress.com/news/2026-12-fda-gazyva-adults-lupus-erythematosus.html",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-09T23:00-05:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "07:55",
+   "uscita": "mattino"
+  },
+  {
+   "id": "zb9b6bb00",
+   "sez": "economia",
+   "titolo": "Alabuga, la zona economica russa diventata la principale fabbrica di droni da attacco",
+   "orig": "Teenagers help build the drones, and adults collect hefty paychecks without asking questions. Meduza investigates Alabuga, Russia’s leading producer of long-range attack drones used against Ukraine.",
+   "lead": "A Alabuga, zona economica speciale creata vent'anni fa in Tatarstan con agevolazioni fiscali per le imprese, si produce oggi la maggior parte dei droni da attacco a lungo raggio usati dalla Russia contro l'Ucraina. L'impianto, lodato un decennio fa dalla stampa occidentale come modello europeo, impiega anche adolescenti nell'assemblaggio dei velivoli, mentre gli adulti ricevono stipendi elevati senza fare domande. L'azienda è diventata un meme nel paese in guerra, pubblicizzata come uno 'startup di tendenza' che offre ai giovani russi lavoro interessante e guadagni alti. Lo riferisce Meduza.",
+   "more": [
+    "Le zone economiche speciali offrono vantaggi fiscali per attrarre investimenti industriali. In Russia, dopo l'invasione dell'Ucraina del 2022, diversi impianti civili sono stati riconvertiti alla produzione militare, in particolare di droni Shahed-type, usati per bombardare città ucraine."
+   ],
+   "fonti": [
+    {
+     "n": "Meduza",
+     "p": "XX",
+     "c": "Riga (in esilio)",
+     "u": "https://meduza.io/en/feature/2026/12/10/teenagers-help-build-the-drones-and-adults-collect-hefty-paychecks-without-asking-questions-meduza-investigates-alabuga-russia-s-leading-producer-of-long-range-attack-drones-used-against-ukraine",
+     "angolo": "",
+     "atlas": "Russia",
+     "t": "2026-12-10T01:05+03:00"
+    }
+   ],
+   "data": "9 dic",
+   "ora": "07:55",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z6b571f5c",
+   "sez": "economia",
+   "titolo": "Il Mali aumenta il budget della Difesa a 685,5 miliardi di franchi CFA per il 2027",
+   "orig": "Mali : le budget de la Défense porté à 685,5 milliards de FCFA en 2027",
+   "lead": "Il governo del Mali prevede di destinare 685,5 miliardi di franchi CFA al ministero della Difesa e dei Veterani per il 2027, un aumento del 5,2% rispetto ai fondi rivisti del 2026. L'incremento arriva in un contesto di intensificazione delle operazioni militari contro i gruppi armati attivi nel paese e di rafforzamento della sicurezza. Lo riferisce Le Soleil.",
+   "more": [
+    "Il Mali è impegnato da anni in una lotta contro gruppi jihadisti legati ad al-Qaeda e allo Stato islamico, oltre a milizie separatiste nel nord. Dal golpe militare del 2021 il paese ha ridotto la cooperazione con la Francia rafforzando i legami con la Russia per il contrasto alla minaccia armata."
+   ],
+   "fonti": [
+    {
+     "n": "Le Soleil",
+     "p": "XX",
+     "c": "Dakar",
+     "u": "https://lesoleil.sn/international/infos-afrique/mali-le-budget-de-la-defense-porte-a-6855-milliards-de-fcfa-en-2027/",
+     "angolo": "",
+     "atlas": "Senegal",
+     "t": "2026-12-09T22:23+00:00"
+    }
+   ],
+   "data": "9 dic",
+   "ora": "07:55",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z5476f827",
+   "sez": "economia",
+   "titolo": "Imu precompilata: avvio sperimentale in 2mila Comuni italiani dal saldo 2027",
+   "orig": "Casa, così l’Imu diventa precompilata: partenza in 2mila Comuni dal saldo 2027",
+   "lead": "L'Imu diventerà precompilata, seguendo la strada già aperta dalla dichiarazione dei redditi. La sperimentazione partirà in oltre 2mila Comuni italiani a partire dal secondo semestre 2027, limitata ai contribuenti persone fisiche. La misura punta a semplificare il calcolo e il pagamento dell'imposta municipale sugli immobili. Lo riferisce Il Sole 24 Ore.",
+   "more": [
+    "L'Imu è l'imposta municipale unica che i proprietari di immobili versano ai Comuni italiani, calcolata su rendita catastale, aliquote locali ed eventuali esenzioni per la prima casa. La dichiarazione precompilata, già in uso per l'Irpef, viene predisposta dall'amministrazione con i dati già in suo possesso per facilitare il contribuente."
+   ],
+   "fonti": [
+    {
+     "n": "Il Sole 24 Ore",
+     "p": "IT",
+     "c": "Milano",
+     "u": "https://www.ilsole24ore.com/art/casa-cosi-l-imu-diventa-precompilata-partenza-2mila-comuni-saldo-2027-AJevhGhC",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-09T21:50+00:00"
+    }
+   ],
+   "data": "9 dic",
+   "ora": "07:55",
+   "uscita": "mattino"
+  },
+  {
+   "id": "za473e636",
+   "sez": "italia",
+   "titolo": "Senato approva il decreto Difesa su capacità militare nazionale",
+   "orig": "Dallo specialista cyber militare alle regole per i danni causati dalle Forze Armate, sì del Senato al decreto Difesa",
+   "lead": "Il Senato italiano ha approvato il disegno di legge sulle disposizioni per il rafforzamento e l'adeguamento della capacità di difesa nazionale. Il provvedimento istituisce uno specialista cyber militare, regole per i danni causati dalle Forze Armate e un Centro interforze di addestramento per il combattimento e il contrasto alla minaccia ibrida. Lo riferisce Il Sole 24 Ore.",
+   "more": [
+    "Il concetto di minaccia ibrida comprende attacchi non convenzionali come cyberattacchi, disinformazione e sabotaggi, sempre più al centro delle strategie di difesa occidentali. I centri interforze coordinano addestramento e dottrina tra le diverse armi, Esercito, Marina e Aeronautica, per rispondere a scenari di conflitto complessi e multidimensionali."
+   ],
+   "fonti": [
+    {
+     "n": "Il Sole 24 Ore",
+     "p": "IT",
+     "c": "Milano",
+     "u": "https://www.ilsole24ore.com/art/dallo-specialista-cyber-militare-regole-i-danni-causati-forze-armate-si-senato-decreto-difesa-AJHzdngC",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-09T20:39+00:00"
+    },
+    {
+     "n": "Rappler",
+     "p": "XX",
+     "c": "Manila",
+     "u": "https://www.rappler.com/philippines/senate-2027-budget-third-reading-passage/",
+     "angolo": "",
+     "atlas": "Philippines",
+     "t": "2026-12-10T13:24+08:00"
+    },
+    {
+     "n": "Kun.uz (inglese)",
+     "p": "XX",
+     "c": "Tashkent",
+     "u": "https://kun.uz/en/news/2026/12/09/senate-approves-escrow-rules-to-protect-homebuyers-money-64105",
+     "angolo": "",
+     "atlas": "Uzbekistan",
+     "t": "2026-12-09T19:45+05:00"
+    },
+    {
+     "n": "UzDaily",
+     "p": "XX",
+     "c": "Tashkent",
+     "u": "https://www.uzdaily.uz/en/uzbekistan-senate-reviews-law-requiring-escrow-accounts-for-buyers/",
+     "angolo": "",
+     "atlas": "Uzbekistan",
+     "t": "2026-12-09T18:00+05:00"
+    }
+   ],
+   "data": "9 dic",
+   "ora": "07:55",
+   "uscita": "mattino"
+  },
+  {
+   "id": "zbb08d1ba",
+   "sez": "mondo",
+   "titolo": "L'Estonia vieta ai russi senza permesso di residenza di acquistare immobili",
+   "orig": "Estonia will bar Russians without residence permits from buying property. Lithuania and Latvia have similar bans.",
+   "lead": "Il parlamento estone, il Riigikogu, ha approvato una modifica di legge che impedisce ai cittadini russi e bielorussi senza permesso di residenza di acquistare proprietà immobiliari nel paese. Misure simili sono già in vigore in Lituania e Lettonia. Il provvedimento si inserisce nel contesto delle crescenti tensioni tra i paesi baltici e la Russia dopo l'invasione dell'Ucraina. Lo riferisce Meduza.",
+   "more": [
+    "Estonia, Lettonia e Lituania, ex repubbliche sovietiche oggi membri della NATO e dell'Unione Europea, hanno rafforzato dal 2022 le misure di sicurezza verso Mosca, limitando anche l'ingresso e i diritti economici dei cittadini russi, temendo un uso del territorio e della proprietà per fini di influenza o spionaggio."
+   ],
+   "fonti": [
+    {
+     "n": "Meduza",
+     "p": "XX",
+     "c": "Riga (in esilio)",
+     "u": "https://meduza.io/en/news/2026/12/10/estonia-will-bar-russians-without-residence-permits-from-buying-property-lithuania-and-latvia-have-similar-bans",
+     "angolo": "",
+     "atlas": "Russia",
+     "t": "2026-12-10T01:29+03:00"
+    },
+    {
+     "n": "Notes from Poland",
+     "p": "XX",
+     "c": "Varsavia",
+     "u": "https://notesfrompoland.com/2026/12/09/poland-moves-to-introduce-fast-track-residence-permits-for-migrants-from-developed-countries/",
+     "angolo": "",
+     "atlas": "Poland",
+     "t": "2026-12-09T09:20+00:00"
+    }
+   ],
+   "data": "9 dic",
+   "ora": "07:55",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z078d1681",
+   "sez": "mondo",
+   "titolo": "Zelensky respinge la petizione per una conferenza stampa aperta ai media indipendenti",
+   "orig": "Zelensky dismisses petition calling for open press conference with independent media",
+   "lead": "Il presidente ucraino Volodymyr Zelensky ha respinto una petizione che chiedeva di organizzare una conferenza stampa aperta, con l'invito di rappresentanti dei media indipendenti e socialmente responsabili, tra cui Kyiv Independent, dove i giornalisti potessero fare domande senza approvazione preventiva dei contenuti. Lo riferisce The Kyiv Independent.",
+   "more": [
+    "In tempo di guerra, l'accesso dei giornalisti indipendenti ai vertici politici ucraini è spesso limitato per motivi di sicurezza e controllo delle informazioni. Diverse organizzazioni per la libertà di stampa hanno più volte segnalato restrizioni all'accesso e alla domanda libera verso le autorità ucraine durante il conflitto con la Russia."
+   ],
+   "fonti": [
+    {
+     "n": "The Kyiv Independent",
+     "p": "XX",
+     "c": "Kyiv",
+     "u": "https://kyivindependent.com/zelensky-dismisses-petition-calling-for-open-press-conference-with-independent-media/",
+     "angolo": "",
+     "atlas": "Ukraine",
+     "t": "2026-12-09T22:36+00:00"
+    },
+    {
+     "n": "OC Media",
+     "p": "XX",
+     "c": "Baku",
+     "u": "https://oc-media.org/azerbaijan-hosts-conference-calling-for-recognition-of-circassian-genocide/",
+     "angolo": "",
+     "atlas": "Azerbaijan",
+     "t": "2026-12-09T16:04+00:00"
+    }
+   ],
+   "data": "9 dic",
+   "ora": "07:55",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z1a1bc131",
+   "sez": "mondo",
+   "titolo": "Il Congresso brasiliano approva il secondo pacchetto fiscale di Lula",
+   "orig": "Segundo pacote fiscal de Lula avança no Congresso brasileiro",
+   "lead": "La Camera dei Deputati del Brasile ha approvato mercoledì un secondo pacchetto di aggiustamento di bilancio proposto dal presidente Luiz Inácio Lula da Silva, recentemente rieletto, con l'obiettivo di rassicurare i mercati finanziari. Il provvedimento prevede misure di riscossione che includono la tassazione delle grandi piattaforme digitali. Lo riferisce RTP, con conferma di Agência Brasil.",
+   "more": [
+    "I pacchetti fiscali servono a correggere i conti pubblici aumentando le entrate o riducendo la spesa. In Brasile il governo Lula ha cercato di bilanciare politiche sociali e disciplina fiscale per contenere il debito pubblico e mantenere la fiducia degli investitori internazionali, in un contesto di pressioni sui mercati valutari."
+   ],
+   "fonti": [
+    {
+     "n": "RTP",
+     "p": "XX",
+     "c": "Lisbona",
+     "u": "https://www.rtp.pt/noticias/economia/segundo-pacote-fiscal-de-lula-avanca-no-congresso-brasileiro_n1784420",
+     "angolo": "",
+     "atlas": "Portugal",
+     "t": "2026-12-10T06:22+00:00"
+    },
+    {
+     "n": "Agência Brasil",
+     "p": "XX",
+     "c": "Brasília",
+     "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-de-pacote-fiscal-do-governo",
+     "angolo": "",
+     "atlas": "Brazil",
+     "t": "2026-12-09T23:26-03:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "07:55",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z0aa96237",
+   "sez": "mondo",
+   "titolo": "La regina Sonja di Norvegia malata, non parteciperà alla cerimonia del Nobel",
+   "orig": "Dronning Sonja sykemeldt – deltar ikke på nobelseremonien",
+   "lead": "La Casa Reale norvegese ha annunciato mercoledì sera che la regina Sonja è stata dichiarata malata e non parteciperà alla cerimonia del Premio Nobel di giovedì, durante la quale la vincitrice del Nobel per la Pace Navi Pillay riceverà il riconoscimento. La regina ha contratto un raffreddore ed è in malattia fino a lunedì 14 dicembre; ha inoltre dato forfait al concerto con i Sølvguttene di sabato. Lo riferisce NRK.",
+   "more": [
+    "La cerimonia del Nobel per la Pace si svolge ogni anno il 10 dicembre a Oslo, a differenza delle altre categorie assegnate a Stoccolma. La famiglia reale norvegese partecipa tradizionalmente all'evento, che quest'anno premia l'attivista sudafricana per i diritti umani Navi Pillay."
+   ],
+   "fonti": [
+    {
+     "n": "NRK",
+     "p": "XX",
+     "c": "Oslo",
+     "u": "https://www.nrk.no/nyheter/dronning-sonja-sykemeldt-_-deltar-ikke-pa-nobelseremonien-1.18095357",
+     "angolo": "",
+     "atlas": "Norway",
+     "t": "2026-12-09T19:15+00:00"
+    },
+    {
+     "n": "DR Nyheder",
+     "p": "XX",
+     "c": "Copenaghen",
+     "u": "https://www.dr.dk/nyheder/seneste/norges-dronning-sonja-maa-melde-fra-til-nobel-fest",
+     "angolo": "",
+     "atlas": "Denmark",
+     "t": "2026-12-09T20:25+00:00"
+    }
+   ],
+   "data": "9 dic",
+   "ora": "07:55",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z915149b1",
+   "sez": "mondo",
+   "titolo": "Truppe britanniche scavano trincee al confine dell'Estonia con la Russia",
+   "orig": "British troops dig trenches on Estonia's border to counter possible Russian attacks",
+   "lead": "Soldati britannici stanno scavando trincee lungo il confine dell'Estonia con la Russia, destinate a rallentare un eventuale attacco russo in caso di guerra, secondo quanto dichiarato dal ministro della Difesa estone. L'iniziativa si inserisce nel rafforzamento della presenza militare NATO nei paesi baltici, in un contesto di tensione crescente con Mosca. Lo riferisce Sky News.",
+   "more": [
+    "L'Estonia, membro della NATO dal 2004, confina direttamente con la Russia e ospita da anni truppe alleate nel quadro della presenza avanzata rafforzata dell'Alleanza, pensata per scoraggiare eventuali aggressioni russe dopo l'annessione della Crimea nel 2014 e l'invasione dell'Ucraina nel 2022."
+   ],
+   "fonti": [
+    {
+     "n": "Sky News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://news.sky.com/story/uk-troops-dig-trenches-on-estonias-border-to-counter-possible-russian-attacks-13621621",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-08T17:26+00:00"
+    },
+    {
+     "n": "Ukrinform",
+     "p": "XX",
+     "c": "Kyiv",
+     "u": "https://www.ukrinform.net/rubric-ato/4193461-ukrainian-forces-have-reached-parity-with-russian-troops-along-entire-front-line-deepstate.html",
+     "angolo": "",
+     "atlas": "Ukraine",
+     "t": "2026-12-10T03:40+02:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "07:55",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z7e4b5b71",
+   "sez": "mondo",
+   "titolo": "L'amministrazione Trump revoca all'American Bar Association il ruolo di accreditare le facoltà di legge",
+   "orig": "Trump administration revokes American Bar Association’s role accrediting law schools",
+   "lead": "Il Dipartimento dell'Istruzione statunitense ha posto fine mercoledì al ruolo di 74 anni dell'American Bar Association come ente federale di accreditamento delle facoltà di giurisprudenza. La decisione fa parte della campagna di pressione dell'amministrazione Trump sul settore legale e del tentativo di limitare le politiche di diversità, equità e inclusione (DEI). Le scuole potranno comunque ricevere l'accreditamento dall'ABA, ma potrebbero necessitare di accreditatori alternativi per ottenere aiuti federali agli studenti. Lo riferisce The Globe and Mail, confermato da The Guardian.",
+   "more": [
+    "L'American Bar Association è l'organizzazione professionale degli avvocati statunitensi che per decenni ha certificato la qualità delle facoltà di legge, condizione necessaria per l'accesso agli aiuti federali agli studenti. Le politiche DEI promuovono la diversità nelle istituzioni; l'amministrazione Trump ne ha chiesto la riduzione in vari settori pubblici e privati."
+   ],
+   "fonti": [
+    {
+     "n": "The Globe and Mail",
+     "p": "XX",
+     "c": "Toronto",
+     "u": "https://www.theglobeandmail.com/world/article-trump-american-bar-association-law-school/",
+     "angolo": "",
+     "atlas": "Canada",
+     "t": "2026-12-10T01:58+00:00"
+    },
+    {
+     "n": "The Guardian – Istruzione",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.theguardian.com/us-news/2026/dec/09/trump-administration-american-bar-association-law-school-accreditor",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-10T00:53+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "07:55",
+   "uscita": "mattino"
+  },
+  {
+   "id": "zc9f60bb3",
+   "sez": "economia",
+   "titolo": "SpiceJet sospesa in borsa a Mumbai mentre la compagnia aerea ferma i voli",
+   "orig": "BSE suspends trading in SpiceJet shares as cash-strapped airline grounds flights",
+   "lead": "La Borsa di Mumbai ha sospeso le negoziazioni delle azioni di SpiceJet dopo che la compagnia aerea indiana, in difficoltà finanziarie, ha fermato i voli programmati fino al 10 dicembre 2026. La sospensione è dovuta a rilevanti preoccupazioni di revisione contabile. SpiceJet ha riportato una perdita netta di 705 crore di rupie nel trimestre di marzo dell'anno fiscale 2026, in aumento rispetto alle perdite precedenti; il consiglio ha approvato un piano per raccogliere 5.500 crore di rupie di nuovo capitale. Lo riferisce Times of India.",
+   "more": [
+    "SpiceJet è una delle principali compagnie aeree low-cost indiane, da anni alle prese con debiti e difficoltà di liquidità. Il settore dell'aviazione civile indiana ha visto negli ultimi anni diversi casi di compagnie in crisi, nonostante la crescita della domanda di trasporto aereo nel paese."
+   ],
+   "fonti": [
+    {
+     "n": "Times of India",
+     "p": "XX",
+     "c": "Mumbai",
+     "u": "https://timesofindia.indiatimes.com/business/india-business/bse-suspends-trading-in-spicejet-shares-as-cash-strapped-airline-grounds-flights/articleshow/136611735.cms",
+     "angolo": "",
+     "atlas": "India",
+     "t": "2026-12-10T10:57+05:30"
+    },
+    {
+     "n": "Nikkei Asia",
+     "p": "XX",
+     "c": "Tokyo",
+     "u": "https://asia.nikkei.com/business/transportation/another-failing-indian-airline-spicejet-struggles-with-no-savior-in-sight",
+     "angolo": "",
+     "atlas": "Japan"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "07:55",
+   "uscita": "mattino"
+  },
+  {
+   "id": "za7401f84",
+   "sez": "mondo",
+   "titolo": "Un drone colpisce vicino all'elisuperficie durante una visita del presidente colombiano, muore una donna",
+   "orig": "Una mujer muere en un ataque presuntamente dirigido al presidente colombiano",
+   "lead": "Secondo quanto riferito, un drone non ha colpito l'elicottero presidenziale ma è caduto a poche strade di distanza, causando la morte della donna. Il presidente ha attribuito l'attentato al Blocco Occidentale Jacobo Arenas, fazione dello Stato Maggiore Centrale, dissidenza delle FARC guidata da alias Iván Mordisco. Lo riferisce Brújula Digital, confermato da El Nacional.",
+   "more": [
+    "Le dissidenze delle FARC, come lo Stato Maggiore Centrale, non hanno accettato l'accordo di pace del 2016 e continuano operazioni armate in diverse regioni colombiane, spesso legate al narcotraffico, in conflitto con le forze governative e talvolta con attacchi diretti contro rappresentanti dello Stato."
+   ],
+   "fonti": [
+    {
+     "n": "Brújula Digital",
+     "p": "XX",
+     "c": "La Paz",
+     "u": "https://brujuladigital.net/mundo/una-mujer-muere-en-un-ataque-presuntamente-dirigido-al-presidente-colombiano-",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-09T21:10-04:00"
+    },
+    {
+     "n": "El Nacional",
+     "p": "XX",
+     "c": "Caracas",
+     "u": "https://www.elnacional.com/2026/12/ataque-con-dron-durante-visita-presidencial-a-pasto-colombia-deja-una-mujer-fallecida/",
+     "angolo": "",
+     "atlas": "Venezuela",
+     "t": "2026-12-10T00:08+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "07:55",
+   "uscita": "mattino"
+  },
+  {
+   "id": "zbc79db43",
+   "sez": "mondo",
+   "titolo": "L'uomo che schiaffeggiò Bolloré racconta le ragioni del gesto mentre il miliardario è a processo",
+   "orig": "« Il m’a ruiné et ma famille en a souffert pendant des années » : Michel Bosio revient sur les raisons qui l’ont poussé à gifler Vincent Bolloré",
+   "lead": "Michel Bosio, esperto ferroviario che schiaffeggiò il miliardario francese Vincent Bolloré, ha raccontato al quotidiano Le Monde di essere stato 'rovinato' da lui, con conseguenze sofferte dalla sua famiglia per anni. Bosio assicura che il gesto, avvenuto all'apertura del processo, non era premeditato. Bolloré compare davanti al tribunale di Parigi per accuse di corruzione nell'ottenimento di concessioni portuali in Africa. Lo riferisce Le Monde, confermato da NZZ.",
+   "more": [
+    "Vincent Bolloré è un imprenditore francese che ha costruito gran parte della sua fortuna con attività logistiche e portuali in Africa. È accusato di aver finanziato la campagna elettorale dell'ex presidente del Togo in cambio di vantaggi nell'assegnazione di concessioni portuali."
+   ],
+   "fonti": [
+    {
+     "n": "Le Monde",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lemonde.fr/afrique/article/2026/12/09/il-m-a-ruine-et-ma-famille-en-a-souffert-pendant-des-annees-michel-bosio-revient-sur-les-raisons-qui-l-ont-pousse-a-gifler-vincent-bollore_6819852_3212.html",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-09T23:05+01:00"
+    },
+    {
+     "n": "NZZ",
+     "p": "XX",
+     "c": "Zurigo",
+     "u": "https://www.nzz.ch/international/bestechungsvorwuerfe-gegen-vincent-bollore-prozessbeginn-mit-eklat-ld.10087337",
+     "angolo": "",
+     "atlas": "Switzerland",
+     "t": "2026-12-10T04:30+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "07:55",
+   "uscita": "mattino"
+  },
+  {
+   "id": "z39e83601",
+   "sez": "mondo",
+   "titolo": "Il padre di Meghan Markle in tribunale a Los Angeles per l'incriminazione",
+   "orig": "Thomas Markle: Vater von Herzogin Meghan muss sich zur Anklageerhebung in Los Angeles vor Gericht verantworten",
+   "lead": "Thomas Markle, padre della duchessa Meghan, deve comparire davanti a un tribunale di Los Angeles per la lettura dell'incriminazione. È accusato di aver posseduto immagini di abuso sessuale su minori. Secondo El Nacional, Markle è stato trasferito dalla Florida alla California in custodia federale dopo che un gran giurì lo ha incriminato a novembre per due capi d'accusa legati a materiale di abuso sessuale infantile trovato nelle Filippine. Lo riferisce Der Spiegel, confermato da El Nacional.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Der Spiegel",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.spiegel.de/panorama/justiz/thomas-markle-vater-von-herzogin-meghan-muss-sich-zur-anklageerhebung-in-los-angeles-vor-gericht-verantworten-a-ef83d5e7-0c85-4fa8-a1c0-f3d8dddfa395#ref=rss",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-10T07:18+01:00"
+    },
+    {
+     "n": "El Nacional",
+     "p": "XX",
+     "c": "Caracas",
+     "u": "https://www.elnacional.com/2026/12/el-padre-de-meghan-markle-llega-a-california-bajo-custodia-federal-para-enfrentar-cargos-por-material-de-abuso-infantil/",
+     "angolo": "",
+     "atlas": "Venezuela",
+     "t": "2026-12-10T00:56+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "07:55",
+   "uscita": "mattino"
+  },
+  {
    "id": "zb8b9d904",
    "sez": "prima",
    "titolo": "Nvidia riduce a un dollaro lo stipendio del Ceo Jensen Huang tra indagini e rischi di sanzioni",
@@ -1037,6 +1866,24 @@ window.EDIZIONI["2026-12-10"] = {
      "angolo": "",
      "atlas": "United States of America",
      "t": "2026-12-09T12:38-08:00"
+    },
+    {
+     "n": "Crunchyroll News",
+     "p": "US",
+     "c": "San Francisco",
+     "u": "https://crunchyroll.com/news/latest/2026/12/10/tales-of-reincarnation-in-maydare-this-worlds-worst-witch-anime-adaptation-announced",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-10T04:03+00:00"
+    },
+    {
+     "n": "MyAnimeList News",
+     "p": "US",
+     "c": "Los Angeles",
+     "u": "https://myanimelist.net/news/75040162?_location=rss",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-09T20:00-08:00"
     }
    ],
    "data": "10 dic",
@@ -1296,6 +2143,24 @@ window.EDIZIONI["2026-12-10"] = {
      "angolo": "",
      "atlas": "Italy",
      "t": "2026-12-10T07:29+01:00"
+    },
+    {
+     "n": "Consiglio dell'Unione europea",
+     "p": "XX",
+     "c": "Bruxelles",
+     "u": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+     "angolo": "",
+     "atlas": "",
+     "t": "2026-12-10T02:30+01:00"
+    },
+    {
+     "n": "Consiglio dell'Unione europea",
+     "p": "XX",
+     "c": "Bruxelles",
+     "u": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/military-mobility-council-and-parliament-strike-a-deal-on-fast-tracking-the-movement-of-troops-and-equipment-across-europe/",
+     "angolo": "",
+     "atlas": "",
+     "t": "2026-12-10T04:20+01:00"
     }
    ],
    "data": "10 dic",
@@ -1443,30 +2308,6 @@ window.EDIZIONI["2026-12-10"] = {
     }
    ],
    "data": "9 dic",
-   "ora": "07:38",
-   "uscita": "mattino"
-  },
-  {
-   "id": "z87e4156f",
-   "sez": "organizzazioni",
-   "titolo": "Mobilità militare: intesa tra Consiglio Ue ed Europarlamento sul transito di truppe",
-   "orig": "Military mobility: Council and Parliament strike a deal on fast-tracking the movement of troops and equipment across Europe",
-   "lead": "Il Consiglio dell'Unione Europea e il Parlamento europeo hanno stipulato un accordo politico provvisorio volto a istituire un insieme armonizzato di regole e procedure per accelerare lo spostamento di truppe e attrezzature militari sul territorio europeo. Si tratta del primo quadro normativo a livello comunitario specificamente dedicato a facilitare e snellire la mobilità delle forze di difesa tra gli Stati membri, riducendo i tempi burocratici e logistici per il transito transfrontaliero degli equipaggiamenti. Lo riferisce il Consiglio dell'Unione europea.",
-   "more": [
-    "La mobilità militare nell'Unione Europea riguarda la capacità di muovere rapidamente contingenti e mezzi tra i diversi Paesi membri, affrontando ostacoli fisici, come infrastrutture non adatte a carichi pesanti, e barriere amministrative legate ai permessi di frontiera. Il tema ha assunto un ruolo prioritario nell'agenda di sicurezza e difesa collettiva dell'Unione."
-   ],
-   "fonti": [
-    {
-     "n": "Consiglio dell'Unione europea",
-     "p": "XX",
-     "c": "Bruxelles",
-     "u": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/military-mobility-council-and-parliament-strike-a-deal-on-fast-tracking-the-movement-of-troops-and-equipment-across-europe/",
-     "angolo": "",
-     "atlas": "",
-     "t": "2026-12-10T04:20+01:00"
-    }
-   ],
-   "data": "10 dic",
    "ora": "07:38",
    "uscita": "mattino"
   },
@@ -2343,48 +3184,6 @@ window.EDIZIONI["2026-12-10"] = {
    "uscita": "mattino"
   },
   {
-   "id": "z10089e16",
-   "sez": "mondo",
-   "titolo": "Il Senato delle Filippine approva la legge di bilancio per il 2027",
-   "orig": "Senate approves P7.2-trillion 2027 budget, cuts flagged projects, pork funds",
-   "lead": "Il Senato delle Filippine ha approvato in terza e definitiva lettura il disegno di legge sul bilancio generale per l'anno 2027, con un valore complessivo di 7.200 miliardi di pesos. La votazione in aula si è conclusa con sedici voti a favore, uno contrario e un'astensione. Il testo licenziato dai senatori contiene significativi tagli a fondi discrezionali e a progetti speciali contestati per mancanza di trasparenza, destinando le risorse a programmi ritenuti prioritari per le finanze dello Stato insulare. Lo riferisce Rappler.",
-   "more": [
-    "L'approvazione della legge di bilancio annuale rappresenta il passaggio legislativo fondamentale per definire le priorità di spesa pubblica, investimenti e servizi essenziali in ogni ordinamento. La revisione delle voci opache e dei cosiddetti fondi discrezionali è spesso al centro del confronto parlamentare per prevenire sprechi di denaro pubblico e garantire un impiego trasparente delle risorse erariali."
-   ],
-   "fonti": [
-    {
-     "n": "Rappler",
-     "p": "XX",
-     "c": "Manila",
-     "u": "https://www.rappler.com/philippines/senate-2027-budget-third-reading-passage/",
-     "angolo": "",
-     "atlas": "Philippines",
-     "t": "2026-12-10T13:24+08:00"
-    },
-    {
-     "n": "Kun.uz (inglese)",
-     "p": "XX",
-     "c": "Tashkent",
-     "u": "https://kun.uz/en/news/2026/12/09/senate-approves-escrow-rules-to-protect-homebuyers-money-64105",
-     "angolo": "",
-     "atlas": "Uzbekistan",
-     "t": "2026-12-09T19:45+05:00"
-    },
-    {
-     "n": "UzDaily",
-     "p": "XX",
-     "c": "Tashkent",
-     "u": "https://www.uzdaily.uz/en/uzbekistan-senate-reviews-law-requiring-escrow-accounts-for-buyers/",
-     "angolo": "",
-     "atlas": "Uzbekistan",
-     "t": "2026-12-09T18:00+05:00"
-    }
-   ],
-   "data": "10 dic",
-   "ora": "07:38",
-   "uscita": "mattino"
-  },
-  {
    "id": "zbe101953",
    "sez": "mondo",
    "titolo": "Uganda, Museveni condanna la corruzione tra i funzionari pubblici",
@@ -2579,6 +3378,24 @@ window.EDIZIONI["2026-12-10"] = {
      "angolo": "",
      "atlas": "Mozambique",
      "t": "2026-12-09T22:01+00:00"
+    },
+    {
+     "n": "N1 Serbia",
+     "p": "XX",
+     "c": "Belgrado",
+     "u": "https://n1info.rs/svet/rubio-zelenski-je-nezahvalan/",
+     "angolo": "",
+     "atlas": "Serbia",
+     "t": "2026-12-09T23:43+01:00"
+    },
+    {
+     "n": "N1 Bosnia",
+     "p": "XX",
+     "c": "Sarajevo",
+     "u": "https://n1info.ba/magazin/tehnologija/ada-lovelace-rodjena-je-na-danasnji-dan-prvi-program-napisala-za-masinu-koje-nije-bilo/",
+     "angolo": "",
+     "atlas": "Bosnia and Herz.",
+     "t": "2026-12-10T06:35+01:00"
     }
    ],
    "data": "10 dic",
@@ -2589,7 +3406,7 @@ window.EDIZIONI["2026-12-10"] = {
   },
   {
    "id": "zea4122f4",
-   "sez": "prima",
+   "sez": "mondo",
    "titolo": "Navi Pillay riceve a Oslo il premio Nobel per la Pace",
    "orig": "Former ICC judge Pillay to collect Nobel Peace Prize in Oslo",
    "lead": "L'ex giudice sudafricana della Corte Penale Internazionale Navi Pillay si recherà a Oslo per ricevere il prestigioso premio Nobel per la Pace, assegnatole in riconoscimento del suo decennale impegno a tutela della giustizia universale e dei diritti fondamentali. La giurista ha commentato l'interpretazione diffusa nel suo Paese, dove il riconoscimento viene percepito da molti come una vittoria simbolica contro la linea del presidente statunitense Donald Trump, precisando tuttavia che l'onorificenza prescinde dalle contese politiche di parte e celebra esclusivamente la causa dei diritti umani.",
@@ -2618,9 +3435,7 @@ window.EDIZIONI["2026-12-10"] = {
    ],
    "data": "10 dic",
    "ora": "07:38",
-   "uscita": "mattino",
-   "sez_prima": "mondo",
-   "riempimento": true
+   "uscita": "mattino"
   },
   {
    "id": "zb9d3f0c9",
@@ -2784,6 +3599,24 @@ window.EDIZIONI["2026-12-10"] = {
      "angolo": "",
      "atlas": "United Kingdom",
      "t": "2026-12-10T05:49+00:00"
+    },
+    {
+     "n": "CNA",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.channelnewsasia.com/business/australians-fear-personal-data-no-longer-safe-after-wave-major-cyberattacks-6679976",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-10T14:03+08:00"
+    },
+    {
+     "n": "Sydney Morning Herald",
+     "p": "XX",
+     "c": "Sydney",
+     "u": "https://www.smh.com.au/money/saving/after-this-week-s-cyberattacks-how-safe-is-your-money-20261210-p61lal.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+     "angolo": "",
+     "atlas": "Australia",
+     "t": "2026-12-10T17:19+11:00"
     }
    ],
    "data": "10 dic",
@@ -2886,7 +3719,6 @@ window.EDIZIONI["2026-12-10"] = {
   "z816bca46": "La pubblicazione mette in risalto il record nazionale statunitense di mille trapianti e la storia del millesimo paziente operato.",
   "zc2ba0b29": "La testata analizza la crescita numerica dei corsi ITS Academy e la loro elevata efficacia nell'inserimento professionale.",
   "zf3036694": "Le testate specializzate elencano i titoli acquisiti per il passaggio dalla fruizione digitale alle pubblicazioni stampate.",
-  "z87e4156f": "Il comunicato evidenzia l'inedita armonizzazione di regole comuni per accelerare la logistica militare nell'Ue.",
   "z68548f3b": "L'emittente ceca evidenzia l'approdo della pellicola nazionale nella competizione del celebre festival statunitense.",
   "z239bf037": "RNZ descrive l'urgenza dell'evacuazione a nord di Christchurch e gli sforzi per salvare gli animali.",
   "z668448e9": "La recensione pone in rilievo l'equilibrio tra immediatezza melodica e le lunghe suite progressive del disco.",
@@ -2913,7 +3745,6 @@ window.EDIZIONI["2026-12-10"] = {
   "zacfa0b94": "Confidencial pone in luce la storicità e il carattere riservato della prima trasferta a Mosca di un capo dell'FBI dopo oltre un decennio.",
   "zee7a21dd": "Tagesschau sottolinea il grave momento di difficoltà politica per il cancelliere Merz dopo l'ascesa di Siegmund al governo regionale.",
   "z197bccc4": "The Kyiv Independent riporta l'interruzione di corrente e acqua a Ternopil a seguito dei raid russi sulle infrastrutture.",
-  "z10089e16": "Rappler evidenzia l'approvazione del maxi bilancio statale e il taglio ai progetti opachi da parte del Senato filippino.",
   "zbe101953": "allAfrica evidenzia le dure parole del presidente ugandese contro i funzionari accusati di sottrarre risorse pubbliche.",
   "z3d110796": "Daily News Egypt rimarca la presenza della diplomazia indiana al Cairo in occasione del forum parlamentare per la Palestina.",
   "zabcdbab7": "Le Monde sottolinea l'avvio del nuovo tentativo di aggregazione televisiva per competere nello streaming dopo il fallimento del 2022.",
@@ -2926,7 +3757,36 @@ window.EDIZIONI["2026-12-10"] = {
   "z934f531a": "L'attenzione dei media locali e caraibici è concentrata sui difficili accoppiamenti riservati alle rispettive nazionali isolane.",
   "z96a11beb": "Le testate sottolineano la preoccupazione delle istituzioni per la crescente sofisticazione tecnica delle minacce informatiche alle infrastrutture critiche.",
   "z830378d0": "Il quotidiano statale evidenzia i progressi storici e le strategie governative per la modernizzazione del settore primario.",
-  "z7df8e7f1": "Le testate mettono in rilievo le frizioni diplomatiche tra Washington e Pechino attorno al caso dell'esperto nucleare."
+  "z7df8e7f1": "Le testate mettono in rilievo le frizioni diplomatiche tra Washington e Pechino attorno al caso dell'esperto nucleare.",
+  "z3b365d66": "La Nasa evidenzia la scoperta come record per la distanza più piccola mai confermata tra due buchi neri supermassicci nell'universo giovane.",
+  "ze69838fa": "RTÉ News riporta l'avvio della consultazione come misura a tutela di famiglie e imprese irlandesi.",
+  "z4fbf0a9e": "L'OMS segnala nel rapporto annuale un'inversione di tendenza dopo un decennio di calo dei casi di malaria.",
+  "z19bf9b2f": "Citizen Digital evidenzia l'impatto diretto della perdita delle praterie sulla vita quotidiana delle famiglie locali.",
+  "zcae18c8f": "Orizzonte Scuola segnala la scadenza del 24 dicembre per partecipare alla consultazione UNESCO-OIL.",
+  "z64d0a697": "Il Fatto Quotidiano presenta una lettura critica del dibattito sul riarmo europeo collegato alle recenti dinamiche politiche nei singoli paesi.",
+  "zbe5fb731": "La Repubblica riporta l'analisi di Mounk sulle cause dell'ascesa della destra in Germania.",
+  "z3846c5d1": "RTHK riporta le previsioni della Hong Kong General Chamber of Commerce sulla crescita economica per il 2027.",
+  "z0f35a6ff": "Citizen Digital riporta il lancio del programma della Formula E per sostenere le piloti donne.",
+  "z12c465bc": "STAT evidenzia l'assenza di soluzioni immediate da parte delle autorità statunitensi sulla regolamentazione dell'IA sanitaria.",
+  "z1e2a879f": "Il Messaggero riporta lo stato della discussione parlamentare sulla proposta di rivalutazione piena delle pensioni.",
+  "zb5a1232d": "L'AIEA riferisce il completamento della missione di consulenza sulla sicurezza nucleare in Thailandia.",
+  "zc6e0f10c": "CNA riporta i dati diffusi da OpenAI sul consumo energetico e idrico di ChatGPT.",
+  "z80420969": "The Japan Times riporta la denuncia di FIFPRO sulle disparità di preparazione tra le nazionali femminili.",
+  "z72437c30": "Medical Xpress riporta l'approvazione della FDA come ampliamento delle opzioni terapeutiche per il lupus.",
+  "zb9b6bb00": "Meduza denuncia il reclutamento di giovani lavoratori nella produzione di droni militari russi",
+  "z6b571f5c": "Le Soleil riporta l'aumento del budget militare maliano per il 2027",
+  "z5476f827": "Il Sole 24 Ore annuncia la fase sperimentale della precompilazione dell'Imu",
+  "za473e636": "Il Sole 24 Ore riporta l'approvazione del decreto Difesa al Senato",
+  "zbb08d1ba": "Meduza riporta il nuovo divieto estone sull'acquisto di immobili da parte di russi",
+  "z078d1681": "The Kyiv Independent segnala il rifiuto di Zelensky alla richiesta di conferenza stampa aperta",
+  "z1a1bc131": "RTP e Agência Brasil riportano l'approvazione del pacchetto fiscale alla Camera brasiliana",
+  "z0aa96237": "NRK riporta l'assenza della regina Sonja alla cerimonia del Nobel per malattia",
+  "z915149b1": "Sky News riporta i lavori di fortificazione britannici al confine estone",
+  "z7e4b5b71": "The Globe and Mail e The Guardian riportano la revoca dell'accreditamento all'ABA",
+  "zc9f60bb3": "Times of India riporta la sospensione in borsa e lo stop ai voli di SpiceJet",
+  "za7401f84": "Brújula Digital ed El Nacional riportano l'attacco con drone durante la visita presidenziale a Pasto",
+  "zbc79db43": "Le Monde e NZZ raccontano il retroscena dello schiaffo a Bolloré nel giorno del processo",
+  "z39e83601": "Der Spiegel ed El Nacional riportano la comparizione in tribunale del padre di Meghan Markle"
  },
  "contesti": {
   "z2e71e208": "Nelle scorse settimane le tensioni politiche in Israele sono aumentate costantemente. Le trattative per costruire un'alternativa a Benjamin Netanyahu hanno spinto i vertici dell'opposizione guidati da Gadi Eisenkot a cercare il sostegno determinante delle forze religiose per superare la soglia di maggioranza alla Knesset, provocando le proteste e i duri avvertimenti del primo ministro uscente.",
@@ -2941,7 +3801,8 @@ window.EDIZIONI["2026-12-10"] = {
   "z69e91aab": "Haiti è da mesi stretta nella morsa della violenza delle bande armate, che hanno progressivamente esteso il proprio controllo sui punti nevralgici della capitale Port-au-Prince e sui comuni limitrofi. L'invio di una missione internazionale di supporto e il potenziamento delle forze di polizia non sono riusciti finora a stabilizzare il territorio. A Carrefour, snodo stradale strategico, l'avvio delle offensive militari ha finito per travolgere intere comunità di civili.",
   "z4b585b3f": "Il quadrante dell'Asia-Pacifico è al centro di crescenti manovre geopolitiche e riassetti strategici volti a garantire la stabilità marittima e la sicurezza regionale. Australia, Indonesia e Papua Nuova Guinea hanno progressivamente stretto il proprio dialogo bilaterale e multilaterale di difesa negli ultimi anni. La necessità di rispondere a sfide comuni e di rafforzare la prontezza operativa ha condotto Canberra a proporre un ulteriore ampliamento delle attività di addestramento militare condivise.",
   "z40da0b16": "Il prolungarsi del conflitto con la Russia e i recenti avvicendamenti politici a Washington hanno generato sotterranee tensioni diplomatiche tra Stati Uniti e Ucraina. Dalla Casa Bianca e dal Congresso si sono levate diverse perplessità circa l'ammontare dei fondi inviati a Kyiv. Le dichiarazioni di Volodymyr Zelensky, tese a mettere in dubbio la determinazione statunitense per una vittoria completa, hanno suscitato una dura reazione da parte della diplomazia di Washington.",
-  "zea4122f4": "Navi Pillay, giurista sudafricana ed ex Alto Commissario ONU per i diritti umani nonché ex giudice della Corte Penale Internazionale, è stata insignita del premio Nobel per la Pace per la sua vita dedicata alla difesa della giustizia universale e dei diritti fondamentali. Nelle ultime settimane, l'annuncio del riconoscimento ha suscitato un ampio dibattito internazionale, in particolare in Sudafrica, culminato con l'arrivo della giurista a Oslo per il ritiro ufficiale."
+  "zea4122f4": "Navi Pillay, giurista sudafricana ed ex Alto Commissario ONU per i diritti umani nonché ex giudice della Corte Penale Internazionale, è stata insignita del premio Nobel per la Pace per la sua vita dedicata alla difesa della giustizia universale e dei diritti fondamentali. Nelle ultime settimane, l'annuncio del riconoscimento ha suscitato un ampio dibattito internazionale, in particolare in Sudafrica, culminato con l'arrivo della giurista a Oslo per il ritiro ufficiale.",
+  "zbe5fb731": "Negli ultimi mesi la Germania ha visto consolidarsi l'ascesa di Alternative für Deutschland nei sondaggi e nelle elezioni regionali, mentre i partiti tradizionali (CDU/CSU, SPD, Verdi) faticano a rinnovare proposte e linguaggio politico. Il dibattito pubblico si è concentrato su immigrazione, economia stagnante e crisi di fiducia nelle istituzioni, alimentando il successo delle forze populiste di destra e spingendo analisti come Yascha Mounk a interrogarsi sulle responsabilità dei partiti storici."
  },
  "cronologie": {
   "z2e71e208": [
@@ -3113,6 +3974,24 @@ window.EDIZIONI["2026-12-10"] = {
     "Dicembre",
     "Navi Pillay giunge a Oslo alla vigilia della cerimonia di consegna"
    ]
+  ],
+  "zbe5fb731": [
+   [
+    "Febbraio 2025",
+    "Elezioni federali: AfD diventa secondo partito nazionale"
+   ],
+   [
+    "2025",
+    "Governo di coalizione CDU-SPD guidato da Friedrich Merz fatica a imporre una svolta"
+   ],
+   [
+    "Autunno 2025",
+    "Sondaggi confermano crescita costante dell'AfD in diversi Land"
+   ],
+   [
+    "Dicembre 2026",
+    "Mounk analizza in un'intervista le cause dell'incapacità dei partiti tradizionali di rinnovarsi"
+   ]
   ]
  },
  "confronti": {
@@ -3235,6 +4114,105 @@ window.EDIZIONI["2026-12-10"] = {
     }
    ],
    "divergono": ""
+  },
+  "z5ee43ec1": {
+   "voci": [
+    {
+     "n": "Nazioni Unite (UN News)",
+     "c": "New York",
+     "p": "XX",
+     "t": "Riporta, solo tramite titolo e occhiello, che l'Oms ha chiesto al Consiglio di Sicurezza una tregua umanitaria di sei mesi in Rdc per l'Ebola. Giudizio parziale per assenza del testo completo.",
+     "b": "t"
+    },
+    {
+     "n": "Al Jazeera",
+     "c": "Doha",
+     "p": "QA",
+     "t": "Centra l'articolo sulle parole di Tedros, che cita 119 attacchi al personale sanitario e chiede una \"tregua umanitaria\" di sei mesi. Riporta cifre Oms (12.700 casi, 6.300 morti) e collega la violenza di M23 alla diffusione del virus, citando anche l'uccisione di due uomini che trasportavano forniture.",
+     "b": "a"
+    },
+    {
+     "n": "Nazioni Unite (UN News)",
+     "c": "New York",
+     "p": "XX",
+     "t": "Secondo titolo/occhiello della stessa fonte, descrive la riunione del Consiglio di Sicurezza sulla Rdc nel contesto del peggior focolaio di Ebola del paese, con quasi 13.000 casi e oltre 6.000 morti da maggio. Giudizio parziale, testo non disponibile.",
+     "b": "t"
+    },
+    {
+     "n": "Radio Okapi",
+     "c": "Kinshasa",
+     "p": "XX",
+     "t": "Riporta, solo da titolo e occhiello, la richiesta di Tedros al Consiglio di Sicurezza di tregue di almeno sei mesi tra le parti in conflitto per facilitare la risposta all'epidemia. Voce della Rdc, giudizio parziale per mancanza del testo integrale.",
+     "b": "t"
+    }
+   ],
+   "divergono": "Le differenze principali riguardano solo le cifre riportate: Al Jazeera parla di oltre 12.700 casi e 6.300 morti, mentre la seconda scheda di UN News indica \"quasi 13.000 casi\" e \"oltre 6.000 morti\", scarti minimi probabilmente dovuti a momenti di rilevazione diversi. Al Jazeera è la sola, tra le fonti leggibili, ad aggiungere dettagli come il numero di attacchi verificati (119) e l'episodio dell'uccisione dei due trasportatori di forniture. Per le altre testate, con solo titolo e occhiello disponibili, non si può valutare un reale confronto di contenuto."
+  },
+  "zfcb55709": {
+   "voci": [
+    {
+     "n": "San Marino RTV",
+     "c": "San Marino",
+     "p": "XX",
+     "t": "Riporta l'accordo Ue su euro digitale e tutela del contante, sottolineando gratuità dei servizi base, assenza di commissioni fino a 10 euro per gli esercenti e divieto dei cartelli \"no cash\". Cita la fase sperimentale prevista nel 2027 e l'obiettivo di \"sovranità economica\".",
+     "b": "a"
+    },
+    {
+     "n": "ANSA",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Articolo informativo e detagliato, riporta la dichiarazione del ministro irlandese Simon Harris che definisce l'accordo \"davvero storico\". Descrive meccanismi tecnici (tetto ai portafogli, commissioni, 18 mesi per gli esercenti) e cita la Bce come responsabile dei tempi di emissione, con pilota nel 2027.",
+     "b": "a"
+    },
+    {
+     "n": "Consiglio dell'Unione europea",
+     "c": "Bruxelles",
+     "p": "XX",
+     "t": "Riporta, solo tramite titolo e occhiello, che Consiglio e Parlamento hanno raggiunto un accordo sul \"single currency package\" per introdurre l'euro digitale e rafforzare il ruolo del contante nell'Ue. Voce ufficiale delle istituzioni Ue, giudizio parziale.",
+     "b": "t"
+    },
+    {
+     "n": "Consiglio dell'Unione europea",
+     "c": "Bruxelles",
+     "p": "XX",
+     "t": "Secondo testo della stessa fonte, solo titolo e occhiello, annuncia un accordo provvisorio su regole comuni Ue per la mobilità militare transfrontaliera, tema distinto dall'euro digitale. Voce ufficiale, giudizio parziale per assenza di testo completo.",
+     "b": "t"
+    },
+    {
+     "n": "Il Messaggero",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Descrive l'intesa in modo analogo ad ANSA, citando la stessa frase di Harris (\"davvero storico\") e i medesimi dettagli tecnici su portafogli, commissioni e tempistiche. Sottolinea l'obiettivo di \"autonomia strategica\" e il pilota Bce nel 2027.",
+     "b": "a"
+    }
+   ],
+   "divergono": "San Marino RTV è l'unica a specificare la soglia di 10 euro senza commissioni per gli esercenti, dettaglio assente in ANSA e Il Messaggero. ANSA e Il Messaggero riportano entrambe la citazione del ministro Harris sull'accordo \"storico\", mentre San Marino RTV non la cita affatto. Le due note del Consiglio dell'Unione europea, essendo leggibili solo tramite titolo, non permettono confronti di contenuto; inoltre una di esse riguarda un tema diverso (mobilità militare), non la stessa notizia su euro digitale e contante."
+  },
+  "z69e91aab": {
+   "voci": [
+    {
+     "n": "Al Jazeera",
+     "c": "Doha",
+     "p": "QA",
+     "t": "Il giudizio è parziale: l'articolo non era leggibile. Da titolo e occhiello risulta solo che la violenza delle gang ha costretto i residenti a lasciare Carrefour, in scontri con le forze di sicurezza.",
+     "b": "t"
+    },
+    {
+     "n": "The Guardian",
+     "c": "Londra",
+     "p": "UK",
+     "t": "Mette al centro la fuga di centinaia di persone sotto spari e attacchi di drone, citando testimonianze come quella del falegname Marc Antoine Simon e della venditrice Mariange Salomon. Indica come responsabili le gang guidate da 'Krisla' e cita Human Rights Watch e la Rete nazionale per la difesa dei diritti umani, che parla di popolazione 'lasciata a se stessa'; riporta anche parole del segretario di Stato USA Rubio su 'progressi reali'.",
+     "b": "a"
+    },
+    {
+     "n": "CBC News",
+     "c": "Toronto",
+     "p": "XX",
+     "t": "Riporta gli stessi fatti e le stesse testimonianze del Guardian (Simon, Salomon, Esperance, Cotrino), con dettagli aggiuntivi su soldati ciadiani e salvadoregni fotografati a Port-au-Prince. Aggiunge che Rubio ha elogiato il Canada per i suoi 'contributi reali' e chiesto maggiore sostegno economico internazionale.",
+     "b": "a"
+    }
+   ],
+   "divergono": "Al Jazeera non è giudicabile nel merito per mancanza di testo completo. The Guardian e CBC News riportano la stessa notizia dell'Associated Press con contenuti quasi identici, ma CBC aggiunge un dettaglio assente nel Guardian: le dichiarazioni di Rubio sul bisogno di maggiori fondi internazionali e l'elogio esplicito al Canada per i suoi contributi, elemento non presente nell'articolo del Guardian."
   }
  },
  "luoghi": {
@@ -3458,13 +4436,6 @@ window.EDIZIONI["2026-12-10"] = {
    ],
    "pt": []
   },
-  "z87e4156f": {
-   "n": "Bruxelles",
-   "p": [
-    "Belgium"
-   ],
-   "pt": []
-  },
   "z68548f3b": {
    "n": "Praga",
    "p": [
@@ -3647,13 +4618,6 @@ window.EDIZIONI["2026-12-10"] = {
    ],
    "pt": []
   },
-  "z10089e16": {
-   "n": "Manila",
-   "p": [
-    "Philippines"
-   ],
-   "pt": []
-  },
   "zbe101953": {
    "n": "Kampala",
    "p": [
@@ -3744,6 +4708,146 @@ window.EDIZIONI["2026-12-10"] = {
     "United States of America"
    ],
    "pt": []
+  },
+  "ze69838fa": {
+   "n": "Irlanda",
+   "p": [
+    "Ireland"
+   ],
+   "pt": []
+  },
+  "z19bf9b2f": {
+   "n": "Busia",
+   "p": [
+    "Kenya"
+   ],
+   "pt": []
+  },
+  "zbe5fb731": {
+   "n": "Germania",
+   "p": [
+    "Germany"
+   ],
+   "pt": []
+  },
+  "z3846c5d1": {
+   "n": "Hong Kong",
+   "p": [
+    "Hong Kong"
+   ],
+   "pt": []
+  },
+  "z1e2a879f": {
+   "n": "Italia",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "zb5a1232d": {
+   "n": "Thailandia",
+   "p": [
+    "Thailand"
+   ],
+   "pt": []
+  },
+  "zb9b6bb00": {
+   "n": "Alabuga",
+   "p": [
+    "Russia"
+   ],
+   "pt": []
+  },
+  "z6b571f5c": {
+   "n": "Mali",
+   "p": [
+    "Mali"
+   ],
+   "pt": []
+  },
+  "z5476f827": {
+   "n": "Italia",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "za473e636": {
+   "n": "Roma",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "zbb08d1ba": {
+   "n": "Estonia",
+   "p": [
+    "Estonia"
+   ],
+   "pt": []
+  },
+  "z078d1681": {
+   "n": "Kyiv",
+   "p": [
+    "Ukraine"
+   ],
+   "pt": []
+  },
+  "z1a1bc131": {
+   "n": "Brasilia",
+   "p": [
+    "Brazil"
+   ],
+   "pt": []
+  },
+  "z0aa96237": {
+   "n": "Oslo",
+   "p": [
+    "Norway"
+   ],
+   "pt": []
+  },
+  "z915149b1": {
+   "n": "Estonia",
+   "p": [
+    "Estonia"
+   ],
+   "pt": []
+  },
+  "z7e4b5b71": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "zc9f60bb3": {
+   "n": "Mumbai",
+   "p": [
+    "India"
+   ],
+   "pt": []
+  },
+  "za7401f84": {
+   "n": "Pasto",
+   "p": [
+    "Colombia"
+   ],
+   "pt": []
+  },
+  "zbc79db43": {
+   "n": "Parigi",
+   "p": [
+    "France"
+   ],
+   "pt": []
+  },
+  "z39e83601": {
+   "n": "Los Angeles",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
   }
  },
  "rilievo": {
@@ -3778,7 +4882,6 @@ window.EDIZIONI["2026-12-10"] = {
   "z816bca46": 1,
   "zc2ba0b29": 1,
   "zf3036694": 2,
-  "z87e4156f": 1,
   "z68548f3b": 1,
   "z239bf037": 1,
   "z668448e9": 1,
@@ -3805,7 +4908,6 @@ window.EDIZIONI["2026-12-10"] = {
   "zacfa0b94": 2,
   "zee7a21dd": 2,
   "z197bccc4": 1,
-  "z10089e16": 1,
   "zbe101953": 1,
   "z3d110796": 1,
   "zabcdbab7": 2,
@@ -3818,7 +4920,36 @@ window.EDIZIONI["2026-12-10"] = {
   "z934f531a": 1,
   "z96a11beb": 2,
   "z830378d0": 1,
-  "z7df8e7f1": 1
+  "z7df8e7f1": 1,
+  "z3b365d66": 2,
+  "ze69838fa": 1,
+  "z4fbf0a9e": 2,
+  "z19bf9b2f": 1,
+  "zcae18c8f": 1,
+  "z64d0a697": 1,
+  "zbe5fb731": 2,
+  "z3846c5d1": 1,
+  "z0f35a6ff": 1,
+  "z12c465bc": 1,
+  "z1e2a879f": 1,
+  "zb5a1232d": 1,
+  "zc6e0f10c": 1,
+  "z80420969": 1,
+  "z72437c30": 1,
+  "zb9b6bb00": 1,
+  "z6b571f5c": 1,
+  "z5476f827": 1,
+  "za473e636": 2,
+  "zbb08d1ba": 1,
+  "z078d1681": 1,
+  "z1a1bc131": 1,
+  "z0aa96237": 1,
+  "z915149b1": 1,
+  "z7e4b5b71": 2,
+  "zc9f60bb3": 1,
+  "za7401f84": 2,
+  "zbc79db43": 1,
+  "z39e83601": 1
  },
  "video": {},
  "pillole": []
