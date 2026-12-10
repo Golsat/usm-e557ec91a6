@@ -1353,7 +1353,7 @@ window.EDIZIONI["2026-12-10-sera"] = {
   },
   {
    "id": "z71234ec8",
-   "sez": "economia",
+   "sez": "mondo",
    "titolo": "In Bolivia restano sei blocchi stradali a Santa Cruz nonostante la riduzione del prezzo del diesel",
    "orig": "Persisten seis puntos de bloqueos en Santa Cruz, pese a la reducción del precio del diésel",
    "lead": "In Bolivia permangono sei blocchi stradali nel dipartimento di Santa Cruz, nonostante la recente riduzione del prezzo del diesel decisa dal governo. I tratti interessati riguardano le località di Ascensión de Guarayos, El Puente, San Julián, Villa Paraíso, Cuatro Cañadas e Yapacaní. L'Agenzia Nazionale degli Idrocarburi (ANH) ha fissato il nuovo prezzo del diesel a 17,83 bolivianos al litro, in applicazione di un decreto governativo, dopo un accordo tra governo e autotrasportatori per abbassare il prezzo. Lo riferiscono Brújula Digital e Opinión.",
@@ -1807,7 +1807,7 @@ window.EDIZIONI["2026-12-10-sera"] = {
   },
   {
    "id": "zacedde2f",
-   "sez": "economia",
+   "sez": "mondo",
    "titolo": "Moldova discuterà un meccanismo permanente di rimborso delle accise sul diesel per gli agricoltori",
    "orig": "The government will discuss a permanent mechanism for refunding diesel excise duties to farmers on Monday",
    "lead": "Il governo della Moldova terrà lunedì 14 dicembre una riunione ampliata per discutere l'introduzione di un meccanismo permanente di rimborso delle accise sul diesel a favore degli agricoltori, valido dal 2027. Il ministro dell'Agricoltura e dell'Industria Alimentare presenterà la proposta ai membri dell'esecutivo, nell'ambito degli sforzi per sostenere il settore agricolo del Paese. Lo riferisce IPN.",
@@ -2416,39 +2416,6 @@ window.EDIZIONI["2026-12-10-sera"] = {
      "angolo": "",
      "atlas": "Burkina Faso",
      "t": "2026-12-10T13:03+00:00"
-    }
-   ],
-   "data": "10 dic",
-   "ora": "17:06",
-   "uscita": "17"
-  },
-  {
-   "id": "zf6523891",
-   "sez": "mondo",
-   "titolo": "Il Parlamento sudcoreano metta in stato d'accusa il presidente della Corte Suprema",
-   "orig": "South Korea parliament impeaches chief justice over martial law cases",
-   "lead": "Il Parlamento sudcoreano ha messo in stato d'accusa il presidente della Corte Suprema in relazione ai processi legati alla legge marziale imposta nel 2024, la prima volta nella storia moderna del Paese che un capo della magistratura viene sottoposto a impeachment. Lo riferisce Rappler.",
-   "more": [
-    "Nel dicembre 2024 l'ex presidente sudcoreano Yoon Suk-yeol aveva imposto per alcune ore la legge marziale, provocando una crisi politica che ha portato alla sua rimozione e a procedimenti giudiziari su diversi funzionari coinvolti nella gestione di quella crisi, inclusi membri della magistratura."
-   ],
-   "fonti": [
-    {
-     "n": "Rappler",
-     "p": "XX",
-     "c": "Manila",
-     "u": "https://www.rappler.com/world/asia-pacific/south-korea-parliament-impeaches-chief-justice-martial-law-cases/",
-     "angolo": "",
-     "atlas": "Philippines",
-     "t": "2026-12-10T20:44+08:00"
-    },
-    {
-     "n": "The Japan Times",
-     "p": "XX",
-     "c": "Tokyo",
-     "u": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/crime-legal/sk-chief-justice-impeach/",
-     "angolo": "",
-     "atlas": "Japan",
-     "t": "2026-12-10T19:38+09:00"
     }
    ],
    "data": "10 dic",
@@ -4282,6 +4249,24 @@ window.EDIZIONI["2026-12-10-sera"] = {
      "angolo": "",
      "atlas": "Pakistan",
      "t": "2026-12-10T06:04+05:00"
+    },
+    {
+     "n": "Rappler",
+     "p": "XX",
+     "c": "Manila",
+     "u": "https://www.rappler.com/world/asia-pacific/south-korea-parliament-impeaches-chief-justice-martial-law-cases/",
+     "angolo": "",
+     "atlas": "Philippines",
+     "t": "2026-12-10T20:44+08:00"
+    },
+    {
+     "n": "The Japan Times",
+     "p": "XX",
+     "c": "Tokyo",
+     "u": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/crime-legal/sk-chief-justice-impeach/",
+     "angolo": "",
+     "atlas": "Japan",
+     "t": "2026-12-10T19:38+09:00"
     }
    ],
    "data": "10 dic",
@@ -4958,7 +4943,6 @@ window.EDIZIONI["2026-12-10-sera"] = {
   "z127f4655": "Iwacu segue la campagna annuale contro le violenze di genere in Burundi.",
   "z03a76331": "The Guardian e ANSA riportano il ritorno in gara di Ben Ainslie.",
   "zb269ed31": "Vatican News segue le celebrazioni dell'organizzazione cattolica femminile burkinabé.",
-  "zf6523891": "Rappler e The Japan Times riportano l'impeachment senza precedenti.",
   "z95317f51": "Bianet English segue le vicende giudiziarie legate alla censura su internet in Turchia.",
   "z2c1c915b": "Asia-Plus analizza la dipendenza dei bilanci regionali tagiki dagli stipendi pubblici.",
   "zb67a9229": "RTP e Novo Jornal seguono la scelta del candidato presidenziale del partito al potere.",
@@ -6246,13 +6230,6 @@ window.EDIZIONI["2026-12-10-sera"] = {
    ],
    "pt": []
   },
-  "zf6523891": {
-   "n": "Seoul",
-   "p": [
-    "South Korea"
-   ],
-   "pt": []
-  },
   "z95317f51": {
    "n": "Turchia",
    "p": [
@@ -6441,7 +6418,6 @@ window.EDIZIONI["2026-12-10-sera"] = {
   "z127f4655": 1,
   "z03a76331": 2,
   "zb269ed31": 1,
-  "zf6523891": 2,
   "z95317f51": 1,
   "z2c1c915b": 1,
   "zb67a9229": 2,
