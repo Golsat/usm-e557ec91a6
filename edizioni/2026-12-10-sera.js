@@ -3,6 +3,1596 @@ window.EDIZIONI["2026-12-10-sera"] = {
  "tipo": "sera",
  "news": [
   {
+   "id": "zf9cebbca",
+   "sez": "ambiente",
+   "titolo": "La Tanzania applica il modello del fiume Kihansi al bacino del Rufiji",
+   "orig": "Tanzanian takes Kihansi River conservation lesson to Rufiji Basin in bid to protect its major water resources",
+   "lead": "Il governo della Tanzania intende estendere i metodi di conservazione del bacino del fiume Kihansi ad altri bacini idrografici strategici, a partire da quello del Rufiji. L'iniziativa mira a tutelare le risorse idriche e a salvaguardare gli investimenti nazionali negli impianti idroelettrici, come annunciato dal ministro Hamad Yussuf Masauni ad Abu Dhabi.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Daily News (Tanzania)",
+     "p": "XX",
+     "c": "Dar es Salaam",
+     "u": "https://dailynews.co.tz/tanzanian-takes-kihansi-river-conservation-lesson-to-rufiji-basin-in-bid-to-protect-its-major-water-resources/",
+     "angolo": "",
+     "atlas": "Tanzania",
+     "t": "2026-12-10T13:48+00:00"
+    },
+    {
+     "n": "The Sierra Leone Telegraph",
+     "p": "XX",
+     "c": "Freetown",
+     "u": "https://www.thesierraleonetelegraph.com/in-sierra-leone-a-farmers-son-turns-to-cassava-to-help-farmers-adapt-to-changing-weather/",
+     "angolo": "",
+     "atlas": "Sierra Leone",
+     "t": "2026-12-09T20:40+00:00"
+    },
+    {
+     "n": "The Sierra Leone Telegraph",
+     "p": "XX",
+     "c": "Freetown",
+     "u": "https://www.thesierraleonetelegraph.com/securiport-sets-out-final-audit-findings-on-sierra-leones-immigration-contract/",
+     "angolo": "",
+     "atlas": "Sierra Leone",
+     "t": "2026-12-09T18:50+00:00"
+    },
+    {
+     "n": "Sierraloaded",
+     "p": "XX",
+     "c": "Freetown",
+     "u": "https://sierraloaded.sl/news/nwrma-representing-water-conference/",
+     "angolo": "",
+     "atlas": "Sierra Leone",
+     "t": "2026-12-10T18:09+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "zb70114b4",
+   "sez": "mondo",
+   "titolo": "Mosca convoca l'ambasciatore azero dopo una conferenza a Baku",
+   "orig": "Russia summons Azerbaijani ambassador after Baku conference calls for recognition of Circassian Genocide",
+   "lead": "La Russia ha convocato l'ambasciatore dell'Azerbaigian a seguito di una conferenza a Baku incentrata sui diritti delle minoranze etniche in Russia, durante la quale è stato chiesto il riconoscimento del genocidio circasso. Mosca ha denunciato incitamento all'odio etnico e separatismi, suscitando a sua volta la sorpresa e le riserve delle autorità azere.",
+   "more": [
+    "La vicenda segna un momento di attrito diplomatico tra Mosca e Baku. Il nodo centrale riguarda i dibattiti sull'autodeterminazione delle minoranze caucasiche all'interno della Federazione Russa, un tema di forte sensibilità per la stabilità regionale."
+   ],
+   "fonti": [
+    {
+     "n": "OC Media",
+     "p": "XX",
+     "c": "Baku",
+     "u": "https://oc-media.org/russia-summons-azerbaijani-ambassador-after-baku-conference-calls-for-recognition-of-circassian-genocide/",
+     "angolo": "",
+     "atlas": "Azerbaijan",
+     "t": "2026-12-10T14:39+00:00"
+    },
+    {
+     "n": "The Straits Times",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.straitstimes.com/world/europe/azerbaijan-questions-russian-protest-over-baku-conference",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-11T01:32+08:00"
+    },
+    {
+     "n": "OC Media",
+     "p": "XX",
+     "c": "Baku",
+     "u": "https://oc-media.org/pashinyan-says-bakus-use-of-western-azerbaijan-undermines-peace-process/",
+     "angolo": "",
+     "atlas": "Azerbaijan",
+     "t": "2026-12-10T14:19+00:00"
+    },
+    {
+     "n": "Trend",
+     "p": "XX",
+     "c": "Baku",
+     "u": "https://www.trend.az/azerbaijan/4256244.html",
+     "angolo": "",
+     "atlas": "Azerbaijan",
+     "t": "2026-12-10T21:03+04:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "z45b3d7d6",
+   "sez": "economia",
+   "titolo": "Arabia Saudita, la regolarizzazione dei lavoratori yemeniti favorisce l'integrazione economica",
+   "orig": "Saudi Arabia’s Regularization of Yemeni Workers Offers an Opportunity for Strategic Economic Integration",
+   "lead": "La regolarizzazione dei lavoratori yemeniti in Arabia Saudita offre un'opportunità strategica per una più profonda integrazione economica nell'area del Golfo. Il processo permette a centinaia di migliaia di cittadini yemeniti di stabilizzare la propria posizione professionale e contribuire all'economia regionale attraverso flussi regolari di reddito e rimesse. Lo riferisce Sana'a Center.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Sana'a Center",
+     "p": "XX",
+     "c": "Aden",
+     "u": "https://sanaacenter.org/publications/perspectives-and-analyses/28910",
+     "angolo": "",
+     "atlas": "Yemen",
+     "t": "2026-12-10T15:16+00:00"
+    },
+    {
+     "n": "Gulf News",
+     "p": "XX",
+     "c": "Dubai",
+     "u": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-opens-direct-umrah-package-bookings-through-nusuk-app-1.500779140",
+     "angolo": "",
+     "atlas": "United Arab Emirates",
+     "t": "2026-12-10T21:40+04:00"
+    },
+    {
+     "n": "Middle East Eye",
+     "p": "XX",
+     "c": "Londra",
+     "u": "https://www.middleeasteye.net/news/saudi-arabia-1-trillion-us-investment-pledge-clashes-with-war-liquidity-crunch",
+     "angolo": "",
+     "atlas": "",
+     "t": "2026-12-10T18:42+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "zb0a509ca",
+   "sez": "mondo",
+   "titolo": "Hong Kong, la libertà di stampa scende al minimo storico secondo i residenti",
+   "orig": "Hong Kong press freedom index hits record low among public, journalists’ group finds",
+   "lead": "La percezione pubblica della libertà di stampa a Hong Kong è scesa al livello più basso mai registrato. Secondo l'ultimo sondaggio dell'Hong Kong Journalists Association, i cittadini segnalano una crescente autocensura da parte dei media e una marcata riluttanza a criticare l'operato del governo locale nell'attività informativa quotidiana.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Hong Kong Free Press",
+     "p": "XX",
+     "c": "Hong Kong",
+     "u": "https://hongkongfp.com/2026/12/10/hong-kong-press-freedom-index-hits-record-low-among-public-journalists-group-finds/",
+     "angolo": "",
+     "atlas": "China",
+     "t": "2026-12-10T08:54+00:00"
+    },
+    {
+     "n": "3News",
+     "p": "XX",
+     "c": "Accra",
+     "u": "https://3news.com/business/finance/gse-wrap-wednesday-9-december-2026",
+     "angolo": "",
+     "atlas": "Ghana",
+     "t": "2026-12-10T18:29+00:00"
+    },
+    {
+     "n": "MyJoyOnline",
+     "p": "XX",
+     "c": "Accra",
+     "u": "https://www.myjoyonline.com/fight-against-disinformation-must-not-undermine-press-freedom-ibn-chambas/",
+     "angolo": "",
+     "atlas": "Ghana",
+     "t": "2026-12-10T17:53+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "z34b1bd8f",
+   "sez": "mondo",
+   "titolo": "Sassonia-Anhalt, il nuovo governo guidato da AfD impone il blocco di bilancio",
+   "orig": "Neue AfD-Regierung: Sachsen-Anhalts Finanzminister erlässt Haushaltssperre",
+   "lead": "In Germania, il nuovo ministro delle Finanze della Sassonia-Anhalt ha proclamato il blocco del bilancio statale definendo la situazione finanziaria grave. La misura congela tutte le spese pubbliche che non siano strettamente obbligatorie per motivi di legge e coinvolge anche l'assunzione di nuovi tirocinanti e candidati nella pubblica amministrazione. Lo riferisce Tagesschau.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Tagesschau",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.tagesschau.de/inland/innenpolitik/kurth-haushaltssperre-100.html",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-10T16:24+01:00"
+    },
+    {
+     "n": "FAZ",
+     "p": "DE",
+     "c": "Francoforte",
+     "u": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-netanjahu-israels-feinde-wollen-diese-neue-regierung-faz-200583539.html",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-10T17:28+00:00"
+    },
+    {
+     "n": "Der Standard",
+     "p": "XX",
+     "c": "Vienna",
+     "u": "https://www.derstandard.at/story/3000000353437/wiener-linien-wollen-bis-zu-160-neue-strassenbahnen-kaufen?ref=rss",
+     "angolo": "",
+     "atlas": "Austria",
+     "t": "2026-12-10T15:44+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "zbe3649d5",
+   "sez": "mondo",
+   "titolo": "Mosca, Putin risponde alle domande dei cittadini ma non fissa date sulla fine della guerra",
+   "orig": "Russland: Besonders viele fragen Putin nach dem Kriegsende",
+   "lead": "Durante la tradizionale conferenza di fine anno durata quattro ore, il presidente russo Vladimir Putin ha risposto a numerose domande dei cittadini sull'invasione dell'Ucraina, senza tuttavia fornire scadenze concrete sulla conclusione delle ostilità. Putin ha ribadito le condizioni del Cremlino, assicurando che le operazioni proseguiranno fino al raggiungimento della vittoria.",
+   "more": [
+    "La conferenza annuale resta uno dei principali strumenti di comunicazione interna del Cremlino. L'evento offre al presidente russo la ribalta per rassicurare la popolazione sull'economia di guerra e rinnovare le critiche all'Occidente e all'Europa."
+   ],
+   "fonti": [
+    {
+     "n": "Süddeutsche Zeitung",
+     "p": "DE",
+     "c": "Monaco",
+     "u": "https://www.sueddeutsche.de/politik/russland-krieg-ukraine-putin-jahrespressekonferenz-buergerfragen-europa-li.3594008",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-10T14:55+00:00"
+    },
+    {
+     "n": "FAZ",
+     "p": "DE",
+     "c": "Francoforte",
+     "u": "https://www.faz.net/aktuell/politik/ausland/spaniens-dilemma-vox-will-weniger-migration-aber-braucht-sie-fuer-wohnungsbau-201755270.html",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-10T18:49+00:00"
+    },
+    {
+     "n": "NZZ",
+     "p": "XX",
+     "c": "Zurigo",
+     "u": "https://www.nzz.ch/international/wir-kaempfen-bis-zum-sieg-auf-die-draengendste-frage-in-russland-gibt-putin-keine-konkrete-antwort-ld.10088661",
+     "angolo": "",
+     "atlas": "Switzerland",
+     "t": "2026-12-10T16:02+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "z1a581d29",
+   "sez": "economia",
+   "titolo": "Cathay Pacific lancia un piano di ammodernamento delle cabine passeggeri",
+   "orig": "Cathay set on winning over hearts with cabin upgrade",
+   "lead": "Il gruppo Cathay ha presentato a Hong Kong la nuova cabina di classe business per i voli regionali, nell'ambito di un programma quinquennale di ammodernamento. L'amministratore delegato Ronald Lam ha precisato che il piano si inserisce in una serie di investimenti a lungo termine che proseguiranno fino al 2035. Lo riferisce RTHK.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "RTHK",
+     "p": "XX",
+     "c": "Hong Kong",
+     "u": "https://news.rthk.hk/rthk/en/component/k2/1881023-20261210.htm",
+     "angolo": "",
+     "atlas": "China",
+     "t": "2026-12-10T15:29+08:00"
+    },
+    {
+     "n": "Premium Times",
+     "p": "XX",
+     "c": "Abuja",
+     "u": "https://www.premiumtimesng.com/promoted/931579-winning-hearts-beyond-the-road-indrives-growing-impact-in-nigeria.html",
+     "angolo": "",
+     "atlas": "Nigeria",
+     "t": "2026-12-10T18:47+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "z182eacad",
+   "sez": "mondo",
+   "titolo": "Il Kirghizistan progetta una centrale a carbone da 1.200 MW per contrastare i blackout",
+   "orig": "Kyrgyzstan Plans 1,200 MW Coal Power Plant to Ease Electricity Shortages",
+   "lead": "Il Kirghizistan avvierà il 14 dicembre i lavori di costruzione di una centrale termoelettrica a carbone da 1.200 megawatt a Kara-Keche, nella regione di Naryn. Il presidente Sadyr Japarov ha invitato la popolazione al risparmio energetico, affermando che il nuovo impianto punta a superare definitivamente i ricorrenti deficit di elettricità.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "The Times of Central Asia",
+     "p": "XX",
+     "c": "Bishkek",
+     "u": "https://timesca.com/kyrgyzstan-plans-1200-mw-coal-power-plant-to-ease-electricity-shortages/",
+     "angolo": "",
+     "atlas": "Kazakhstan",
+     "t": "2026-12-10T12:25+00:00"
+    },
+    {
+     "n": "Daryo",
+     "p": "XX",
+     "c": "Tashkent",
+     "u": "https://daryo.uz/en/2026/12/10/kyrgyzstan-expects-to-resolve-electricity-shortage-with-1-200-mw-kara-keche-thermal-power-plant/",
+     "angolo": "",
+     "atlas": "Uzbekistan",
+     "t": "2026-12-10T18:30+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "z10a5581e",
+   "sez": "mondo",
+   "titolo": "Usa, nuova legge sulla canapa allarma il settore della cannabis medica in Brasile",
+   "orig": "Nova lei nos EUA pode afetar acesso à cannabis medicinal no Brasil",
+   "lead": "L'entrata in vigore negli Stati Uniti della Legge Pubblica 119-37 suscita forte apprensione tra importatori, cliniche e aziende farmaceutiche brasiliane operative nella cannabis medica. Il testo modifica la classificazione della canapa escludendo i derivati con concentrazione di THC superiore allo 0,3%, con possibili ripercussioni sulle forniture verso il Brasile. Lo riferisce Agência Brasil.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Agência Brasil",
+     "p": "XX",
+     "c": "Brasília",
+     "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/nova-lei-nos-eua-pode-afetar-acesso-cannabis-medicinal-no-brasil",
+     "angolo": "",
+     "atlas": "Brazil",
+     "t": "2026-12-10T14:08-03:00"
+    },
+    {
+     "n": "Público",
+     "p": "XX",
+     "c": "Lisbona",
+     "u": "https://www.publico.pt/2026/12/10/mundo/noticia/julgamento-homicidio-luigi-mangione-avancar-nova-iorque-2197861",
+     "angolo": "",
+     "atlas": "Portugal",
+     "t": "2026-12-10T17:36+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "ze33a034f",
+   "sez": "mondo",
+   "titolo": "Brasile, la ministra Mello richiama il valore universale dei diritti umani",
+   "orig": "Ministra defende direitos humanos como base de sociedade justa",
+   "lead": "In occasione della Giornata internazionale dei diritti umani del 10 dicembre, la ministra brasiliana per i Diritti umani e la Cittadinanza, Janine Mello, ha riaffermato che i diritti umani non costituiscono un tema accessorio né ristretto a singoli gruppi, bensì il pilastro indispensabile per una società democratica, giusta e solidale. Lo riferisce Agência Brasil.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Agência Brasil",
+     "p": "XX",
+     "c": "Brasília",
+     "u": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ministra-defende-direitos-humanos-como-base-de-sociedade-justa",
+     "angolo": "",
+     "atlas": "Brazil",
+     "t": "2026-12-10T14:46-03:00"
+    },
+    {
+     "n": "Expresso das Ilhas",
+     "p": "XX",
+     "c": "Praia",
+     "u": "https://expressodasilhas.cv/pais/2026/12/10/desigualdades-sociais-e-vbg-continuam-a-desafiar-os-direitos-humanos-em-cabo-verde-onu/105892",
+     "angolo": "",
+     "atlas": "Cabo Verde",
+     "t": "2026-12-10T12:15+00:00"
+    },
+    {
+     "n": "14ymedio",
+     "p": "XX",
+     "c": "Madrid (in esilio)",
+     "u": "https://www.14ymedio.com/cuba/lindo-debe-derechos-humanos-seguridad_1_1134352.html",
+     "angolo": "",
+     "atlas": "Cuba",
+     "t": "2026-12-10T16:31+00:00"
+    },
+    {
+     "n": "Criterio.hn",
+     "p": "XX",
+     "c": "Tegucigalpa",
+     "u": "https://criterio.hn/dia-internacional-de-los-derechos-humanos-por-que-se-celebra-el-10-de-diciembre-y-que-desafios-enfrenta-honduras/",
+     "angolo": "",
+     "atlas": "Honduras",
+     "t": "2026-12-10T18:55+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "z0b8c0846",
+   "sez": "mondo",
+   "titolo": "Parigi, la spada di Napoleone usata a Marengo venduta all'asta per 3,4 milioni di dollari",
+   "orig": "Napoleon’s battle sword on his path to French emperor sells for US$3.4 million in Paris",
+   "lead": "La sciabola decorata in oro indossata da Napoleone Bonaparte durante la vittoriosa battaglia di Marengo del 1800 è stata aggiudicata all'asta a Parigi per circa 3,15 milioni di euro (3,4 milioni di dollari). L'opera, venduta da Sotheby's, apparteneva in precedenza alla collezione della famiglia Bonaparte.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "South China Morning Post",
+     "p": "XX",
+     "c": "Hong Kong",
+     "u": "https://www.scmp.com/news/world/europe/article/3377647/napoleons-battle-sword-his-path-french-emperor-sells-us34-million-paris",
+     "angolo": "",
+     "atlas": "China",
+     "t": "2026-12-10T18:03+00:00"
+    },
+    {
+     "n": "ABC Color",
+     "p": "XX",
+     "c": "Asunción",
+     "u": "https://www.abc.com.py/ciencia/2026/12/10/subastan-en-paris-por-32-millones-el-sable-que-porto-napoleon-en-la-batalla-de-marengo/",
+     "angolo": "",
+     "atlas": "Paraguay",
+     "t": "2026-12-10T18:50+00:00"
+    },
+    {
+     "n": "ERT News",
+     "p": "XX",
+     "c": "Atene",
+     "u": "https://www.ertnews.gr/eidiseis/gallia-to-spathi-tou-napoleonta-sti-maxi-tou-marengko-poulithike-enanti-3-2-ekat-eyro/",
+     "angolo": "",
+     "atlas": "Greece",
+     "t": "2026-12-10T18:56+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "zdd44b023",
+   "sez": "mondo",
+   "titolo": "Cooperazione bilaterale al centro dei colloqui tra Stati Uniti e Pakistan",
+   "orig": "Multi-sector cooperation in focus during Pak-US Bilateral Political Consultations",
+   "lead": "Rappresentanti di vertice di Islamabad e Washington hanno avviato il ciclo di consultazioni politiche bilaterali per potenziare i rapporti su diversi settori. L'inviata statunitense Allison Hooker ha incontrato separatamente il vicepremier pakistano Ishaq Dar e il segretario agli Esteri Asim Iftikhar Ahmad per definire la cooperazione reciproca. Lo riferisce The Express Tribune.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "The Express Tribune",
+     "p": "XX",
+     "c": "Karachi",
+     "u": "https://tribune.com.pk/story/2644931/pak-us-bilateral-political-consultations-kickstart-after-5-year-hiatus",
+     "angolo": "",
+     "atlas": "Pakistan",
+     "t": "2026-12-10T13:04+05:00"
+    },
+    {
+     "n": "MyJoyOnline",
+     "p": "XX",
+     "c": "Accra",
+     "u": "https://www.myjoyonline.com/ghana-must-focus-on-real-sector-growth-and-jobs/",
+     "angolo": "",
+     "atlas": "Ghana",
+     "t": "2026-12-10T18:36+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "z7b0e24b6",
+   "sez": "mondo",
+   "titolo": "Cipro, il Parlamento approva la riforma degli assegni familiari",
+   "orig": "Updated law makes more families eligible for child benefit",
+   "lead": "Il parlamento di Cipro ha approvato una legge che allarga la platea dei beneficiari degli assegni per i figli a carico, allentando i criteri di reddito in vigore dal 2012. Le soglie massime vengono ampliate in base al numero di familiari, anche se parte delle opposizioni ritengono insufficienti gli adeguamenti approvati. Lo riferisce Cyprus Mail.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Cyprus Mail",
+     "p": "XX",
+     "c": "Nicosia",
+     "u": "https://cyprus-mail.com/2026/12/10/updated-law-makes-more-families-eligible-for-child-benefit",
+     "angolo": "",
+     "atlas": "Cyprus",
+     "t": "2026-12-10T20:39+02:00"
+    },
+    {
+     "n": "Kun.uz (inglese)",
+     "p": "XX",
+     "c": "Tashkent",
+     "u": "https://kun.uz/en/news/2026/12/10/uzbekistan-plans-to-reduce-social-assistance-spending-and-the-number-of-families-receiving-child-benefits-64214",
+     "angolo": "",
+     "atlas": "Uzbekistan",
+     "t": "2026-12-10T13:47+05:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "zbdc758eb",
+   "sez": "mondo",
+   "titolo": "Parigi, vandalizzata una cappella dell'ospedale Pitié-Salpêtrière",
+   "orig": "Paris : des intégristes vandalisent l’œuvre de Lubaini Himid dans la chapelle Saint-Louis de la Pitié-Salpêtrière",
+   "lead": "Un gruppo di individui ha vandalizzato un'installazione artistica di Lubaina Himid all'interno della cappella Saint-Louis dell'ospedale Pitié-Salpêtrière a Parigi. I responsabili hanno rimosso parte dell'opera esponendola all'esterno, qualificandola come blasfema. L'edificio è gestito dall'assistenza pubblica ospedaliera parigina. Lo riferisce Libération.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Libération",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.liberation.fr/culture/des-catholiques-integristes-sen-sont-pris-a-lexposition-de-lubaini-himid-dans-la-chapelle-saint-louis-de-la-pitie-salpetriere-20261210_F7Z27W755BAOLPQ2JWR2TWIK5E/",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-10T15:35+00:00"
+    },
+    {
+     "n": "Seneweb",
+     "p": "XX",
+     "c": "Dakar",
+     "u": "https://www.seneweb.com/fr/news/Sante/chirurgie-pediatrique-saint-louis-accueille-le-6e-congres-de-la-sosechip-pour-relever-les-defis-de-la-prise-en-charge-des-enfants_n_999006081.html",
+     "angolo": "",
+     "atlas": "Senegal",
+     "t": "2026-12-10T18:52+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "ze6bd3039",
+   "sez": "mondo",
+   "titolo": "Svizzera, l'euroscettico Marco Chiesa eletto consigliere federale all'Economia",
+   "orig": "Schweiz: Die Blitzkarriere des EU-Skeptikers Marco Chiesa",
+   "lead": "L'esponente ticinese dell'Unione Democratica di Centro, Marco Chiesa, è stato eletto nel Consiglio federale svizzero e ha ricevuto la guida del Dipartimento federale dell'economia. Noto per la sua netta contrarietà all'avvicinamento della Confederazione all'Unione europea, Chiesa entra a far parte del governo collegiale di Berna.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Der Spiegel",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.spiegel.de/ausland/schweiz-die-blitzkarriere-des-eu-skeptikers-marco-chiesa-a-84b14c93-2edf-47aa-a302-69567f4e3cf4#ref=rss",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-10T18:07+01:00"
+    },
+    {
+     "n": "NZZ",
+     "p": "XX",
+     "c": "Zurigo",
+     "u": "https://www.nzz.ch/schweiz/marco-chiesa-wird-wirtschaftsminister-ld.10088883",
+     "angolo": "",
+     "atlas": "Switzerland",
+     "t": "2026-12-10T18:55+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "z7665f5dd",
+   "sez": "mondo",
+   "titolo": "Germania, Manuela Schwesig si candida alla presidenza dell'Spd",
+   "orig": "Manuela Schwesig: Mit ihr als SPD-Chefin kann sich Merz warm anziehen",
+   "lead": "La ministra presidente del Meclemburgo-Pomerania Anteriore, Manuela Schwesig, ha annunciato la propria candidatura alla presidenza del Partito Socialdemocratico tedesco (Spd). La mossa apre la strada a un possibile riposizionamento dell'asse politico del partito in vista del confronto con l'opposizione e dell'impostazione delle linee di governo a Berlino.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Süddeutsche Zeitung",
+     "p": "DE",
+     "c": "Monaco",
+     "u": "https://www.sueddeutsche.de/meinung/spd-vorsitz-manuela-schwesig-friedrich-merz-kommentar-li.3593961",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-10T15:28+00:00"
+    },
+    {
+     "n": "NZZ",
+     "p": "XX",
+     "c": "Zurigo",
+     "u": "https://www.nzz.ch/der-andere-blick/die-alpha-frau-mit-russland-knacks-manuela-schwesig-will-chefin-der-deutschen-sozialdemokraten-werden-ld.10088438",
+     "angolo": "",
+     "atlas": "Switzerland",
+     "t": "2026-12-10T18:46+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "z4dc68754",
+   "sez": "mondo",
+   "titolo": "Spagna, il giudice Pedraz difende la Guardia Civil sulle indagini che toccano Sánchez",
+   "orig": "Pedraz respalda a la UCO en el 'caso Cloacas' y recuerda que tenía la \"obligación\" de informar de los indicios contra Pedro Sánchez",
+   "lead": "Il magistrato della Audiencia Nacional Santiago Pedraz ha sostenuto l'operato dell'Unità centrale operativa (UCO) della Guardia Civil nel caso \"Cloacas\", ricordando l'obbligo legale di trasmettere ogni indizio emerso su Pedro Sánchez. Il giudice interrogherà diversi testimoni prima di valutare l'eventuale trasmissione del fascicolo alla Corte Suprema. Lo riferisce El Mundo.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "El Mundo",
+     "p": "XX",
+     "c": "Madrid",
+     "u": "https://www.elmundo.es/espana/2026/12/10/6b1a9c02fc6c8333088b459d.html",
+     "angolo": "",
+     "atlas": "Spain",
+     "t": "2026-12-10T17:28+01:00"
+    },
+    {
+     "n": "El Tiempo",
+     "p": "XX",
+     "c": "Bogotá",
+     "u": "https://www.eltiempo.com/mundo/venezuela/el-presidente-espanol-pedro-sanchez-blanqueo-el-fraude-electoral-de-nicolas-maduro-en-venezuela-esto-revela-un-nuevo-informe-3608374",
+     "angolo": "",
+     "atlas": "Colombia",
+     "t": "2026-12-10T12:01-05:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "z40f16225",
+   "sez": "ambiente",
+   "titolo": "Portogallo, i residenti di Árgea contestano un impianto di biometano",
+   "orig": "Moradores de Árgea pedem ao Parlamento chumbo ambiental de unidade de biometano",
+   "lead": "I residenti della frazione di Árgea, nel comune portoghese di Torres Novas, hanno inviato una petizione al Parlamento per chiedere la bocciatura ambientale di un impianto di biometano. I cittadini contestano la localizzazione e denunciano incongruenze e notevoli discrepanze nei dati della valutazione tecnica del progetto industriale. Lo riferisce Público.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Público",
+     "p": "XX",
+     "c": "Lisbona",
+     "u": "https://www.publico.pt/2026/12/10/azul/noticia/moradores-argea-pedem-parlamento-chumbo-ambiental-unidade-biometano-2197880",
+     "angolo": "",
+     "atlas": "Portugal",
+     "t": "2026-12-10T18:20+00:00"
+    },
+    {
+     "n": "Expresso das Ilhas",
+     "p": "XX",
+     "c": "Praia",
+     "u": "https://expressodasilhas.cv/politica/2026/12/10/parlamento-aprova-por-unanimidade-ordem-do-dia-apos-chumbo-na-vespera/105891",
+     "angolo": "",
+     "atlas": "Cabo Verde",
+     "t": "2026-12-10T11:46+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "ze49c6b36",
+   "sez": "mondo",
+   "titolo": "Usa, i democratici propongono di estendere Medicare a partire dai 55 anni",
+   "orig": "Medicare desde los 55 años: la propuesta de los demócratas para ampliar la cobertura médica en Estados Unidos",
+   "lead": "I parlamentari del Partito Democratico al Congresso degli Stati Uniti promuovono una proposta di legge per abbassare l'età di accesso al programma sanitario pubblico Medicare da 65 a 55 anni. L'iniziativa prevede inoltre di integrare nel piano di assistenza federale anche i servizi odontoiatrici e di oftalmologia. Lo riferisce Clarín.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Clarín",
+     "p": "XX",
+     "c": "Buenos Aires",
+     "u": "https://www.clarin.com/estados-unidos/medicare-55-anos-propuesta-democratas-ampliar-cobertura-medica-estados-unidos_0_CtUkuw0fca.html",
+     "angolo": "",
+     "atlas": "Argentina",
+     "t": "2026-12-10T17:15+00:00"
+    },
+    {
+     "n": "El Universo",
+     "p": "XX",
+     "c": "Guayaquil",
+     "u": "https://eluniverso.com/internacional/estados-unidos/canada-crea-su-propia-agencia-de-inteligencia-exterior-para-reducir-su-dependencia-de-estados-unidos-nota/",
+     "angolo": "",
+     "atlas": "Ecuador",
+     "t": "2026-12-10T18:28+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "z869e1da4",
+   "sez": "economia",
+   "titolo": "Venezuela, Pdvsa punta a una produzione di 1,3 milioni di barili al giorno nel 2026",
+   "orig": "Pdvsa estima cerrar 2026 con producción de 1,3 millones de barriles diarios",
+   "lead": "La compagnia petrolifera statale venezuelana Pdvsa prevede di chiudere il 2026 con un volume produttivo di 1,3 milioni di barili di greggio al giorno. Lo ha reso noto il presidente della società, Héctor Obregón, ricordando che l'azienda è responsabile del 60% dell'intera produzione nazionale di idrocarburi. Lo riferisce El Nacional.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "El Nacional",
+     "p": "XX",
+     "c": "Caracas",
+     "u": "https://www.elnacional.com/2026/12/pdvsa-estima-cerrar-2026-con-produccion-de-13-millones-de-barriles-diarios/",
+     "angolo": "",
+     "atlas": "Venezuela",
+     "t": "2026-12-10T18:32+00:00"
+    },
+    {
+     "n": "Prensa Libre",
+     "p": "XX",
+     "c": "Città del Guatemala",
+     "u": "https://www.prensalibre.com/web-stories/guatemala-recibe-us107-9-millones-diarios-en-remesas-y-el-banguat-revisa-las-proyecciones-para-el-2027/",
+     "angolo": "",
+     "atlas": "Guatemala",
+     "t": "2026-12-08T22:22+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "zed706d08",
+   "sez": "mondo",
+   "titolo": "Burkina Faso, Seydou Koné nuovo direttore regionale della previdenza a Ouagadougou",
+   "orig": "Burkina/Sécurité sociale : Seydou Koné prend les rênes de la direction régionale de la CNSS de Ouagadougou",
+   "lead": "Seydou Koné è stato ufficialmente insediato alla guida della direzione regionale di Ouagadougou della Cassa nazionale di previdenza sociale del Burkina Faso (CNSS). Succede ad Abibata Bamogo, assumendo l'incarico di garantire il corretto funzionamento delle prestazioni sociali e coordinare i servizi dell'istituto nella capitale. Lo riferisce Lefaso.net.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Lefaso.net",
+     "p": "XX",
+     "c": "Ouagadougou",
+     "u": "https://lefaso.net/spip.php?article151415",
+     "angolo": "",
+     "atlas": "Burkina Faso",
+     "t": "2026-12-10T18:28+00:00"
+    },
+    {
+     "n": "Seneweb",
+     "p": "XX",
+     "c": "Dakar",
+     "u": "https://www.seneweb.com/fr/news/Afrique/burkina-le-president-beninois-wadagni-annonce-a-ouagadougou_n_999006080.html",
+     "angolo": "",
+     "atlas": "Senegal",
+     "t": "2026-12-10T18:46+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "z86ed34d0",
+   "sez": "mondo",
+   "titolo": "Il Ciad ospita la riunione per il corridoio stradale transahariano",
+   "orig": "Infrastructures : le Tchad accueille la 78e session du Comité de liaison de la Route transsaharienne",
+   "lead": "Si è aperta a N'Djamena la 78ª sessione del Comitato di collegamento della Transahariana, organizzata insieme al ministero delle Infrastrutture del Ciad. L'incontro istituzionale raccoglie i delegati dei sei Paesi membri dell'iniziativa, tra cui Algeria e Tunisia, per fare il punto sui collegamenti viari e sull'integrazione logistica del Sahel. Lo riferisce Tchadinfos.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Tchadinfos",
+     "p": "XX",
+     "c": "N'Djamena",
+     "u": "https://tchadinfos.com/2026/12/10/infrastructures-le-tchad-accueille-la-78e-session-du-comite-de-liaison-de-la-route-transsaharienne/",
+     "angolo": "",
+     "atlas": "Chad",
+     "t": "2026-12-10T16:30+00:00"
+    },
+    {
+     "n": "Guinée News",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://guineenews.org/2026/12/10/kankan-le-ministere-de-la-sante-lance-la-premiere-session-2026-du-comite-technique-de-coordination-a-djankana/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-10T09:54+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "z1a07f8e2",
+   "sez": "mondo",
+   "titolo": "Sud Sudan, buone condizioni cliniche a Nairobi per il consigliere presidenziale Juuk",
+   "orig": "Presidential adviser Kuol responds well to treatment in Nairobi: embassy",
+   "lead": "Il generale Kuol Manyang Juuk, consigliere senior del presidente del Sud Sudan Salva Kiir, sta rispondendo positivamente alle cure mediche a cui è sottoposto a Nairobi. L'ambasciata sudsudanese in Kenya ha confermato la situazione clinica positiva a seguito di una visita istituzionale al diplomatico ricoverato nella capitale keniana.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Radio Tamazuj",
+     "p": "XX",
+     "c": "Juba",
+     "u": "https://www.radiotamazuj.org/en/news/article/presidential-adviser-kuol-responds-well-to-treatment-in-nairobi-embassy",
+     "angolo": "",
+     "atlas": "S. Sudan",
+     "t": "2026-12-10T13:51+00:00"
+    },
+    {
+     "n": "Sudans Post",
+     "p": "XX",
+     "c": "Juba",
+     "u": "https://www.sudanspost.com/kiirs-adviser-kuol-manyang-recovering-in-nairobi/?utm_source=rss&utm_medium=rss&utm_campaign=kiirs-adviser-kuol-manyang-recovering-in-nairobi",
+     "angolo": "",
+     "atlas": "S. Sudan",
+     "t": "2026-12-10T16:51+00:00"
+    },
+    {
+     "n": "Eye Radio",
+     "p": "XX",
+     "c": "Juba",
+     "u": "https://eyeradio.org/general-kuol-manyang-responding-well-to-treatment-in-nairobi-embassy/?utm_source=rss&utm_medium=rss&utm_campaign=general-kuol-manyang-responding-well-to-treatment-in-nairobi-embassy",
+     "angolo": "",
+     "atlas": "S. Sudan",
+     "t": "2026-12-10T14:16+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "z36cafcfc",
+   "sez": "mondo",
+   "titolo": "A Beirut scetticismo sull'ipotesi Eisenkot al governo in Israele",
+   "orig": "Liban : à Beyrouth, peu d’espoir de changement avec Eisenkot à la tête du gouvernement israélien",
+   "lead": "A Beirut l’eventuale insediamento di Gadi Eisenkot alla guida del governo israeliano è accolto senza grandi illusioni: le autorità libanesi non attendono una svolta radicale nella politica di Tel Aviv. Le priorità per il Libano restano infatti la cessazione immediata dei bombardamenti e il ritiro definitivo dell'esercito israeliano dal sud del Paese.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/vid%C3%A9o/20261210-liban-%C3%A0-beyrouth-peu-d-espoir-de-changement-avec-eisenkot-%C3%A0-la-t%C3%AAte-du-gouvernement-isra%C3%A9lien",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-10T17:08+00:00"
+    },
+    {
+     "n": "Le Monde",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lemonde.fr/international/live/2026/12/10/en-direct-israel-le-president-palestinien-pret-a-cooperer-avec-le-nouveau-gouvernement-israelien-s-il-endigue-les-violences-des-colons_6820328_3210.html",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-10T18:46+01:00"
+    },
+    {
+     "n": "Le Figaro",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-vladimir-poutine-se-dit-pret-a-renouer-des-relations-pleines-et-entieres-avec-la-france-20261210",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-10T13:43+01:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "z1c143bd7",
+   "sez": "mondo",
+   "titolo": "Kenyatta riceve Gachagua mentre Ruto sfida i rivali nel Monte Kenya",
+   "orig": "Uhuru hosts Gachagua at Ichaweri as Ruto tours Mt Kenya",
+   "lead": "L’ex presidente keniota Uhuru Kenyatta ha accolto il suo ex vice Rigathi Gachagua nella residenza di Ichaweri, riaccendendo il dibattito sull’unità politica del Monte Kenya. L’incontro giunge mentre il presidente William Ruto attraversa la regione e accusa apertamente Gachagua di aver finanziato le violente proteste giovanili del 2024.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Daily Nation",
+     "p": "XX",
+     "c": "Nairobi",
+     "u": "https://nation.africa/kenya/news/politics/uhuru-hosts-gachagua-at-ichaweri-as-ruto-tours-mt-kenya-11245866",
+     "angolo": "",
+     "atlas": "Kenya",
+     "t": "2026-12-10T15:15+00:00"
+    },
+    {
+     "n": "Citizen Digital",
+     "p": "XX",
+     "c": "Nairobi",
+     "u": "https://citizen.digital/article/president-ruto-accuses-gachagua-of-sponsoring-2024-gen-z-protests-n395441",
+     "angolo": "",
+     "atlas": "Kenya",
+     "t": "2026-12-10T18:52+00:00"
+    },
+    {
+     "n": "Citizen Digital",
+     "p": "XX",
+     "c": "Nairobi",
+     "u": "https://citizen.digital/article/gachagua-tells-ruto-hes-not-welcome-in-wamunyoro-over-gen-z-deaths-n395443",
+     "angolo": "",
+     "atlas": "Kenya",
+     "t": "2026-12-10T18:48+00:00"
+    },
+    {
+     "n": "Citizen Digital",
+     "p": "XX",
+     "c": "Nairobi",
+     "u": "https://citizen.digital/article/mambo-yako-tumemaliza-nyoro-says-rutos-mt-kenya-tour-wont-change-voters-minds-n395439",
+     "angolo": "",
+     "atlas": "Kenya",
+     "t": "2026-12-10T17:56+00:00"
+    },
+    {
+     "n": "Citizen Digital",
+     "p": "XX",
+     "c": "Nairobi",
+     "u": "https://citizen.digital/article/uhuru-meets-with-gachagua-at-his-home-in-ichaweri-n395434",
+     "angolo": "",
+     "atlas": "Kenya",
+     "t": "2026-12-10T15:54+00:00"
+    },
+    {
+     "n": "The Standard (Kenya)",
+     "p": "XX",
+     "c": "Nairobi",
+     "u": "https://www.standardmedia.co.ke/article/2001564045/gachagua-visits-uhuru-at-ichaweri-amid-calls-for-mt-kenya-unity",
+     "angolo": "",
+     "atlas": "Kenya",
+     "t": "2026-12-10T18:57+03:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "z1a09cd14",
+   "sez": "prima",
+   "titolo": "Eisenkot parla alla Knesset e promette di sanare le divisioni",
+   "orig": "REPLAY : discours de Gadi Eisenkot à la Knesset avant le vote de confiance",
+   "lead": "Intervenendo alla Knesset prima del voto di fiducia sul suo governo di minoranza, l’ex generale Gadi Eisenkot ha promesso di voler curare le ferite e ricompattare la società israeliana profondamente divisa. Il leader designato ha ribadito l'impegno a difendere l’esistenza di Israele come Stato ebraico, democratico, egualitario e forte.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/vid%C3%A9o/20261210-replay-discours-de-gadi-eisenkot-%C3%A0-la-knesset-avant-le-vote-de-confiance",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-10T17:05+00:00"
+    },
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/vid%C3%A9o/20261210-isra%C3%ABl-eisenkot-promet-de-gu%C3%A9rir-une-soci%C3%A9t%C3%A9-divis%C3%A9e",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-10T16:55+00:00"
+    },
+    {
+     "n": "Libération",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.liberation.fr/international/moyen-orient/en-direct-israel-lheure-du-vote-de-confiance-pour-le-gouvernement-eisenkot-netanyahou-vers-la-sortie-20261210_LS6QXCLMRFBC3HCOWNEZK6YCWY/",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-10T18:49+00:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2026/12/10/trump-says-eisenkot-will-be-excellent-shortly-before-israeli-govt-vote",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-10T16:52+00:00"
+    },
+    {
+     "n": "Euronews",
+     "p": "XX",
+     "c": "Lione",
+     "u": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu",
+     "angolo": "",
+     "atlas": "",
+     "t": "2026-12-10T18:00+01:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-10T17:09+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera",
+   "sez_prima": "mondo",
+   "riempimento": true
+  },
+  {
+   "id": "z9d574282",
+   "sez": "economia",
+   "titolo": "Tunisia, nuove mappe geologiche per rilanciare le risorse minerarie",
+   "orig": "Huit cartes géologiques actualisées pour mieux exploiter les ressources minières du nord de la Tunisie",
+   "lead": "L’Ufficio Nazionale delle Miniere della Tunisia ha pubblicato otto mappe geologiche di sintesi aggiornate in scala 1:200.000, destinate a coprire l’intero settore settentrionale del Paese. L’iniziativa mira a fornire agli investitori un quadro affidabile sulle risorse minerarie disponibili, riducendo i rischi tecnici ed economici per favorire nuovi progetti estrattivi.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "La Presse de Tunisie",
+     "p": "XX",
+     "c": "Tunisi",
+     "u": "https://www.lapresse.tn/2026/12/10/huit-cartes-geologiques-actualisees-pour-mieux-exploiter-les-ressources-minieres-du-nord-de-la-tunisie/",
+     "angolo": "",
+     "atlas": "Tunisia",
+     "t": "2026-12-10T17:45+00:00"
+    },
+    {
+     "n": "Kapitalis",
+     "p": "XX",
+     "c": "Tunisi",
+     "u": "https://kapitalis.com/tunisie/2026/12/10/meteo-en-tunisie-pluies-orageuses-au-nord-et-vents-forts-pres-des-cotes/",
+     "angolo": "",
+     "atlas": "Tunisia",
+     "t": "2026-12-10T18:11+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "z294d0d19",
+   "sez": "mondo",
+   "titolo": "Coppa d'Africa di pallamano: la Rdc cede al Congo e giocherà per il bronzo",
+   "orig": "CAN féminine Tunisie 2026 : la RDC s’arrête en demi-finale",
+   "lead": "La nazionale femminile di pallamano della Repubblica Democratica del Congo è stata sconfitta per 22 a 26 dal Congo-Brazzaville nella semifinale della Coppa d’Africa disputata a Hammamet, in Tunisia. Sfumata la possibilità di accedere alla finalissima continentale, la squadra congolese scenderà ora in campo per contendersi la medaglia di bronzo.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Radio Okapi",
+     "p": "XX",
+     "c": "Kinshasa",
+     "u": "https://www.radiookapi.net/2026/12/10/actualite/sport/can-feminine-tunisie-2026-la-rdc-sarrete-en-demi-finale",
+     "angolo": "",
+     "atlas": "Dem. Rep. Congo",
+     "t": "2026-12-10T18:26+01:00"
+    },
+    {
+     "n": "Actualite.cd",
+     "p": "XX",
+     "c": "Kinshasa",
+     "u": "https://actualite.cd/2026/12/10/handballcan-tunisie-2026-la-rdc-tombe-face-au-congo-brazzaville-et-jouera-le-bronze",
+     "angolo": "",
+     "atlas": "Dem. Rep. Congo",
+     "t": "2026-12-10T16:29+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "z3452bcc6",
+   "sez": "prima",
+   "titolo": "Putin nella conferenza di fine anno: avanti nel Donetsk e sfida nucleare alla Nato",
+   "orig": "Putin, conferenza-show: glissa sulla fine della guerra e rilancia con l’assedio di Kaliningrad",
+   "lead": "Nel corso della consueta conferenza di fine anno, il presidente russo Vladimir Putin ha assicurato che l'offensiva militare proseguirà senza sosta fino alla conquista dell'intera regione del Donetsk. Il capo del Cremlino ha inoltre esaltato l'efficacia del proprio arsenale nucleare, affermando che le testate russe superano di gran lunga la Nato.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/esteri/2026/12/10/news/putin_fine_guerra_ucraina_conferenza_fine_anno_assedio_kalingrad-425785195/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-10T11:45+00:00"
+    },
+    {
+     "n": "la Repubblica – Esteri",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/esteri/2026/12/10/news/putin_fine_guerra_ucraina_conferenza_fine_anno_assedio_kalingrad-425785195/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-10T18:54+01:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera",
+   "sez_prima": "mondo",
+   "riempimento": true
+  },
+  {
+   "id": "z87c20499",
+   "sez": "mondo",
+   "titolo": "Francia, bufera su Mélenchon per presunti post antisemiti su Facebook",
+   "orig": "EN DIRECT, présidentielle 2027 : les réactions se multiplient après les révélations de « Mediapart », qui accuse Jean-Luc Mélenchon d’avoir relayé des messages antisémites sur Facebook",
+   "lead": "In Francia divampano le polemiche politiche dopo un’inchiesta di Mediapart che accusa il leader della France Insoumise, Jean-Luc Mélenchon, di aver condiviso messaggi antisemiti sul proprio profilo Facebook. Mentre lo staff del candidato all'Eliseo parla di errori tecnici involontari, parlamentari socialisti ed ecologisti denunciano con sdegno la gravità dell'accaduto.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Le Monde",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-les-reactions-se-multiplient-apres-les-revelations-de-mediapart-qui-accuse-jean-luc-melenchon-d-avoir-relaye-des-messages-antisemites-sur-facebook_6819389_823448.html",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-10T18:35+01:00"
+    },
+    {
+     "n": "Le Figaro",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lefigaro.fr/elections/presidentielles/sondages/presidentielle-2027-une-majorite-de-francais-ne-veut-pas-d-un-duel-le-pen-melenchon-au-second-tour-20261210",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-10T19:02+01:00"
+    },
+    {
+     "n": "Le Figaro",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-le-rn-accorde-un-sursis-au-gouvernement-les-ecologistes-se-prononcent-sur-leur-alliance-avec-lfi-20261210",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-10T19:26+01:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "zf45aa3ce",
+   "sez": "mondo",
+   "titolo": "Spagna, Sánchez fa rinviare a gennaio il vertice UE sul bilancio",
+   "orig": "Sánchez logra aplazar a enero la negociación del presupuesto europeo",
+   "lead": "Il presidente del governo spagnolo uscente Pedro Sánchez ha concordato con il vertice del Consiglio europeo il rinvio a gennaio del negoziato sul bilancio comunitario. La decisione consentirà al leader popolare Alberto Núñez Feijóo di gestire direttamente la delicata trattativa a Bruxelles una volta assunto l'incarico di nuovo premier.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "El País",
+     "p": "XX",
+     "c": "Madrid",
+     "u": "https://elpais.com/espana/elecciones-generales/2026-12-10/sanchez-logra-aplazar-a-enero-la-negociacion-del-presupuesto-europeo.html",
+     "angolo": "",
+     "atlas": "Spain",
+     "t": "2026-12-10T17:28+00:00"
+    },
+    {
+     "n": "El Mundo",
+     "p": "XX",
+     "c": "Madrid",
+     "u": "https://www.elmundo.es/espana/2026/12/10/6b1a95f021efa09b5c8b457e.html",
+     "angolo": "",
+     "atlas": "Spain",
+     "t": "2026-12-10T13:37+01:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "z41d783d6",
+   "sez": "mondo",
+   "titolo": "Guinea, allarme per carburante difettoso: richiesta un'indagine parlamentare",
+   "orig": "Carburant jugé de mauvaise qualité : le président du groupe parlementaire Alliance patriotique réclame une enquête parlementaire",
+   "lead": "In Guinea cresce l'allarme sociale a causa della cattiva qualità del carburante distribuito nelle stazioni di servizio, accusato di aver provocato numerosi guasti meccanici a motocicli e autovetture. Di fronte alle proteste dei cittadini e al silenzio governativo, l’opposizione parlamentare ha chiesto formalmente l’avvio immediato di un’inchiesta conoscitiva all'Assemblea nazionale.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Mosaïque Guinée",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://mosaiqueguinee.com/2026/12/carburant-juge-de-mauvaise-qualite-le-president-du-groupe-parlementaire-alliance-patriotique-reclame-une-enquete-parlementaire/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-10T12:55+00:00"
+    },
+    {
+     "n": "Africaguinee",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://www.africaguinee.com/qualite-du-carburant-en-guinee-des-enquetes-annoncees-suite-aux-plaintes-de-certains-usagers/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-10T17:53+00:00"
+    },
+    {
+     "n": "Africaguinee",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://www.africaguinee.com/carburant-juge-defectueux-en-guinee-abdoulaye-kourouma-annonce-la-saisine-de-la-crief-et-reclame-une-enquete-parlementaire/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-10T12:11+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "zf8a44d93",
+   "sez": "tech",
+   "titolo": "ChatGPT riconosce i sintomi di un ictus durante una sessione di assistenza",
+   "orig": "ChatGPT spots man is having stroke in chat about tech support",
+   "lead": "Un uomo colpito da un ictus mentre chiedeva assistenza tecnica a ChatGPT è stato salvato dalla prontezza del modello linguistico, che ha notato anomalie e confusione nei suoi messaggi esortandolo a contattare d'urgenza i soccorsi sanitari prima che la situazione precipitasse irrimediabilmente. Lo riferisce BBC News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-10T16:09+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "z81aa433b",
+   "sez": "economia",
+   "titolo": "Negli Stati Uniti avanza l'ipotesi della contrattazione collettiva nello sport universitario",
+   "orig": "The once-unthinkable idea gaining traction in college sports: collective bargaining",
+   "lead": "Negli Stati Uniti l'ipotesi di consentire la contrattazione collettiva e la sindacalizzazione agli atleti universitari guadagna consensi, mentre il Congresso a Washington dibatte una legge di riforma e una squadra maschile di pallacanestro porta il tema al centro del dibattito politico nazionale. Lo riferisce NPR.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "NPR",
+     "p": "US",
+     "c": "Washington",
+     "u": "https://www.npr.org/2026/12/10/nx-s1-6071661/collective-bargaining-college-sports-ncaa",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-10T12:26-05:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "z74ac3f9a",
+   "sez": "economia",
+   "titolo": "Le economie del Golfo ricalibrano i bilanci 2027 sfidando le tensioni regionali",
+   "orig": "Gulf economies signal ‘business as usual’ despite regional storm clouds",
+   "lead": "Nonostante le crescenti tensioni geopolitiche e i rischi di un conflitto regionale tra Stati Uniti, Israele e Iran, i Paesi del Consiglio di Cooperazione del Golfo scelgono di non arretrare, rimodulando i bilanci di previsione per il 2027 per garantire continuità alle proprie economie. Lo riferisce Al Jazeera.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2026/12/10/gulf-economies-signal-business-as-usual-despite-regional-storm-clouds",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-10T18:26+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "z07c9214a",
+   "sez": "mondo",
+   "titolo": "Stallo sul vertice dell'Onu: il vuoto di potere rischia di diventare leva diplomatica",
+   "orig": "What happens if the UN is left without a leader?",
+   "lead": "L’impasse diplomatica sulla nomina del prossimo segretario generale delle Nazioni Unite rischia di paralizzare il Palazzo di Vetro, trasformando un prolungato vuoto al vertice in un pericoloso strumento di pressione e ricatto geopolitico tra le grandi potenze contrapposte nell'Assemblea e nel Consiglio. Lo riferisce Al Jazeera.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/opinions/2026/12/10/what-happens-if-the-un-is-left-without-a-leader",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-10T18:15+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "z03f26a69",
+   "sez": "mondo",
+   "titolo": "Tensioni nell'opposizione bielorussa al PE: blitz di Cichanouski con Gražulis",
+   "orig": "Gražulis – Cichanouskio „gelbėtojas“, arba baltarusių politinės ir šeimyninės dramos EP",
+   "lead": "Durante le Giornate bielorusse al Parlamento europeo a Bruxelles sono emerse forti tensioni nell'opposizione al regime di Minsk, culminate nell'irruzione non autorizzata di Siarhej Cichanouski, marito della leader Sviatlana Cichanouskaja, accompagnato dentro l'aula con l'aiuto dell'eurodeputato lituano Petras Gražulis. Lo riferisce LRT.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "LRT",
+     "p": "XX",
+     "c": "Vilnius",
+     "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3140364/grazulis-cichanouskio-gelbetojas-arba-baltarusiu-politines-ir-seimynines-dramos-ep",
+     "angolo": "",
+     "atlas": "Lithuania",
+     "t": "2026-12-10T18:36+02:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "z9eb81a4c",
+   "sez": "economia",
+   "titolo": "Lituania, il premier avverte sulle conseguenze del ritiro dal fondo MILInvest 2",
+   "orig": "Premjeras ragina atsakingai vertinti pasitraukimo iš „MILInvest 2“ pasekmes",
+   "lead": "Il primo ministro lituano ha sollecitato i propri ministeri a valutare con estrema cautela le conseguenze del ritiro della Difesa dal fondo MILInvest 2, uno strumento da quaranta milioni di euro dedicato alle innovazioni militari e alla sicurezza, dopo l'annuncio del ministro Robertas Kaunas. Lo riferisce LRT.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "LRT",
+     "p": "XX",
+     "c": "Vilnius",
+     "u": "https://www.lrt.lt/naujienos/verslas/4/3140417/premjeras-ragina-atsakingai-vertinti-pasitraukimo-is-milinvest-2-pasekmes",
+     "angolo": "",
+     "atlas": "Lithuania",
+     "t": "2026-12-10T18:22+02:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "z3a85a40e",
+   "sez": "economia",
+   "titolo": "Lituania, bufera sul gruppo Kilo dopo le inchieste sulle pubblicità ingannevoli",
+   "orig": "„Kilo“ skandalas: ar už kiekvieną melagingą reklamos teiginį – taukšt ir bauda?",
+   "lead": "In Lituania un'inchiesta giornalistica internazionale condotta in sette Paesi ha svelato le sistematiche pratiche pubblicitarie ingannevoli delle società del gruppo Kilo, scatenando dure polemiche nell'opinione pubblica sull'inerzia delle autorità di vigilanza statali di fronte alle truffe ai danni dei consumatori. Lo riferisce LRT.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "LRT",
+     "p": "XX",
+     "c": "Vilnius",
+     "u": "https://www.lrt.lt/naujienos/verslas/4/3139436/kilo-skandalas-ar-uz-kiekviena-melaginga-reklamos-teigini-taukst-ir-bauda",
+     "angolo": "",
+     "atlas": "Lithuania",
+     "t": "2026-12-10T18:16+02:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "z15726284",
+   "sez": "economia",
+   "titolo": "Lituania, il parlamento rinvia il voto sul raddoppio della tassa sulle bevande zuccherate",
+   "orig": "Seimas antradienį balsuos, ar dukart didinti cukraus mokestį saldintiems gėrimams",
+   "lead": "Il parlamento lituano ha rinviato a martedì prossimo il voto sull'ipotesi di raddoppiare l'accisa sulle bevande con zuccheri aggiunti, dopo che l'aula non è riuscita a raggiungere un accordo definitivo nonostante tre distinti tentativi di votazione susseguitisi nel corso della seduta a Vilnius. Lo riferisce LRT.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "LRT",
+     "p": "XX",
+     "c": "Vilnius",
+     "u": "https://www.lrt.lt/naujienos/verslas/4/3140411/seimas-antradieni-balsuos-ar-dukart-didinti-cukraus-mokesti-saldintiems-gerimams",
+     "angolo": "",
+     "atlas": "Lithuania",
+     "t": "2026-12-10T18:06+02:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "z64783e0e",
+   "sez": "mondo",
+   "titolo": "Usa, proposta di Trump per escludere i minori immigrati dal programma Head Start",
+   "orig": "Trump administration proposes rule barring some immigrant kids from Head Start preschools",
+   "lead": "L’amministrazione Trump ha avanzato una proposta normativa per escludere parte dei minori immigrati dal programma federale prescolare Head Start, stabilendo che l'accesso ai servizi educativi per l'infanzia sarà riservato unicamente ai cittadini statunitensi e a specifiche categorie regolari individuate dal governo. Lo riferisce PBS NewsHour.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "PBS NewsHour",
+     "p": "US",
+     "c": "Arlington",
+     "u": "https://www.pbs.org/newshour/education/trump-administration-proposes-rule-barring-some-immigrant-kids-from-head-start-preschools",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-10T13:20-05:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "z445bff94",
+   "sez": "mondo",
+   "titolo": "Corea del Sud e Stati Uniti pronti a riaprire i negoziati sui sottomarini nucleari",
+   "orig": "(URGENT) S. Korea, U.S. agree to swiftly resume talks on nuclear-powered submarines, nuclear fuel enrichment: Seoul official",
+   "lead": "I governi di Corea del Sud e Stati Uniti hanno concordato di riprendere rapidamente i colloqui bilaterali riguardanti i sottomarini a propulsione nucleare e i programmi di arricchimento del combustibile atomico, secondo quanto dichiarato da un alto funzionario di Seul. Lo riferisce Yonhap.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Yonhap",
+     "p": "XX",
+     "c": "Seul",
+     "u": "https://en.yna.co.kr/view/AEN20261211000300315",
+     "angolo": "",
+     "atlas": "South Korea",
+     "t": "2026-12-11T03:52+09:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "z54b67bd6",
+   "sez": "ambiente",
+   "titolo": "Ondata di maltempo estremo in Nuova Zelanda: case distrutte da incendi e alluvioni",
+   "orig": "Live: Fire, floods as winds linger as homes destroyed in Canterbury and Hawke's Bay",
+   "lead": "I servizi di emergenza della Nuova Zelanda affrontano una nuova giornata critica a causa di condizioni meteorologiche estreme. Forti venti continuano ad alimentare roghi che hanno distrutto diverse abitazioni nelle regioni di Canterbury e Hawke’s Bay, mentre il sud del Paese deve fronteggiare il pericolo di allagamenti. Lo riferisce RNZ.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "RNZ",
+     "p": "XX",
+     "c": "Wellington",
+     "u": "https://www.rnz.co.nz/news/weather/3159099/live-fire-floods-as-winds-linger-as-homes-destroyed-in-canterbury-and-hawke-s-bay",
+     "angolo": "",
+     "atlas": "New Zealand",
+     "t": "2026-12-11T07:49+13:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "z2b576fcf",
+   "sez": "mondo",
+   "titolo": "L'Indonesia recupera quattro reperti storici rimpatriati dagli Stati Uniti",
+   "orig": "Indonesia receives cultural objects repatriated from US",
+   "lead": "L'Indonesia ha accolto il rimpatrio di quattro beni culturali provenienti dagli Stati Uniti, un'operazione portata a termine grazie al sostegno del ministero degli Affari Esteri indonesiano. Gli oggetti d'interesse storico sono rientrati nel Paese nell'ambito delle iniziative di recupero del patrimonio culturale nazionale disperse all'estero. Lo riferisce Antara News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Antara News",
+     "p": "XX",
+     "c": "Giacarta",
+     "u": "https://en.antaranews.com/news/449287/indonesia-receives-cultural-objects-repatriated-from-us",
+     "angolo": "",
+     "atlas": "Indonesia",
+     "t": "2026-12-10T23:45+07:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "z1a101a1f",
+   "sez": "mondo",
+   "titolo": "Riforma elettorale in India: approvata l'espansione dei seggi parlamentari",
+   "orig": "Ο Μόντι διευρύνει το κοινοβούλιο της Ινδίας – «Δολοφονία της δημοκρατίας» καταγγέλλει η αντιπολίτευση",
+   "lead": "La Camera Alta del parlamento indiano ha approvato tre disegni di legge per ampliare le assemblee legislative e ridisegnare le circoscrizioni elettorali, favorendo l'ampia riforma promossa dal premier Narendra Modi. L'aumento dei seggi nella Camera Bassa ha però scatenato la dura reazione dell'opposizione, che denuncia un attacco alla democrazia. Lo riferisce ERT News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "ERT News",
+     "p": "XX",
+     "c": "Atene",
+     "u": "https://www.ertnews.gr/eidiseis/diethni/o-monti-dieyrynei-to-koinovoulio-tis-indias-dolofonia-tis-dimokratias-kataggellei-i-antipoliteysi/",
+     "angolo": "",
+     "atlas": "Greece",
+     "t": "2026-12-10T18:49+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "z926190dc",
+   "sez": "mondo",
+   "titolo": "Ucraina, a Parigi il 16 dicembre il vertice della coalizione antibalistica",
+   "orig": "Γαλλία: Ο «αντιβαλλιστικός συνασπισμός» για την Ουκρανία θα συνεδριάσει στο Παρίσι στις 16 Δεκεμβρίου",
+   "lead": "La cosiddetta coalizione antibalistica a sostegno dell'Ucraina si riunirà a Parigi il prossimo 16 dicembre per potenziare la difesa aerea di Kiev contro gli attacchi russi. L'iniziativa congiunta è stata concordata tra il presidente francese Emmanuel Macron e l'omologo ucraino Volodymyr Zelensky, secondo quanto comunicato dallo stesso capo di Stato transalpino. Lo riferisce ERT News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "ERT News",
+     "p": "XX",
+     "c": "Atene",
+     "u": "https://www.ertnews.gr/eidiseis/gallia-o-antivallistikos-synaspismos-gia-tin-oukrania-tha-synedriasei-sto-parisi-stis-16-dekemvriou/",
+     "angolo": "",
+     "atlas": "Greece",
+     "t": "2026-12-10T18:31+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "z964ba1cd",
+   "sez": "mondo",
+   "titolo": "Iran, arrestati sei poliziotti per la morte di un giovane dopo un blitz a una festa",
+   "orig": "Ιράν: Σύλληψη 6 αστυνομικών για τον θάνατο νέου που πήγε να βοηθήσει την αδελφή του όταν δυνάμεις ασφαλείας επέδραμαν σε «μικτό» πάρτι",
+   "lead": "Le autorità di polizia iraniane hanno annunciato l'arresto di sei agenti in seguito al decesso di un giovane intervenuto per difendere la sorella. Secondo diverse organizzazioni non governative, l'uomo è stato picchiato a morte dalle forze di sicurezza durante una violenta irruzione in una festa privata con uomini e donne. Lo riferisce ERT News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "ERT News",
+     "p": "XX",
+     "c": "Atene",
+     "u": "https://www.ertnews.gr/eidiseis/iran-syllipsi-6-astynomikon-gia-ton-thanato-neou-pou-pige-na-voithisei-tin-adelfi-tou-otan-dynameis-asfaleias-epedraman-se-mikto-parti/",
+     "angolo": "",
+     "atlas": "Greece",
+     "t": "2026-12-10T18:09+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "zc46e0860",
+   "sez": "mondo",
+   "titolo": "Armenia, la corte d'appello giudica illegale l'arresto dell'oppositore Karapetyan",
+   "orig": "Սամվել Կարապետյանին ձերբակալելու որոշումը Վերաքննիչն ապօրինի է համարել. փաստաբան",
+   "lead": "La Corte d'Appello armena ha dichiarato illegittima la decisione di arrestare Samvel Karapetyan, leader dello schieramento politico di opposizione Forte Armenia. Lo ha comunicato ai giornalisti il legale dell'imprenditore al termine dell'udienza, segnando un importante punto a favore della difesa nell'ambito della controversa vicenda giudiziaria che coinvolge l'esponente politico. Lo riferisce Azatutyun (inglese).",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Azatutyun (inglese)",
+     "p": "XX",
+     "c": "Erevan",
+     "u": "https://www.azatutyun.am/a/samvel-karapetyan-dzerbakalel-voroshoum-veraknnich-ap%d6%85rini/33917266.html",
+     "angolo": "",
+     "atlas": "Armenia",
+     "t": "2026-12-10T21:13+04:00"
+    },
+    {
+     "n": "Azatutyun (inglese)",
+     "p": "XX",
+     "c": "Erevan",
+     "u": "https://www.azatutyun.am/a/33917292.html",
+     "angolo": "",
+     "atlas": "Armenia",
+     "t": "2026-12-10T22:45+04:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
+   "id": "z51db7efc",
+   "sez": "economia",
+   "titolo": "Figi, gli agenti immobiliari sfuggono ai controlli antiriciclaggio della FIU",
+   "orig": "Real estate agents escape FIU inspections",
+   "lead": "Nessun agente immobiliare è stato sottoposto a verifiche da parte dell'Unità di informazione finanziaria delle Figi nell'ultimo anno, nonostante il comparto sia ritenuto ad alto rischio per il riciclaggio di denaro. La lacuna nei controlli è emersa durante l'esame parlamentare sul rendiconto annuale dell'organismo di vigilanza. Lo riferisce FBC News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "FBC News",
+     "p": "XX",
+     "c": "Suva",
+     "u": "https://www.fbcnews.com.fj/news/real-estate-agents-escape-fiu-inspections/",
+     "angolo": "",
+     "atlas": "Fiji",
+     "t": "2026-12-10T18:05+00:00"
+    }
+   ],
+   "data": "10 dic",
+   "ora": "20:23",
+   "uscita": "sera"
+  },
+  {
    "id": "z64db69a9",
    "sez": "prima",
    "titolo": "L'inflazione negli Stati Uniti resta stabile al 3,7% a novembre",
@@ -298,6 +1888,33 @@ window.EDIZIONI["2026-12-10-sera"] = {
      "angolo": "",
      "atlas": "Italy",
      "t": "2026-12-10T11:40+00:00"
+    },
+    {
+     "n": "PBS NewsHour",
+     "p": "US",
+     "c": "Arlington",
+     "u": "https://www.pbs.org/newshour/world/putin-boasts-about-russias-position-in-ukraine-and-nuclear-arsenal-in-his-year-end-news-conference",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-10T12:05-05:00"
+    },
+    {
+     "n": "N1 Serbia",
+     "p": "XX",
+     "c": "Belgrado",
+     "u": "https://n1info.rs/svet/zelenski-moskva-planira-da-rasporedi-40000-vojnika-u-kalinjingrad/",
+     "angolo": "",
+     "atlas": "Serbia",
+     "t": "2026-12-10T19:59+01:00"
+    },
+    {
+     "n": "N1 Bosnia",
+     "p": "XX",
+     "c": "Sarajevo",
+     "u": "https://n1info.ba/svijet/zelenski-putin-u-kalinjingradu-okuplja-40000-vojnika-imamo-dokumente/",
+     "angolo": "",
+     "atlas": "Bosnia and Herz.",
+     "t": "2026-12-10T19:29+01:00"
     }
    ],
    "data": "10 dic",
@@ -2642,7 +4259,7 @@ window.EDIZIONI["2026-12-10-sera"] = {
   },
   {
    "id": "za4a9e408",
-   "sez": "mondo",
+   "sez": "prima",
    "titolo": "Riad, missile Houthi colpisce un grattacielo: raid della coalizione guidata dai sauditi sullo Yemen",
    "orig": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
    "lead": "Un proiettile lanciato dai ribelli Houthi dello Yemen ha colpito un noto grattacielo nella capitale saudita Riad, provocando il ferimento di almeno tredici persone secondo le autorità locali. L'attacco, avvenuto nella notte di martedì, era stato preannunciato dal gruppo yemenita legato all'Iran, che aveva minacciato di colpire l'iconico edificio della Kingdom Tower. In risposta all'offensiva contro il proprio territorio, la coalizione a guida saudita ha sferrato ampi raid aerei su diverse postazioni in Yemen, colpendo anche la capitale Sana'a e riaccendendo l'escalation militare.",
@@ -2680,7 +4297,9 @@ window.EDIZIONI["2026-12-10-sera"] = {
    ],
    "data": "10 dic",
    "ora": "20:13",
-   "uscita": "sera"
+   "uscita": "sera",
+   "sez_prima": "mondo",
+   "riempimento": true
   },
   {
    "id": "za565a60a",
@@ -2820,14 +4439,65 @@ window.EDIZIONI["2026-12-10-sera"] = {
   "zcff6aa19": "L'aumento della tariffa minima oraria per i dipendenti previsto in sedici Stati americani nel 2027.",
   "zd3fda0aa": "L'elezione storica di Inés Fernández-Ordóñez alla direzione della massima istituzione della lingua spagnola.",
   "za4a9e408": "L'attacco contro il grattacielo a Riad e la rappresaglia della coalizione guidata dall'Arabia Saudita.",
-  "za565a60a": "Il progetto vaticano di recupero del complesso di Sant'Anna a Venezia per la Biennale 2027."
+  "za565a60a": "Il progetto vaticano di recupero del complesso di Sant'Anna a Venezia per la Biennale 2027.",
+  "zf9cebbca": "Daily News evidenzia le strategie governative della Tanzania per proteggere la produzione idroelettrica attraverso la tutela ambientale.",
+  "zb70114b4": "OC Media si focalizza sulle tensioni per i diritti delle minoranze e l'istanza sul genocidio circasso.",
+  "z45b3d7d6": "Sana'a Center esamina i risvolti strategici ed economici per i lavoratori yemeniti in territorio saudita.",
+  "zb0a509ca": "Hong Kong Free Press dà risalto al crollo della fiducia dei cittadini nell'indipendenza dell'informazione.",
+  "z34b1bd8f": "Tagesschau sottolinea l'impatto immediato sui conti pubblici e sul personale dell'insediamento del governo AfD.",
+  "zbe3649d5": "Süddeutsche Zeitung sottolinea la diffusa preoccupazione russa per la durata delle ostilità in Ucraina.",
+  "z1a581d29": "RTHK si sofferma sugli investimenti pluriennali della compagnia di bandiera per la qualità del servizio passeggeri.",
+  "z182eacad": "The Times of Central Asia enfatizza la decisione di puntare sul carbone per risolvere l'emergenza energetica nazionale.",
+  "z10a5581e": "Agência Brasil mette in luce i rischi di approvvigionamento per il comparto terapeutico brasiliano.",
+  "ze33a034f": "Agência Brasil valorizza il messaggio istituzionale sull'uguaglianza e la coesione democratica nel Paese.",
+  "z0b8c0846": "South China Morning Post offre un resoconto dell'asta parigina e della memoria storica del reperto bonapartista.",
+  "zdd44b023": "The Express Tribune pone l'accento sulla ripresa del dialogo diplomatico tra Washington e le autorità di Islamabad.",
+  "z7b0e24b6": "Cyprus Mail analizza l'estensione del sostegno al reddito familiare dopo oltre un decennio di parametri invariati.",
+  "zbdc758eb": "Libération documenta l'atto di intolleranza religiosa contro un'installazione d'arte contemporanea in uno spazio ospedaliero.",
+  "ze6bd3039": "Der Spiegel sottolinea la rapida ascesa del politico conservatore contrario ai trattati con Bruxelles.",
+  "z7665f5dd": "Süddeutsche Zeitung analizza la capacità di Schwesig di rilanciare il partito e sfidare le forze rivali.",
+  "z4dc68754": "El Mundo mette a fuoco le conseguenze giudiziarie che lambiscono la presidenza del governo spagnolo.",
+  "z40f16225": "Público riprende le rimostranze dei residenti locali rispetto ai rischi ambientali dell'impianto.",
+  "ze49c6b36": "Clarín esamina i piani di estensione del welfare pubblico federale guidati dalla componente dem.",
+  "z869e1da4": "El Nacional riporta le stime e le cifre di crescita comunicate dai vertici del colosso energetico di Caracas.",
+  "zed706d08": "Lefaso.net riferisce il cambio di gestione ai vertici dei servizi territoriali di sicurezza sociale.",
+  "z86ed34d0": "Tchadinfos pone l'accento sul ruolo di N'Djamena nel coordinare le arterie di collegamento regionali africane.",
+  "z1a07f8e2": "Radio Tamazuj riprende il comunicato diplomatico sulle condizioni di salute dell'esponente politico di Juba.",
+  "z36cafcfc": "France 24 analizza le reazioni della politica libanese di fronte alla transizione di potere a Gerusalemme.",
+  "z1c143bd7": "La stampa keniota segue con attenzione le manovre delle fazioni rivali per il controllo elettorale della regione centrale.",
+  "z1a09cd14": "La stampa francese mette a fuoco le linee programmatiche e le sfide identitarie del discorso di Eisenkot.",
+  "z9d574282": "I quotidiani tunisini mettono in risalto gli sforzi governativi per valorizzare il potenziale minerario nazionale.",
+  "z294d0d19": "Le emittenti di Kinshasa commentano l'eliminazione delle Léopards e le residue speranze di podio.",
+  "z3452bcc6": "La testata italiana sottolinea la retorica bellicista di Putin e i continui rilanci propagandistici sulla guerra.",
+  "z87c20499": "I media francesi mettono a fuoco le profonde spaccature a sinistra in vista delle presidenziali del 2027.",
+  "zf45aa3ce": "La stampa spagnola analizza il passaggio di consegne istituzionale nei rapporti con i vertici dell'Unione europea.",
+  "z41d783d6": "I portali di Conakry evidenziano il disagio degli automobilisti e la mobilitazione dei deputati contro le anomalie nei rifornimenti.",
+  "zf8a44d93": "L'emittente britannica mette in luce le inaspettate potenzialità salvavita dell'intelligenza artificiale nelle emergenze quotidiane.",
+  "z81aa433b": "L'emittente pubblica statunitense approfondisce la trasformazione dei diritti contrattuali ed economici degli studenti-atleti.",
+  "z74ac3f9a": "L'emittente del Qatar descrive la resilienza e le strategie finanziarie dei governi della penisola araba.",
+  "z07c9214a": "La testata qatariota pone l'accento sulla paralisi istituzionale che minaccia la futura governance internazionale dell'Onu.",
+  "z03f26a69": "L'emittente lituana mette a nudo i dissidi personali e politici che logorano la leadership dell'opposizione bielorussa.",
+  "z9eb81a4c": "L'emittente pubblica di Vilnius evidenzia le frizioni interne all'esecutivo sulla gestione degli investimenti tecnologici per la difesa.",
+  "z3a85a40e": "L'organo d'informazione lituano ricostruisce lo scandalo commerciale e il dibattito sulla tutela dei diritti dei consumatori.",
+  "z15726284": "La testata nazionale lituana segue il contrastato iter parlamentare della misura fiscale sui consumi alimentari.",
+  "z64783e0e": "L'emittente statunitense illustra la stretta governativa sui programmi assistenziali destinati all'infanzia e ai migranti.",
+  "z445bff94": "L'agenzia di stampa sudcoreana mette in evidenza la cooperazione strategica con Washington sul dossier nucleare.",
+  "z54b67bd6": "La testata neozelandese monitora costantemente l'impatto dei fenomeni estremi e le operazioni di soccorso sul territorio nazionale.",
+  "z2b576fcf": "L'agenzia indonesiana valorizza gli sforzi diplomatici di Giacarta nella restituzione del patrimonio storico sottratto al Paese.",
+  "z1a101a1f": "La testata ellenica dà risalto allo scontro politico tra il governo Modi e le opposizioni sul ridisegno della rappresentanza.",
+  "z926190dc": "L'emittente pubblica greca evidenzia il coordinamento militare europeo e l'impegno di Parigi per la protezione dello spazio aereo ucraino.",
+  "z964ba1cd": "Il servizio greco punta i riflettori sugli abusi delle forze di sicurezza iraniane e sui divieti vigenti dopo la rivoluzione del 1979.",
+  "zc46e0860": "L'emittente armena dà voce alla difesa dell'oppositore, evidenziando il pronunciamento favorevole dei magistrati d'appello.",
+  "z51db7efc": "L'emittente figiana mette in rilievo le interrogazioni parlamentari e i mancati controlli sulle attività a rischio riciclaggio."
  },
  "contesti": {
   "zf93eff67": "Negli ultimi mesi i Paesi dell'Alleanza Atlantica hanno svolto diverse manovre militari a ridosso dell'exclave russa sul Baltico. Il governo di Mosca ha più volte denunciato queste attività come provocazioni dirette, minacciando una risposta difensiva proporzionata ai propri confini occidentali.",
   "zd3fda0aa": "Nelle settimane precedenti il voto, la Real Academia Española era impegnata nel processo di successione per la guida dell'istituzione, polarizzato tra la candidatura accademica di Inés Fernández-Ordóñez e quella di Juan Luis Cebrián. Il confronto interno ha suscitato un ampio dibattito culturale in Spagna sull'opportunità di superare una secolare assenza femminile alla presidenza dell'organismo regolatore della lingua.",
   "za4a9e408": "Nei giorni precedenti l'attacco a Riad, i ribelli Houthi avevano intensificato le minacce contro obiettivi civili e strategici nel territorio saudita, diffondendo avvertimenti espliciti sulla Kingdom Tower. Parallelamente, le forze aeree della coalizione avevano intercettato diversi droni armati nei cieli yemeniti prima che la traiettoria del missile raggiungesse il centro urbano della capitale saudita.",
   "z64db69a9": "Negli ultimi mesi l'economia statunitense ha mostrato segnali contrastanti. Dopo i picchi inflazionistici del 2022, la Federal Reserve ha attuato una serie aggressiva di rialzi dei tassi d'interesse per raffreddare la domanda. Nonostante il progressivo rallentamento dei rincari energetici registrato in autunno, i costi dei servizi e degli alloggi sono rimasti elevati e persistenti, mantenendo l'indice generale dei prezzi al consumo al di sopra dell'obiettivo prefissato del due per cento.",
-  "zf1410e4e": "Nelle ultime settimane l'esame della legge di bilancio in Parlamento ha visto un acceso confronto sulle coperture finanziarie e sugli incentivi edilizi. Il peso del Superbonus sui conti pubblici aveva spinto il ministero dell'Economia a valutare una spalmatura retroattiva delle detrazioni fiscali. Di fronte alle perplessità di partiti e associazioni di categoria, la maggioranza ha concordato una serie di modifiche per ridefinire le priorità di spesa e favorire la transizione digitale delle imprese."
+  "zf1410e4e": "Nelle ultime settimane l'esame della legge di bilancio in Parlamento ha visto un acceso confronto sulle coperture finanziarie e sugli incentivi edilizi. Il peso del Superbonus sui conti pubblici aveva spinto il ministero dell'Economia a valutare una spalmatura retroattiva delle detrazioni fiscali. Di fronte alle perplessità di partiti e associazioni di categoria, la maggioranza ha concordato una serie di modifiche per ridefinire le priorità di spesa e favorire la transizione digitale delle imprese.",
+  "z1a09cd14": "Secondo quanto riportato da France 24 e Al Jazeera, la crisi politica israeliana si è acuita nelle ultime settimane a causa delle divisioni sulla conduzione della guerra e sul rilascio degli ostaggi. Dopo l'uscita dei centristi dal gabinetto d'emergenza e le continue proteste di piazza contro la maggioranza uscente, le manovre parlamentari alla Knesset hanno aperto la strada al tentativo di formare un esecutivo guidato dall'ex generale Gadi Eisenkot.",
+  "z3452bcc6": "Secondo quanto riferito da la Repubblica, Mosca ha intensificato la pressione militare sul fronte orientale dell'Ucraina, concentrando le proprie forze verso gli snodi strategici del Donbass come Pokrovsk e Kurakhove. Parallelamente, il Cremlino ha aggiornato la propria dottrina nucleare e risposto alle autorizzazioni occidentali sull'uso di missili a lungo raggio da parte di Kiev con il lancio del nuovo missile balistico Oreshnik, alzando la tensione con l'Alleanza Atlantica."
  },
  "cronologie": {
   "zf93eff67": [
@@ -2886,6 +4556,34 @@ window.EDIZIONI["2026-12-10-sera"] = {
    [
     "Inizio dicembre",
     "Il governo deposita alla Camera il pacchetto di emendamenti correttivi"
+   ]
+  ],
+  "z1a09cd14": [
+   [
+    "9 giugno",
+    "Gadi Eisenkot e Benny Gantz lasciano il governo d'emergenza denunciando l'assenza di un piano strategico"
+   ],
+   [
+    "Autunno",
+    "Si intensificano le manifestazioni antigovernative e le tensioni sulla legge per la leva degli ultraortodossi"
+   ],
+   [
+    "Dicembre",
+    "I partiti di opposizione formalizzano l'intesa per presentare un governo di minoranza alla Knesset"
+   ]
+  ],
+  "z3452bcc6": [
+   [
+    "19 novembre",
+    "Vladimir Putin firma il decreto che estende i criteri per l'impiego delle armi nucleari russe"
+   ],
+   [
+    "21 novembre",
+    "La Russia lancia il missile ipersonico Oreshnik su Dnipro in risposta ai raid ucraini con Atacms e Storm Shadow"
+   ],
+   [
+    "Dicembre",
+    "Le forze russe accelerano l'offensiva tattica avanzando nel settore meridionale e centrale del Donetsk"
    ]
   ]
  },
@@ -2955,6 +4653,72 @@ window.EDIZIONI["2026-12-10-sera"] = {
     }
    ],
    "divergono": "Le testate affrontano aspetti completamente diversi della seduta parlamentare o temi del tutto slegati. Il Sole 24 Ore analizza in dettaglio i risvolti finanziari della manovra, specificando i 18,5 miliardi di crediti del Superbonus e lo stanziamento di 60 milioni per i voucher destinati a intelligenza artificiale e cybersicurezza. la Repubblica associa invece la cancellazione dello spalmacrediti allo stop dei fondi per i vaccini anti-Covid, ignorando le misure per le imprese. Gambero Rosso non si occupa affatto del provvedimento economico di bilancio, trattando unicamente il mancato accordo agricolo tra Regioni e governo sui vigneti."
+  },
+  "z1a09cd14": {
+   "voci": [
+    {
+     "n": "France 24",
+     "c": "Parigi",
+     "p": "XX",
+     "t": "Il testo completo non è disponibile e il giudizio è parziale. Il servizio invita a rivedere il discorso pronunciato da Eisenkot alla Knesset prima del voto di fiducia. Il tono del titolo e dell'occhiello è puramente informativo e neutro.",
+     "b": "t"
+    },
+    {
+     "n": "France 24",
+     "c": "Parigi",
+     "p": "XX",
+     "t": "Il testo completo non è consultabile, quindi il giudizio è parziale. La testata mette in evidenza la promessa di Eisenkot di «guarire» la società, definendo Israele «ebreo, democratico, egualitario, liberale e forte». L'impostazione di titolo e occhiello è descrittiva e neutra.",
+     "b": "t"
+    },
+    {
+     "n": "Libération",
+     "c": "Parigi",
+     "p": "XX",
+     "t": "Senza il testo integrale il giudizio è parziale. La testata segue in diretta il discorso di Eisenkot per «guarire le ferite» e l'insediamento del suo governo di minoranza. Si sottolinea l'obiettivo politico di «voltare pagina» rispetto a Netanyahu. Il tono è informativo.",
+     "b": "t"
+    },
+    {
+     "n": "Al Jazeera",
+     "c": "Doha",
+     "p": "QA",
+     "t": "La testata pone al centro l'endorsement di Donald Trump, convinto che Eisenkot sarà «eccellente». Vengono richiamati i legami tra Trump e Netanyahu, definendo l'offensiva a Gaza un «genocidio». L'analisi prevede che le linee strategiche israeliane su Iran e Libano rimarranno sostanzialmente immutate.",
+     "b": "a"
+    },
+    {
+     "n": "Euronews",
+     "c": "Lione",
+     "p": "XX",
+     "t": "L'articolo riporta in modo cronachistico e neutro il dibattito alla Knesset. Dà spazio al discorso personale di Eisenkot e al ricordo del figlio caduto, contrapponendovi la dura replica di Netanyahu sui successi militari e il netto rifiuto di accordi con i partiti arabi.",
+     "b": "a"
+    }
+   ],
+   "divergono": "Euronews e Al Jazeera adottano prospettive contrastanti: la prima ricostruisce nei dettagli lo scontro parlamentare interno tra Eisenkot e Netanyahu, mentre Al Jazeera focalizza l'attenzione sull'appoggio di Donald Trump e sulla continuità strategica, qualificando come «genocidio» le operazioni a Gaza. Sul piano cronologico emerge inoltre una contraddizione tra le sintesi francesi: Libération colloca il voto parlamentare a giovedì «10 ottobre», mentre France 24 riporta la data di giovedì «10 dicembre 2026»."
+  },
+  "za4a9e408": {
+   "voci": [
+    {
+     "n": "BBC News",
+     "c": "Londra",
+     "p": "UK",
+     "t": "La testata adotta un tono neutro e informativo, concentrandosi sull'attacco Houthi alla Kingdom Tower di Riad che ha provocato 13 feriti. Riporta fonti ufficiali saudite, testimonianze e la replica della coalizione a Sanaa, che secondo fonti Houthi avrebbe causato 8 morti.",
+     "b": "a"
+    },
+    {
+     "n": "The Express Tribune",
+     "c": "Karachi",
+     "p": "XX",
+     "t": "Il resoconto si focalizza sulle battaglie di Taiz e Marib, citando fonti dell'esercito yemenita secondo cui 75 Houthi sono stati «neutralizzati». Viene riportato il bilancio dell'OMS di quasi 15.000 tra morti e feriti da agosto. Il tono è puramente informativo.",
+     "b": "a"
+    },
+    {
+     "n": "Middle East Eye",
+     "c": "Londra",
+     "p": "XX",
+     "t": "La testata si concentra sui raid sauditi di rappresaglia sullo Yemen dopo l'attacco a Riad, basandosi interamente su fonti e media Houthi. Riferisce in particolare che le bombe hanno «deliberatamente preso di mira» un laboratorio universitario a Sanaa, ferendo 12 persone.",
+     "b": "a"
+    }
+   ],
+   "divergono": "Le testate differiscono fortemente per eventi in primo piano e fonti impiegate. BBC News descrive l'impatto del missile a Riad (13 feriti) e cita il bilancio del ministero Houthi a Sanaa (8 vittime). Middle East Eye tralascia i dettagli sui danni sauditi e si concentra sui raid della coalizione a Sanaa, denunciando 12 feriti universitari tramite portavoce Houthi. The Express Tribune mette invece in secondo piano l'attacco a Riad per privilegiare i combattimenti terrestri a Taiz, citando le forze governative e il dato generale OMS di 15.000 vittime."
   }
  },
  "luoghi": {
@@ -3614,6 +5378,365 @@ window.EDIZIONI["2026-12-10-sera"] = {
     "Italy"
    ],
    "pt": []
+  },
+  "zf9cebbca": {
+   "n": "Abu Dhabi",
+   "p": [
+    "United Arab Emirates",
+    "Tanzania"
+   ],
+   "pt": []
+  },
+  "zb70114b4": {
+   "n": "Mosca",
+   "p": [
+    "Russia",
+    "Azerbaijan"
+   ],
+   "pt": []
+  },
+  "z45b3d7d6": {
+   "n": "Riad",
+   "p": [
+    "Saudi Arabia",
+    "Yemen"
+   ],
+   "pt": []
+  },
+  "zb0a509ca": {
+   "n": "Hong Kong",
+   "p": [
+    "China"
+   ],
+   "pt": []
+  },
+  "z34b1bd8f": {
+   "n": "Magdeburgo",
+   "p": [
+    "Germany"
+   ],
+   "pt": []
+  },
+  "zbe3649d5": {
+   "n": "Mosca",
+   "p": [
+    "Russia"
+   ],
+   "pt": []
+  },
+  "z1a581d29": {
+   "n": "Hong Kong",
+   "p": [
+    "China"
+   ],
+   "pt": []
+  },
+  "z182eacad": {
+   "n": "Kara-Keche",
+   "p": [
+    "Kyrgyzstan"
+   ],
+   "pt": []
+  },
+  "z10a5581e": {
+   "n": "Brasilia",
+   "p": [
+    "Brazil",
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "ze33a034f": {
+   "n": "Brasilia",
+   "p": [
+    "Brazil"
+   ],
+   "pt": []
+  },
+  "z0b8c0846": {
+   "n": "Parigi",
+   "p": [
+    "France"
+   ],
+   "pt": []
+  },
+  "zdd44b023": {
+   "n": "Islamabad",
+   "p": [
+    "Pakistan",
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z7b0e24b6": {
+   "n": "Nicosia",
+   "p": [
+    "Cyprus"
+   ],
+   "pt": []
+  },
+  "zbdc758eb": {
+   "n": "Parigi",
+   "p": [
+    "France"
+   ],
+   "pt": []
+  },
+  "ze6bd3039": {
+   "n": "Berna",
+   "p": [
+    "Switzerland"
+   ],
+   "pt": []
+  },
+  "z7665f5dd": {
+   "n": "Berlino",
+   "p": [
+    "Germany"
+   ],
+   "pt": []
+  },
+  "z4dc68754": {
+   "n": "Madrid",
+   "p": [
+    "Spain"
+   ],
+   "pt": []
+  },
+  "z40f16225": {
+   "n": "Torres Novas",
+   "p": [
+    "Portugal"
+   ],
+   "pt": []
+  },
+  "ze49c6b36": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z869e1da4": {
+   "n": "Caracas",
+   "p": [
+    "Venezuela"
+   ],
+   "pt": []
+  },
+  "zed706d08": {
+   "n": "Ouagadougou",
+   "p": [
+    "Burkina Faso"
+   ],
+   "pt": []
+  },
+  "z86ed34d0": {
+   "n": "N'Djamena",
+   "p": [
+    "Chad"
+   ],
+   "pt": []
+  },
+  "z1a07f8e2": {
+   "n": "Nairobi",
+   "p": [
+    "Kenya",
+    "S. Sudan"
+   ],
+   "pt": []
+  },
+  "z36cafcfc": {
+   "n": "Beirut",
+   "p": [
+    "Lebanon",
+    "Israel"
+   ],
+   "pt": []
+  },
+  "z1c143bd7": {
+   "n": "Ichaweri",
+   "p": [
+    "Kenya"
+   ],
+   "pt": []
+  },
+  "z1a09cd14": {
+   "n": "Gerusalemme",
+   "p": [
+    "Israel"
+   ],
+   "pt": []
+  },
+  "z9d574282": {
+   "n": "Tunisi",
+   "p": [
+    "Tunisia"
+   ],
+   "pt": []
+  },
+  "z294d0d19": {
+   "n": "Hammamet",
+   "p": [
+    "Tunisia",
+    "Dem. Rep. Congo",
+    "Congo"
+   ],
+   "pt": []
+  },
+  "z3452bcc6": {
+   "n": "Mosca",
+   "p": [
+    "Russia",
+    "Ukraine"
+   ],
+   "pt": []
+  },
+  "z87c20499": {
+   "n": "Parigi",
+   "p": [
+    "France"
+   ],
+   "pt": []
+  },
+  "zf45aa3ce": {
+   "n": "Bruxelles",
+   "p": [
+    "Belgium",
+    "Spain"
+   ],
+   "pt": []
+  },
+  "z41d783d6": {
+   "n": "Conakry",
+   "p": [
+    "Guinea"
+   ],
+   "pt": []
+  },
+  "zf8a44d93": {
+   "n": "Londra",
+   "p": [
+    "United Kingdom"
+   ],
+   "pt": []
+  },
+  "z81aa433b": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z74ac3f9a": {
+   "n": "Doha",
+   "p": [
+    "Qatar"
+   ],
+   "pt": []
+  },
+  "z07c9214a": {
+   "n": "New York",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z03f26a69": {
+   "n": "Bruxelles",
+   "p": [
+    "Belgium",
+    "Belarus",
+    "Lithuania"
+   ],
+   "pt": []
+  },
+  "z9eb81a4c": {
+   "n": "Vilnius",
+   "p": [
+    "Lithuania"
+   ],
+   "pt": []
+  },
+  "z3a85a40e": {
+   "n": "Vilnius",
+   "p": [
+    "Lithuania"
+   ],
+   "pt": []
+  },
+  "z15726284": {
+   "n": "Vilnius",
+   "p": [
+    "Lithuania"
+   ],
+   "pt": []
+  },
+  "z64783e0e": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z445bff94": {
+   "n": "Seul",
+   "p": [
+    "South Korea",
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z54b67bd6": {
+   "n": "Canterbury",
+   "p": [
+    "New Zealand"
+   ],
+   "pt": []
+  },
+  "z2b576fcf": {
+   "n": "Giacarta",
+   "p": [
+    "Indonesia",
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z1a101a1f": {
+   "n": "Nuova Delhi",
+   "p": [
+    "India"
+   ],
+   "pt": []
+  },
+  "z926190dc": {
+   "n": "Parigi",
+   "p": [
+    "France",
+    "Ukraine"
+   ],
+   "pt": []
+  },
+  "z964ba1cd": {
+   "n": "Teheran",
+   "p": [
+    "Iran"
+   ],
+   "pt": []
+  },
+  "zc46e0860": {
+   "n": "Erevan",
+   "p": [
+    "Armenia"
+   ],
+   "pt": []
+  },
+  "z51db7efc": {
+   "n": "Suva",
+   "p": [
+    "Fiji"
+   ],
+   "pt": []
   }
  },
  "rilievo": {
@@ -3709,8 +5832,57 @@ window.EDIZIONI["2026-12-10-sera"] = {
   "zb0034954": 2,
   "zcff6aa19": 1,
   "zd3fda0aa": 1,
-  "za4a9e408": 1,
-  "za565a60a": 1
+  "za4a9e408": 2,
+  "za565a60a": 1,
+  "zf9cebbca": 1,
+  "zb70114b4": 1,
+  "z45b3d7d6": 1,
+  "zb0a509ca": 1,
+  "z34b1bd8f": 1,
+  "zbe3649d5": 1,
+  "z1a581d29": 1,
+  "z182eacad": 1,
+  "z10a5581e": 1,
+  "ze33a034f": 2,
+  "z0b8c0846": 2,
+  "zdd44b023": 1,
+  "z7b0e24b6": 1,
+  "zbdc758eb": 1,
+  "ze6bd3039": 1,
+  "z7665f5dd": 1,
+  "z4dc68754": 1,
+  "z40f16225": 1,
+  "ze49c6b36": 1,
+  "z869e1da4": 1,
+  "zed706d08": 1,
+  "z86ed34d0": 1,
+  "z1a07f8e2": 1,
+  "z36cafcfc": 1,
+  "z1c143bd7": 1,
+  "z1a09cd14": 2,
+  "z9d574282": 1,
+  "z294d0d19": 1,
+  "z3452bcc6": 2,
+  "z87c20499": 1,
+  "zf45aa3ce": 1,
+  "z41d783d6": 1,
+  "zf8a44d93": 1,
+  "z81aa433b": 1,
+  "z74ac3f9a": 1,
+  "z07c9214a": 1,
+  "z03f26a69": 1,
+  "z9eb81a4c": 1,
+  "z3a85a40e": 1,
+  "z15726284": 1,
+  "z64783e0e": 1,
+  "z445bff94": 1,
+  "z54b67bd6": 1,
+  "z2b576fcf": 1,
+  "z1a101a1f": 1,
+  "z926190dc": 1,
+  "z964ba1cd": 1,
+  "zc46e0860": 1,
+  "z51db7efc": 1
  },
  "video": {},
  "pillole": []
