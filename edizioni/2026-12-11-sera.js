@@ -3,6 +3,31 @@ window.EDIZIONI["2026-12-11-sera"] = {
  "tipo": "sera",
  "news": [
   {
+   "id": "z39e26ebe",
+   "sez": "adolescenti",
+   "titolo": "Pesaro-Urbino, studente di 15 anni ferisce con un coltello un compagno e una professoressa",
+   "orig": "Studente 15enne ferisce un compagno di 14 anni e una professoressa con un coltello: il 14enne non rischia la vita, l’insegnante portata in ospedale",
+   "lead": "Uno studente di 15 anni ha ferito con un coltello un compagno di scuola di 14 anni all'uscita da un istituto superiore della provincia di Pesaro-Urbino, poco dopo le 12.30, quando le lezioni erano appena terminate. Secondo il titolo, il 14enne non è in pericolo di vita, mentre anche una professoressa è rimasta ferita ed è stata portata in ospedale. Restano da chiarire i motivi del gesto. Lo riferisce Orizzonte Scuola.",
+   "more": [
+    "In Italia portare un coltello a scuola è vietato e può avere conseguenze penali, soprattutto quando viene usato per ferire. Gli episodi di violenza tra studenti minorenni fanno spesso discutere di sicurezza negli istituti e di prevenzione, ma ogni caso va valutato in base ai fatti accertati dalle autorità."
+   ],
+   "fonti": [
+    {
+     "n": "Orizzonte Scuola",
+     "p": "IT",
+     "c": "Italia",
+     "u": "https://www.orizzontescuola.it/studente-15enne-ferisce-un-compagno-di-14-anni-e-una-professoressa-con-un-coltello-il-14enne-non-rischia-la-vita-linsegnante-portata-in-ospedale/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-11T18:45+00:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:26",
+   "uscita": "sera",
+   "sub": "scuola"
+  },
+  {
    "id": "z5be97bfe",
    "sez": "economia",
    "titolo": "Allarme in Ghana sui rincari delle tariffe energetiche e il rischio per l'industria",
@@ -205,48 +230,6 @@ window.EDIZIONI["2026-12-11-sera"] = {
      "angolo": "",
      "atlas": "United States of America",
      "t": "2026-12-11T05:00-05:00"
-    }
-   ],
-   "data": "11 dic",
-   "ora": "20:13",
-   "uscita": "sera"
-  },
-  {
-   "id": "z7c585549",
-   "sez": "mondo",
-   "titolo": "Il Senato USA avvia il voto sulla legge ponte per evitare lo shutdown",
-   "orig": "WATCH LIVE: Senate expected to vote on continuing resolution to avoid shutdown",
-   "lead": "Il Senato degli Stati Uniti ha votato per avviare l'esame del provvedimento di spesa già licenziato dalla Camera, con l'obiettivo di scongiurare la chiusura delle attività governative alla mezzanotte. La misura tampone intende garantire i fondi alla maggioranza delle agenzie federali fino al 19 marzo, posticipando eventuali scontri di bilancio alla prossima primavera. I leader repubblicani hanno lavorato per superare le obiezioni dell'ultimo minuto, mentre il testo approvato ha escluso le richieste avanzate da esponenti democratici per limitare le risorse destinate alle tensioni con l'Iran.",
-   "more": [
-    "Lo shutdown si verifica negli Stati Uniti quando il Congresso non approva le leggi di bilancio in tempo utile, provocando la sospensione delle attività non essenziali dell'amministrazione federale e il blocco degli stipendi pubblici."
-   ],
-   "fonti": [
-    {
-     "n": "PBS NewsHour",
-     "p": "US",
-     "c": "Arlington",
-     "u": "https://www.pbs.org/newshour/politics/watch-live-senate-expected-to-vote-on-continuing-resolution-to-avoid-shutdown",
-     "angolo": "",
-     "atlas": "United States of America",
-     "t": "2026-12-11T12:33-05:00"
-    },
-    {
-     "n": "The Globe and Mail",
-     "p": "XX",
-     "c": "Toronto",
-     "u": "https://www.theglobeandmail.com/world/us-politics/article-us-senate-funding-bill-government-shutdown/",
-     "angolo": "",
-     "atlas": "Canada",
-     "t": "2026-12-11T17:47+00:00"
-    },
-    {
-     "n": "Kurdistan24",
-     "p": "XX",
-     "c": "Baghdad",
-     "u": "https://www.kurdistan24.net/en/story/959426/senate-advances-funding-bill-shutdown-averted-for-now",
-     "angolo": "",
-     "atlas": "Iraq",
-     "t": "2026-12-11T21:31+03:00"
     }
    ],
    "data": "11 dic",
@@ -764,7 +747,7 @@ window.EDIZIONI["2026-12-11-sera"] = {
   },
   {
    "id": "zf731f2ce",
-   "sez": "mondo",
+   "sez": "prima",
    "titolo": "Mondiali femminili 2027, la Francia pesca Islanda, Giamaica e Camerun",
    "orig": "🔴 Mondial 2027 : l'Islande, la Jamaïque et le Cameroun au menu des Bleues en phase de poules",
    "lead": "Il sorteggio per la fase a gironi della decima edizione della Coppa del Mondo di calcio femminile del 2027 ha collocato la nazionale francese nello stesso gruppo con Islanda, Giamaica e Camerun. La composizione del girone delinea le prime sfide per le calciatrici transalpine nel torneo iridato.",
@@ -796,6 +779,24 @@ window.EDIZIONI["2026-12-11-sera"] = {
      "angolo": "",
      "atlas": "Canada",
      "t": "2026-12-11T12:40-05:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/sports/liveblog/2026/12/11/live-fifa-womens-world-up-2027-draw",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-11T13:57+00:00"
+    },
+    {
+     "n": "The Guardian",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-2027-draw-live-updates",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-11T15:45+00:00"
     }
    ],
    "data": "11 dic",
@@ -884,7 +885,7 @@ window.EDIZIONI["2026-12-11-sera"] = {
   },
   {
    "id": "zdefdd553",
-   "sez": "prima",
+   "sez": "mondo",
    "titolo": "Bolivia, il Senato approva la legge per l'elezione del procuratore generale",
    "orig": "Senado aprueba en grande proyecto de ley para elegir al Fiscal General del Estado",
    "lead": "La Camera dei Senatori della Bolivia ha approvato in prima lettura e all'unanimità il progetto di legge quadro per disciplinare la selezione e designazione del nuovo procuratore generale dello Stato. Parallelamente, il Parlamento bicamerale ha istituito una commissione mista di tredici membri incaricata di elaborare una legge ad hoc.",
@@ -956,9 +957,7 @@ window.EDIZIONI["2026-12-11-sera"] = {
    ],
    "data": "11 dic",
    "ora": "20:13",
-   "uscita": "sera",
-   "sez_prima": "mondo",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "z5cb10c6e",
@@ -2818,6 +2817,24 @@ window.EDIZIONI["2026-12-11-sera"] = {
      "u": "http://www.baltictimes.com/eu_to_raise_minimum_tobacco_tax_and_tax_e-cigarettes/",
      "angolo": "",
      "atlas": "Lithuania"
+    },
+    {
+     "n": "Consiglio dell'Unione europea",
+     "p": "XX",
+     "c": "Bruxelles",
+     "u": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/taxation-council-agrees-new-rules-for-tobacco-and-nicotine-products/",
+     "angolo": "",
+     "atlas": "",
+     "t": "2026-12-11T11:25+01:00"
+    },
+    {
+     "n": "Bhutan Broadcasting Service",
+     "p": "XX",
+     "c": "Thimphu",
+     "u": "https://www.bbs.bt/249735/",
+     "angolo": "",
+     "atlas": "Bhutan",
+     "t": "2026-12-10T10:18+00:00"
     }
    ],
    "data": "11 dic",
@@ -3828,6 +3845,15 @@ window.EDIZIONI["2026-12-11-sera"] = {
      "angolo": "",
      "atlas": "Russia",
      "t": "2026-12-11T16:29+00:00"
+    },
+    {
+     "n": "LSM",
+     "p": "XX",
+     "c": "Riga",
+     "u": "https://eng.lsm.lv/article/economy/banks/11.12.2026-latvian-central-bank-issues-small-fine-over-loan-rule-breach.a675708/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+     "angolo": "",
+     "atlas": "Latvia",
+     "t": "2026-12-11T08:58+00:00"
     }
    ],
    "data": "11 dic",
@@ -4288,7 +4314,7 @@ window.EDIZIONI["2026-12-11-sera"] = {
   },
   {
    "id": "zb68c19bd",
-   "sez": "economia",
+   "sez": "prima",
    "titolo": "Il petrolio scende ai minimi da agosto con le speranze di pace tra Usa e Iran",
    "orig": "Oil price falls to lowest since August on US-Iran war peace hopes",
    "lead": "Il prezzo del petrolio di riferimento è sceso ai livelli più bassi da agosto. Il calo arriva dopo alcuni eventi avvenuti negli Stati Uniti e in Israele che hanno alimentato la speranza di un allentamento delle ostilità in Medio Oriente, dove è in corso la guerra tra Stati Uniti e Iran. Le quotazioni dell'energia reagiscono di norma alle notizie sul conflitto, perché la regione è un'area chiave per la produzione e il trasporto di greggio. Il titolo della testata collega esplicitamente il ribasso alle speranze di pace nel conflitto tra Washington e Teheran. Lo riferisce BBC News.",
@@ -4317,7 +4343,9 @@ window.EDIZIONI["2026-12-11-sera"] = {
    ],
    "data": "11 dic",
    "ora": "17:06",
-   "uscita": "17"
+   "uscita": "17",
+   "sez_prima": "economia",
+   "riempimento": true
   },
   {
    "id": "z997476e7",
@@ -4367,7 +4395,7 @@ window.EDIZIONI["2026-12-11-sera"] = {
   },
   {
    "id": "z067bf0c7",
-   "sez": "italia",
+   "sez": "prima",
    "titolo": "Manovra, sbloccato il nodo del superbollo: esenzione per i Suv",
    "orig": "Manovra: sbloccato il nodo del superbollo, arriva l'esenzione per i Suv",
    "lead": "Nella manovra di bilancio si sblocca il nodo del superbollo: tra gli emendamenti dei relatori depositati è comparsa l'esenzione per i Suv. Secondo l'ANSA, la misura dovrebbe valere soltanto per il 2027. Il superbollo è l'imposta aggiuntiva che grava sulle auto di maggiore potenza, e il tema era rimasto in sospeso durante l'esame della legge di bilancio. Ora la proposta è sul tavolo come emendamento dei relatori e dovrà seguire l'iter parlamentare previsto per il testo. Le informazioni disponibili non indicano il costo della misura. Lo riferisce ANSA.",
@@ -5370,39 +5398,6 @@ window.EDIZIONI["2026-12-11-sera"] = {
      "angolo": "",
      "atlas": "United Kingdom",
      "t": "2026-12-11T15:31+00:00"
-    }
-   ],
-   "data": "11 dic",
-   "ora": "17:06",
-   "uscita": "17"
-  },
-  {
-   "id": "z01586b9c",
-   "sez": "sport",
-   "titolo": "Mondiali femminili 2027: il sorteggio dei gruppi",
-   "orig": "LIVE: FIFA Women’s World Cup 2027 draw",
-   "lead": "È in corso il sorteggio dei gruppi dei Mondiali femminili di calcio 2027, che si giocheranno in Brasile. Al Jazeera e il Guardian seguono l'evento con aggiornamenti dal vivo. Le squadre sono divise in fasce. Nella prima ci sono Brasile (Paese ospitante), Spagna, Germania, Stati Uniti, Giappone, Francia e Canada; nella seconda Paesi Bassi, Svezia, Danimarca, Corea del Nord, Norvegia, Italia, Australia e Islanda. Le informazioni disponibili non riportano ancora gli esiti del sorteggio e quindi gli accoppiamenti nei singoli gruppi.",
-   "more": [
-    "I Mondiali femminili del 2027 saranno i primi ospitati in Sud America. Dall'edizione del 2023 il torneo ha 32 squadre, divise in otto gruppi da quattro. Il sorteggio per fasce serve a evitare che le squadre più forti si trovino subito nello stesso gruppo."
-   ],
-   "fonti": [
-    {
-     "n": "Al Jazeera",
-     "p": "QA",
-     "c": "Doha",
-     "u": "https://www.aljazeera.com/sports/liveblog/2026/12/11/live-fifa-womens-world-up-2027-draw",
-     "angolo": "",
-     "atlas": "Qatar",
-     "t": "2026-12-11T13:57+00:00"
-    },
-    {
-     "n": "The Guardian",
-     "p": "UK",
-     "c": "Londra",
-     "u": "https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-2027-draw-live-updates",
-     "angolo": "",
-     "atlas": "United Kingdom",
-     "t": "2026-12-11T15:45+00:00"
     }
    ],
    "data": "11 dic",
@@ -6655,7 +6650,7 @@ window.EDIZIONI["2026-12-11-sera"] = {
   },
   {
    "id": "z4ed25fdd",
-   "sez": "italia",
+   "sez": "prima",
    "titolo": "Centrosinistra, Bonelli e Renzi sul nodo delle primarie",
    "orig": "Bonelli: “Primarie laceranti, imperdonabile andare divisi”. Renzi a Conte: “Basta bandierine”",
    "lead": "Nel centrosinistra si discute di primarie e di programma comune. Angelo Bonelli, co-portavoce di Avs, parla di primarie «laceranti» e giudica «imperdonabile» andare divisi. Ricorda che il suo schieramento è contrario ai gazebo e sostiene che se non c'è un accordo di programma le primarie non si fanno. Secondo lui è sbagliato sovrapporre la questione ucraina con quella del riarmo, e chiede una mediazione, in nome della pace e della negoziazione, che tenga unita la coalizione. Matteo Renzi, leader di Italia Viva, invita Giuseppe Conte a smettere con le «bandierine» e a presentarsi uniti. Nicola Fratoianni dice che si lavora per trovare posizioni comuni. Lo riferiscono la Repubblica e ANSA.",
@@ -6682,7 +6677,9 @@ window.EDIZIONI["2026-12-11-sera"] = {
    ],
    "data": "11 dic",
    "ora": "12:33",
-   "uscita": "13"
+   "uscita": "13",
+   "sez_prima": "italia",
+   "riempimento": true
   },
   {
    "id": "z466c5f1a",
@@ -7231,39 +7228,6 @@ window.EDIZIONI["2026-12-11-sera"] = {
      "u": "https://www.ilmessaggero.it/roma/metropoli/roma_citta_blindata_corteo_derby_fine_settimana_alta_tensione-9943603.html",
      "angolo": "",
      "atlas": "Italy"
-    }
-   ],
-   "data": "11 dic",
-   "ora": "12:33",
-   "uscita": "13"
-  },
-  {
-   "id": "ze0193799",
-   "sez": "organizzazioni",
-   "titolo": "Ue, nuove regole fiscali per tabacco e nicotina",
-   "orig": "Taxation: Council agrees new rules for tobacco and nicotine products",
-   "lead": "Il Consiglio dell'Unione europea ha concordato nuove regole sulla tassazione dei prodotti del tabacco e della nicotina. La riforma renderà le aliquote più coerenti tra i Paesi dell'Unione e sostiene l'obiettivo di una generazione libera dal tabacco entro il 2040. Le fonti disponibili non indicano le aliquote né le date di entrata in vigore. Lo riferisce il Consiglio dell'Unione europea.",
-   "more": [
-    "In materia fiscale l'Unione europea può modificare le regole solo con decisioni all'unanimità degli Stati. Le norme sulle accise sui tabacchi stabiliscono livelli minimi comuni di tassazione, per ridurre le differenze tra Paesi."
-   ],
-   "fonti": [
-    {
-     "n": "Consiglio dell'Unione europea",
-     "p": "XX",
-     "c": "Bruxelles",
-     "u": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/taxation-council-agrees-new-rules-for-tobacco-and-nicotine-products/",
-     "angolo": "",
-     "atlas": "",
-     "t": "2026-12-11T11:25+01:00"
-    },
-    {
-     "n": "Bhutan Broadcasting Service",
-     "p": "XX",
-     "c": "Thimphu",
-     "u": "https://www.bbs.bt/249735/",
-     "angolo": "",
-     "atlas": "Bhutan",
-     "t": "2026-12-10T10:18+00:00"
     }
    ],
    "data": "11 dic",
@@ -8341,30 +8305,6 @@ window.EDIZIONI["2026-12-11-sera"] = {
    "uscita": "13"
   },
   {
-   "id": "zf269f3b1",
-   "sez": "economia",
-   "titolo": "Lettonia, multa lieve della banca centrale per violazione sui prestiti",
-   "orig": "Latvian central bank issues small fine over loan rule breach",
-   "lead": "La banca centrale lettone, Latvijas Banka, che è anche l'autorità di vigilanza finanziaria, ha comunicato l'11 dicembre di avere concluso un accordo amministrativo con la società SIA FF Forest. L'intesa chiude una controversia legale sulla fornitura di servizi finanziari senza licenza. Il titolo parla di una piccola sanzione per la violazione delle regole sui prestiti. Le informazioni disponibili non indicano l'importo della multa né i dettagli dell'attività contestata. Lo riferisce LSM.",
-   "more": [
-    "In molti Paesi europei offrire servizi finanziari, come i prestiti, richiede una licenza o una registrazione presso l'autorità di vigilanza. Le banche centrali o altre autorità controllano il rispetto di queste regole e possono concludere accordi amministrativi per chiudere i procedimenti."
-   ],
-   "fonti": [
-    {
-     "n": "LSM",
-     "p": "XX",
-     "c": "Riga",
-     "u": "https://eng.lsm.lv/article/economy/banks/11.12.2026-latvian-central-bank-issues-small-fine-over-loan-rule-breach.a675708/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-     "angolo": "",
-     "atlas": "Latvia",
-     "t": "2026-12-11T08:58+00:00"
-    }
-   ],
-   "data": "11 dic",
-   "ora": "12:33",
-   "uscita": "13"
-  },
-  {
    "id": "zbb5136f9",
    "sez": "mondo",
    "titolo": "Lettonia, eventi internazionali di motori e motonautica chiedono fondi pubblici",
@@ -8440,6 +8380,33 @@ window.EDIZIONI["2026-12-11-sera"] = {
      "angolo": "",
      "atlas": "United States of America",
      "t": "2026-12-09T16:07-05:00"
+    },
+    {
+     "n": "PBS NewsHour",
+     "p": "US",
+     "c": "Arlington",
+     "u": "https://www.pbs.org/newshour/politics/watch-live-senate-expected-to-vote-on-continuing-resolution-to-avoid-shutdown",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-11T12:33-05:00"
+    },
+    {
+     "n": "The Globe and Mail",
+     "p": "XX",
+     "c": "Toronto",
+     "u": "https://www.theglobeandmail.com/world/us-politics/article-us-senate-funding-bill-government-shutdown/",
+     "angolo": "",
+     "atlas": "Canada",
+     "t": "2026-12-11T17:47+00:00"
+    },
+    {
+     "n": "Kurdistan24",
+     "p": "XX",
+     "c": "Baghdad",
+     "u": "https://www.kurdistan24.net/en/story/959426/senate-advances-funding-bill-shutdown-averted-for-now",
+     "angolo": "",
+     "atlas": "Iraq",
+     "t": "2026-12-11T21:31+03:00"
     }
    ],
    "data": "11 dic",
@@ -9387,7 +9354,6 @@ window.EDIZIONI["2026-12-11-sera"] = {
   "z30b48920": "Anime News Network elenca i contenuti dell'edizione speciale, Crunchyroll News punta sul remake di Veronica.",
   "z181673a4": "Wallpaper* sottolinea il carattere inedito della collaborazione tra il museo e il marchio e i contenuti interattivi.",
   "z31ba06ea": "Fumettologica propone la selezione come una guida ai regali, tra classici e autori più recenti.",
-  "ze0193799": "Il Consiglio presenta la riforma come uno strumento per omogeneizzare le aliquote e raggiungere l'obiettivo di una generazione senza tabacco.",
   "zcf8652c2": "Kapitalis mette in primo piano gli annunci del governo sugli investimenti; La Presse de Tunisie riporta il dibattito sulla legge di bilancio 2027.",
   "zc275fd17": "ANSA e Il Sole 24 Ore riportano la quota di dipendenti pubblici con più di 55 anni e il numero totale dei lavoratori.",
   "zc18b3c86": "ANSA mette in evidenza le due novità del decreto: l'imputabilità degli ultraquattordicenni e le aggravanti per le manifestazioni.",
@@ -9427,7 +9393,6 @@ window.EDIZIONI["2026-12-11-sera"] = {
   "z4a6d0819": "Le testate riportano le critiche dell'ambasciatore Adler al governo, accusato di non assumersi la responsabilità della crisi umanitaria nonostante le entrate petrolifere.",
   "z88fe1f0e": "Rai News mette in evidenza la crescita dell'energia e il calo dei beni di consumo.",
   "z217b90d4": "ERR News pubblica l'intervento di Sutter, che attribuisce agli imprenditori la richiesta di mettere la crescita al centro delle priorità politiche.",
-  "zf269f3b1": "LSM mette in evidenza l'accordo tra la banca centrale e la società e la natura contenuta della sanzione.",
   "zbb5136f9": "LSM evidenzia le richieste di finanziamento pubblico per ospitare grandi competizioni internazionali e per premiare gli atleti.",
   "zd52cfd1c": "Le testate sottolineano la scadenza di venerdì e le conseguenze di una mancata approvazione, con attenzione al voto del Senato.",
   "zb5186325": "Il Consiglio presenta il regolamento come uno strumento per rafforzare la resilienza dell'Ue sugli approvvigionamenti di farmaci critici.",
@@ -9484,7 +9449,6 @@ window.EDIZIONI["2026-12-11-sera"] = {
   "zc0c4bdde": "The Times of Central Asia riporta la segnalazione degli ambientalisti sulla ripresa dell'attività mineraria a un anno dalla revoca delle decisioni.",
   "zfa372f7b": "la Repubblica riporta le battute dello scontro tra Renzi e Bignami sul palco di Atreju.",
   "ze96f2438": "Il Financial Times indica l'esperienza australiana come modello da valutare per il Regno Unito.",
-  "z01586b9c": "Al Jazeera e il Guardian seguono il sorteggio in diretta, con le fasce delle squadre qualificate.",
   "z6f9f202b": "Le testate evidenziano che il giacimento era l'asset estero più prezioso di Lukoil e che passa a un'azienda statunitense.",
   "z50deb688": "L'EMA mette in evidenza la pubblicazione dei nuovi testi della legislazione farmaceutica europea il 3 dicembre.",
   "z891b08a6": "Al Jazeera si interroga sul possibile ruolo dei robot umanoidi armati negli eserciti del futuro.",
@@ -9625,7 +9589,6 @@ window.EDIZIONI["2026-12-11-sera"] = {
   "ze33c92d7": "Expresso das Ilhas sottolinea il valore simbolico e identitario attribuito dalla banca centrale ai traguardi calcistici.",
   "z539b6560": "Nikkei Asia punta i riflettori sul traino fornito dall'intelligenza artificiale alla crescita delle giovani aziende giapponesi.",
   "z0cfd8bbb": "I quotidiani internazionali mettono a confronto le strategie diplomatiche di Washington, Parigi e Londra sulla successione ai vertici dell'ONU.",
-  "z7c585549": "I media evidenziano la corsa contro il tempo a Capitol Hill per evitare il blocco dei servizi federali.",
   "z768f5dc2": "I commentatori sottolineano la cifra record sborsata dalla piattaforma di streaming a discapito delle emittenti tradizionali.",
   "zce2e3723": "I media tedeschi evidenziano l'incertezza sulla futura guida del partito dopo la rinuncia del ministro delle Finanze.",
   "zc42bf48a": "Le testate sottolineano l'impatto economico del blocco su un mercato che muove decine di miliardi di dollari.",
@@ -9672,7 +9635,8 @@ window.EDIZIONI["2026-12-11-sera"] = {
   "z86d93bf5": "Telex English si focalizza sulla perdita di una figura strategica per la dirigenza e la macchina elettorale di Fidesz.",
   "z2b7bc4f9": "Telex English mette in risalto le criticità legate alla concorrenza negli appalti pubblici del distretto della capitale.",
   "zfee43264": "Telex English documenta l'ennesimo scontro a distanza tra il leader dell'opposizione e i vertici di governo ungheresi.",
-  "zbb3bd465": "Keep Talking Greece pone l'accento sulla forte pressione politica che investe il governo ellenico in seguito alle deposizioni giudiziarie."
+  "zbb3bd465": "Keep Talking Greece pone l'accento sulla forte pressione politica che investe il governo ellenico in seguito alle deposizioni giudiziarie.",
+  "z39e26ebe": "La testata evidenzia che il ragazzo ferito non rischia la vita e che l'insegnante è stata portata in ospedale."
  },
  "contesti": {
   "zc2e6ef14": "Thomas Markle, padre separato dalla figlia Meghan, duchessa di Sussex, è comparso davanti a un giudice e ha respinto l'accusa di possesso di immagini di abusi sessuali su minori. Secondo il NZ Herald si è presentato in aula in sedia a rotelle. Le fonti disponibili non indicano la data dell'udienza né i prossimi passaggi del procedimento, per cui il quadro resta incompleto.",
@@ -9691,8 +9655,11 @@ window.EDIZIONI["2026-12-11-sera"] = {
   "zede0cb0f": "Come riferito da Deutsche Welle e The Baltic Times, le istituzioni dell'Unione Europea hanno discusso a lungo l'aggiornamento della direttiva sulla tassazione del tabacco. Nelle scorse settimane, i negoziati tra gli Stati membri si sono intensificati per colmare il vuoto normativo sui prodotti di nuova generazione, con l'obiettivo di uniformare il mercato interno e contrastare il consumo di nicotina, armonizzando le aliquote minime in tutta la comunità.",
   "zeeba7a16": "Stando a quanto riferito da Deutsche Welle e Sky TG24, il negoziato sulla revisione del bilancio pluriennale dell'Unione Europea è rimasto bloccato per settimane a causa delle divergenze tra i governi nazionali. Mentre la Commissione ha sollecitato fondi aggiuntivi per sostenere l'Ucraina e gestire l'immigrazione, diversi Stati membri, guidati dal fronte dei Paesi rigoristi e dai veti ungheresi, hanno respinto l'aumento dei contributi nazionali, chiedendo invece tagli ad altri capitoli.",
   "z0cfd8bbb": "Nelle scorse settimane il Consiglio di Sicurezza ha tenuto diversi scrutini informali. Il 30 novembre la diplomazia francese ha ritirato la propria contrarietà alla candidata degli Emirati Arabi Uniti, accogliendola all'Eliseo. Tuttavia, i veti incrociati e l'opposizione britannica hanno impedito di raggiungere l'unanimità indispensabile prima della scadenza naturale del secondo mandato di António Guterres.",
-  "z7c585549": "Nelle giornate precedenti la Camera ha approvato una misura di rifinanziamento provvisorio per scongiurare il blocco delle attività amministrative. La discussione si è concentrata sui vincoli di spesa militare e sulla durata dell'estensione, trovando un accordo temporaneo per finanziare le agenzie federali fino a metà marzo.",
-  "zdefdd553": "In vista della scadenza del mandato del procuratore generale Juan Lanchipa, fissata per ottobre, il parlamento boliviano è stato chiamato ad accelerare i tempi per scongiurare un vuoto istituzionale ai vertici della magistratura. Le profonde spaccature interne al partito di governo e lo scontro con l'opposizione avevano a lungo paralizzato le nomine giudiziarie, rendendo necessario un compromesso tra le forze politiche per definire regole certe e condivise nella selezione del successore."
+  "zdefdd553": "In vista della scadenza del mandato del procuratore generale Juan Lanchipa, fissata per ottobre, il parlamento boliviano è stato chiamato ad accelerare i tempi per scongiurare un vuoto istituzionale ai vertici della magistratura. Le profonde spaccature interne al partito di governo e lo scontro con l'opposizione avevano a lungo paralizzato le nomine giudiziarie, rendendo necessario un compromesso tra le forze politiche per definire regole certe e condivise nella selezione del successore.",
+  "zf731f2ce": "La decima edizione della Coppa del Mondo femminile si disputerà in Brasile dal 24 giugno al 25 luglio 2027, dopo l'assegnazione decisa dalla FIFA nel maggio 2024. Con il sorteggio della fase a gironi si è definito il quadro delle prime partite: la Francia affronterà Islanda, Giamaica e Camerun, nazionali che, come le transalpine, hanno ottenuto un posto nel torneo.",
+  "zb68c19bd": "Il conflitto tra Stati Uniti e Iran continua a influenzare i mercati energetici, perché il Medio Oriente è un'area chiave per la produzione e il trasporto di greggio. Nei giorni scorsi alcuni sviluppi negli Stati Uniti e in Israele hanno alimentato la speranza di un allentamento delle ostilità. I mercati hanno reagito e il prezzo di riferimento è sceso ai livelli più bassi da agosto.",
+  "z067bf0c7": "Durante l'esame della legge di bilancio il superbollo, l'imposta aggiuntiva sulle auto di maggiore potenza, era rimasto un tema in sospeso. La questione si è sbloccata con il deposito degli emendamenti dei relatori, tra cui compare l'esenzione per i Suv. Secondo l'ANSA la misura dovrebbe valere soltanto per il 2027; il testo dovrà ora seguire l'iter parlamentare.",
+  "z4ed25fdd": "Nel centrosinistra il confronto sul metodo di scelta della leadership si intreccia con quello sul programma comune. Avs si dice contraria ai gazebo e sostiene che senza un accordo di programma le primarie non si faranno. Pesano anche le divergenze su Ucraina e riarmo. Renzi chiede a Conte di abbandonare le «bandierine», mentre Fratoianni parla di lavoro per trovare posizioni comuni."
  },
  "cronologie": {
   "zae442ffa": [
@@ -9897,6 +9864,66 @@ window.EDIZIONI["2026-12-11-sera"] = {
    [
     "Vigilia del voto",
     "Presentazione del disegno di legge quadro per disciplinare il bando e la selezione"
+   ]
+  ],
+  "zf731f2ce": [
+   [
+    "17 maggio 2024",
+    "Il Congresso FIFA assegna al Brasile l'organizzazione del Mondiale femminile 2027"
+   ],
+   [
+    "Fase di qualificazione",
+    "Francia, Islanda, Giamaica e Camerun ottengono un posto nel torneo"
+   ],
+   [
+    "Sorteggio",
+    "La Francia viene inserita nel girone con Islanda, Giamaica e Camerun"
+   ],
+   [
+    "24 giugno 2027",
+    "Data di inizio prevista della competizione"
+   ]
+  ],
+  "zb68c19bd": [
+   [
+    "Agosto",
+    "Ultima volta in cui il petrolio di riferimento aveva toccato livelli simili a quelli attuali"
+   ],
+   [
+    "Nei giorni scorsi",
+    "Eventi negli Stati Uniti e in Israele alimentano la speranza di una distensione"
+   ],
+   [
+    "Oggi",
+    "Le quotazioni scendono ai minimi da agosto, secondo la BBC"
+   ]
+  ],
+  "z067bf0c7": [
+   [
+    "Nei giorni scorsi",
+    "Il nodo del superbollo resta aperto durante l'esame della manovra"
+   ],
+   [
+    "Oggi",
+    "Gli emendamenti dei relatori vengono depositati con l'esenzione per i Suv"
+   ],
+   [
+    "Prossimi passi",
+    "La proposta dovrà seguire l'iter parlamentare previsto per il testo"
+   ]
+  ],
+  "z4ed25fdd": [
+   [
+    "Nei giorni scorsi",
+    "Il dibattito sulle primarie e sul programma comune si intensifica nella coalizione"
+   ],
+   [
+    "Oggi",
+    "Bonelli definisce «imperdonabile» andare divisi e ribadisce la contrarietà ai gazebo"
+   ],
+   [
+    "Oggi",
+    "Renzi invita Conte a presentarsi uniti; Fratoianni parla di ricerca di posizioni comuni"
    ]
   ]
  },
@@ -10218,6 +10245,105 @@ window.EDIZIONI["2026-12-11-sera"] = {
     }
    ],
    "divergono": "Le testate boliviane seguono due binari diversi dell'iter legislativo. El Deber e il secondo articolo di Opinión (Bolivia) mettono al centro la sessione congiunta dell'Assemblea e la commissione mista per la «legge corta» guidata da Lara. Al contrario, il primo pezzo di Opinión (Bolivia) e il primo di Brújula Digital evidenziano l'approvazione preliminare in Senato della legge quadro strutturata in tredici fasi, con Opinión che precisa la data esatta di scadenza dell'interim di Urioste (4 gennaio 2027) e l'intento di garantirne la proroga, dettaglio non menzionato negli altri resoconti."
+  },
+  "zf731f2ce": {
+   "voci": [
+    {
+     "n": "France 24",
+     "c": "Parigi",
+     "p": "XX",
+     "t": "Giudizio parziale: l'articolo non era leggibile, ci si basa solo sul titolo. Mette al centro la Francia («Bleues») e indica come avversarie nella fase a gironi Islanda, Giamaica e Camerun. È la voce della Francia, non una conferma del fatto.",
+     "b": "t"
+    },
+    {
+     "n": "Actu Cameroun",
+     "c": "Yaoundé",
+     "p": "XX",
+     "t": "Scritto prima del sorteggio, che indica in corso «questo venerdì» a Rio de Janeiro. Mette al centro il Camerun, campione d'Africa in carica e in quarta fascia. Riporta 29 squadre già qualificate su 32, i tre posti dei playoff intercontinentali e le date, dal 24 giugno al 25 luglio 2027. Tono informativo.",
+     "b": "a"
+    },
+    {
+     "n": "CBC News",
+     "c": "Toronto",
+     "p": "XX",
+     "t": "Mette al centro il Canada, nel Gruppo D con Italia, Cina e una tra Venezuela e Sudafrica, decisa da uno spareggio tra il 23 febbraio e il 6 marzo. Ricorda il percorso di qualificazione, i precedenti ai Mondiali, i quasi 500.000 biglietti venduti e le citazioni di Christine Sinclair e Gal Barradas. Tono informativo.",
+     "b": "a"
+    },
+    {
+     "n": "Al Jazeera",
+     "c": "Doha",
+     "p": "QA",
+     "t": "Giudizio parziale: disponibili solo titolo e occhiello. È una diretta sul sorteggio del Mondiale femminile 2027 in Brasile, con la partita d'apertura Brasile-Nuova Zelanda in evidenza. È la voce del Qatar, non una conferma del fatto.",
+     "b": "t"
+    },
+    {
+     "n": "The Guardian",
+     "c": "Londra",
+     "p": "UK",
+     "t": "Cronaca in diretta del sorteggio, con l'elenco completo degli otto gruppi. Mette in primo piano Inghilterra (con Danimarca, Colombia, Marocco), Stati Uniti (con Svezia, Irlanda, Filippine) e Australia (con la Spagna). Valuta i gironi con le classifiche FIFA e parla di possibile «group of death». Cita Infantino e il giornalista Matt Hughes.",
+     "b": "a"
+    }
+   ],
+   "divergono": "Le testate non si contraddicono sui fatti: CBC News e The Guardian concordano sul Gruppo D del Canada e sul Gruppo F della Francia (in coerenza con France 24). Cambia l'angolo: CBC News racconta il sorteggio dal lato del Canada, il Guardian da quello di Inghilterra, Stati Uniti e Australia, Actu Cameroun lo anticipa dalla prospettiva camerunese. Il Guardian aggiunge valutazioni sulla difficoltà dei gruppi, assenti negli altri testi leggibili."
+  },
+  "z067bf0c7": {
+   "voci": [
+    {
+     "n": "ANSA",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Mette al centro il deposito in commissione Bilancio degli emendamenti dei relatori e la norma che per il solo 2027 alza da 185 a 200 kW la soglia del superbollo. Riporta fonti di maggioranza e le dichiarazioni del ministro Schillaci sui 600 milioni per la sanità. Elenca altre misure. Tono informativo.",
+     "b": "a"
+    },
+    {
+     "n": "la Repubblica",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Giudizio parziale: disponibili solo titolo e occhiello. Mette al centro Meloni che, dopo il vertice con Tajani, Salvini e Lupi, «striglia» la maggioranza sui tempi e dà l'ok allo sconto sul superbollo. Cita anche il nuovo condono edilizio.",
+     "b": "t"
+    },
+    {
+     "n": "la Repubblica – Economia",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Giudizio parziale: disponibili solo titolo e occhiello. Parla di 34 emendamenti dei relatori depositati in commissione Bilancio, dell'aumento degli stipendi dei magistrati onorari e dell'intervento del Mef sull'Imu precompilata. Nel pacchetto indica anche lo sconto sul superbollo.",
+     "b": "t"
+    },
+    {
+     "n": "Il Messaggero – Economia",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Mette al centro le «tensioni» nella maggioranza: il ritiro dello «spalma crediti» del Superbonus (oltre 18 miliardi) e il contrasto sul bollo auto per i Suv. Riporta Messina, Freni, Boccia, Codacons (81.623 veicoli, circa 69 milioni di mancato gettito) e Federcarrozzieri. La proposta del Mit risulta «non ancora depositata».",
+     "b": "a"
+    }
+   ],
+   "divergono": "Sul superbollo le testate raccontano lo stato della norma in modo diverso. ANSA scrive che la disposizione è stata depositata in commissione, con soglia a 200 kW solo per il 2027. Il Messaggero parla di proposta del ministero delle Infrastrutture «finora non ancora depositata», con sconti fino a 300 euro oltre la soglia, e dà spazio alle critiche delle opposizioni («salva Suv») e alle stime del Codacons. ANSA non riporta queste critiche. Sul numero degli emendamenti ANSA indica 33 più un sub-emendamento, Repubblica Economia 34."
+  },
+  "z36b23608": {
+   "voci": [
+    {
+     "n": "BBC News",
+     "c": "Londra",
+     "p": "UK",
+     "t": "Riferisce la fine delle trattative per mancato accordo, citando il comunicato sulla «valutazione». Riporta il calo di Tesla dell'11,8%, le valutazioni sopra 1.000 miliardi di dollari e i commenti di tre analisti (Saxo, DA Davidson, Yorkville Ives). Taglio informativo, con attenzione alla divisione dell'attenzione di Musk.",
+     "b": "a"
+    },
+    {
+     "n": "Ars Technica – Spazio",
+     "c": "New York",
+     "p": "US",
+     "t": "Parte dal documento depositato da Tesla e cita il testo sul mancato accordo sulla «valutazione». Riporta cifre di capitalizzazione (2.000 e 1.500 miliardi a ottobre) e quote di voto di Musk (oltre 82% in SpaceX, circa 20% in Tesla). Taglio informativo, con citazioni di Musk.",
+     "b": "a"
+    },
+    {
+     "n": "The Guardian",
+     "c": "Londra",
+     "p": "UK",
+     "t": "L'articolo fornito non tratta la notizia: è un commento di Emma John sullo scontro tra Lewis Hamilton ed Elon Musk sulla fame nel mondo e sulla ricchezza. Nessun fatto su Tesla-SpaceX; Musk compare come «trillionaire» e bersaglio di critiche.",
+     "b": "a"
+    }
+   ],
+   "divergono": "Guardian non copre la fusione, quindi il confronto riguarda solo BBC News e Ars Technica – Spazio. Il calo di Tesla è «11,8%» per BBC News e «più del 9%» in preborsa per Ars Technica – Spazio; per SpaceX, BBC News parla di apertura in rialzo poi in calo, Ars Technica – Spazio di quotazione «largamente invariata». BBC News cita analisti esterni e la dichiarazione di Musk di non partecipare ai colloqui; Ars Technica – Spazio cita il deposito e le quote di voto. Per BBC News l'iniziativa venne da SpaceX (secondo Luria); Ars Technica – Spazio sottolinea il maggior potere di voto di Musk in SpaceX."
   }
  },
  "luoghi": {
@@ -10321,13 +10447,6 @@ window.EDIZIONI["2026-12-11-sera"] = {
    "n": "Italia",
    "p": [
     "Italy"
-   ],
-   "pt": []
-  },
-  "ze0193799": {
-   "n": "Bruxelles",
-   "p": [
-    "Belgium"
    ],
    "pt": []
   },
@@ -10594,13 +10713,6 @@ window.EDIZIONI["2026-12-11-sera"] = {
    "n": "Estonia",
    "p": [
     "Estonia"
-   ],
-   "pt": []
-  },
-  "zf269f3b1": {
-   "n": "Lettonia",
-   "p": [
-    "Latvia"
    ],
    "pt": []
   },
@@ -10995,13 +11107,6 @@ window.EDIZIONI["2026-12-11-sera"] = {
    "n": "Regno Unito",
    "p": [
     "United Kingdom"
-   ],
-   "pt": []
-  },
-  "z01586b9c": {
-   "n": "Brasile",
-   "p": [
-    "Brazil"
    ],
    "pt": []
   },
@@ -11969,13 +12074,6 @@ window.EDIZIONI["2026-12-11-sera"] = {
    ],
    "pt": []
   },
-  "z7c585549": {
-   "n": "Washington",
-   "p": [
-    "United States of America"
-   ],
-   "pt": []
-  },
   "z768f5dc2": {
    "n": "New York",
    "p": [
@@ -12312,10 +12410,17 @@ window.EDIZIONI["2026-12-11-sera"] = {
     "Greece"
    ],
    "pt": []
+  },
+  "z39e26ebe": {
+   "n": "Provincia di Pesaro-Urbino",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
   }
  },
  "rilievo": {
-  "z4ed25fdd": 1,
+  "z4ed25fdd": 2,
   "z466c5f1a": 1,
   "zd77aa42f": 1,
   "z41e1d46f": 1,
@@ -12330,7 +12435,6 @@ window.EDIZIONI["2026-12-11-sera"] = {
   "z30b48920": 1,
   "z181673a4": 1,
   "z31ba06ea": 1,
-  "ze0193799": 1,
   "zcf8652c2": 1,
   "zc275fd17": 1,
   "zc18b3c86": 2,
@@ -12370,7 +12474,6 @@ window.EDIZIONI["2026-12-11-sera"] = {
   "z4a6d0819": 2,
   "z88fe1f0e": 1,
   "z217b90d4": 1,
-  "zf269f3b1": 1,
   "zbb5136f9": 1,
   "zd52cfd1c": 2,
   "zb5186325": 2,
@@ -12399,7 +12502,7 @@ window.EDIZIONI["2026-12-11-sera"] = {
   "zb68c19bd": 2,
   "z997476e7": 1,
   "z397cf4b2": 1,
-  "z067bf0c7": 1,
+  "z067bf0c7": 2,
   "z3ffdcaad": 1,
   "zd1c954f4": 2,
   "z048d311f": 3,
@@ -12427,7 +12530,6 @@ window.EDIZIONI["2026-12-11-sera"] = {
   "zc0c4bdde": 1,
   "zfa372f7b": 1,
   "ze96f2438": 1,
-  "z01586b9c": 1,
   "z6f9f202b": 2,
   "z50deb688": 1,
   "z891b08a6": 1,
@@ -12540,7 +12642,7 @@ window.EDIZIONI["2026-12-11-sera"] = {
   "zbc1892b4": 1,
   "z22d2613b": 1,
   "z24a5af7e": 1,
-  "z123ce26e": 1,
+  "z123ce26e": 2,
   "z410b1fde": 1,
   "z418b7af3": 1,
   "z0dfeb306": 1,
@@ -12568,7 +12670,6 @@ window.EDIZIONI["2026-12-11-sera"] = {
   "ze33c92d7": 1,
   "z539b6560": 1,
   "z0cfd8bbb": 1,
-  "z7c585549": 1,
   "z768f5dc2": 2,
   "zce2e3723": 2,
   "zc42bf48a": 2,
@@ -12615,7 +12716,8 @@ window.EDIZIONI["2026-12-11-sera"] = {
   "z86d93bf5": 1,
   "z2b7bc4f9": 1,
   "zfee43264": 1,
-  "zbb3bd465": 1
+  "zbb3bd465": 1,
+  "z39e26ebe": 2
  },
  "video": {},
  "pillole": []
