@@ -1602,7 +1602,7 @@ window.EDIZIONI["2026-12-11"] = {
   },
   {
    "id": "z0192b459",
-   "sez": "economia",
+   "sez": "viaggi",
    "titolo": "Rio de Janeiro approva una tassa per i turisti",
    "orig": "Câmara do Rio aprova taxa para turistas que se hospedarem na cidade",
    "lead": "Giovedì 10 dicembre il consiglio comunale di Rio de Janeiro ha approvato una tassa per i turisti brasiliani e stranieri che soggiornano in città: 20 real al giorno a persona. Sono previsti sconti del 10% al quinto giorno e del 25% al sesto e settimo, e dall'ottavo nessun costo aggiuntivo. Chi risiede fuori dallo Stato di Rio avrà uno sconto del 50%. Ora il testo passa al sindaco, che può promulgarlo o porre il veto. Secondo la Folha, intanto la Camera dei deputati ha approvato un progetto del governo Lula per aumentare le entrate. Lo riferiscono Agência Brasil e Folha de S.Paulo.",
