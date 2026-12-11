@@ -390,39 +390,6 @@ window.EDIZIONI["2026-12-11-sera"] = {
    "uscita": "sera"
   },
   {
-   "id": "za605dbf9",
-   "sez": "mondo",
-   "titolo": "L'Iran dispone nuove chiusure per fronteggiare la penuria di gas e i casi di influenza",
-   "orig": "Iran announces second shutdown on Saturday to face gas shortages, flu spread",
-   "lead": "Le autorità iraniane hanno decretato una seconda giornata di chiusura delle attività pubbliche per la giornata di sabato a causa della grave carenza di gas per il riscaldamento e della rapida diffusione dell'influenza. Gli uffici governativi e gli istituti scolastici sono stati chiusi in diverse aree del Paese, con la didattica che proseguirà a distanza fino al 21 dicembre. Le misure restrittive hanno tuttavia suscitato le contestazioni di studenti universitari che manifestano contro la sospensione delle lezioni in presenza.",
-   "more": [
-    "Nonostante l'Iran sia tra i maggiori detentori di riserve di idrocarburi al mondo, l'obsolescenza delle infrastrutture e l'elevata domanda domestica provocano cicliche carenze nella distribuzione invernale del gas."
-   ],
-   "fonti": [
-    {
-     "n": "CNA",
-     "p": "XX",
-     "c": "Singapore",
-     "u": "https://www.channelnewsasia.com/world/iran-shutdown-gas-oil-shortage-influenza-flu-schools-6711226",
-     "angolo": "",
-     "atlas": "Singapore",
-     "t": "2026-12-12T02:31+08:00"
-    },
-    {
-     "n": "Sky News",
-     "p": "UK",
-     "c": "Londra",
-     "u": "https://news.sky.com/story/iran-government-and-schools-shutdown-over-gas-shortage-and-flu-outbreak-13621810",
-     "angolo": "",
-     "atlas": "United Kingdom",
-     "t": "2026-12-09T08:58+00:00"
-    }
-   ],
-   "data": "11 dic",
-   "ora": "20:13",
-   "uscita": "sera"
-  },
-  {
    "id": "zc53c050a",
    "sez": "dibattito",
    "titolo": "La Polonia vieta la vendita notturna di alcolici: il dibattito sulle misure anti-dipendenza",
@@ -3023,7 +2990,7 @@ window.EDIZIONI["2026-12-11-sera"] = {
   },
   {
    "id": "ze1964dc2",
-   "sez": "economia",
+   "sez": "mondo",
    "titolo": "Uzbekistan: piattaforma digitale per l'efficienza energetica dal 2027",
    "orig": "Uzbekistan to launch national energy efficiency platform",
    "lead": "L'Uzbekistan ha annunciato l'intenzione di varare una piattaforma digitale nazionale dedicata all'efficienza energetica a partire da gennaio 2027. L'iniziativa rientra in un piano strategico più ampio che mira a ridurre l'intensità energetica complessiva del Paese del 25 per cento entro il 2035, modernizzando i consumi industriali e civili attraverso il monitoraggio dei flussi e l'ottimizzazione delle risorse tecnologiche disponibili. Lo riferisce UzDaily.",
@@ -7118,6 +7085,24 @@ window.EDIZIONI["2026-12-11-sera"] = {
      "angolo": "",
      "atlas": "China",
      "t": "2026-12-04T09:45+00:00"
+    },
+    {
+     "n": "CNA",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.channelnewsasia.com/world/iran-shutdown-gas-oil-shortage-influenza-flu-schools-6711226",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-12T02:31+08:00"
+    },
+    {
+     "n": "Sky News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://news.sky.com/story/iran-government-and-schools-shutdown-over-gas-shortage-and-flu-outbreak-13621810",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-09T08:58+00:00"
     }
    ],
    "data": "11 dic",
@@ -9592,7 +9577,6 @@ window.EDIZIONI["2026-12-11-sera"] = {
   "z768f5dc2": "I commentatori sottolineano la cifra record sborsata dalla piattaforma di streaming a discapito delle emittenti tradizionali.",
   "zce2e3723": "I media tedeschi evidenziano l'incertezza sulla futura guida del partito dopo la rinuncia del ministro delle Finanze.",
   "zc42bf48a": "Le testate sottolineano l'impatto economico del blocco su un mercato che muove decine di miliardi di dollari.",
-  "za605dbf9": "Le fonti pongono l'accento sulla contestualità della crisi energetica con le proteste studentesche contro le chiusure.",
   "zc53c050a": "I media mettono in risalto il consenso politico bipartisan a supporto della stretta sulla vendita e sulla pubblicità degli alcolici.",
   "z4fd9eac3": "Le Soleil pone l'accento sulla creazione di alternative economiche per i giovani come chiave per frenare le partenze.",
   "z8a73311d": "I giornali sottolineano l'impiego delle moderne analisi forensi per ricostruire l'aspetto fisico del sovrano normanno.",
@@ -12095,13 +12079,6 @@ window.EDIZIONI["2026-12-11-sera"] = {
    ],
    "pt": []
   },
-  "za605dbf9": {
-   "n": "Teheran",
-   "p": [
-    "Iran"
-   ],
-   "pt": []
-  },
   "zc53c050a": {
    "n": "Varsavia",
    "p": [
@@ -12673,7 +12650,6 @@ window.EDIZIONI["2026-12-11-sera"] = {
   "z768f5dc2": 2,
   "zce2e3723": 2,
   "zc42bf48a": 2,
-  "za605dbf9": 1,
   "zc53c050a": 1,
   "z4fd9eac3": 1,
   "z8a73311d": 1,
