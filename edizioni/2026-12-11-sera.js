@@ -3,6 +3,1779 @@ window.EDIZIONI["2026-12-11-sera"] = {
  "tipo": "sera",
  "news": [
   {
+   "id": "z5be97bfe",
+   "sez": "economia",
+   "titolo": "Allarme in Ghana sui rincari delle tariffe energetiche e il rischio per l'industria",
+   "orig": "NPP communicator warns rising utility tariffs could threaten manufacturing jobs",
+   "lead": "Andy Akuffo, esponente del team di comunicazione del New Patriotic Party, ha avvertito che il costante aumento delle tariffe per i servizi di pubblica utilità rischia di compromettere il settore manifatturiero locale e distruggere posti di lavoro nel comparto privato in Ghana. Intervenendo durante la trasmissione Prime Morning sull'emittente guidata da Asiedua Akumia, Akuffo ha ripreso i timori sollevati dall'Associazione delle industrie ghanesi, sottolineando le gravi ricadute che i costi energetici più elevati comportano per le attività produttive nazionali. Lo riferisce MyJoyOnline.",
+   "more": [
+    "L'aumento dei costi energetici e delle utenze costituisce una delle principali criticità per i Paesi emergenti, dove l'industria manifatturiera fatica a rimanere competitiva rispetto alle merci d'importazione a prezzi inferiori."
+   ],
+   "fonti": [
+    {
+     "n": "MyJoyOnline",
+     "p": "XX",
+     "c": "Accra",
+     "u": "https://www.myjoyonline.com/npp-communicator-warns-rising-utility-tariffs-could-threaten-manufacturing-jobs/",
+     "angolo": "",
+     "atlas": "Ghana",
+     "t": "2026-12-11T18:27+00:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "zd9b48b85",
+   "sez": "economia",
+   "titolo": "Incontro rinviato a gennaio tra il premier del Belize e i sindacati",
+   "orig": "PM tells unions he will meet them in January, not on the date they demanded",
+   "lead": "Il primo ministro del Belize, John Briceño, ha comunicato che incontrerà il National Trade Union Congress of Belize a gennaio 2027, rifiutando la data perentoria richiesta in precedenza dall'organizzazione dei lavoratori. La presidenza del consiglio ha inviato la propria risposta formale prima della scadenza fissata per l'undici dicembre, respingendo la richiesta di conferma immediata avanzata dai sindacati. La controversia riguarda i tempi del confronto istituzionale tra il vertice di governo e le rappresentanze sindacali sui principali dossier nazionali. Lo riferisce Breaking Belize News.",
+   "more": [
+    "Le relazioni industriali nei piccoli Stati caraibici vedono spesso tensioni tra i governi, impegnati nel controllo della spesa pubblica, e i sindacati, che rivendicano tutele salariali contro l'inflazione."
+   ],
+   "fonti": [
+    {
+     "n": "Breaking Belize News",
+     "p": "XX",
+     "c": "Belmopan",
+     "u": "https://www.breakingbelizenews.com/2026/12/11/pm-tells-unions-he-will-meet-them-in-january-not-on-the-date-they-demanded/",
+     "angolo": "",
+     "atlas": "Belize",
+     "t": "2026-12-11T16:28+00:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "z8e070669",
+   "sez": "economia",
+   "titolo": "Accordo a Saint Lucia per migliorare i benefit dei dipendenti del servizio idrico",
+   "orig": "WASCO workers to get better benefits under new agreement",
+   "lead": "I dipendenti della Water and Sewerage Company di Saint Lucia otterranno condizioni economiche e tutele migliori grazie al nuovo contratto siglato tra l'azienda e la National Workers Union. L'accordo, firmato il 7 dicembre, copre retroattivamente il triennio compreso tra gennaio 2022 e dicembre 2024. L'intesa stabilisce incrementi retributivi, indennità per i pasti, congedi di paternità e la fornitura di indumenti protettivi da lavoro per il personale impiegato nella gestione della rete idrica e fognaria nazionale. Lo riferisce St. Lucia Times.",
+   "more": [
+    "I rinnovi contrattuali retroattivi sono frequenti nelle aziende di pubblica utilità e servono ad adeguare i salari all'aumento del costo della vita dopo lunghe trattative sindacali."
+   ],
+   "fonti": [
+    {
+     "n": "St. Lucia Times",
+     "p": "XX",
+     "c": "Castries",
+     "u": "https://stluciatimes.com/186713/2026/12/wasco-workers-to-get-better-benefits-under-new-agreement/",
+     "angolo": "",
+     "atlas": "Saint Lucia",
+     "t": "2026-12-11T17:42+00:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "zf5cbbdcd",
+   "sez": "economia",
+   "titolo": "Sostegno congiunto di FMI e BID alle riforme economiche in Venezuela",
+   "orig": "Reuters: El FMI y el BID coordinan apoyo a las reformas económicas de Venezuela",
+   "lead": "La Banca Interamericana di Sviluppo ha approvato un finanziamento da 2,87 miliardi di dollari a favore del Venezuela, vincolandolo tuttavia al rispetto delle linee guida di un programma concordato con il Fondo Monetario Internazionale. Le due istituzioni finanziarie multilaterali stanno coordinando il loro supporto per promuovere riforme strutturali nell'economia venezuelana, subordinando l'erogazione dei fondi all'attuazione di misure di stabilizzazione economica e finanziaria stabilite dal Fondo. Lo riferisce El Nacional.",
+   "more": [
+    "Il Venezuela affronta da anni una complessa crisi macroeconomica, caratterizzata da inflazione elevata e sanzioni internazionali, che ostacolano l'accesso ai mercati del credito e richiedono l'intervento delle organizzazioni multilaterali."
+   ],
+   "fonti": [
+    {
+     "n": "El Nacional",
+     "p": "XX",
+     "c": "Caracas",
+     "u": "https://www.elnacional.com/2026/12/reuters-el-fmi-y-el-bid-coordinan-apoyo-a-las-reformas-economicas-de-venezuela/",
+     "angolo": "",
+     "atlas": "Venezuela",
+     "t": "2026-12-11T17:57+00:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "z3f5836dd",
+   "sez": "economia",
+   "titolo": "Perforazione clandestina su un polidotto in Ecuador: Petroecuador attiva misure d'emergenza",
+   "orig": "Petroecuador activa medidas para garantizar abastecimiento de combustibles tras perforación clandestina en poliducto",
+   "lead": "L'azienda statale Petroecuador ha attivato un piano straordinario per garantire l'approvvigionamento regolare di carburanti dopo l'individuazione di una perforazione clandestina lungo una condotta di trasporto. L'allaccio abusivo è stato scoperto il 6 dicembre nel settore di Quitumbe. Per evitare carenze nella distribuzione, la compagnia pubblica ha fatto sapere che utilizzerà le scorte stoccate in quattro terminali di rifornimento e la produzione proveniente dalla raffineria di Esmeraldas. Lo riferisce El Universo.",
+   "more": [
+    "I furti di combustibile attraverso manomissioni delle condotte rappresentano un grave rischio per la sicurezza degli impianti e provocano perdite economiche rilevanti per le aziende energetiche statali in America Latina."
+   ],
+   "fonti": [
+    {
+     "n": "El Universo",
+     "p": "XX",
+     "c": "Guayaquil",
+     "u": "https://eluniverso.com/economia/industrias/petroecuador-activa-medidas-para-garantizar-abastecimiento-de-combustibles-tras-perforacion-clandestina-en-poliducto-nota/",
+     "angolo": "",
+     "atlas": "Ecuador",
+     "t": "2026-12-11T18:48+00:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "ze33c92d7",
+   "sez": "economia",
+   "titolo": "Capo Verde emette una moneta speciale per celebrare la nazionale di calcio",
+   "orig": "​BCV lança moeda comemorativa de 200 escudos em homenagem aos Tubarões Azuis",
+   "lead": "Il Banco de Cabo Verde ha presentato una moneta commemorativa da 200 escudos dedicata alla nazionale di calcio, soprannominata Tubarões Azuis. L'iniziativa, lanciata in occasione del cinquantesimo anniversario dell'istituto centrale, intende celebrare i successi del calcio nazionale e lo sport come veicolo di coesione sociale e affermazione identitaria nel mondo. Secondo la banca centrale, il tributo simboleggia l'unità delle diverse isole dell'arcipelago e della diaspora capoverdiana all'estero. Lo riferisce Expresso das Ilhas.",
+   "more": [
+    "L'emissione di monete commemorative è una pratica diffusa tra le banche centrali per celebrare eventi storici, anniversari o successi culturali e sportivi di rilievo per la comunità nazionale."
+   ],
+   "fonti": [
+    {
+     "n": "Expresso das Ilhas",
+     "p": "XX",
+     "c": "Praia",
+     "u": "https://expressodasilhas.cv/pais/2026/12/11/bcv-lanca-moeda-comemorativa-de-200-escudos-em-homenagem-aos-tubaroes-azuis/105921",
+     "angolo": "",
+     "atlas": "Cabo Verde",
+     "t": "2026-12-11T16:39+00:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "z539b6560",
+   "sez": "economia",
+   "titolo": "In Giappone le startup unicorno salgono al record di diciannove grazie all'intelligenza artificiale",
+   "orig": "AI boom lifts Japan's unicorn pipeline to record 19 companies",
+   "lead": "Il numero di startup giapponesi destinate a superare la valutazione di un miliardo di dollari ha raggiunto la quota record di diciannove società. La forte espansione del settore è spinta principalmente dagli investimenti e dalla domanda legati all'intelligenza artificiale, che hanno accelerato la crescita e il finanziamento delle aziende tecnologiche emergenti nel mercato nipponico. Lo riferisce Nikkei Asia.",
+   "more": [
+    "Nel gergo finanziario, un unicorno è una startup non quotata in borsa valutata almeno un miliardo di dollari, parametro indicativo del dinamismo dell'ecosistema imprenditoriale di un Paese."
+   ],
+   "fonti": [
+    {
+     "n": "Nikkei Asia",
+     "p": "XX",
+     "c": "Tokyo",
+     "u": "https://asia.nikkei.com/business/technology/artificial-intelligence/ai-boom-lifts-japan-s-unicorn-pipeline-to-record-19-companies",
+     "angolo": "",
+     "atlas": "Japan"
+    }
+   ],
+   "data": "",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "z0cfd8bbb",
+   "sez": "organizzazioni",
+   "titolo": "Corsa alla successione di Guterres all'ONU: stallo al Consiglio di Sicurezza",
+   "orig": "Race to replace UN Secretary General Antonio Guterres still hazy 3 weeks before his term ends",
+   "lead": "Il mandato del segretario generale delle Nazioni Unite António Guterres scadrà il 31 dicembre, ma l'accordo sul successore resta bloccato a sole tre settimane dalla conclusione del suo incarico. Il Consiglio di Sicurezza si prepara a una storica undicesima votazione per tentare di superare le divergenze tra le grandi potenze. Mentre l'amministrazione statunitense uscente sostiene la diplomatica emiratina Lana Nusseibeh, sostenuta con discrezione anche dalla Francia di Emmanuel Macron, il Regno Unito ha espresso la propria opposizione al suo profilo, lasciando aperta la possibilità di eleggere la prima donna alla guida dell'ONU.",
+   "more": [
+    "L'elezione del segretario generale dell'ONU richiede una raccomandazione formale da parte del Consiglio di Sicurezza, nella quale i cinque membri permanenti esercitano diritto di veto, seguita dal voto dell'Assemblea Generale."
+   ],
+   "fonti": [
+    {
+     "n": "CBC News",
+     "p": "XX",
+     "c": "Toronto",
+     "u": "https://www.cbc.ca/news/world/un-secretary-general-11th-vote-needed-9.7455423?cmp=rss",
+     "angolo": "",
+     "atlas": "Canada",
+     "t": "2026-12-11T11:23-05:00"
+    },
+    {
+     "n": "Le Monde",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lemonde.fr/international/article/2026/12/11/succession-d-antonio-guterres-a-la-tete-de-l-onu-emmanuel-macron-en-soutenant-discretement-lana-nusseibeh-la-candidate-emiratie-irrite-le-quai-d-orsay_6820744_3210.html",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-11T18:20+01:00"
+    },
+    {
+     "n": "Fox News",
+     "p": "US",
+     "c": "New York",
+     "u": "https://www.foxnews.com/world/world-powers-remain-divided-next-un-secretary-general-guterres-term-nears-end",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-11T05:00-05:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "z7c585549",
+   "sez": "mondo",
+   "titolo": "Il Senato USA avvia il voto sulla legge ponte per evitare lo shutdown",
+   "orig": "WATCH LIVE: Senate expected to vote on continuing resolution to avoid shutdown",
+   "lead": "Il Senato degli Stati Uniti ha votato per avviare l'esame del provvedimento di spesa già licenziato dalla Camera, con l'obiettivo di scongiurare la chiusura delle attività governative alla mezzanotte. La misura tampone intende garantire i fondi alla maggioranza delle agenzie federali fino al 19 marzo, posticipando eventuali scontri di bilancio alla prossima primavera. I leader repubblicani hanno lavorato per superare le obiezioni dell'ultimo minuto, mentre il testo approvato ha escluso le richieste avanzate da esponenti democratici per limitare le risorse destinate alle tensioni con l'Iran.",
+   "more": [
+    "Lo shutdown si verifica negli Stati Uniti quando il Congresso non approva le leggi di bilancio in tempo utile, provocando la sospensione delle attività non essenziali dell'amministrazione federale e il blocco degli stipendi pubblici."
+   ],
+   "fonti": [
+    {
+     "n": "PBS NewsHour",
+     "p": "US",
+     "c": "Arlington",
+     "u": "https://www.pbs.org/newshour/politics/watch-live-senate-expected-to-vote-on-continuing-resolution-to-avoid-shutdown",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-11T12:33-05:00"
+    },
+    {
+     "n": "The Globe and Mail",
+     "p": "XX",
+     "c": "Toronto",
+     "u": "https://www.theglobeandmail.com/world/us-politics/article-us-senate-funding-bill-government-shutdown/",
+     "angolo": "",
+     "atlas": "Canada",
+     "t": "2026-12-11T17:47+00:00"
+    },
+    {
+     "n": "Kurdistan24",
+     "p": "XX",
+     "c": "Baghdad",
+     "u": "https://www.kurdistan24.net/en/story/959426/senate-advances-funding-bill-shutdown-averted-for-now",
+     "angolo": "",
+     "atlas": "Iraq",
+     "t": "2026-12-11T21:31+03:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "z03a4b25e",
+   "sez": "mondo",
+   "titolo": "Il primo ministro indiano Modi in visita ufficiale in Canada e negli Stati Uniti",
+   "orig": "India’s Prime Minister to Visit Canada and the U.S.",
+   "lead": "Il primo ministro dell'India, Narendra Modi, ha programmato una visita ufficiale in Canada e negli Stati Uniti con l'intento di allentare le tensioni diplomatiche con i due alleati occidentali. In Canada, prima visita bilaterale del leader indiano da oltre un decennio, è previsto un grande raduno con più di trentamila persone al Rogers Centre di Toronto, evento accompagnato tuttavia da manifestazioni di dissenso. Il viaggio mira a rilanciare il dialogo sulle complementarità economiche e commerciali pur in presenza di complesse frizioni politiche bilaterali.",
+   "more": [
+    "Le relazioni tra Ottawa e Nuova Delhi hanno attraversato momenti di forte attrito per questioni legate alla sicurezza e alle comunità della diaspora, mentre gli scambi commerciali e tecnologici continuano a rappresentare un forte asse di convergenza."
+   ],
+   "fonti": [
+    {
+     "n": "The New York Times",
+     "p": "US",
+     "c": "New York",
+     "u": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-11T18:54+00:00"
+    },
+    {
+     "n": "The Globe and Mail",
+     "p": "XX",
+     "c": "Toronto",
+     "u": "https://www.theglobeandmail.com/politics/video-why-is-modis-visit-to-canada-sparking-protests/",
+     "angolo": "",
+     "atlas": "Canada",
+     "t": "2026-12-11T14:53+00:00"
+    },
+    {
+     "n": "The Hindu",
+     "p": "XX",
+     "c": "Chennai",
+     "u": "https://www.thehindu.com/opinion/op-ed/economic-realities-could-transform-india-canada-ties/article71805336.ece",
+     "angolo": "",
+     "atlas": "India",
+     "t": "2026-12-12T00:16+05:30"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "z768f5dc2",
+   "sez": "sport",
+   "titolo": "Netflix si aggiudica i diritti di trasmissione dei Mondiali FIFA 2030 e 2034 negli USA",
+   "orig": "Netflix wins US rights to stream FIFA World Cup, NY Post reports",
+   "lead": "La piattaforma di streaming Netflix ha conquistato i diritti esclusivi per la trasmissione negli Stati Uniti delle prossime due edizioni della Coppa del Mondo di calcio maschile, in programma nel 2030 e nel 2034. Secondo le indiscrezioni di stampa, il servizio avrebbe offerto una cifra record pari a quattro miliardi di dollari per assicurarsi la programmazione sportiva. La perdita dei diritti televisivi rappresenta un duro colpo per Fox Sports, partner storico della FIFA per il mercato statunitense.",
+   "more": [
+    "I colossi dello streaming globale stanno investendo somme sempre maggiori nell'acquisizione di eventi sportivi dal vivo per attirare nuovi abbonati e competere direttamente con le reti televisive tradizionali."
+   ],
+   "fonti": [
+    {
+     "n": "CNA",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.channelnewsasia.com/sport/netflix-wins-us-rights-stream-fifa-world-cup-ny-post-reports-6711181",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-12T01:40+08:00"
+    },
+    {
+     "n": "The Guardian",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.theguardian.com/football/2026/dec/11/netflix-wins-exclusive-us-broadcast-rights-for-2030-and-2034-world-cups",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-11T17:49+00:00"
+    },
+    {
+     "n": "Gulf News",
+     "p": "XX",
+     "c": "Dubai",
+     "u": "https://gulfnews.com/entertainment/tv/netflix-wins-us-broadcasting-rights-for-2030-2034-fifa-world-cups-1.500780714",
+     "angolo": "",
+     "atlas": "United Arab Emirates",
+     "t": "2026-12-11T21:47+04:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "zce2e3723",
+   "sez": "mondo",
+   "titolo": "Germania, Klingbeil non si ricandiderà alla guida della SPD al congresso di gennaio",
+   "orig": "Klingbeil kandidiert nicht wieder als SPD-Chef",
+   "lead": "Il vicecancelliere e ministro delle Finanze tedesco Lars Klingbeil ha annunciato che non si ricandiderà alla presidenza della SPD al congresso federale previsto per gennaio. Klingbeil ha spiegato di aver maturato la decisione dopo un'attenta riflessione, prendendo atto delle resistenze interne al partito. La scelta apre il dibattito su chi affiancherà Manuela Schwesig al vertice della leadership condivisa dei socialdemocratici, mentre l'ex segretario Kevin Kühnert ha commentato che i soli cambi di persona non basteranno a recuperare consensi.",
+   "more": [
+    "La SPD adotta tradizionalmente una leadership duale composta da un uomo e una donna, una struttura pensata per garantire equilibrio interno tra le diverse correnti e pari rappresentanza di genere."
+   ],
+   "fonti": [
+    {
+     "n": "Tagesschau",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.tagesschau.de/inland/klingbeil-spd-vorsitz-100.html",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-11T19:45+01:00"
+    },
+    {
+     "n": "Tagesschau",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.tagesschau.de/inland/spd-kuehnert-interview-100.html",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-11T17:43+01:00"
+    },
+    {
+     "n": "Süddeutsche Zeitung",
+     "p": "DE",
+     "c": "Monaco",
+     "u": "https://www.sueddeutsche.de/politik/spd-parteivorsitz-lars-klingbeil-verzicht-li.3594942",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-11T18:21+00:00"
+    },
+    {
+     "n": "ORF",
+     "p": "XX",
+     "c": "Vienna",
+     "u": "https://orf.at/stories/3450777/",
+     "angolo": "",
+     "atlas": "Austria",
+     "t": "2026-12-11T17:22+01:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "zc42bf48a",
+   "sez": "mondo",
+   "titolo": "Entra in vigore negli Stati Uniti il divieto federale sui prodotti derivati dalla canapa",
+   "orig": "What to know about the new US ban on popular hemp products",
+   "lead": "Un nuovo divieto federale imposto dalle autorità degli Stati Uniti ha ordinato il ritiro dal commercio di caramelle gommose, bevande e dispositivi per lo svapo contenenti derivati della canapa. La misura restrittiva è entrata immediatamente in vigore su scala nazionale e riguarda preparati largamente diffusi tra i consumatori. Il provvedimento rischia di destabilizzare un settore produttivo e commerciale il cui valore complessivo sul mercato interno è stimato in circa trenta miliardi di dollari.",
+   "more": [
+    "Negli ultimi anni molti derivati della canapa contenenti composti psicoattivi minori sono stati venduti liberamente negli Stati Uniti, spingendo le agenzie sanitarie a chiedere controlli più severi sui potenziali rischi per la salute."
+   ],
+   "fonti": [
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-11T16:54+00:00"
+    },
+    {
+     "n": "Breaking Belize News",
+     "p": "XX",
+     "c": "Belmopan",
+     "u": "https://www.breakingbelizenews.com/2026/12/11/international-news-new-us-federal-ban-targets-popular-hemp-gummies-drinks-and-vapes/",
+     "angolo": "",
+     "atlas": "Belize",
+     "t": "2026-12-11T17:26+00:00"
+    },
+    {
+     "n": "PBS NewsHour",
+     "p": "US",
+     "c": "Arlington",
+     "u": "https://www.pbs.org/newshour/economy/hemp-industry-calls-ban-thats-taking-effect-devastating-as-hope-dims-for-a-last-minute-deal",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-11T13:46-05:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "ze27dce94",
+   "sez": "mondo",
+   "titolo": "Il vicecancelliere tedesco Klingbeil lascia la presidenza della SPD ma resta al governo",
+   "orig": "Germany: Vice Chancellor Klingbeil to step down as SPD chief",
+   "lead": "Lars Klingbeil lascerà la copresidenza del Partito Socialdemocratico tedesco e non cercherà un nuovo mandato durante il congresso straordinario convocato per gennaio. L'esponente politico ha tuttavia confermato l'intenzione di rimanere in carica nelle sue attuali funzioni di vicecancelliere e ministro delle Finanze. La decisione apre la strada a un riassetto completo della leadership all'interno del partito di centrosinistra, partner di minoranza nella coalizione guidata dal cancelliere Friedrich Merz.",
+   "more": [
+    "Le dimissioni dei leader di partito in Germania non comportano automaticamente l'uscita dall'esecutivo, permettendo ai ministri di proseguire l'attività governativa concentrandosi sui dossier ministeriali."
+   ],
+   "fonti": [
+    {
+     "n": "Deutsche Welle",
+     "p": "DE",
+     "c": "Bonn",
+     "u": "https://www.dw.com/en/germany-vice-chancellor-klingbeil-to-step-down-as-spd-chief/a-80204626",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-11T16:41+00:00"
+    },
+    {
+     "n": "The Straits Times",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.straitstimes.com/world/europe/german-vice-chancellor-klingbeil-wont-seek-re-election-as-spd-head",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-12T00:43+08:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "za605dbf9",
+   "sez": "mondo",
+   "titolo": "L'Iran dispone nuove chiusure per fronteggiare la penuria di gas e i casi di influenza",
+   "orig": "Iran announces second shutdown on Saturday to face gas shortages, flu spread",
+   "lead": "Le autorità iraniane hanno decretato una seconda giornata di chiusura delle attività pubbliche per la giornata di sabato a causa della grave carenza di gas per il riscaldamento e della rapida diffusione dell'influenza. Gli uffici governativi e gli istituti scolastici sono stati chiusi in diverse aree del Paese, con la didattica che proseguirà a distanza fino al 21 dicembre. Le misure restrittive hanno tuttavia suscitato le contestazioni di studenti universitari che manifestano contro la sospensione delle lezioni in presenza.",
+   "more": [
+    "Nonostante l'Iran sia tra i maggiori detentori di riserve di idrocarburi al mondo, l'obsolescenza delle infrastrutture e l'elevata domanda domestica provocano cicliche carenze nella distribuzione invernale del gas."
+   ],
+   "fonti": [
+    {
+     "n": "CNA",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.channelnewsasia.com/world/iran-shutdown-gas-oil-shortage-influenza-flu-schools-6711226",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-12T02:31+08:00"
+    },
+    {
+     "n": "Sky News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://news.sky.com/story/iran-government-and-schools-shutdown-over-gas-shortage-and-flu-outbreak-13621810",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-09T08:58+00:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "zc53c050a",
+   "sez": "dibattito",
+   "titolo": "La Polonia vieta la vendita notturna di alcolici: il dibattito sulle misure anti-dipendenza",
+   "orig": "Poland bans nighttime sale of alcohol",
+   "lead": "In Polonia il presidente Karol Nawrocki e le forze politiche hanno approvato una legge che vieta la vendita notturna di alcolici nei negozi e proibisce qualsiasi forma di pubblicità per queste bevande. Secondo le autorità, il provvedimento si è reso necessario per contrastare l'alcolismo, che riguarda circa 900.000 persone su una popolazione complessiva di 37 milioni di abitanti. La misura, che entrerà in vigore a partire dal 2027, ha ottenuto un ampio sostegno trasversale tra maggioranza e opposizione parlamentare.",
+   "more": [
+    "L'introduzione di limiti orari alla vendita al dettaglio di bevande alcoliche è uno strumento di sanità pubblica adottato in diversi Stati europei per ridurre il consumo problematico, gli incidenti stradali e gli episodi di violenza notturna."
+   ],
+   "fonti": [
+    {
+     "n": "CNA",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.channelnewsasia.com/world/poland-alcohol-ban-sale-night-law-nawrocki-6711176",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-12T02:01+08:00"
+    },
+    {
+     "n": "Notes from Poland",
+     "p": "XX",
+     "c": "Varsavia",
+     "u": "https://notesfrompoland.com/2026/12/11/poland-bans-nighttime-alcohol-sales-in-shops-and-all-forms-of-alcohol-advertising/",
+     "angolo": "",
+     "atlas": "Poland",
+     "t": "2026-12-11T14:20+00:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "z4fd9eac3",
+   "sez": "mondo",
+   "titolo": "Migrazione irregolare, il governo del Senegal convoca un tavolo per una risposta nazionale",
+   "orig": "Migration irrégulière : le gouvernement appelle à une mobilisation nationale",
+   "lead": "Il governo del Senegal ha convocato un consiglio interministeriale allargato ai rappresentanti della società civile per definire una risposta comune contro la migrazione irregolare. Durante la riunione dell'11 dicembre 2026, l'esecutivo ha evidenziato l'urgenza di rafforzare la prevenzione, intensificare il contrasto alle reti dei trafficanti e sviluppare concrete opportunità socioeconomiche per trattenere i giovani nel Paese, promuovendo una mobilitazione nazionale di tutte le istituzioni. Lo riferisce Le Soleil.",
+   "more": [
+    "Le rotte migratorie atlantiche verso le Isole Canarie registrano un'intensa attività dalle coste senegalesi, spingendo le autorità di Dakar ad attuare piani di sviluppo economico giovanile oltre al pattugliamento marittimo."
+   ],
+   "fonti": [
+    {
+     "n": "Le Soleil",
+     "p": "XX",
+     "c": "Dakar",
+     "u": "https://lesoleil.sn/actualites/societe-fait-divers/migration-irreguliere-le-gouvernement-appelle-a-une-mobilisation-nationale/",
+     "angolo": "",
+     "atlas": "Senegal",
+     "t": "2026-12-11T17:08+00:00"
+    },
+    {
+     "n": "Radio Ndeke Luka",
+     "p": "XX",
+     "c": "Bangui",
+     "u": "https://www.radiondekeluka.org/109652-dossier-du-jour-la-plateforme-nationale-des-gestionnaires-de-conflits-appelle-a-privilegier-le-dialogue",
+     "angolo": "",
+     "atlas": "Central African Rep.",
+     "t": "2026-12-11T12:51+00:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "z8a73311d",
+   "sez": "cultura",
+   "titolo": "Francia, nel 2027 sarà riesumato il femore di Guglielmo il Conquistatore per il millenario",
+   "orig": "William the Conqueror’s thigh bone to be unearthed for his 1,000th birthday",
+   "lead": "La Francia ha annunciato che nel 2027 riesumerà i resti di Guglielmo il Conquistatore conservati nell'Abbaye-aux-Hommes di Caen per celebrare il millenario della nascita del sovrano. Dell'antico duca di Normandia e primo re normanno d'Inghilterra è sopravvissuto soltanto un femore, collocato sotto una lastra di pietra. Il medico legale Philippe Charlier condurrà esami forensi per ricavare dati biologici storici, tra cui il colore originario degli occhi, della pelle e dei capelli del monarca che attraversò la Manica nel 1066.",
+   "more": [
+    "Guglielmo I guidò l'invasione normanna dell'Inghilterra sconfiggendo re Aroldo nella storica battaglia di Hastings del 1066, trasformando in modo duraturo le istituzioni, la lingua e la società britanniche."
+   ],
+   "fonti": [
+    {
+     "n": "The Guardian",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.theguardian.com/uk-news/2026/dec/11/william-conqueror-thigh-bone-unearthed-1000th-birthday",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-11T17:51+00:00"
+    },
+    {
+     "n": "The Straits Times",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.straitstimes.com/world/europe/france-to-exhume-remains-of-william-the-conqueror-in-2027",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-12T00:37+08:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "z8b11e975",
+   "sez": "viaggi",
+   "titolo": "L'Egitto lancia i taxi aerei privati per collegare Il Cairo alle mete turistiche",
+   "orig": "Flying above gridlock: Egypt’s air taxi routes and full fare list",
+   "lead": "I servizi di aerotaxi in Egitto hanno aperto nuove rotte per superare la congestione del traffico stradale, collegando l'area della Grande Cairo con le principali destinazioni turistiche del Paese. La rete di trasporto aereo privato ha reso noto il proprio piano tariffario per i collegamenti verso la Costa Nord, Hurghada, Luxor, Sharm el-Sheikh, Santa Caterina e l'oasi di Siwa, ampliando l'offerta di mobilità veloce per i visitatori tra le diverse province. Lo riferisce Egypt Independent.",
+   "more": [
+    "Il miglioramento della mobilità tra le attrazioni storiche e balneari rappresenta un tassello cruciale per l'industria turistica egiziana, spesso rallentata dalle grandi distanze e dal traffico autostradale."
+   ],
+   "fonti": [
+    {
+     "n": "Egypt Independent",
+     "p": "XX",
+     "c": "Il Cairo",
+     "u": "https://www.egyptindependent.com/flying-above-gridlock-egypts-air-taxi-routes-and-full-fare-list/",
+     "angolo": "",
+     "atlas": "Egypt",
+     "t": "2026-12-11T10:14+00:00"
+    },
+    {
+     "n": "Dominica News Online",
+     "p": "XX",
+     "c": "Roseau",
+     "u": "https://dominicanewsonline.com/news/announcements/full-list-of-polling-stations-easy-to-use-pollfinder-app/",
+     "angolo": "",
+     "atlas": "Dominica",
+     "t": "2026-12-11T16:44+00:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "z6b417150",
+   "sez": "mondo",
+   "titolo": "La retorica della Lunga Marcia di Xi Jinping per rafforzare l'identità rivoluzionaria in Cina",
+   "orig": "La «Longue Marche» du président chinois Xi Jinping dans les pas de Mao Tsé-toung pour «transmettre le gène rouge»",
+   "lead": "Il presidente cinese Xi Jinping ha richiamato l'epopea rivoluzionaria di Mao Zedong e la memoria della Lunga Marcia per consolidare il proprio potere e trasmettere i valori fondativi del Partito Comunista alle nuove generazioni. In una fase segnata dal rallentamento economico della Cina, il vertice di Pechino insiste sul rigore ideale e sulla frugalità ideologica, modelli che si confrontano tuttavia con le aspettative di benessere e con le aspirazioni moderne dei giovani cinesi. Lo riferisce Le Figaro.",
+   "more": [
+    "La Lunga Marcia del 1934-1935 è il mito fondativo del Partito Comunista Cinese, utilizzato storicamente dalla dirigenza di Pechino per richiamare il popolo alla resilienza nei momenti di transizione economica."
+   ],
+   "fonti": [
+    {
+     "n": "Le Figaro",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lefigaro.fr/international/la-longue-marche-du-president-chinois-xi-jinping-dans-les-pas-de-mao-tse-toung-pour-transmettre-le-gene-rouge-20261211",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-11T19:32+01:00"
+    },
+    {
+     "n": "La Nouvelle Tribune",
+     "p": "XX",
+     "c": "Cotonou",
+     "u": "https://lanouvelletribune.info/2026/12/dedollarisation-le-bresil-franchit-un-cap-en-empruntant-en-yuan-sur-le-marche-chinois/",
+     "angolo": "",
+     "atlas": "Benin",
+     "t": "2026-12-11T00:37+00:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "zeafbb559",
+   "sez": "sport",
+   "titolo": "Mondiali di hockey su ghiaccio: il governo tedesco chiede l'esclusione della Russia",
+   "orig": "Eishockey-WM: Bundesregierung fordert Russland-Ausschluss",
+   "lead": "Il governo federale tedesco ha chiesto formalmente di vietare la partecipazione della Russia ai Mondiali di hockey su ghiaccio in programma a maggio in Germania. La controversia attorno alla presenza degli atleti russi supera la sfera agonistica e si inserisce nelle più ampie misure di pressione diplomatica internazionali. Un nuovo pacchetto di sanzioni dell'Unione Europea potrebbe fornire a breve un quadro normativo definitivo per definire la questione prima dell'avvio del torneo. Lo riferisce Der Spiegel.",
+   "more": [
+    "Dall'inizio dell'invasione dell'Ucraina, la federazione internazionale di hockey su ghiaccio e numerosi governi europei hanno sospeso le rappresentative nazionali russe dalle principali competizioni sportive ufficiali."
+   ],
+   "fonti": [
+    {
+     "n": "Der Spiegel",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.spiegel.de/sport/eishockey/eishockey-wm-bundesregierung-fordert-russland-ausschluss-a-701d0814-c9a9-4d4f-a729-d6d2718a1674#ref=rss",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-11T18:49+01:00"
+    },
+    {
+     "n": "Der Standard",
+     "p": "XX",
+     "c": "Vienna",
+     "u": "https://www.derstandard.at/story/3000000353488/unbezahlte-motoren-chinesischer-waffenhaendler-fordert-millionen-von-russland?ref=rss",
+     "angolo": "",
+     "atlas": "Austria",
+     "t": "2026-12-11T10:00+00:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "zebda95a1",
+   "sez": "economia",
+   "titolo": "Il governo portoghese apre al dialogo con l'opposizione sull'offerta di Lufthansa per TAP",
+   "orig": "Governo prepara diálogo com oposição sobre negócio com Lufthansa, mas não fixa calendário",
+   "lead": "Il governo del Portogallo intende avviare un confronto con i partiti di opposizione per raccogliere sostegno attorno alla proposta formulata dal gruppo Lufthansa per acquisire la totalità della compagnia di bandiera TAP. L'esecutivo non ha tuttavia fissato un calendario preciso per le consultazioni parlamentari, pur avvertendo che l'offerta avanzata dalla compagnia aerea tedesca ha una scadenza prestabilita e richiede decisioni tempestive. Lo riferisce Público.",
+   "more": [
+    "La privatizzazione del vettore aereo TAP è un tema centrale nel dibattito politico ed economico portoghese, legato a ingenti aiuti pubblici ricevuti negli anni scorsi per la ristrutturazione aziendale."
+   ],
+   "fonti": [
+    {
+     "n": "Público",
+     "p": "XX",
+     "c": "Lisbona",
+     "u": "https://www.publico.pt/2026/12/11/politica/noticia/governo-prepara-dialogo-oposicao-negocio-lufthansa-nao-fixa-calendario-2198025",
+     "angolo": "",
+     "atlas": "Portugal",
+     "t": "2026-12-11T17:31+00:00"
+    },
+    {
+     "n": "Clarín",
+     "p": "XX",
+     "c": "Buenos Aires",
+     "u": "https://www.clarin.com/cultura/fotografa-adriana-lestido-dialogo-mirada-amor-escritora-josefina-licitra_0_wpuUyx9eLJ.html",
+     "angolo": "",
+     "atlas": "Argentina",
+     "t": "2026-12-11T17:55+00:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "zd9748757",
+   "sez": "mondo",
+   "titolo": "Il Flamengo ingaggia Joaquín Papa come nuovo allenatore",
+   "orig": "Flamengo oficializa a Joaquín Papa como su nuevo entrenador: firma contrato por dos temporadas",
+   "lead": "Il Flamengo ha ufficializzato l'ingaggio dell'uruguaiano Joaquín Papa come nuovo allenatore della squadra, con un contratto biennale. Il club brasiliano seguiva il tecnico da due anni, ritenendo le sue idee di gioco perfettamente allineate con l'identità societaria. Papa, quarantenne, assume la guida tecnica della formazione di Rio de Janeiro.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "El Universo",
+     "p": "XX",
+     "c": "Guayaquil",
+     "u": "https://eluniverso.com/deportes/futbol/flamengo-oficializa-a-joaquin-papa-como-su-nuevo-entrenador-firma-contrato-por-dos-temporadas-nota/",
+     "angolo": "",
+     "atlas": "Ecuador",
+     "t": "2026-12-11T18:19+00:00"
+    },
+    {
+     "n": "ABC Color",
+     "p": "XX",
+     "c": "Asunción",
+     "u": "https://www.abc.com.py/deportes/futbol/internacional/2026/12/11/el-uruguayo-joaquin-papa-es-el-nuevo-entrenador-de-flamengo/",
+     "angolo": "",
+     "atlas": "Paraguay",
+     "t": "2026-12-11T18:15+00:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "z50540d38",
+   "sez": "mondo",
+   "titolo": "Camerun, il governo contesta la candidatura di Kamto per le legislative",
+   "orig": "Législatives au Cameroun : le ministre de l’Administration territoriale saisit le Conseil constitutionnel contre la liste de Maurice Kamto",
+   "lead": "In Camerun, il ministro dell’Amministrazione territoriale Paul Atanga Nji ha presentato un ricorso al Consiglio costituzionale per annullare l’accettazione della lista del Movimento per la rinascita del Camerun guidata da Maurice Kamto nel collegio di Mfoundi, in vista delle elezioni legislative previste per il 7 febbraio 2027.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Tchadinfos",
+     "p": "XX",
+     "c": "N'Djamena",
+     "u": "https://tchadinfos.com/2026/12/11/legislatives-au-cameroun-le-ministre-de-ladministration-territoriale-saisit-le-conseil-constitutionnel-contre-la-liste-de-maurice-kamto/",
+     "angolo": "",
+     "atlas": "Chad",
+     "t": "2026-12-11T14:54+00:00"
+    },
+    {
+     "n": "Actu Cameroun",
+     "p": "XX",
+     "c": "Yaoundé",
+     "u": "https://actucameroun.com/2026/12/11/legislatives-2027-le-minat-reclame-le-rejet-de-la-liste-conduite-par-maurice-kamto-dans-le-mfoundi/",
+     "angolo": "",
+     "atlas": "Cameroon",
+     "t": "2026-12-11T18:21+00:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "ze5292968",
+   "sez": "economia",
+   "titolo": "Nissan stanzia 1,4 miliardi di dollari per tre stabilimenti negli Stati Uniti",
+   "orig": "Japan's Nissan to invest $1.4 billion in three US auto plants",
+   "lead": "Il costruttore automobilistico giapponese Nissan investirà 1,4 miliardi di dollari per potenziare ed espandere le attività produttive in tre stabilimenti situati negli Stati Uniti. L'ingente piano mira a rafforzare la presenza industriale del gruppo nel mercato nordamericano, rinnovando le capacità di assemblaggio degli impianti coinvolti.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "CNA",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.channelnewsasia.com/business/japans-nissan-invest-14-billion-in-three-us-auto-plants-6711251",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-12T02:38+08:00"
+    },
+    {
+     "n": "Nikkei Asia",
+     "p": "XX",
+     "c": "Tokyo",
+     "u": "https://asia.nikkei.com/business/automobiles/nissan-to-invest-1.4bn-to-expand-production-in-3-us-plants",
+     "angolo": "",
+     "atlas": "Japan"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "zf731f2ce",
+   "sez": "mondo",
+   "titolo": "Mondiali femminili 2027, la Francia pesca Islanda, Giamaica e Camerun",
+   "orig": "🔴 Mondial 2027 : l'Islande, la Jamaïque et le Cameroun au menu des Bleues en phase de poules",
+   "lead": "Il sorteggio per la fase a gironi della decima edizione della Coppa del Mondo di calcio femminile del 2027 ha collocato la nazionale francese nello stesso gruppo con Islanda, Giamaica e Camerun. La composizione del girone delinea le prime sfide per le calciatrici transalpine nel torneo iridato.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/sports/20261211-mondial-2027-islande-jamaique-cameroun-football-feminin-bleues-bresil",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-11T17:47+00:00"
+    },
+    {
+     "n": "Actu Cameroun",
+     "p": "XX",
+     "c": "Yaoundé",
+     "u": "https://actucameroun.com/2026/12/11/mondial-feminin-2027-les-lionnes-indomptables-fixees-sur-leurs-adversaires-ce-jour/",
+     "angolo": "",
+     "atlas": "Cameroon",
+     "t": "2026-12-11T16:09+00:00"
+    },
+    {
+     "n": "CBC News",
+     "p": "XX",
+     "c": "Toronto",
+     "u": "https://www.cbc.ca/sports/soccer/soccer-women-s-world-cup-draw-9.7457323?cmp=rss",
+     "angolo": "",
+     "atlas": "Canada",
+     "t": "2026-12-11T12:40-05:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "z8d8641cd",
+   "sez": "mondo",
+   "titolo": "Stretto di Hormuz, traffico navale ridotto dell'80% per il blocco",
+   "orig": "Strait of Hormuz crisis: US redirects 170 ships as blockade of Iran continues",
+   "lead": "La crisi nello stretto di Hormuz prosegue tra le misure di blocco contro l'Iran: gli Stati Uniti hanno deviato centosettanta navi, mentre il traffico marittimo nel corridoio strategico rimane inferiore dell'ottanta per cento rispetto ai livelli precedenti al conflitto, con appena centosessantuno transiti monitorati nell'ultima settimana.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Gulf News",
+     "p": "XX",
+     "c": "Dubai",
+     "u": "https://gulfnews.com/world/mena/strait-of-hormuz-crisis-us-redirects-170-ships-as-blockade-of-iran-continues-1.500780736",
+     "angolo": "",
+     "atlas": "United Arab Emirates",
+     "t": "2026-12-11T22:13+04:00"
+    },
+    {
+     "n": "Tehran Times",
+     "p": "XX",
+     "c": "Teheran",
+     "u": "https://www.tehrantimes.com/news/533048/UKMTO-Strait-of-Hormuz-traffic-remains-80-below-pre-conflict",
+     "angolo": "",
+     "atlas": "Iran",
+     "t": "2026-12-11T17:16+00:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "z06b6a34b",
+   "sez": "mondo",
+   "titolo": "Kenya, l'ex presidente Kenyatta esorta a sostenere Matiang'i contro Ruto",
+   "orig": "Uhuru to Kenyans: Take Ruto's handouts but vote for Matiang'i",
+   "lead": "L’ex presidente keniota Uhuru Kenyatta ha invitato i cittadini ad accettare gli aiuti economici distribuiti dal presidente William Ruto ma a votare per Fred Matiang'i, sollecitando gli elettori a respingere quelle che ha definito promesse vuote in vista delle future elezioni presidenziali previste per l'agosto del 2027.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Daily Nation",
+     "p": "XX",
+     "c": "Nairobi",
+     "u": "https://nation.africa/kenya/news/politics/uhuru-to-kenyans-take-ruto-s-handouts-but-vote-for-matiang-i-11247338",
+     "angolo": "",
+     "atlas": "Kenya",
+     "t": "2026-12-11T16:54+00:00"
+    },
+    {
+     "n": "Citizen Digital",
+     "p": "XX",
+     "c": "Nairobi",
+     "u": "https://citizen.digital/article/take-the-money-but-vote-wisely-uhuru-tells-kenyans-as-he-urges-ruto-to-make-realistic-promises-n395511",
+     "angolo": "",
+     "atlas": "Kenya",
+     "t": "2026-12-11T18:25+00:00"
+    },
+    {
+     "n": "The Standard (Kenya)",
+     "p": "XX",
+     "c": "Nairobi",
+     "u": "https://www.standardmedia.co.ke/article/2001564112/uhuru-returns-to-gusii-to-rally-jubilee-support-behind-matiang-i",
+     "angolo": "",
+     "atlas": "Kenya",
+     "t": "2026-12-11T20:46+03:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "zdefdd553",
+   "sez": "prima",
+   "titolo": "Bolivia, il Senato approva la legge per l'elezione del procuratore generale",
+   "orig": "Senado aprueba en grande proyecto de ley para elegir al Fiscal General del Estado",
+   "lead": "La Camera dei Senatori della Bolivia ha approvato in prima lettura e all'unanimità il progetto di legge quadro per disciplinare la selezione e designazione del nuovo procuratore generale dello Stato. Parallelamente, il Parlamento bicamerale ha istituito una commissione mista di tredici membri incaricata di elaborare una legge ad hoc.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Brújula Digital",
+     "p": "XX",
+     "c": "La Paz",
+     "u": "https://brujuladigital.net/politica/senado-aprueba-en-grande-proyecto-de-ley-para-elegir-al-fiscal-general-del-estado",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-11T13:46-04:00"
+    },
+    {
+     "n": "El Deber",
+     "p": "XX",
+     "c": "Santa Cruz",
+     "u": "https://eldeber.com.bo/pais/legislativo-conforma-comision-mixta-acuerda-aprobar-ley-corta-elegir-fiscal-general_1797007618",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-11T16:46+00:00"
+    },
+    {
+     "n": "Opinión (Bolivia)",
+     "p": "XX",
+     "c": "La Paz",
+     "u": "https://www.opinion.com.bo/pais/senado-aprueba-grande-ley-marco-seleccion-designacion-fiscal-general/202612111442291000347.html",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-11T14:42-04:00"
+    },
+    {
+     "n": "Opinión (Bolivia)",
+     "p": "XX",
+     "c": "La Paz",
+     "u": "https://www.opinion.com.bo/pais/asamblea-instala-sesion-que-busca-conformar-comision-mixta-elegir-fiscal-general/202612111137441000332.html",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-11T11:37-04:00"
+    },
+    {
+     "n": "Brújula Digital",
+     "p": "XX",
+     "c": "La Paz",
+     "u": "https://brujuladigital.net/politica/legislativo-aprueba-resolucion-para-conformar-comision-que-elegira-al-fiscal-general",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-11T11:49-04:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/economy/2026/12/11/us-house-passes-a-5-year-farm-bill-with-rare-buy-in-from-both-parties",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-11T18:31+00:00"
+    },
+    {
+     "n": "PBS NewsHour",
+     "p": "US",
+     "c": "Arlington",
+     "u": "https://www.pbs.org/newshour/politics/watch-live-house-passes-farm-bill-delaying-snap-cost-sharing-mandate-for-states",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-11T12:49-05:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera",
+   "sez_prima": "mondo",
+   "riempimento": true
+  },
+  {
+   "id": "z5cb10c6e",
+   "sez": "mondo",
+   "titolo": "Guinea, la commissione elettorale mette in guardia contro la compravendita di voti",
+   "orig": "Sénatoriales du 20 décembre: la DGE met en garde contre l’achat de voix et brandit la menace judiciaire (Communiqué)",
+   "lead": "A nove giorni dalle elezioni senatoriali del 20 dicembre 2026, la Direzione generale delle elezioni della Guinea ha lanciato un avvertimento ufficiale contro i tentativi di compravendita di voti e altre forme di corruzione elettorale, minacciando sanzioni giudiziarie per garantire la trasparenza e la credibilità delle urne.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Mosaïque Guinée",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://mosaiqueguinee.com/2026/12/senatoriales-du-20-decembre-la-dge-met-en-garde-contre-lachat-de-voix-et-brandit-la-menace-judiciaire-communique/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-11T18:34+00:00"
+    },
+    {
+     "n": "Guinée News",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://guineenews.org/2026/12/11/senatoriales-2026-la-dge-met-en-garde-contre-les-tentatives-dachat-de-voix-et-de-conscience-communique/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-11T17:18+00:00"
+    },
+    {
+     "n": "Africaguinee",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://www.africaguinee.com/senatoriales-du-20-decembre-la-dge-met-en-garde-contre-la-corruption-electorale-a-neuf-jours-du-vote/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-11T17:10+00:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "zc6f2c79b",
+   "sez": "mondo",
+   "titolo": "Nigeria, il vicepresidente Shettima richiama la classe politica alla responsabilità",
+   "orig": "Power is temporary, Shettima tells Nigerian leaders at NIPSS",
+   "lead": "Durante la cerimonia di diploma del NIPSS a Kuru, il vicepresidente nigeriano Kashim Shettima ha ricordato ai leader politici che il potere è temporaneo, invitandoli a promuovere la giustizia e l'unità nazionale. Shettima ha inoltre sollecitato elezioni pacifiche, tolleranti e credibili in vista del voto del 2027.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Premium Times",
+     "p": "XX",
+     "c": "Abuja",
+     "u": "https://www.premiumtimesng.com/news/top-news/931808-power-is-temporary-shettima-tells-nigerian-leaders-at-nipss.html",
+     "angolo": "",
+     "atlas": "Nigeria",
+     "t": "2026-12-11T17:20+00:00"
+    },
+    {
+     "n": "The Punch",
+     "p": "XX",
+     "c": "Lagos",
+     "u": "https://punchng.com/2027-shettima-tasks-political-leaders-on-peaceful-credible-elections/?utm_source=rss.punchng.com&utm_medium=web",
+     "angolo": "",
+     "atlas": "Nigeria"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "ze91eee67",
+   "sez": "economia",
+   "titolo": "Olanda, il Limburgo blocca l'acquisizione dell'aeroporto di Maastricht da parte di Schiphol",
+   "orig": "Geen Schipholdeal voor noodlijdend Maastricht Aachen Airport, Limburg tegen overname",
+   "lead": "Il parlamento provinciale del Limburgo ha respinto con ventotto voti contrari su quarantasei la proposta del gruppo Schiphol di raddoppiare la propria quota dal quaranta all'ottanta per cento nell'aeroporto di Maastricht Aachen. La provincia olandese manterrà così la proprietà della quota di maggioranza pari al sessanta per cento.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "NOS",
+     "p": "XX",
+     "c": "Hilversum",
+     "u": "https://nos.nl/l/2643405",
+     "angolo": "",
+     "atlas": "Netherlands",
+     "t": "2026-12-11T19:57+01:00"
+    },
+    {
+     "n": "NRC",
+     "p": "XX",
+     "c": "Rotterdam",
+     "u": "https://www.nrc.nl/nieuws/2026/12/11/toekomst-van-vliegveld-maastricht-500w-a4943637",
+     "angolo": "",
+     "atlas": "Netherlands",
+     "t": "2026-12-11T19:21+01:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "zaec966c7",
+   "sez": "ambiente",
+   "titolo": "Paesi Bassi, Terneuzen scelta per la costruzione di nuove centrali nucleari",
+   "orig": "Knoop doorgehakt, maar nog veel praktische vragen over bouw kerncentrales in Terneuzen",
+   "lead": "Il governo dei Paesi Bassi ha designato ufficialmente Terneuzen come sito preferito per la costruzione di due nuove grandi centrali nucleari, la cui ultimazione è prevista non prima della fine degli anni Trenta. Restano tuttavia da chiarire diversi aspetti pratici, tra cui l'effettiva capacità di allacciamento alla rete elettrica nazionale.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "NOS",
+     "p": "XX",
+     "c": "Hilversum",
+     "u": "https://nos.nl/l/2643384",
+     "angolo": "",
+     "atlas": "Netherlands",
+     "t": "2026-12-11T18:38+01:00"
+    },
+    {
+     "n": "NRC",
+     "p": "XX",
+     "c": "Rotterdam",
+     "u": "https://www.nrc.nl/nieuws/2026/12/11/kabinet-kiest-terneuzen-maar-of-daar-een-of-twee-kerncentrales-komen-is-nog-onduidelijk-a4943400",
+     "angolo": "",
+     "atlas": "Netherlands",
+     "t": "2026-12-11T17:41+01:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "zde3a0cbb",
+   "sez": "economia",
+   "titolo": "La holding proprietaria di Lego sale al 100% di Merlin Entertainments",
+   "orig": "La famiglia della Lego si compra tutta Legoland, Gardaland e il London Eye",
+   "lead": "Kirkbi, la finanziaria della famiglia proprietaria del gruppo Lego, ha acquisito il controllo totale del gruppo britannico di parchi a tema Merlin Entertainments, salendo al cento per cento. L'operazione comprende attrazioni internazionali di primo piano come Legoland, Gardaland, il Madame Tussauds e la ruota panoramica London Eye.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/sito/notizie/economia/2026/12/11/la-famiglia-della-lego-si-compra-tutta-legoland-gardaland-e-il-london-eye_967dbf13-1c11-44ea-bdb4-7823536093ef.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-11T18:21+01:00"
+    },
+    {
+     "n": "la Repubblica – Economia",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/economia/2026/12/11/news/lego_legoland_gardaland_e_madame_tussauds-425789173/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-11T19:38+01:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "zde68adc8",
+   "sez": "italia",
+   "titolo": "Elezioni Figc, la Lega Dilettanti sostiene Galliani nella corsa alla presidenza",
+   "orig": "Lo scatto di Galliani: ha l'appoggio dei Dilettanti, presidenza Figc più vicina. Malagò indietro",
+   "lead": "In vista delle elezioni per la presidenza della Federazione Italiana Giuoco Calcio del 14 dicembre, Adriano Galliani incassa il decisivo sostegno della Lega Nazionale Dilettanti, che esprime il trentaquattro per cento dei voti assembleari. La convergenza rende Galliani il favorito nella contesa elettorale contro il rivale Giovanni Malagò.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/sport/calcio/2026/12/11/news/galliani_malago_presidenza_figc_abete-425788993/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-11T17:47+00:00"
+    },
+    {
+     "n": "Il Fatto Quotidiano",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ilfattoquotidiano.it/2026/12/11/elezioni-figc-galliani-dilettanti-favorito-contro-malago/8600192/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-11T17:43+00:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "za7ef1ba8",
+   "sez": "mondo",
+   "titolo": "Sanzioni al Venezuela, Madrid chiede all'Ue di rinviare il voto dopo lo scontro interno",
+   "orig": "El Gobierno pide que se posponga la votación europea sobre las sanciones a dirigentes venezolanos tras el choque con el PP",
+   "lead": "Il governo spagnolo ha chiesto il rinvio della votazione dell'Unione Europea sull'eventuale revoca delle sanzioni contro i vertici venezuelani, inclusa Delcy Rodríguez, a seguito delle forti tensioni politiche interne con il Partito Popolare di Alberto Núñez Feijóo, fermamente contrario all'alleggerimento delle misure restrittive verso Caracas.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "El País",
+     "p": "XX",
+     "c": "Madrid",
+     "u": "https://elpais.com/espana/2026-12-11/feijoo-pide-a-sanchez-que-el-gobierno-en-funciones-se-oponga-al-levantamiento-de-sanciones-a-delcy-rodriguez.html",
+     "angolo": "",
+     "atlas": "Spain",
+     "t": "2026-12-11T17:16+00:00"
+    },
+    {
+     "n": "El País",
+     "p": "XX",
+     "c": "Madrid",
+     "u": "https://elpais.com/espana/elecciones-generales/2026-12-11/alvarez-de-toledo-presenta-las-credenciales-de-feijoo-en-el-exterior-un-giro-radical-respecto-a-sanchez.html",
+     "angolo": "",
+     "atlas": "Spain",
+     "t": "2026-12-11T04:30+00:00"
+    },
+    {
+     "n": "El Mundo",
+     "p": "XX",
+     "c": "Madrid",
+     "u": "https://www.elmundo.es/espana/2026/12/11/6b1be19ee85ece7e1f8b45a8.html",
+     "angolo": "",
+     "atlas": "Spain",
+     "t": "2026-12-11T17:42+01:00"
+    },
+    {
+     "n": "El Mundo",
+     "p": "XX",
+     "c": "Madrid",
+     "u": "https://www.elmundo.es/espana/2026/12/10/6b1ab8b1e85ece337e8b4590.html",
+     "angolo": "",
+     "atlas": "Spain",
+     "t": "2026-12-10T22:45+01:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "za685eb01",
+   "sez": "mondo",
+   "titolo": "Guinea, al via i lavori di ammodernamento dell'asse stradale Hamdallaye-Sonfonia",
+   "orig": "Conakry : les travaux de la route à 2×2 voies Hamdallaye-Sonfonia officiellement lancés",
+   "lead": "A Conakry, il governo della Guinea ha inaugurato formalmente i cantieri per la trasformazione in arteria a due corsie per senso di marcia dell’asse stradale tra Hamdallaye e Sonfonia. Con un investimento di oltre millecento miliardi di franchi guineani, l'intervento mira a decongestionare il traffico della capitale.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Mosaïque Guinée",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://mosaiqueguinee.com/2026/12/conakry-les-travaux-de-la-route-a-2x2-voies-hamdallaye-sonfonia-officiellement-lances/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-11T18:51+00:00"
+    },
+    {
+     "n": "Africaguinee",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://www.africaguinee.com/infrastructures-le-gouvernement-injecte-1-165-milliards-gnf-pour-desengorger-et-moderniser-laxe-hamdallaye-sonfonia/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-11T16:48+00:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "z29651511",
+   "sez": "mondo",
+   "titolo": "Eritrea, civili in fuga verso le montagne per evitare l'arruolamento forzato",
+   "orig": "Eritreans flee to the mountains as military call-up intensifies",
+   "lead": "In Eritrea un numero crescente di cittadini sta fuggendo verso le aree montuose per sottrarsi a un'intensa campagna di coscrizione militare obbligatoria condotta dal governo, che ha esteso la leva forzata a studenti e persone anziane fino a settant'anni. Lo riferisce BBC News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/cm894225d17zo",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-11T18:56+00:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "z6319280a",
+   "sez": "mondo",
+   "titolo": "Usa, l'ambasciatore israeliano Leiter verso le dimissioni con l'avvento di Eisenkot",
+   "orig": "Israel’s ambassador to the US to resign amid change of gov’t: Reports",
+   "lead": "L’ambasciatore israeliano negli Stati Uniti Yechiel Leiter, stretto alleato dell'ex capo di governo Benjamin Netanyahu, avrebbe rassegnato le proprie dimissioni indirizzandole al nuovo primo ministro Gadi Eisenkot, in conseguenza del recente cambio di esecutivo avvenuto a Gerusalemme. Lo riferisce Al Jazeera.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2026/12/11/israels-ambassador-to-the-us-to-resign-amid-change-of-govt-reports",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-11T18:23+00:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "z8982ec19",
+   "sez": "economia",
+   "titolo": "Rischio tagli e ustioni, richiamati oltre 31 milioni di frullatori Nutribullet",
+   "orig": "Dėl pavojaus nudegti ir įsipjauti atšaukiama daugiau kaip 31 mln. trintuvų „Nutribullet“",
+   "lead": "Oltre trentuno milioni e mezzo di frullatori Nutribullet per uso individuale sono stati richiamati dal mercato a causa di un grave difetto strutturale che può provocare un'eccessiva pressione interna, con conseguente distacco improvviso dei componenti e pericolo concreto di tagli e ustioni. Lo riferisce LRT.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "LRT",
+     "p": "XX",
+     "c": "Vilnius",
+     "u": "https://www.lrt.lt/naujienos/verslas/4/3141439/del-pavojaus-nudegti-ir-isipjauti-atsaukiama-daugiau-kaip-31-mln-trintuvu-nutribullet",
+     "angolo": "",
+     "atlas": "Lithuania",
+     "t": "2026-12-11T20:40+02:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "z45530669",
+   "sez": "mondo",
+   "titolo": "Nuova Zelanda: lascia il funzionario accusato di essere una minaccia alla sicurezza",
+   "orig": "Civil servant accused of being 'risk to national security' no longer employed by Public Service Commission",
+   "lead": "Il dipendente pubblico Yuan Zhao, noto come Jason, ha concluso il proprio rapporto di lavoro con la Public Service Commission della Nuova Zelanda dopo aver trascorso quattro anni sospeso con stipendio pieno per presunti rischi legati alla sicurezza nazionale dello Stato. Lo riferisce RNZ.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "RNZ",
+     "p": "XX",
+     "c": "Wellington",
+     "u": "https://www.rnz.co.nz/news/political/3168933/civil-servant-accused-of-being-risk-to-national-security-no-longer-employed-by-public-service-commission",
+     "angolo": "",
+     "atlas": "New Zealand",
+     "t": "2026-12-12T07:13+13:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "ze6d19d23",
+   "sez": "mondo",
+   "titolo": "Indonesia: think tank elogia la guida di Amran per le politiche di Prabowo",
+   "orig": "Amran's leadership could help Prabowo implement policies: CORE",
+   "lead": "Secondo le valutazioni del centro studi CORE, la solida leadership espressa dal vicepresidente indonesiano Andi Amran Sulaiman rappresenta un fattore determinante per sostenere e agevolare il presidente Prabowo Subianto nell'attuazione efficace delle principali politiche del governo in tutto l'arcipelago nazionale. Lo riferisce Antara News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Antara News",
+     "p": "XX",
+     "c": "Giacarta",
+     "u": "https://en.antaranews.com/news/449555/amrans-leadership-could-help-prabowo-implement-policies-core",
+     "angolo": "",
+     "atlas": "Indonesia",
+     "t": "2026-12-11T23:30+07:00"
+    },
+    {
+     "n": "Antara News",
+     "p": "XX",
+     "c": "Giacarta",
+     "u": "https://en.antaranews.com/news/449571/prabowo-targets-3000-mobile-dental-clinics-by-end-2027",
+     "angolo": "",
+     "atlas": "Indonesia",
+     "t": "2026-12-12T00:22+07:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "z99face10",
+   "sez": "mondo",
+   "titolo": "Grecia: il Consiglio di Stato esamina i ricorsi sulle università private",
+   "orig": "Ιδιωτικά Πανεπιστήμια: Εξάωρη συνεδρίαση της Ολομέλειας του ΣτΕ για υποθέσεις αδειοδότησης και πιστοποίησης σπουδών",
+   "lead": "L'assemblea plenaria del Consiglio di Stato greco ha tenuto una lunga udienza durata sei ore per discutere venti cause sull'autorizzazione e sul funzionamento degli atenei privati, casi sorti dopo il recente annullamento giudiziario dei permessi d'insediamento di vari istituti esteri. Lo riferisce ERT News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "ERT News",
+     "p": "XX",
+     "c": "Atene",
+     "u": "https://www.ertnews.gr/eidiseis/ellada/idiotika-panepistimia-eksaori-synedriasi-tis-olomeleias-tou-ste-gia-ypotheseis-adeiodotisis-kai-pistopoiisis-spoudon/",
+     "angolo": "",
+     "atlas": "Greece",
+     "t": "2026-12-11T18:45+00:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "z8ae90481",
+   "sez": "mondo",
+   "titolo": "Medio Oriente: CENTCOM ha deviato 170 navi dopo il blocco marittimo dell'Iran",
+   "orig": "Од воведувањето на поморската блокада на Иран, 170 бродови се пренасочени, соопшти Централната команда на американската војска",
+   "lead": "Il Comando Centrale delle forze armate degli Stati Uniti ha comunicato che centosettanta navi commerciali sono state deviate lungo rotte marittime protette a seguito dell'imposizione del blocco navale condotto dall'Iran nella regione mediorientale, per garantire la sicurezza della navigazione mercantile internazionale. Lo riferisce MIA (inglese).",
+   "more": [],
+   "fonti": [
+    {
+     "n": "MIA (inglese)",
+     "p": "XX",
+     "c": "Skopje",
+     "u": "https://mia.mk/story/%D0%BE%D0%B4-%D0%B2%D0%BE%D0%B2%D0%B5%D0%B4%D1%83%D0%B2%D0%B0%D1%9A%D0%B5%D1%82%D0%BE-%D0%BD%D0%B0-%D0%BF%D0%BE%D0%BC%D0%BE%D1%80%D1%81%D0%BA%D0%B0%D1%82%D0%B0-%D0%B1%D0%BB%D0%BE%D0%BA%D0%B0%D0%B4%D0%B0-%D0%BD%D0%B0-%D0%B8%D1%80%D0%B0%D0%BD-170-%D0%B1%D1%80%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8-%D1%81%D0%B5-%D0%BF%D1%80%D0%B5%D0%BD%D0%B0%D1%81%D0%BE%D1%87%D0%B5%D0%BD%D0%B8-%D1%81%D0%BE%D0%BE%D0%BF%D1%88%D1%82%D0%B8-%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D0%BD%D0%B0%D1%82%D0%B0-%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0-%D0%BD%D0%B0-%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%82%D0%B0-%D0%B2%D0%BE%D1%98%D1%81%D0%BA%D0%B0",
+     "angolo": "",
+     "atlas": "Macedonia",
+     "t": "2026-12-11T20:00+01:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "z7fd1dabb",
+   "sez": "mondo",
+   "titolo": "Moldavia: la presidente Sandu accetta le dimissioni del ministro della Difesa",
+   "orig": "The president has signed the decree accepting the defense minister’s resignation",
+   "lead": "La presidente della Moldavia Maia Sandu ha firmato il decreto ufficiale con cui ha accettato le dimissioni presentate dal ministro della Difesa Anatolie Nosatii, pubblicando il provvedimento sul portale della presidenza nella serata di venerdì per formalizzare il passaggio ai vertici militari. Lo riferisce IPN (inglese).",
+   "more": [],
+   "fonti": [
+    {
+     "n": "IPN (inglese)",
+     "p": "XX",
+     "c": "Chisinau",
+     "u": "https://ipn.md/en/the-president-has-signed-the-decree-accepting-the-defense-ministers-resignation/",
+     "angolo": "",
+     "atlas": "Moldova",
+     "t": "2026-12-11T16:28+00:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "zeabcc39f",
+   "sez": "mondo",
+   "titolo": "Armenia: i procuratori si oppongono alla liberazione di un oppositore",
+   "orig": "Armenian Prosecutors Oppose Amnesty For Jailed Oppositionist",
+   "lead": "La procura generale dell'Armenia ha formalizzato la propria ferma opposizione alla concessione dell'amnistia per l'ex sindaco di opposizione di una cittadina a sud di Erevan, arrestato nuovamente alla fine di novembre mentre si trovava in corsa per le prossime elezioni amministrative locali. Lo riferisce Azatutyun (inglese).",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Azatutyun (inglese)",
+     "p": "XX",
+     "c": "Erevan",
+     "u": "https://www.azatutyun.am/a/33918055.html",
+     "angolo": "",
+     "atlas": "Armenia",
+     "t": "2026-12-11T20:34+04:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "zb0c52cf9",
+   "sez": "mondo",
+   "titolo": "Vaticano: presentato il bilancio sui dieci anni di Amoris laetitia",
+   "orig": "Resoconto dell’Incontro su Amoris laetitia, \"accogliere tutti senza accogliere tutto\"",
+   "lead": "Il cardinale vicario Baldo Reina ha presentato a Roma il documento di sintesi del convegno convocato per il decennale dell'esortazione apostolica Amoris laetitia, incentrato sul principio di offrire piena accoglienza pastorale a tutte le famiglie senza rinunciare ai fondamenti dottrinali della Chiesa cattolica. Lo riferisce Vatican News (italiano).",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Vatican News (italiano)",
+     "p": "XX",
+     "c": "Città del Vaticano",
+     "u": "https://www.vaticannews.va/it/vaticano/news/2026-12/resoconto-incontro-amoris-laetitia-presentazione-reina.html",
+     "angolo": "",
+     "atlas": "Vatican",
+     "t": "2026-12-11T19:24+01:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "z2dbb0c69",
+   "sez": "mondo",
+   "titolo": "Armenia: ostacoli sui permessi di soggiorno per i russi con il nuovo portale",
+   "orig": "Russians Face Residency Hurdles in Armenia After Launch of New Migration Portal",
+   "lead": "I cittadini russi emigrati in Armenia per sottrarsi alle conseguenze dell'invasione dell'Ucraina stanno affrontando crescenti difficoltà burocratiche nell'ottenere i permessi di soggiorno, a causa dei malfunzionamenti e dei criteri introdotti con il recente lancio della piattaforma digitale statale per la migrazione. Lo riferisce Moscow Times.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Moscow Times",
+     "p": "XX",
+     "c": "Amsterdam (in esilio)",
+     "u": "https://www.themoscowtimes.com/2026/12/11/russians-face-residency-hurdles-in-armenia-after-launch-of-new-migration-portal-a812510",
+     "angolo": "",
+     "atlas": "Russia",
+     "t": "2026-12-11T16:51+00:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "z2046de06",
+   "sez": "mondo",
+   "titolo": "Inchiesta svela passaporti UE a cittadini russi tramite false identità ucraine",
+   "orig": "How Russians are using fake Ukrainian identities to get EU passports",
+   "lead": "Un'indagine giornalistica condotta da The Kyiv Independent ha portato alla luce una vasta rete di frodi in Romania che ha consentito a cittadini della Federazione Russa di ottenere documenti d'identità europei regolari sfruttando certificati di cittadinanza contraffatti e fittizie identità ucraine. Lo riferisce The Kyiv Independent.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "The Kyiv Independent",
+     "p": "XX",
+     "c": "Kyiv",
+     "u": "https://kyivindependent.com/how-russians-are-using-fake-ukrainian-identities-to-get-eu-passports/",
+     "angolo": "",
+     "atlas": "Ukraine",
+     "t": "2026-12-11T16:40+00:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "z526078a5",
+   "sez": "salute",
+   "titolo": "OMS: la spesa sanitaria dei Paesi ricchi supera di oltre 300 volte quella dei Paesi poveri",
+   "orig": "Rich countries spend over 300 times more on healthcare than poor countries – WHO",
+   "lead": "Un rapporto dell'Organizzazione Mondiale della Sanità ha rivelato che la spesa pubblica per la sanità nei Paesi industrializzati è oltre trecento volte superiore a quella dei Paesi a basso reddito, i quali non riescono a mobilitare risorse interne adeguate per finanziare i servizi sanitari essenziali. Lo riferisce Premium Times.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Premium Times",
+     "p": "XX",
+     "c": "Abuja",
+     "u": "https://www.premiumtimesng.com/health/health-news/931830-rich-countries-spend-over-300-times-more-on-healthcare-than-poor-countries-who.html",
+     "angolo": "",
+     "atlas": "Nigeria",
+     "t": "2026-12-11T18:50+00:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "zb2dc36f5",
+   "sez": "salute",
+   "titolo": "Nigeria: l'UNICEF ottiene fondi USA contro la malnutrizione infantile a Katsina",
+   "orig": "UNICEF secures US funds to treat malnourished children in Katsina",
+   "lead": "L'UNICEF ha ottenuto nuovi finanziamenti statunitensi per proseguire la cura dei bambini affetti da grave malnutrizione nello stato nigeriano di Katsina, dopo aver già destinato oltre nove milioni di dollari a interventi nutrizionali sul campo con tassi di guarigione che hanno raggiunto il 96 per cento. Lo riferisce Premium Times.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Premium Times",
+     "p": "XX",
+     "c": "Abuja",
+     "u": "https://www.premiumtimesng.com/news/top-news/931821-unicef-secures-us-funds-to-treat-malnourished-children-in-katsina.html",
+     "angolo": "",
+     "atlas": "Nigeria",
+     "t": "2026-12-11T17:12+00:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "z489dc080",
+   "sez": "mondo",
+   "titolo": "Iran: le guardie universitarie aggrediscono gli studenti in protesta a Teheran",
+   "orig": "حراست کوی دانشگاه، دانشجویان معترض به تعطیلی خوابگاه‌ها را مورد ضرب و جرح قرار داد",
+   "lead": "Le forze di sicurezza interne dell'Università di Teheran si sono scontrate con gli studenti che protestavano venerdì sera contro la chiusura improvvisa degli alloggi studenteschi, impedendo loro l'accesso al campus e aggredendo fisicamente diversi manifestanti durante il raduno. Lo riferisce Iran International.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Iran International",
+     "p": "XX",
+     "c": "Londra (in esilio)",
+     "u": "https://www.iranintl.com/202612116465",
+     "angolo": "",
+     "atlas": "Iran",
+     "t": "2026-12-11T18:08+00:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "z6cafc099",
+   "sez": "mondo",
+   "titolo": "Sudafrica: nomina del vertice anticorruzione Idac prioritaria per il 2027",
+   "orig": "PUBLIC PROSECUTIONS: New Idac boss in 2027? It is a priority says NPA boss Mothibi",
+   "lead": "Il capo della pubblica accusa del Sudafrica Andy Mothibi ha dichiarato che procedere alla nomina di un vertice permanente della Direzione investigativa contro la corruzione rappresenta un obiettivo prioritario per garantire stabilità istituzionale e trasparenza all'organismo a partire dall'inizio del nuovo anno. Lo riferisce Daily Maverick.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Daily Maverick",
+     "p": "XX",
+     "c": "Città del Capo",
+     "u": "https://www.dailymaverick.co.za/article/2026-12-11-new-idac-boss-in-2027-it-is-a-priority-says-npa-boss-mothibi/",
+     "angolo": "",
+     "atlas": "South Africa",
+     "t": "2026-12-11T17:55+00:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "zcdeecf7c",
+   "sez": "mondo",
+   "titolo": "Ungheria: ex sottosegretario di Fidesz contesta il rapporto dell'intelligence",
+   "orig": "Valótlanságot és félreértelmezéseket tartalmaz a titkosszolgálati jelentés a Fidesz volt nemzetbiztonsági államtitkára szerint",
+   "lead": "L'ex sottosegretario di Stato ungherese per la sicurezza nazionale e membro di Fidesz, Örs Farkas, ha respinto con forza i contenuti di un rapporto dei servizi segreti definendoli falsi e privi di corretto contesto, dichiarandosi pronto a chiarire ogni addebito davanti alla commissione parlamentare competente. Lo riferisce Telex English.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Telex English",
+     "p": "XX",
+     "c": "Budapest",
+     "u": "https://telex.hu/belfold/2026/12/11/farkas-ors-allamtitkar-alkotmanyvedelmi-hivatal-jelentes-magyar-peter-adatgyujtes",
+     "angolo": "",
+     "atlas": "Hungary",
+     "t": "2026-12-11T20:00+01:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "za1e8da59",
+   "sez": "economia",
+   "titolo": "Ungheria: negoziati ministeriali con i sindacati sugli aumenti agli insegnanti",
+   "orig": "A pedagógusok béremeléséről tárgyalt a minisztérium az érdekképviseletekkel",
+   "lead": "Il ministero dell'Istruzione ungherese ha avviato una sessione di trattative con i sindacati di categoria in merito all'aumento delle retribuzioni degli insegnanti, con la bozza di bilancio statale che fissa al momento un incremento del 5,5 per cento, suscettibile di ulteriori modifiche negoziali. Lo riferisce Telex English.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Telex English",
+     "p": "XX",
+     "c": "Budapest",
+     "u": "https://telex.hu/belfold/2026/12/11/oktatasi-es-gyermekugyi-miniszterium-pedagogus-berrendezes",
+     "angolo": "",
+     "atlas": "Hungary",
+     "t": "2026-12-11T19:21+01:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "z86d93bf5",
+   "sez": "mondo",
+   "titolo": "Ungheria, muore a 54 anni l'eurodeputato di Fidesz András Gyürk",
+   "orig": "Meghalt Gyürk András, a Fidesz európai parlamenti képviselője",
+   "lead": "La notizia del decesso del politico è stata resa nota direttamente dal primo ministro Viktor Orbán. Lo riferisce Telex English.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Telex English",
+     "p": "XX",
+     "c": "Budapest",
+     "u": "https://telex.hu/belfold/2026/12/11/meghalt-gyurk-andras-fidesz-europai-parlamenti-kepviselo",
+     "angolo": "",
+     "atlas": "Hungary",
+     "t": "2026-12-11T19:07+01:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "z2b7bc4f9",
+   "sez": "mondo",
+   "titolo": "Budapest, il sindaco del secondo distretto segnala un appalto all'Antitrust",
+   "orig": "Őrsi Gergely a versenyhivatalhoz fordul, miután csak egy érvényes pályázat érkezett a kerületi közbeszerzésre",
+   "lead": "Gergely Őrsi, sindaco del secondo distretto di Budapest, ha annunciato di volersi rivolgere all'Autorità per la concorrenza dopo che una sola offerta valida è stata presentata per un appalto pubblico locale. La società concorrente era già finita in passato sotto indagine per presunta turbativa d'asta. Lo riferisce Telex English.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Telex English",
+     "p": "XX",
+     "c": "Budapest",
+     "u": "https://telex.hu/gazdasag/2026/12/11/orsi-gergely-gazdasagi-versenyhivatal-ii-kerulet-kozbeszerzes-egy-ervenyes-ajanlat-hianyossagok",
+     "angolo": "",
+     "atlas": "Hungary",
+     "t": "2026-12-11T18:58+01:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "zfee43264",
+   "sez": "mondo",
+   "titolo": "Ungheria, Péter Magyar sfida il governo: testimonianze ai giudici, non alla stampa",
+   "orig": "Magyar Péter: Tóni, félreérted a szitut, nem a sajtónak kell vallomást tenni, hanem majd a hatóságoknak",
+   "lead": "Il politico ungherese Péter Magyar ha attaccato pubblicamente il governo rivolgendosi al ministro Antal Rogán, sostenendo che le testimonianze sui presunti scandali debbano essere rese alle autorità competenti anziché alla stampa. L'uscita pubblica accentua il duro confronto tra la nuova opposizione e l'esecutivo guidato da Fidesz. Lo riferisce Telex English.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Telex English",
+     "p": "XX",
+     "c": "Budapest",
+     "u": "https://telex.hu/belfold/2026/12/11/magyar-peter-toni-felreerted-a-szitut-rogan-antal-ah-jelentes",
+     "angolo": "",
+     "atlas": "Hungary",
+     "t": "2026-12-11T18:16+01:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
+   "id": "zbb3bd465",
+   "sez": "mondo",
+   "titolo": "Grecia, scandalo intercettazioni: il fondatore di Intellexa scuote il governo Mitsotakis",
+   "orig": "Wiretapping scandal: Political storm hits PM Mitsotakis after Intellexa founder’s revelations",
+   "lead": "Il primo ministro greco Kyriakos Mitsotakis è al centro di una tempesta politica dopo le rivelazioni giudiziarie di Tal Dilian, fondatore di Intellexa. Davanti alla Corte d'appello di Atene, Dilian ha dichiarato che il software spia Predator fu venduto esclusivamente ai servizi segreti ellenici con relativo addestramento. Lo riferisce Keep Talking Greece.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Keep Talking Greece",
+     "p": "XX",
+     "c": "Atene",
+     "u": "https://www.keeptalkinggreece.com/2026/12/11/wretapping-scandal-dilian-intellexa-predator-mitsotakis/",
+     "angolo": "",
+     "atlas": "Greece",
+     "t": "2026-12-11T17:52+00:00"
+    }
+   ],
+   "data": "11 dic",
+   "ora": "20:13",
+   "uscita": "sera"
+  },
+  {
    "id": "zc99b269f",
    "sez": "prima",
    "titolo": "Manovra, vertice di maggioranza a Palazzo Chigi: accordo sul superbollo e focus sui tempi",
@@ -29,13 +1802,28 @@ window.EDIZIONI["2026-12-11-sera"] = {
      "angolo": "",
      "atlas": "Italy",
      "t": "2026-12-11T19:23+01:00"
+    },
+    {
+     "n": "la Repubblica – Economia",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/economia/2026/12/11/news/manovra_aumentano_gli_stipendi_dei_magistrati_onorari_e_arriva_l_imu_precompilata-425789076/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-11T19:23+01:00"
+    },
+    {
+     "n": "Il Messaggero – Economia",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ilmessaggero.it/economia/news/manovra_ultime_modifiche_superbonus_bollo_auto_suv_cosa_cambia-9943632.html",
+     "angolo": "",
+     "atlas": "Italy"
     }
    ],
    "data": "11 dic",
    "ora": "20:07",
-   "uscita": "sera",
-   "sez_prima": "italia",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "zf35d1fd4",
@@ -334,6 +2122,69 @@ window.EDIZIONI["2026-12-11-sera"] = {
      "angolo": "",
      "atlas": "Russia",
      "t": "2026-12-11T21:44+03:00"
+    },
+    {
+     "n": "Meduza",
+     "p": "XX",
+     "c": "Riga (in esilio)",
+     "u": "https://meduza.io/en/news/2026/12/11/u-s-president-donald-trump-announces-holiday-ceasefires-in-ukraine-after-a-call-with-russian-president-vladimir-putin",
+     "angolo": "",
+     "atlas": "Russia",
+     "t": "2026-12-11T21:30+03:00"
+    },
+    {
+     "n": "PBS NewsHour",
+     "p": "US",
+     "c": "Arlington",
+     "u": "https://www.pbs.org/newshour/world/putin-says-trump-informed-him-of-the-decision-to-free-russian-journalist-arrested-in-the-u-s-earlier-this-month",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-11T12:52-05:00"
+    },
+    {
+     "n": "FrontPage Africa",
+     "p": "XX",
+     "c": "Monrovia",
+     "u": "https://frontpageafricaonline.com/liberia-pul-demands-immediate-release-of-journalist-arrested-during-bong-mines-protest/",
+     "angolo": "",
+     "atlas": "Liberia",
+     "t": "2026-12-11T18:38+00:00"
+    },
+    {
+     "n": "Rai News",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.rainews.it/articoli/ultimora/putin-propone-2-tregue-per-le-festivita-0f842c59-eb2b-4266-9661-d6183e52e95c.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-11T18:49+00:00"
+    },
+    {
+     "n": "Il Fatto Quotidiano",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ilfattoquotidiano.it/2026/12/11/tregua-ucraina-russia-trump-putin-prigionieri-notizie/8600233/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-11T18:23+00:00"
+    },
+    {
+     "n": "Meduza",
+     "p": "XX",
+     "c": "Riga (in esilio)",
+     "u": "https://meduza.io/en/news/2026/12/11/kremlin-says-u-s-will-release-mikhail-akinchenko-a-correspondent-for-russia-s-state-controlled-channel-one-held-in-immigration-detention-since-december-2",
+     "angolo": "",
+     "atlas": "Russia",
+     "t": "2026-12-11T21:39+03:00"
+    },
+    {
+     "n": "The Kyiv Independent",
+     "p": "XX",
+     "c": "Kyiv",
+     "u": "https://kyivindependent.com/trump-to-release-russian-state-tv-reporter-detained-in-us-putin-says/",
+     "angolo": "",
+     "atlas": "Ukraine",
+     "t": "2026-12-11T18:43+00:00"
     }
    ],
    "data": "11 dic",
@@ -376,6 +2227,24 @@ window.EDIZIONI["2026-12-11-sera"] = {
      "angolo": "",
      "atlas": "Iran",
      "t": "2026-12-11T17:23+00:00"
+    },
+    {
+     "n": "Myanmar Now",
+     "p": "XX",
+     "c": "Yangon",
+     "u": "https://myanmar-now.org/en/news/myanmar-junta-arrests-26-people-including-aid-workers-and-displaced-civilians-near-shwebo/",
+     "angolo": "",
+     "atlas": "Myanmar",
+     "t": "2026-12-11T10:24+00:00"
+    },
+    {
+     "n": "The Hindu",
+     "p": "XX",
+     "c": "Chennai",
+     "u": "https://www.thehindu.com/news/cities/chennai/two-including-minor-apprehended-for-sexually-assaulting-five-year-old-girl-near-tiruvallur/article71803803.ece",
+     "angolo": "",
+     "atlas": "India",
+     "t": "2026-12-12T00:22+05:30"
     }
    ],
    "data": "11 dic",
@@ -1045,7 +2914,7 @@ window.EDIZIONI["2026-12-11-sera"] = {
   },
   {
    "id": "zede0cb0f",
-   "sez": "prima",
+   "sez": "economia",
    "titolo": "L'Unione Europea raddoppia la tassa minima sui tabacchi ed estende le accise alle sigarette elettroniche",
    "orig": "EU to raise minimum tobacco tax, extend levies to vapes",
    "lead": "I paesi dell'Unione Europea hanno concordato una revisione organica della tassazione sui prodotti a base di nicotina. L'accordo stabilisce più che un raddoppio dell'aliquota minima applicata alle sigarette tradizionali e include per la prima volta nel sistema comune delle accise anche i dispositivi di nuova generazione, tra cui le sigarette elettroniche e le bustine di nicotina. La misura armonizza il trattamento fiscale a livello comunitario per disincentivare il consumo e adeguare le entrate pubbliche al mutamento del mercato.",
@@ -1073,9 +2942,7 @@ window.EDIZIONI["2026-12-11-sera"] = {
    ],
    "data": "11 dic",
    "ora": "20:07",
-   "uscita": "sera",
-   "sez_prima": "economia",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "zb4bd792c",
@@ -1491,7 +3358,7 @@ window.EDIZIONI["2026-12-11-sera"] = {
   },
   {
    "id": "zeeba7a16",
-   "sez": "prima",
+   "sez": "mondo",
    "titolo": "Slittano i negoziati sul bilancio dell'Unione Europea, incertezza sugli aiuti all'Ucraina",
    "orig": "EU's delayed budget showdown puts Ukraine support in 'limbo'",
    "lead": "I vertici dell'Unione Europea hanno dovuto rinviare il confronto sul prossimo bilancio comunitario pluriennale, mancando l'obiettivo di raggiungere un'intesa formale entro la fine dell'anno in corso. La decisione di posticipare ulteriormente le trattative lascia in una condizione di incertezza la programmazione dei futuri aiuti finanziari destinati all'Ucraina, oltre a riaccendere le dispute interne sulle priorità complessive di spesa dell'Unione. Il prolungarsi dello stallo riflette le marcate divisioni tra gli Stati membri in merito alle risorse da stanziare per i vari capitoli economici. Lo riferisce Deutsche Welle.",
@@ -1519,9 +3386,7 @@ window.EDIZIONI["2026-12-11-sera"] = {
    ],
    "data": "11 dic",
    "ora": "20:07",
-   "uscita": "sera",
-   "sez_prima": "mondo",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "zabb8cf7b",
@@ -2422,38 +4287,6 @@ window.EDIZIONI["2026-12-11-sera"] = {
    "uscita": "sera"
   },
   {
-   "id": "z40b68ede",
-   "sez": "economia",
-   "titolo": "Manovra alla Camera: emendamenti per stipendi dei magistrati onorari e sconto Superbollo",
-   "orig": "Manovra, aumentano gli stipendi dei magistrati onorari. Ma sull’Imu precompilata interviene il Mef",
-   "lead": "I relatori di maggioranza hanno depositato 34 emendamenti alla manovra finanziaria presso la commissione Bilancio della Camera dei deputati a Roma. Il pacchetto di modifiche prevede l'aumento degli stipendi per i magistrati onorari e l'introduzione di uno sconto sul Superbollo automobilistico. Sul fronte fiscale, il ministero dell'Economia e delle Finanze è intervenuto sulla proposta relativa all'Imu precompilata per definirne l'applicazione, mentre proseguono i lavori parlamentari per completare l'esame del testo della legge di bilancio. Lo riferisce la Repubblica – Economia.",
-   "more": [
-    "I magistrati onorari svolgono funzioni giudiziarie di supporto nei tribunali e negli uffici del giudice di pace, percependo compensi soggetti a periodiche riforme di riordino. Il Superbollo rappresenta invece un'addizionale erariale sulla tassa automobilistica per i veicoli di potenza superiore a 185 chilowatt, la cui riduzione o rimodulazione è stata richiesta da vari gruppi parlamentari."
-   ],
-   "fonti": [
-    {
-     "n": "la Repubblica – Economia",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.repubblica.it/economia/2026/12/11/news/manovra_aumentano_gli_stipendi_dei_magistrati_onorari_e_arriva_l_imu_precompilata-425789076/?rss",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-11T19:23+01:00"
-    },
-    {
-     "n": "Il Messaggero – Economia",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.ilmessaggero.it/economia/news/manovra_ultime_modifiche_superbonus_bollo_auto_suv_cosa_cambia-9943632.html",
-     "angolo": "",
-     "atlas": "Italy"
-    }
-   ],
-   "data": "11 dic",
-   "ora": "20:07",
-   "uscita": "sera"
-  },
-  {
    "id": "z1b4ef35a",
    "sez": "economia",
    "titolo": "Previsioni 2027: per Ing tornano le obbligazioni, ma serve prudenza sui portafogli",
@@ -2666,19 +4499,81 @@ window.EDIZIONI["2026-12-11-sera"] = {
   "z2304b220": "Euronews ospita l'intervento dell'ambasciatore statunitense sulle criticità legate al regolamento europeo contro la deforestazione.",
   "z2350af83": "Il Messaggero – Economia analizza le conseguenze del cumulo perequativo sugli assegni dei pensionati titolari di più trattamenti.",
   "z4687467f": "Il Messaggero – Economia illustra scadenze e requisiti reddituali per ottenere il bonus per gli anziani non autosufficienti.",
-  "z40b68ede": "la Repubblica – Economia evidenzia gli emendamenti depositati dalla maggioranza su stipendi dei magistrati onorari e Superbollo.",
   "z1b4ef35a": "la Repubblica – Economia riporta le strategie di investimento di Ing per il 2027 tra obbligazionario e azionario.",
   "zab4f90ce": "la Repubblica – Economia mette in luce i risultati della ricerca Ipsos Doxa sulle preferenze dei consumatori di birra in inverno.",
   "zaa925c07": "la Repubblica – Economia segnala i controlli delle autorità sulle società di Pos per asimmetrie normative e trasparenza.",
   "z9f4cc5fd": "3News segnala la chiusura positiva della borsa del Ghana guidata dal rally delle azioni di lavorazione del cacao.",
-  "z657995f5": "MyJoyOnline evidenzia il rinvio dell'assemblea straordinaria di Societe Generale Ghana dopo l'offerta di Attijariwafa Bank."
+  "z657995f5": "MyJoyOnline evidenzia il rinvio dell'assemblea straordinaria di Societe Generale Ghana dopo l'offerta di Attijariwafa Bank.",
+  "z5be97bfe": "MyJoyOnline dà rilievo ai timori per l'occupazione industriale espressi dalla classe politica in risposta alle denunce degli imprenditori.",
+  "zd9b48b85": "Breaking Belize News pone l'accento sulla fermezza del capo del governo nel dettare i tempi del negoziato.",
+  "z8e070669": "St. Lucia Times sottolinea l'introduzione di nuove tutele come il congedo di paternità e i rimborsi per i pasti.",
+  "zf5cbbdcd": "El Nacional mette in evidenza la condizione posta dal BID di subordinare il maxi-prestito all'intesa con il Fondo Monetario Internazionale.",
+  "z3f5836dd": "El Universo evidenzia le contromisure logistiche messe in campo da Petroecuador per scongiurare disagi ai consumatori.",
+  "ze33c92d7": "Expresso das Ilhas sottolinea il valore simbolico e identitario attribuito dalla banca centrale ai traguardi calcistici.",
+  "z539b6560": "Nikkei Asia punta i riflettori sul traino fornito dall'intelligenza artificiale alla crescita delle giovani aziende giapponesi.",
+  "z0cfd8bbb": "I quotidiani internazionali mettono a confronto le strategie diplomatiche di Washington, Parigi e Londra sulla successione ai vertici dell'ONU.",
+  "z7c585549": "I media evidenziano la corsa contro il tempo a Capitol Hill per evitare il blocco dei servizi federali.",
+  "z03a4b25e": "La stampa pone l'accento sul contrasto tra le opportunità economiche bilaterali e le proteste di piazza che accompagnano la visita.",
+  "z768f5dc2": "I commentatori sottolineano la cifra record sborsata dalla piattaforma di streaming a discapito delle emittenti tradizionali.",
+  "zce2e3723": "I media tedeschi evidenziano l'incertezza sulla futura guida del partito dopo la rinuncia del ministro delle Finanze.",
+  "zc42bf48a": "Le testate sottolineano l'impatto economico del blocco su un mercato che muove decine di miliardi di dollari.",
+  "ze27dce94": "La stampa internazionale mette in rilievo la permanenza di Klingbeil nei ruoli chiave di vicecancelliere e ministro delle Finanze.",
+  "za605dbf9": "Le fonti pongono l'accento sulla contestualità della crisi energetica con le proteste studentesche contro le chiusure.",
+  "zc53c050a": "I media mettono in risalto il consenso politico bipartisan a supporto della stretta sulla vendita e sulla pubblicità degli alcolici.",
+  "z4fd9eac3": "Le Soleil pone l'accento sulla creazione di alternative economiche per i giovani come chiave per frenare le partenze.",
+  "z8a73311d": "I giornali sottolineano l'impiego delle moderne analisi forensi per ricostruire l'aspetto fisico del sovrano normanno.",
+  "z8b11e975": "Egypt Independent evidenzia la pubblicazione delle rotte e delle tariffe ufficiali per aggirare il traffico stradale.",
+  "z6b417150": "Le Figaro mette in luce il contrasto tra l'appello ideologico alla frugalità rivoluzionaria e le richieste delle giovani generazioni.",
+  "zeafbb559": "Der Spiegel sottolinea la dimensione politica della richiesta avanzata da Berlino in vista della competizione.",
+  "zebda95a1": "Público rimarca la sollecitazione dell'esecutivo sui tempi limitati dell'offerta tedesca pur in assenza di un calendario fissato.",
+  "zd9748757": "La stampa sudamericana evidenzia il profilo del tecnico uruguaiano e la durata biennale dell'accordo.",
+  "z50540d38": "I media africani sottolineano l'iniziativa ministeriale volta a escludere dall'agone elettorale l'opposizione guidata da Kamto.",
+  "ze5292968": "La stampa asiatica pone l'accento sulla portata dell'investimento strategico di Nissan negli stabilimenti statunitensi.",
+  "zf731f2ce": "Le testate francofone si concentrano sulla composizione del girone della Francia e sulle avversarie africane e nordamericane.",
+  "z8d8641cd": "Le fonti mediorientali mettono a confronto le deviazioni marittime disposte dagli Stati Uniti con il calo dei transiti registrato dall'UKMTO.",
+  "z06b6a34b": "I media kenioti mettono in risalto l'attacco frontale di Kenyatta al suo successore Ruto e il sostegno esplicito a Matiang'i.",
+  "zdefdd553": "I quotidiani boliviani sottolineano il consenso bipartisan tra deputati e senatori per sbloccare la nomina del procuratore generale.",
+  "z5cb10c6e": "Le testate guineane danno risalto al fermo richiamo della commissione elettorale contro le pratiche corruttive prima del voto.",
+  "zc6f2c79b": "I quotidiani nigeriani mettono l'accento sul monito etico del vicepresidente rivolto alla classe dirigente in vista del 2027.",
+  "ze91eee67": "I media olandesi evidenziano la bocciatura politica trasversale dell'offerta di Schiphol da parte della provincia del Limburgo.",
+  "zaec966c7": "Le testate dei Paesi Bassi sottolineano le questioni infrastrutturali irrisolte relative alla connessione della rete elettrica locale.",
+  "zde3a0cbb": "I media italiani pongono in evidenza il passaggio al controllo integrale di storiche attrazioni turistiche europee da parte di Lego.",
+  "zde68adc8": "La stampa italiana descrive lo scatto decisivo di Galliani come un passaggio quasi definitivo per l'esito del voto federale.",
+  "za7ef1ba8": "La stampa spagnola evidenzia lo scontro frontale tra Sánchez e l'opposizione popolare sulla politica estera europea verso il Venezuela.",
+  "za685eb01": "Le testate guineane presentano il progetto come un passo decisivo per ammodernare la rete viaria della capitale.",
+  "z29651511": "L'emittente britannica documenta la disperata fuga della popolazione civile di fronte all'inasprimento della leva di massa.",
+  "z6319280a": "L'emittente qatariota evidenzia le ripercussioni diplomatiche immediate del cambio di leadership al vertice del governo israeliano.",
+  "z8982ec19": "La testata lituana riporta l'allerta sui rischi per l'incolumità dei consumatori legati all'uso dell'elettrodomestico.",
+  "z45530669": "La radio pubblica neozelandese fa luce sulla chiusura di una lunga e controversa sospensione retribuita.",
+  "ze6d19d23": "La testata statale riporta le analisi di esperti economici a sostegno della cooperazione tra vertici governativi.",
+  "z99face10": "L'emittente ellenica analizza il contenzioso giuridico sulla riforma dell'istruzione superiore e il nodo della conformità costituzionale.",
+  "z8ae90481": "L'agenzia macedone monitora l'impatto delle tensioni militari statunitensi e iraniane sui corridoi del commercio marittimo.",
+  "z7fd1dabb": "La testata moldava segnala il cambiamento istituzionale ai vertici del settore militare del Paese.",
+  "zeabcc39f": "La redazione armena segue da vicino le frizioni tra magistratura e candidati politici dell'opposizione.",
+  "zb0c52cf9": "I media vaticani illustrano l'aggiornamento pastorale e teologico dedicato ai temi del matrimonio e della famiglia.",
+  "z2dbb0c69": "Il giornale indipendente sottolinea i crescenti ostacoli pratici per gli esuli russi nei Paesi dell'area caucasica.",
+  "z2046de06": "La testata investigativa ucraina punta i riflettori sulle falle nei controlli di frontiera e sui canali illegali di naturalizzazione nell'Unione europea.",
+  "z526078a5": "Il quotidiano nigeriano richiama l'attenzione sulle disparità globali nell'accesso alle risorse mediche essenziali.",
+  "zb2dc36f5": "La testata africana mette in evidenza i positivi risultati terapeutici raggiunti dai programmi dell'agenzia ONU.",
+  "z489dc080": "L'emittente indipendente in lingua persiana documenta le violenze delle forze governative contro il dissenso giovanile.",
+  "z6cafc099": "Il quotidiano sudafricano si sofferma sull'esigenza di rafforzare gli organi investigativi statali anti-frode.",
+  "zcdeecf7c": "La testata ungherese dà risalto alle tensioni politiche interne sui rapporti degli apparati informativi dello Stato.",
+  "za1e8da59": "Il giornale indipendente analizza le richieste dei lavoratori della scuola e i vincoli finanziari del governo.",
+  "z86d93bf5": "Telex English si focalizza sulla perdita di una figura strategica per la dirigenza e la macchina elettorale di Fidesz.",
+  "z2b7bc4f9": "Telex English mette in risalto le criticità legate alla concorrenza negli appalti pubblici del distretto della capitale.",
+  "zfee43264": "Telex English documenta l'ennesimo scontro a distanza tra il leader dell'opposizione e i vertici di governo ungheresi.",
+  "zbb3bd465": "Keep Talking Greece pone l'accento sulla forte pressione politica che investe il governo ellenico in seguito alle deposizioni giudiziarie."
  },
  "contesti": {
   "z47d41fdf": "Dopo settimane di estenuanti negoziati parlamentari, la Knesset ha ratificato la nascita del nuovo esecutivo guidato da Gadi Eisenkot, sancendo la caduta di Benjamin Netanyahu. Il nuovo premier si è insediato al vertice di una maggioranza eterogenea, promettendo di affrontare la crisi istituzionale interna e la complessa situazione bellica e diplomatica che coinvolge l'intera regione mediorientale.",
   "zb96720ff": "Nei giorni scorsi si sono moltiplicati i contatti diplomatici promossi dall'amministrazione statunitense per favorire un allentamento delle violenze sul fronte ucraino. Nonostante le dichiarazioni di apertura verso una tregua temporanea e l'annuncio dei negoziati per la liberazione dei prigionieri di guerra, sul terreno sono proseguiti pesanti attacchi missilistici russi contro varie città e infrastrutture ucraine.",
   "zc99b269f": "Secondo quanto riportato da ANSA e la Repubblica, l'iter parlamentare della legge di bilancio ha registrato forti rallentamenti a causa delle migliaia di emendamenti depositati dalle forze politiche. Nelle scorse settimane, la maggioranza di governo ha avviato una complessa trattativa per definire le priorità finanziarie, affrontando contrasti interni su misure specifiche come la revisione del canone Rai, la tassazione sulle criptovalute, il condono edilizio e il superbollo automobilistico.",
   "zede0cb0f": "Come riferito da Deutsche Welle e The Baltic Times, le istituzioni dell'Unione Europea hanno discusso a lungo l'aggiornamento della direttiva sulla tassazione del tabacco. Nelle scorse settimane, i negoziati tra gli Stati membri si sono intensificati per colmare il vuoto normativo sui prodotti di nuova generazione, con l'obiettivo di uniformare il mercato interno e contrastare il consumo di nicotina, armonizzando le aliquote minime in tutta la comunità.",
-  "zeeba7a16": "Stando a quanto riferito da Deutsche Welle e Sky TG24, il negoziato sulla revisione del bilancio pluriennale dell'Unione Europea è rimasto bloccato per settimane a causa delle divergenze tra i governi nazionali. Mentre la Commissione ha sollecitato fondi aggiuntivi per sostenere l'Ucraina e gestire l'immigrazione, diversi Stati membri, guidati dal fronte dei Paesi rigoristi e dai veti ungheresi, hanno respinto l'aumento dei contributi nazionali, chiedendo invece tagli ad altri capitoli."
+  "zeeba7a16": "Stando a quanto riferito da Deutsche Welle e Sky TG24, il negoziato sulla revisione del bilancio pluriennale dell'Unione Europea è rimasto bloccato per settimane a causa delle divergenze tra i governi nazionali. Mentre la Commissione ha sollecitato fondi aggiuntivi per sostenere l'Ucraina e gestire l'immigrazione, diversi Stati membri, guidati dal fronte dei Paesi rigoristi e dai veti ungheresi, hanno respinto l'aumento dei contributi nazionali, chiedendo invece tagli ad altri capitoli.",
+  "z0cfd8bbb": "Nelle scorse settimane il Consiglio di Sicurezza ha tenuto diversi scrutini informali. Il 30 novembre la diplomazia francese ha ritirato la propria contrarietà alla candidata degli Emirati Arabi Uniti, accogliendola all'Eliseo. Tuttavia, i veti incrociati e l'opposizione britannica hanno impedito di raggiungere l'unanimità indispensabile prima della scadenza naturale del secondo mandato di António Guterres.",
+  "z7c585549": "Nelle giornate precedenti la Camera ha approvato una misura di rifinanziamento provvisorio per scongiurare il blocco delle attività amministrative. La discussione si è concentrata sui vincoli di spesa militare e sulla durata dell'estensione, trovando un accordo temporaneo per finanziare le agenzie federali fino a metà marzo.",
+  "z03a4b25e": "Nelle scorse settimane le relazioni tra Canada e India sono rimaste tese a causa di controversie diplomatiche, ma i governi hanno cercato un punto di incontro sull'agenda economica, culminato nell'organizzazione del viaggio a Toronto.",
+  "zdefdd553": "In vista della scadenza del mandato del procuratore generale Juan Lanchipa, fissata per ottobre, il parlamento boliviano è stato chiamato ad accelerare i tempi per scongiurare un vuoto istituzionale ai vertici della magistratura. Le profonde spaccature interne al partito di governo e lo scontro con l'opposizione avevano a lungo paralizzato le nomine giudiziarie, rendendo necessario un compromesso tra le forze politiche per definire regole certe e condivise nella selezione del successore."
  },
  "cronologie": {
   "z47d41fdf": [
@@ -2749,6 +4644,30 @@ window.EDIZIONI["2026-12-11-sera"] = {
    [
     "Giorni scorsi",
     "Constatazione dell'impossibilità di chiudere l'intesa e rinvio formale dei negoziati"
+   ]
+  ],
+  "z0cfd8bbb": [
+   [
+    "30 novembre",
+    "La Francia cessa la propria opposizione alla candidatura di Lana Nusseibeh al Consiglio di Sicurezza"
+   ],
+   [
+    "11 dicembre",
+    "Resta l'opposizione britannica e il Consiglio prepara un undicesimo scrutinio prima del termine del mandato del 31 dicembre"
+   ]
+  ],
+  "zdefdd553": [
+   [
+    "Fine agosto",
+    "Avvio delle consultazioni parlamentari in vista della scadenza del mandato del procuratore generale"
+   ],
+   [
+    "Inizio settembre",
+    "Intesa tra i gruppi parlamentari per istituire la commissione mista bicamerale"
+   ],
+   [
+    "Vigilia del voto",
+    "Presentazione del disegno di legge quadro per disciplinare il bando e la selezione"
    ]
   ]
  },
@@ -2832,6 +4751,79 @@ window.EDIZIONI["2026-12-11-sera"] = {
     }
    ],
    "divergono": "Le discordanze riguardano la paternità della proposta e la reazione ucraina. La Nación CR include la versione del consigliere russo Yuri Ushakov, secondo cui è stato Putin a proporre le date della tregua in risposta all'interesse umanitario statunitense, mentre Clarín, El Universo ed El País presentano l'intesa come frutto diretto dell'iniziativa di Trump. Sul fronte di Kiev, l'occhiello di El País afferma che Zelenski non ha ancora reagito all'annuncio, laddove Clarín e La Nación CR riportano invece le parole di Emmanuel Macron, secondo cui il presidente ucraino si è già detto «disposto» ad accettare il cessate il fuoco. Clarín si differenzia inoltre inserendo gli attriti tra Washington e Kiev e l'esclusione di Zelenski dal vertice in Florida."
+  },
+  "zdefdd553": {
+   "voci": [
+    {
+     "n": "Brújula Digital",
+     "c": "La Paz",
+     "p": "XX",
+     "t": "Articolo non accessibile; giudizio parziale basato solo su titolo e occhiello. Riporta in modo informativo che il Senato ha approvato «in generale» il disegno di legge per stabilire le procedure di selezione del procuratore generale.",
+     "b": "t"
+    },
+    {
+     "n": "El Deber",
+     "c": "Santa Cruz",
+     "p": "XX",
+     "t": "Informa con tono neutro sulla creazione della commissione mista e sull'intesa per una «legge corta» al Senato. Riporta le parole di Edmand Lara, l'elenco dei membri della commissione e ricorda che l'interinato di José Armando Urioste scade a inizio gennaio 2027.",
+     "b": "a"
+    },
+    {
+     "n": "Opinión (Bolivia)",
+     "c": "La Paz",
+     "p": "XX",
+     "t": "Dà conto dell'approvazione «in generale» della legge quadro in Senato, citando il presidente Diego Ávila e il senatore Víctor Quispe. Descrive il piano in «13 fasi» e spiega che la norma mira a garantire la continuità dell'interim di Urioste fino al 4 gennaio 2027.",
+     "b": "a"
+    },
+    {
+     "n": "Opinión (Bolivia)",
+     "c": "La Paz",
+     "p": "XX",
+     "t": "Riferisce l'accordo unanime dell'Assemblea legislativa sulla commissione mista incaricata della «legge corta». Con stile puramente cronachistico, segnala la guida di Edmand Lara e il precedente rinvio della seduta per mancanza di numero legale.",
+     "b": "a"
+    },
+    {
+     "n": "Brújula Digital",
+     "c": "La Paz",
+     "p": "XX",
+     "t": "Testo non leggibile; il giudizio resta parziale. Titolo e occhiello riferiscono brevemente e senza commenti che il parlamento ha approvato all'unanimità in entrambe le camere la risoluzione per istituire la commissione che selezionerà la nuova autorità.",
+     "b": "t"
+    }
+   ],
+   "divergono": "Le testate boliviane seguono due binari diversi dell'iter legislativo. El Deber e il secondo articolo di Opinión (Bolivia) mettono al centro la sessione congiunta dell'Assemblea e la commissione mista per la «legge corta» guidata da Lara. Al contrario, il primo pezzo di Opinión (Bolivia) e il primo di Brújula Digital evidenziano l'approvazione preliminare in Senato della legge quadro strutturata in tredici fasi, con Opinión che precisa la data esatta di scadenza dell'interim di Urioste (4 gennaio 2027) e l'intento di garantirne la proroga, dettaglio non menzionato negli altri resoconti."
+  },
+  "zc99b269f": {
+   "voci": [
+    {
+     "n": "la Repubblica",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Articolo non leggibile; giudizio parziale limitato a titolo e occhiello. Sottolinea l'intervento perentorio di Meloni che sollecita la maggioranza sui tempi parlamentari («sbrighiamoci») e registra le intese raggiunte su condono edilizio e riduzione dell'addizionale per i Suv.",
+     "b": "t"
+    },
+    {
+     "n": "ANSA",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Rende conto in modo neutro del vertice a Palazzo Chigi e del deposito degli emendamenti dei relatori. Elenca i dettagli tecnici: soglia del superbollo a 200 kW per il 2027, paletti antimafia per il condono edilizio, fondi sanitari citati da Schillaci e Imu precompilata.",
+     "b": "a"
+    },
+    {
+     "n": "la Repubblica – Economia",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Articolo non consultabile; valutazione parziale su titolo e occhiello. Pone l'attenzione sul deposito di 34 emendamenti, citando l'aumento delle retribuzioni per i magistrati onorari, le riserve del Mef sull'Imu precompilata e lo sconto sul superbollo.",
+     "b": "t"
+    },
+    {
+     "n": "Il Messaggero – Economia",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Apre sulle frizioni interne e sul dietrofront governativo circa lo «spalma crediti» da oltre 18 miliardi del Superbonus, citando Freni e la Ragioneria. Evidenzia lo scontro sul bollo auto, riportando le critiche dell'opposizione («salva Suv») e le stime di costo diffuse dal Codacons.",
+     "b": "a"
+    }
+   ],
+   "divergono": "Le testate adottano priorità e toni differenti. la Repubblica evidenzia la pressione politica di Meloni sui tempi parlamentari. ANSA offre una panoramica tecnica e dettagliata delle proposte dei relatori, dalla sanità alla soglia dei 200 kW per le auto potenti. Al contrario, Il Messaggero – Economia apre sulle tensioni di maggioranza e sul ritiro dello spalma crediti per il Superbonus (tema assente nel testo ANSA), dando ampio risalto alle proteste delle opposizioni contro il provvedimento ribattezzato «salva Suv» e citando i dati economici di Codacons e Federcarrozzieri."
   }
  },
  "luoghi": {
@@ -3455,13 +5447,6 @@ window.EDIZIONI["2026-12-11-sera"] = {
    ],
    "pt": []
   },
-  "z40b68ede": {
-   "n": "Roma",
-   "p": [
-    "Italy"
-   ],
-   "pt": []
-  },
   "z1b4ef35a": {
    "n": "Amsterdam",
    "p": [
@@ -3496,6 +5481,426 @@ window.EDIZIONI["2026-12-11-sera"] = {
     "Ghana"
    ],
    "pt": []
+  },
+  "z5be97bfe": {
+   "n": "Accra",
+   "p": [
+    "Ghana"
+   ],
+   "pt": []
+  },
+  "zd9b48b85": {
+   "n": "Belmopan",
+   "p": [
+    "Belize"
+   ],
+   "pt": []
+  },
+  "z8e070669": {
+   "n": "Castries",
+   "p": [
+    "Saint Lucia"
+   ],
+   "pt": []
+  },
+  "zf5cbbdcd": {
+   "n": "Caracas",
+   "p": [
+    "Venezuela"
+   ],
+   "pt": []
+  },
+  "z3f5836dd": {
+   "n": "Quitumbe",
+   "p": [
+    "Ecuador"
+   ],
+   "pt": []
+  },
+  "ze33c92d7": {
+   "n": "Praia",
+   "p": [],
+   "pt": []
+  },
+  "z539b6560": {
+   "n": "Tokyo",
+   "p": [
+    "Japan"
+   ],
+   "pt": []
+  },
+  "z0cfd8bbb": {
+   "n": "New York",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z7c585549": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z03a4b25e": {
+   "n": "Toronto",
+   "p": [
+    "Canada"
+   ],
+   "pt": []
+  },
+  "z768f5dc2": {
+   "n": "New York",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "zce2e3723": {
+   "n": "Berlino",
+   "p": [
+    "Germany"
+   ],
+   "pt": []
+  },
+  "zc42bf48a": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "ze27dce94": {
+   "n": "Berlino",
+   "p": [
+    "Germany"
+   ],
+   "pt": []
+  },
+  "za605dbf9": {
+   "n": "Teheran",
+   "p": [
+    "Iran"
+   ],
+   "pt": []
+  },
+  "zc53c050a": {
+   "n": "Varsavia",
+   "p": [
+    "Poland"
+   ],
+   "pt": []
+  },
+  "z4fd9eac3": {
+   "n": "Dakar",
+   "p": [
+    "Senegal"
+   ],
+   "pt": []
+  },
+  "z8a73311d": {
+   "n": "Caen",
+   "p": [
+    "France"
+   ],
+   "pt": []
+  },
+  "z8b11e975": {
+   "n": "Il Cairo",
+   "p": [
+    "Egypt"
+   ],
+   "pt": []
+  },
+  "z6b417150": {
+   "n": "Pechino",
+   "p": [
+    "China"
+   ],
+   "pt": []
+  },
+  "zeafbb559": {
+   "n": "Berlino",
+   "p": [
+    "Germany"
+   ],
+   "pt": []
+  },
+  "zebda95a1": {
+   "n": "Lisbona",
+   "p": [
+    "Portugal"
+   ],
+   "pt": []
+  },
+  "zd9748757": {
+   "n": "Rio de Janeiro",
+   "p": [
+    "Brazil"
+   ],
+   "pt": []
+  },
+  "z50540d38": {
+   "n": "Yaoundé",
+   "p": [
+    "Cameroon"
+   ],
+   "pt": []
+  },
+  "ze5292968": {
+   "n": "Stati Uniti",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "zf731f2ce": {
+   "n": "Parigi",
+   "p": [
+    "France"
+   ],
+   "pt": []
+  },
+  "z8d8641cd": {
+   "n": "Stretto di Hormuz",
+   "p": [
+    "Iran",
+    "Oman"
+   ],
+   "pt": []
+  },
+  "z06b6a34b": {
+   "n": "Borabu",
+   "p": [
+    "Kenya"
+   ],
+   "pt": []
+  },
+  "zdefdd553": {
+   "n": "La Paz",
+   "p": [
+    "Bolivia"
+   ],
+   "pt": []
+  },
+  "z5cb10c6e": {
+   "n": "Conakry",
+   "p": [
+    "Guinea"
+   ],
+   "pt": []
+  },
+  "zc6f2c79b": {
+   "n": "Kuru",
+   "p": [
+    "Nigeria"
+   ],
+   "pt": []
+  },
+  "ze91eee67": {
+   "n": "Maastricht",
+   "p": [
+    "Netherlands"
+   ],
+   "pt": []
+  },
+  "zaec966c7": {
+   "n": "Terneuzen",
+   "p": [
+    "Netherlands"
+   ],
+   "pt": []
+  },
+  "zde3a0cbb": {
+   "n": "Billund",
+   "p": [
+    "Denmark",
+    "United Kingdom"
+   ],
+   "pt": []
+  },
+  "zde68adc8": {
+   "n": "Roma",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "za7ef1ba8": {
+   "n": "Madrid",
+   "p": [
+    "Spain",
+    "Venezuela"
+   ],
+   "pt": []
+  },
+  "za685eb01": {
+   "n": "Conakry",
+   "p": [
+    "Guinea"
+   ],
+   "pt": []
+  },
+  "z29651511": {
+   "n": "Asmara",
+   "p": [
+    "Eritrea"
+   ],
+   "pt": []
+  },
+  "z6319280a": {
+   "n": "Washington",
+   "p": [
+    "United States of America",
+    "Israel"
+   ],
+   "pt": []
+  },
+  "z8982ec19": {
+   "n": "Vilnius",
+   "p": [
+    "Lithuania"
+   ],
+   "pt": []
+  },
+  "z45530669": {
+   "n": "Wellington",
+   "p": [
+    "New Zealand"
+   ],
+   "pt": []
+  },
+  "ze6d19d23": {
+   "n": "Giacarta",
+   "p": [
+    "Indonesia"
+   ],
+   "pt": []
+  },
+  "z99face10": {
+   "n": "Atene",
+   "p": [
+    "Greece"
+   ],
+   "pt": []
+  },
+  "z8ae90481": {
+   "n": "Washington",
+   "p": [
+    "United States of America",
+    "Iran"
+   ],
+   "pt": []
+  },
+  "z7fd1dabb": {
+   "n": "Chisinau",
+   "p": [
+    "Moldova"
+   ],
+   "pt": []
+  },
+  "zeabcc39f": {
+   "n": "Erevan",
+   "p": [
+    "Armenia"
+   ],
+   "pt": []
+  },
+  "zb0c52cf9": {
+   "n": "Città del Vaticano",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z2dbb0c69": {
+   "n": "Erevan",
+   "p": [
+    "Armenia",
+    "Russia"
+   ],
+   "pt": []
+  },
+  "z2046de06": {
+   "n": "Bucarest",
+   "p": [
+    "Romania",
+    "Ukraine",
+    "Russia"
+   ],
+   "pt": []
+  },
+  "z526078a5": {
+   "n": "Ginevra",
+   "p": [
+    "Switzerland",
+    "Nigeria"
+   ],
+   "pt": []
+  },
+  "zb2dc36f5": {
+   "n": "Katsina",
+   "p": [
+    "Nigeria"
+   ],
+   "pt": []
+  },
+  "z489dc080": {
+   "n": "Teheran",
+   "p": [
+    "Iran"
+   ],
+   "pt": []
+  },
+  "z6cafc099": {
+   "n": "Città del Capo",
+   "p": [
+    "South Africa"
+   ],
+   "pt": []
+  },
+  "zcdeecf7c": {
+   "n": "Budapest",
+   "p": [
+    "Hungary"
+   ],
+   "pt": []
+  },
+  "za1e8da59": {
+   "n": "Budapest",
+   "p": [
+    "Hungary"
+   ],
+   "pt": []
+  },
+  "z86d93bf5": {
+   "n": "Budapest",
+   "p": [
+    "Hungary"
+   ],
+   "pt": []
+  },
+  "z2b7bc4f9": {
+   "n": "Budapest",
+   "p": [
+    "Hungary"
+   ],
+   "pt": []
+  },
+  "zfee43264": {
+   "n": "Budapest",
+   "p": [
+    "Hungary"
+   ],
+   "pt": []
+  },
+  "zbb3bd465": {
+   "n": "Atene",
+   "p": [
+    "Greece"
+   ],
+   "pt": []
   }
  },
  "rilievo": {
@@ -3507,7 +5912,7 @@ window.EDIZIONI["2026-12-11-sera"] = {
   "z41e1d46f": 1,
   "z47d41fdf": 3,
   "zb96720ff": 2,
-  "ze7628cba": 1,
+  "ze7628cba": 2,
   "za15dbd49": 1,
   "z4f32981a": 2,
   "z208ce12a": 1,
@@ -3589,12 +5994,70 @@ window.EDIZIONI["2026-12-11-sera"] = {
   "z2304b220": 1,
   "z2350af83": 1,
   "z4687467f": 1,
-  "z40b68ede": 2,
   "z1b4ef35a": 1,
   "zab4f90ce": 1,
   "zaa925c07": 1,
   "z9f4cc5fd": 1,
-  "z657995f5": 1
+  "z657995f5": 1,
+  "z5be97bfe": 1,
+  "zd9b48b85": 1,
+  "z8e070669": 1,
+  "zf5cbbdcd": 2,
+  "z3f5836dd": 1,
+  "ze33c92d7": 1,
+  "z539b6560": 1,
+  "z0cfd8bbb": 1,
+  "z7c585549": 1,
+  "z03a4b25e": 1,
+  "z768f5dc2": 2,
+  "zce2e3723": 2,
+  "zc42bf48a": 2,
+  "ze27dce94": 2,
+  "za605dbf9": 1,
+  "zc53c050a": 1,
+  "z4fd9eac3": 1,
+  "z8a73311d": 1,
+  "z8b11e975": 1,
+  "z6b417150": 1,
+  "zeafbb559": 1,
+  "zebda95a1": 1,
+  "zd9748757": 1,
+  "z50540d38": 1,
+  "ze5292968": 1,
+  "zf731f2ce": 2,
+  "z8d8641cd": 1,
+  "z06b6a34b": 1,
+  "zdefdd553": 2,
+  "z5cb10c6e": 1,
+  "zc6f2c79b": 1,
+  "ze91eee67": 1,
+  "zaec966c7": 1,
+  "zde3a0cbb": 1,
+  "zde68adc8": 1,
+  "za7ef1ba8": 1,
+  "za685eb01": 1,
+  "z29651511": 1,
+  "z6319280a": 1,
+  "z8982ec19": 1,
+  "z45530669": 1,
+  "ze6d19d23": 1,
+  "z99face10": 1,
+  "z8ae90481": 1,
+  "z7fd1dabb": 1,
+  "zeabcc39f": 1,
+  "zb0c52cf9": 1,
+  "z2dbb0c69": 1,
+  "z2046de06": 1,
+  "z526078a5": 1,
+  "zb2dc36f5": 1,
+  "z489dc080": 1,
+  "z6cafc099": 1,
+  "zcdeecf7c": 1,
+  "za1e8da59": 1,
+  "z86d93bf5": 1,
+  "z2b7bc4f9": 1,
+  "zfee43264": 1,
+  "zbb3bd465": 1
  },
  "video": {},
  "pillole": []
