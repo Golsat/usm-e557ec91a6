@@ -1475,7 +1475,7 @@ window.EDIZIONI["2026-12-11-sera"] = {
   },
   {
    "id": "z65b7b3d5",
-   "sez": "economia",
+   "sez": "mondo",
    "titolo": "Una delegazione del Kurdistan e del governo federale visita il valico di Kele",
    "orig": "KRG-Federal Delegation Visits Kele Crossing Ahead of Planned 2027 Opening",
    "lead": "Una delegazione congiunta del Governo regionale del Kurdistan e delle autorità federali irachene ha visitato il valico di Kele, in vista dell'apertura prevista nel 2027. La visita rappresenta un nuovo passo verso il riconoscimento del valico come punto di frontiera internazionale. Nella struttura sono previsti un moderno complesso di servizi turistici e di frontiera e gli uffici governativi competenti, che dovrebbero iniziare a funzionare all'inizio del 2027. Dalle fonti disponibili non risultano i nomi dei funzionari presenti né i dettagli sul Paese confinante. Lo riferisce Kurdistan24.",
