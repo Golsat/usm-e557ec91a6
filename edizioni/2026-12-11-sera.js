@@ -154,30 +154,6 @@ window.EDIZIONI["2026-12-11-sera"] = {
    "uscita": "17"
   },
   {
-   "id": "z6d9a2f3e",
-   "sez": "mondo",
-   "titolo": "L'Indonesia elegge il nuovo vicepresidente mentre si indaga su un presunto complotto",
-   "orig": "Indonesia elects new vice president as authorities probe alleged plot",
-   "lead": "L'Indonesia ha eletto un nuovo vicepresidente mentre le autorità indagano su un presunto complotto. Secondo NPR, la mossa fa parte di un più ampio riassetto con cui il presidente Prabowo cerca di consolidare il proprio potere. Diversi alti esponenti vicini all'ex presidente Joko Widodo sono sotto inchiesta con l'accusa di aver spiato le telefonate di Prabowo. L'articolo mette quindi insieme la nomina e le indagini come parti dello stesso quadro politico a Giacarta. Le informazioni disponibili non indicano il nome del vicepresidente né l'esito delle indagini. Lo riferisce NPR.",
-   "more": [
-    "Prabowo Subianto è presidente dell'Indonesia dal 2024, quando è succeduto a Joko Widodo, detto Jokowi. In Indonesia presidente e vicepresidente sono eletti insieme dal voto popolare; se la carica di vicepresidente diventa vacante, la Costituzione prevede un voto dell'assemblea consultiva del popolo."
-   ],
-   "fonti": [
-    {
-     "n": "NPR",
-     "p": "US",
-     "c": "Washington",
-     "u": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
-     "angolo": "",
-     "atlas": "United States of America",
-     "t": "2026-12-11T08:55-05:00"
-    }
-   ],
-   "data": "11 dic",
-   "ora": "17:06",
-   "uscita": "17"
-  },
-  {
    "id": "z048d311f",
    "sez": "prima",
    "titolo": "Passaporti di Harry, Meghan e di ex premier esposti dopo una violazione informatica",
@@ -1012,30 +988,6 @@ window.EDIZIONI["2026-12-11-sera"] = {
      "angolo": "",
      "atlas": "Germany",
      "t": "2026-12-11T14:26+00:00"
-    }
-   ],
-   "data": "11 dic",
-   "ora": "17:06",
-   "uscita": "17"
-  },
-  {
-   "id": "z83bd32ad",
-   "sez": "mondo",
-   "titolo": "Israele ha un nuovo governo e un nuovo primo ministro",
-   "orig": "Israel has a new government and prime minister",
-   "lead": "Israele ha un nuovo governo e un nuovo primo ministro: Gadi Eisenkot. BBC Newsround, il servizio della BBC pensato per un pubblico giovane, spiega chi è Eisenkot, come la sua coalizione è arrivata al potere e che cosa il cambio potrebbe significare. Il testo disponibile è soltanto un'introduzione all'argomento: non riporta dettagli sulla composizione della coalizione, sulle sue priorità né sulle date dell'insediamento, e propone una spiegazione di base della svolta politica. Lo riferisce BBC Newsround.",
-   "more": [
-    "In Israele il governo si regge su una coalizione di partiti che deve avere la fiducia del Parlamento, la Knesset, composta da 120 seggi. Per governare serve una maggioranza di almeno 61 deputati; per questo il capo del governo è in genere il leader che riesce a mettere insieme più alleati."
-   ],
-   "fonti": [
-    {
-     "n": "BBC Newsround",
-     "p": "UK",
-     "c": "Londra",
-     "u": "https://www.bbc.co.uk/newsround/articles/cm0l3y55wrw7o",
-     "angolo": "",
-     "atlas": "United Kingdom",
-     "t": "2026-12-11T11:52+00:00"
     }
    ],
    "data": "11 dic",
@@ -2362,7 +2314,7 @@ window.EDIZIONI["2026-12-11-sera"] = {
   },
   {
    "id": "z06e82c73",
-   "sez": "mondo",
+   "sez": "salute",
    "titolo": "Guinea, Rio Tinto SimFer consegna il nuovo centro sanitario urbano di Kérouané",
    "orig": "Rio Tinto SimFer remet officiellement le nouveau centre de santé urbain de Kérouané",
    "lead": "La joint venture SimFer, formata da governo guineano, Rio Tinto e consorzio CIOH guidato da Chinalco, ha consegnato ufficialmente il nuovo centro sanitario urbano di Kérouané. Composto da 19 opere, l'infrastruttura rafforza l'offerta di cure, in particolare per la salute materno-infantile, prevenzione e diagnosi di malattie. Lo riferisce Africaguinee.",
@@ -5007,6 +4959,15 @@ window.EDIZIONI["2026-12-11-sera"] = {
      "u": "https://asia.nikkei.com/politics/indonesia-s-top-assembly-names-agriculture-minister-sulaiman-as-new-vp",
      "angolo": "",
      "atlas": "Japan"
+    },
+    {
+     "n": "NPR",
+     "p": "US",
+     "c": "Washington",
+     "u": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-11T08:55-05:00"
     }
    ],
    "data": "11 dic",
@@ -5258,7 +5219,6 @@ window.EDIZIONI["2026-12-11-sera"] = {
   "z067bf0c7": "L'ANSA evidenzia che l'esenzione è tra gli emendamenti dei relatori e varrebbe solo per il 2027.",
   "z3ffdcaad": "Deutsche Welle sottolinea che Hamas ha perso molti comandanti ma resta armato e controlla parti di Gaza.",
   "zd1c954f4": "Deutsche Welle evidenzia la distanza tra il verdetto e la possibilità di farlo applicare.",
-  "z6d9a2f3e": "NPR inserisce l'elezione del vicepresidente in un riassetto del potere di Prabowo e nelle indagini sugli alleati di Widodo.",
   "z048d311f": "Le testate riportano la versione del ricercatore e sottolineano che i dati riguarderebbero personalità e leader mondiali, mentre Londra indaga.",
   "zc7564581": "La BBC pone la domanda sul ruolo del clima che cambia, mentre la stampa argentina si concentra sui danni e sulle previsioni di nuove piogge.",
   "zfa788e65": "Lusaka Times evidenzia l'impegno del governo zambiano e il ruolo di partner strategico attribuito all'UNICEF.",
@@ -5281,7 +5241,6 @@ window.EDIZIONI["2026-12-11-sera"] = {
   "z4430622f": "Phys.org evidenzia il legame tra quantità di rocce ed età della superficie lunare.",
   "z4b29a317": "ScienceDaily sottolinea che i benefici sono comparsi senza riduzione delle calorie né perdita di peso.",
   "z91c4b26a": "Deutsche Welle evidenzia la differenza di destinazione tra uomini (Golfo) e donne (Occidente).",
-  "z83bd32ad": "BBC Newsround spiega ai lettori più giovani chi è Eisenkot e come la sua coalizione è andata al governo.",
   "zc0c4bdde": "The Times of Central Asia riporta la segnalazione degli ambientalisti sulla ripresa dell'attività mineraria a un anno dalla revoca delle decisioni.",
   "zfa372f7b": "la Repubblica riporta le battute dello scontro tra Renzi e Bignami sul palco di Atreju.",
   "ze96f2438": "Il Financial Times indica l'esperienza australiana come modello da valutare per il Regno Unito.",
@@ -6269,13 +6228,6 @@ window.EDIZIONI["2026-12-11-sera"] = {
    ],
    "pt": []
   },
-  "z6d9a2f3e": {
-   "n": "Giacarta",
-   "p": [
-    "Indonesia"
-   ],
-   "pt": []
-  },
   "z048d311f": {
    "n": "Sei Paesi tra Africa, Asia e Oceania",
    "p": [
@@ -6428,13 +6380,6 @@ window.EDIZIONI["2026-12-11-sera"] = {
    "n": "India",
    "p": [
     "India"
-   ],
-   "pt": []
-  },
-  "z83bd32ad": {
-   "n": "Israele",
-   "p": [
-    "Israel"
    ],
    "pt": []
   },
@@ -6838,7 +6783,6 @@ window.EDIZIONI["2026-12-11-sera"] = {
   "z067bf0c7": 1,
   "z3ffdcaad": 1,
   "zd1c954f4": 2,
-  "z6d9a2f3e": 1,
   "z048d311f": 3,
   "zc7564581": 2,
   "zfa788e65": 1,
@@ -6861,7 +6805,6 @@ window.EDIZIONI["2026-12-11-sera"] = {
   "z4430622f": 1,
   "z4b29a317": 1,
   "z91c4b26a": 1,
-  "z83bd32ad": 2,
   "zc0c4bdde": 1,
   "zfa372f7b": 1,
   "ze96f2438": 1,
