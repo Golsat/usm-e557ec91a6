@@ -3,41 +3,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
  "tipo": "sera",
  "news": [
   {
-   "id": "zc28e3fe7",
-   "sez": "prima",
-   "titolo": "Esplosioni in due fabbriche in Serbia, non escluso il sabotaggio",
-   "orig": "Presidenziali dietro l’angolo e impasse sul nuovo governo. Le esplosioni in una Serbia in panne",
-   "lead": "Due esplosioni, di origine ancora misteriosa, hanno colpito in Serbia gli stabilimenti Prva Iskra a Baric e Tekno Zastava a Kragujevac. Finora l'unica vittima accertata è un vigile del fuoco, riferisce Rai News, secondo cui il sabotaggio non è escluso. Secondo la Repubblica gli incidenti arrivano in un momento di grande fragilità istituzionale: gli studenti non sono ancora riusciti a formare un governo e il 27 dicembre si vota per il presidente. Il quadro politico resta quindi incerto mentre si cercano le cause dei due episodi, che le fonti non chiariscono.",
-   "more": [
-    "Kragujevac è nota per la Zastava, storica industria serba di armi e veicoli. In Serbia il movimento degli studenti è da tempo protagonista della scena politica, e la formazione del governo e l'elezione del presidente sono passaggi centrali per la stabilità del Paese. Finché le indagini non stabiliscono le cause, l'ipotesi del sabotaggio resta una delle possibili piste."
-   ],
-   "fonti": [
-    {
-     "n": "la Repubblica",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.repubblica.it/esteri/2026/12/12/news/serbia_elezioni_presidenziali_studenti_esplosione_baric-425790575/",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-12T13:28+00:00"
-    },
-    {
-     "n": "Rai News",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.rainews.it/articoli/ultimora/esplosioni-serbia-non-escluso-sabotaggio-6d898418-ecab-4d5d-a573-4515cbbcff0d.html",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-12T11:00+00:00"
-    }
-   ],
-   "data": "12 dic",
-   "ora": "17:04",
-   "uscita": "17",
-   "sez_prima": "mondo",
-   "riempimento": true
-  },
-  {
    "id": "z381f504b",
    "sez": "prima",
    "titolo": "Forza Italia apre la campagna elettorale con il nuovo simbolo",
@@ -559,7 +524,7 @@ window.EDIZIONI["2026-12-12-sera"] = {
   },
   {
    "id": "z9d000912",
-   "sez": "cultura",
+   "sez": "mondo",
    "titolo": "L'Iraq vieta Grand Theft Auto VI",
    "orig": "Iraq bans Grand Theft Auto VI to protect ‘public morals’",
    "lead": "L'Iraq ha vietato la vendita e la distribuzione di Grand Theft Auto VI, il videogioco molto atteso, invocando la violazione della morale pubblica e la natura violenta del titolo. Il governo avverte che chi lo distribuisce rischia multe fino a 30 milioni di dinari iracheni, quasi 20mila dollari, per ogni violazione documentata. Secondo Egypt Independent e Iraqi News, il provvedimento è stato annunciato dall'autorità irachena per le comunicazioni e i media. Le fonti disponibili non indicano ulteriori dettagli, come la data di entrata in vigore o le modalità dei controlli.",
@@ -1384,30 +1349,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
      "angolo": "",
      "atlas": "Italy",
      "t": "2026-12-12T13:36+00:00"
-    }
-   ],
-   "data": "12 dic",
-   "ora": "17:04",
-   "uscita": "17"
-  },
-  {
-   "id": "z2df5c5eb",
-   "sez": "economia",
-   "titolo": "Ets, Orsini: bene l'Italia a Bruxelles, ora una riforma che tuteli l'industria",
-   "orig": "Ets: Orsini, bene l’Italia a Bruxelles, ora una riforma che tuteli l’industria",
-   "lead": "Il presidente di Confindustria, Emanuele Orsini, ringrazia il governo per avere tenuto il punto a Bruxelles sul sistema Ets, difeso gli interessi del sistema produttivo italiano e mantenuto compatta la minoranza di blocco dei Paesi che condividono le preoccupazioni italiane. Secondo Orsini, ora serve una riforma che tuteli l'industria. Le fonti disponibili non spiegano i dettagli dei negoziati né le modifiche richieste. Lo riferisce Il Sole 24 Ore.",
-   "more": [
-    "L'Ets, il sistema europeo di scambio delle quote di emissione, obbliga le imprese di alcuni settori a possedere permessi per le emissioni di anidride carbonica. Il prezzo di questi permessi incide sui costi, e le imprese industriali chiedono da tempo di limitare l'impatto. Una minoranza di blocco può impedire l'adozione di una decisione nel Consiglio dell'Ue."
-   ],
-   "fonti": [
-    {
-     "n": "Il Sole 24 Ore",
-     "p": "IT",
-     "c": "Milano",
-     "u": "https://www.ilsole24ore.com/art/ets-orsini-bene-l-italia-bruxelles-ora-riforma-che-tuteli-industria-AJ8R0AkC",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-12T11:55+00:00"
     }
    ],
    "data": "12 dic",
@@ -2877,6 +2818,15 @@ window.EDIZIONI["2026-12-12-sera"] = {
      "angolo": "",
      "atlas": "Italy",
      "t": "2026-12-12T09:30+00:00"
+    },
+    {
+     "n": "Il Sole 24 Ore",
+     "p": "IT",
+     "c": "Milano",
+     "u": "https://www.ilsole24ore.com/art/ets-orsini-bene-l-italia-bruxelles-ora-riforma-che-tuteli-industria-AJ8R0AkC",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-12T11:55+00:00"
     }
    ],
    "data": "12 dic",
@@ -4707,7 +4657,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
   "za2320e1d": "Expats.cz, sito rivolto agli stranieri a Praga, sottolinea le conseguenze per i pazienti e il costo delle carenze di sicurezza.",
   "z6b554002": "Yonhap riporta la mobilitazione studentesca come notizia di cronaca, mentre il Korea Herald la inquadra nel tema dell'indipendenza giudiziaria.",
   "z5007b9ae": "RTHK riporta le dichiarazioni ufficiali sul progetto universitario, mentre Hong Kong Free Press lo collega al futuro collegamento ferroviario con Shenzhen.",
-  "zc28e3fe7": "Rai News evidenzia la vittima e l'ipotesi di sabotaggio; la Repubblica inquadra gli incidenti nella fragilità istituzionale del Paese, con il governo ancora da formare.",
   "z381f504b": "Rai News si concentra sul nuovo simbolo; la Repubblica aggiunge i poteri al segretario, la battaglia sulla legge Severino e il caso Zangrillo-vicesegreteria.",
   "ze0c23df1": "La testata evidenzia le riflessioni di Mauro su Occidente, pace e democrazia e la sua frase sul campo largo.",
   "zc302bc0f": "Al Jazeera e Straits Times parlano di una crisi politica che si aggrava; il Kyiv Independent guarda agli effetti sul bilancio Ue e sul sostegno all'Ucraina nel 2027; il Times of India si concentra sul rifiuto delle proposte di bilancio da parte della coalizione.",
@@ -4751,7 +4700,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
   "zbcb1b1a3": "La testata riporta le richieste di lavoratori e pensionati nel pieno della discussione parlamentare sul bilancio.",
   "z568d9284": "La testata evidenzia la mancata presentazione in parlamento delle stime di entrate e spese per il 2027.",
   "z64a0a344": "La testata segnala la crescita delle richieste dei contribuenti ai garanti su tributi locali.",
-  "z2df5c5eb": "La testata riporta il ringraziamento di Confindustria al governo e la richiesta di una riforma a tutela dell'industria.",
   "zf37745fd": "La testata riporta le parole del procuratore generale sulla difficile eredità economica trovata da Tinubu.",
   "zd0489560": "La testata sottolinea che la chiusura di alcuni servizi Microsoft è stata decisa in via precauzionale.",
   "zfb26206e": "Cyprus Mail dà rilievo alla vicinanza diplomatica di Nicosia a Belgrado dopo la tragedia industriale.",
@@ -4787,7 +4735,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
   "zba976065": "Lo studio della Cgia di Mestre, rilanciato da ANSA e Rai News, stima per le famiglie italiane una spesa aggiuntiva di circa 10 miliardi di euro per le bollette entro fine anno. Il rincaro medio annuo sarebbe di 367 euro a nucleo familiare. Rai News parla di un aumento del 22,2%, che secondo l'associazione alimenta anche l'inflazione. Le fonti non precisano il peso di luce e gas.",
   "zc2b98ec8": "In Giappone i visitatori hanno reso omaggio a Punch, macaco di 16 mesi diventato un fenomeno online per essersi stretto a un peluche a forma di orango di IKEA. Secondo il Sydney Morning Herald, i fan hanno portato fiori, mele e altri doni, deponendoli su un tavolo con fotografie incorniciate dell'animale, rimasto orfano. Le fonti non indicano la causa della morte né la località.",
   "zc302bc0f": "Il governo De Wever, in carica dal 2025, era diviso da oltre un anno su misure di bilancio. Il mese scorso il premier aveva già presentato le dimissioni, ma re Filippo le aveva respinte. Le trattative tra i partner di coalizione sono proseguite senza trovare un'intesa, fino al nuovo tentativo di sabato, stavolta accettato dal sovrano, che ha chiesto ai ministri di restare in carica per gli affari correnti.",
-  "zc28e3fe7": "Le esplosioni negli stabilimenti Prva Iskra a Baric e Tekno Zastava a Kragujevac arrivano in una Serbia attraversata da oltre un anno di proteste studentesche, nate dopo il crollo della pensilina della stazione di Novi Sad, il 1° novembre 2024. Gli studenti non sono ancora riusciti a formare un governo e il 27 dicembre è previsto il voto per il presidente. Le cause degli incidenti restano ignote.",
   "z381f504b": "Forza Italia è guidata da Antonio Tajani dal 2023, dopo la morte di Silvio Berlusconi, e il suo ruolo di segretario è stato confermato dal congresso del 2024. Il partito rilancia ora la battaglia contro la legge Severino, la norma del 2012 su cui si fondò la decadenza di Berlusconi da senatore nel 2013. Con il nuovo simbolo si apre la campagna elettorale.",
   "z8bfac534": "Hargreaves Lansdown, società britannica di servizi finanziari, ha subito un attacco informatico, di cui le fonti disponibili non precisano data, entità e dati coinvolti. L'azienda ha indirizzato i clienti a un servizio di monitoraggio del credito e dell'identità, per controllare eventuali usi illeciti dei loro dati. Molti utenti, però, riferiscono alla BBC di non riuscire ad accedervi.",
   "z480faeec": "George Clooney e la moglie Amal, avvocata specializzata in diritti umani, hanno un legame consolidato con l'Italia: si sono sposati a Venezia nel 2014. Nel 2016 hanno fondato la Clooney Foundation for Justice, impegnata nella difesa dei diritti. Il riconoscimento ricevuto in Campidoglio a Roma arriva in questo contesto; le fonti non ne precisano nome e data."
@@ -4849,24 +4796,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
    [
     "12 dicembre 2026",
     "Il re accetta le dimissioni; i ministri restano per gli affari correnti"
-   ]
-  ],
-  "zc28e3fe7": [
-   [
-    "1 novembre 2024",
-    "Crolla la pensilina della stazione di Novi Sad, con vittime: nascono le proteste studentesche"
-   ],
-   [
-    "Gennaio 2025",
-    "Si dimette il premier Miloš Vučević"
-   ],
-   [
-    "Giorni scorsi",
-    "Esplosioni a Baric e Kragujevac: accertata una vittima, un vigile del fuoco"
-   ],
-   [
-    "27 dicembre",
-    "Voto previsto per il presidente"
    ]
   ],
   "z381f504b": [
@@ -5590,13 +5519,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
    ],
    "pt": []
   },
-  "zc28e3fe7": {
-   "n": "Serbia",
-   "p": [
-    "Serbia"
-   ],
-   "pt": []
-  },
   "z381f504b": {
    "n": "Italia",
    "p": [
@@ -5888,13 +5810,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
    ],
    "pt": []
   },
-  "z2df5c5eb": {
-   "n": "Bruxelles",
-   "p": [
-    "Belgium"
-   ],
-   "pt": []
-  },
   "zf37745fd": {
    "n": "Nigeria",
    "p": [
@@ -6151,7 +6066,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
   "za2320e1d": 1,
   "z6b554002": 1,
   "z5007b9ae": 1,
-  "zc28e3fe7": 2,
   "z381f504b": 2,
   "ze0c23df1": 1,
   "zc302bc0f": 3,
@@ -6195,7 +6109,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
   "zbcb1b1a3": 1,
   "z568d9284": 1,
   "z64a0a344": 1,
-  "z2df5c5eb": 1,
   "zf37745fd": 1,
   "zd0489560": 1,
   "zfb26206e": 1,
