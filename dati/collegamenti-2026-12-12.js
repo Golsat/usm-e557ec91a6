@@ -1,1 +1,1 @@
-window.COLLEGAMENTI = Object.assign(window.COLLEGAMENTI||{}, {"zc23ef619":[["2026-12-11","z7693062f","11 dic","Apre il Guggenheim di Abu Dhabi dopo vent'anni"]]});
+window.COLLEGAMENTI = Object.assign(window.COLLEGAMENTI||{}, {"z56528363":[["2026-12-09","z1ca9e5de","9 dic","Wembanyama e Tatum si contenderanno la finale NBA Cup tra Spurs e Celtics"]],"zc23ef619":[["2026-12-11","z7693062f","11 dic","Apre il Guggenheim di Abu Dhabi dopo vent'anni"]]});
