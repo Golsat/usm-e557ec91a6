@@ -3,6 +3,281 @@ window.EDIZIONI["2026-12-12-sera"] = {
  "tipo": "sera",
  "news": [
   {
+   "id": "z8c92f66e",
+   "sez": "mondo",
+   "titolo": "New York, resta in custodia la 15enne dopo l'attacco mortale nella metropolitana",
+   "orig": "Judge keeps 15-year-old girl in custody over fatal NYC subway attack",
+   "lead": "Un giudice di New York ha deciso di tenere in custodia una ragazza di 15 anni in relazione a un attacco mortale avvenuto nella metropolitana della città. Il magistrato ha però lasciato aperta una possibilità: potrà riconsiderare la scarcerazione della giovane lunedì, a condizione che la famiglia riesca a organizzare una forma di supervisione. Le fonti disponibili non indicano altri dettagli sull'episodio né sulle accuse a carico dell'adolescente. La decisione riguarda quindi, per ora, solo la permanenza in custodia in attesa della nuova valutazione del giudice. Lo riferisce Al Jazeera.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2026/12/12/judge-keeps-15-year-old-girl-in-custody-over-fatal-nyc-subway-attack",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-12T17:56+00:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z38901202",
+   "sez": "mondo",
+   "titolo": "Il vicepresidente boliviano Lara vola a Miami per un vertice imprenditoriale",
+   "orig": "Edmand Lara viaja a Estados Unidos para participar en una cumbre empresarial en Miami",
+   "lead": "Il vicepresidente boliviano Edmand Lara si recherà negli Stati Uniti per partecipare a un vertice imprenditoriale a Miami. Sarà accompagnato dalla deputata Marlene Miranda e dal sindaco di San Pedro, David Martishev. Il programma del viaggio prevede incontri con imprenditori e investitori, ai quali la delegazione intende presentare le opportunità di investimento offerte dalla Bolivia. Le fonti non precisano le date esatte della missione né i nomi delle aziende coinvolte. Lo riferisce Brújula Digital.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Brújula Digital",
+     "p": "XX",
+     "c": "La Paz",
+     "u": "https://brujuladigital.net/politica/edmand-lara-viaja-a-estados-unidos-para-participar-en-una-cumbre-empresarial-en-miami",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-12T10:24-04:00"
+    },
+    {
+     "n": "Clarín",
+     "p": "XX",
+     "c": "Buenos Aires",
+     "u": "https://www.clarin.com/estados-unidos/eisenkot-nombra-al-diplomatico-ron-prosor-como-nuevo-embajador-de-israel-en-estados-unidos_0_HGJZmdDnM9.html",
+     "angolo": "",
+     "atlas": "Argentina",
+     "t": "2026-12-12T17:50+00:00"
+    },
+    {
+     "n": "El Tiempo",
+     "p": "XX",
+     "c": "Bogotá",
+     "u": "https://www.eltiempo.com/mundo/latinoamerica/cuba-refuerza-sus-preparativos-militares-ante-las-amenazas-de-una-posible-operacion-de-estados-unidos-en-la-isla-3608901",
+     "angolo": "",
+     "atlas": "Colombia",
+     "t": "2026-12-12T12:05-05:00"
+    },
+    {
+     "n": "El Universo",
+     "p": "XX",
+     "c": "Guayaquil",
+     "u": "https://eluniverso.com/internacional/estados-unidos/estados-unidos-evita-un-nuevo-cierre-del-gobierno-con-fondos-temporales-hasta-marzo-aprobados-por-trump-nota/",
+     "angolo": "",
+     "atlas": "Ecuador",
+     "t": "2026-12-12T19:00+00:00"
+    },
+    {
+     "n": "ABC Color",
+     "p": "XX",
+     "c": "Asunción",
+     "u": "https://www.abc.com.py/internacionales/2026/12/12/trump-firma-proyecto-de-financiacion-para-mantener-abierto-el-gobierno-de-eeuu-hasta-marzo/",
+     "angolo": "",
+     "atlas": "Paraguay",
+     "t": "2026-12-12T18:45+00:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z4fc614bd",
+   "sez": "cultura",
+   "titolo": "Attacco di Bondi, la storia dell'uomo che ha disarmato un killer",
+   "orig": "Bondi attack hero: The story of a shopkeeper who disarmed a killer",
+   "lead": "Il New Zealand Herald pubblica un estratto da un libro che racconta la storia di Ahmed al-Ahmed, il commerciante che durante l'attacco di Bondi ha disarmato uno degli uomini armati. Il titolo lo presenta come l'eroe dell'attacco e come il negoziante che ha tolto l'arma a un killer. Il testo ripercorre la vicenda personale di al-Ahmed attraverso le pagine del volume. Le fonti non riportano ulteriori dettagli su data, vittime o dinamica dell'aggressione. Lo riferisce NZ Herald.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "NZ Herald",
+     "p": "XX",
+     "c": "Auckland",
+     "u": "https://www.nzherald.co.nz/nz/bondi-hero-the-shopkeeper-who-disarmed-a-shooter/O5OONQCMUVDNFOHJS2FD7NA2LQ/",
+     "angolo": "",
+     "atlas": "New Zealand",
+     "t": "2026-12-12T16:00+00:00"
+    },
+    {
+     "n": "Crunchyroll News",
+     "p": "US",
+     "c": "San Francisco",
+     "u": "https://crunchyroll.com/news/latest/2026/12/12/digimon-story-time-stranger-a-heros-eternal-legacy-story-trailer",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-12T17:46+00:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z2a0d4373",
+   "sez": "mondo",
+   "titolo": "Serbia, la fabbrica di munizioni di Barič distrutta dalle esplosioni",
+   "orig": "Inwoners weggeslingerd door enorme explosie in Servië: 'Ben nog steeds in shock'",
+   "lead": "L'impianto è stato quasi raso al suolo e le case della zona hanno subito danni gravi. Migliaia di abitanti sono stati evacuati e, secondo il ministero dell'Interno, nessun edificio è rimasto intatto. Un residente, Vukasin Djurovic, ha detto alla BBC di aver pensato a un terremoto. Il sabotaggio non è escluso, e il Paese ha proclamato tre giorni di lutto nazionale.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "NOS",
+     "p": "XX",
+     "c": "Hilversum",
+     "u": "https://nos.nl/l/2643531",
+     "angolo": "",
+     "atlas": "Netherlands",
+     "t": "2026-12-12T18:55+01:00"
+    },
+    {
+     "n": "NRC",
+     "p": "XX",
+     "c": "Rotterdam",
+     "u": "https://www.nrc.nl/nieuws/2026/12/12/doden-en-zevenhonderd-gewonden-bij-ontploffingen-in-explosievenfabriek-in-servie-a4943670",
+     "angolo": "",
+     "atlas": "Netherlands",
+     "t": "2026-12-12T10:05+01:00"
+    },
+    {
+     "n": "VRT NWS",
+     "p": "XX",
+     "c": "Bruxelles",
+     "u": "https://www.vrt.be/vrtnws/nl/2026/12/12/krachtige-ontploffingen-nabij-explosievenfabriek-in-servie-eers.rss.xml",
+     "angolo": "",
+     "atlas": "Belgium",
+     "t": "2026-12-12T06:45+00:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z92e0d7b8",
+   "sez": "mondo",
+   "titolo": "La Serbia proclama tre giorni di lutto nazionale dopo l'esplosione in fabbrica",
+   "orig": "Sérvia decreta luto nacional de três dias após explosão em fábrica",
+   "lead": "La Serbia ha proclamato tre giorni di lutto nazionale, dal 13 al 15 dicembre, dopo la violenta esplosione avvenuta nella notte dell'11 dicembre in una fabbrica di esplosivi vicino a Belgrado. L'annuncio è stato dato in conferenza stampa dal primo ministro ad interim, Djuro Macut. Le fonti disponibili non chiariscono ancora le cause dello scoppio. Lo riferisce Agência Brasil.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Agência Brasil",
+     "p": "XX",
+     "c": "Brasília",
+     "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/servia-decreta-luto-nacional-de-tres-dias-apos-explosao-em-fabrica",
+     "angolo": "",
+     "atlas": "Brazil",
+     "t": "2026-12-12T14:48-03:00"
+    },
+    {
+     "n": "14ymedio",
+     "p": "XX",
+     "c": "Madrid (in esilio)",
+     "u": "https://www.14ymedio.com/cuba/transportistas-aumento-tarifas-matanzas-despues_1_1134414.html",
+     "angolo": "",
+     "atlas": "Cuba",
+     "t": "2026-12-11T21:26+00:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "zf09476e1",
+   "sez": "mondo",
+   "titolo": "Burundi, SOS Villages d'Enfants apre le porte per rafforzare le famiglie",
+   "orig": "SOS Villages d’Enfants au Burundi, renforcer les familles pour mieux protéger les enfants vulnérables",
+   "lead": "In Burundi l'organizzazione SOS Villages d'Enfants, attiva da 47 anni a sostegno dei bambini privi di cure parentali, ha organizzato il 4 dicembre 2026 una giornata a porte aperte intitolata «SOS Villages d'Enfants en Lumière». L'iniziativa è stata presentata come un'occasione per conoscere i risultati raggiunti dall'organizzazione e le sue prospettive future. Il titolo sottolinea l'obiettivo di rafforzare le famiglie per proteggere meglio i bambini più vulnerabili. Le fonti non forniscono altri dettagli sul programma. Lo riferisce Iwacu.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Iwacu",
+     "p": "XX",
+     "c": "Gitega",
+     "u": "https://www.iwacu-burundi.org/sos-villages-denfants-au-burundi-renforcer-les-familles-pour-mieux-proteger-les-enfants-vulnerables/",
+     "angolo": "",
+     "atlas": "Burundi",
+     "t": "2026-12-10T15:09+00:00"
+    },
+    {
+     "n": "Gabonactu",
+     "p": "XX",
+     "c": "Libreville",
+     "u": "https://gabonactu.com/blog/2026/12/12/violences-numeriques-la-fondation-ma-banniere-plaide-pour-le-renforcement-de-la-loi-006-2021-pour-mieux-proteger-les-femmes/",
+     "angolo": "",
+     "atlas": "Gabon",
+     "t": "2026-12-12T17:50+00:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z97f4f1af",
+   "sez": "mondo",
+   "titolo": "Independiente al voto domenica: candidati e orari delle elezioni",
+   "orig": "Elecciones en Independiente de este domingo 13 de diciembre de 2026: candidatos y horarios para votar",
+   "lead": "Domenica 13 dicembre 2026 i soci dell'Independiente, club con sede ad Avellaneda, in Argentina, sono chiamati a votare per eleggere il successore di Néstor Grindetti. Le elezioni si svolgono nella sede sociale del club e i soci abilitati a esprimere il voto sono più di 60.000. Il quotidiano pubblica l'elenco dei candidati in corsa e gli orari in cui sarà possibile votare. Le fonti consultate non forniscono altri dettagli sulle proposte dei candidati né sulle ragioni del cambio al vertice. Lo riferisce La Nación.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "La Nación",
+     "p": "XX",
+     "c": "Buenos Aires",
+     "u": "https://www.lanacion.com.ar/deportes/futbol/elecciones-en-independiente-de-este-domingo-13-de-diciembre-de-2026-candidatos-y-horarios-para-votar-nid12122026/",
+     "angolo": "",
+     "atlas": "Argentina",
+     "t": "2026-12-12T18:22+00:00"
+    },
+    {
+     "n": "El Universo",
+     "p": "XX",
+     "c": "Guayaquil",
+     "u": "https://eluniverso.com/comunidad/ecuador/lluvias-leves-y-moderadas-se-esperan-en-el-pais-para-la-noche-de-este-sabado-12-y-la-madrugada-del-domingo-13-de-diciembre-nota/",
+     "angolo": "",
+     "atlas": "Ecuador",
+     "t": "2026-12-12T19:00+00:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "zde9555d3",
+   "sez": "mondo",
+   "titolo": "Venezuela, il programma di formazione sui diritti umani dell'UCV si estende nel 2027",
+   "orig": "Programa de formación en derechos humanos de la UCV proyecta expansión a Bolívar y al resto del país en 2027 tras juramentar a más de 300 voluntarios",
+   "lead": "Il Programma nazionale di formazione in diritti umani dell'Università Centrale del Venezuela (UCV) prevede di estendersi nello stato di Bolívar e nel resto del Venezuela nel 2027, dopo aver fatto prestare giuramento a oltre 300 volontari. L'iniziativa è promossa dalla Direzione di Cultura di Pace e Diritti Umani «Padre Luis María Olaso». La giornata del giuramento ha segnato un passo del programma, che punta a formare persone sui diritti umani. Le fonti non precisano date, sedi né i contenuti dei corsi. Lo riferisce El Nacional.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "El Nacional",
+     "p": "XX",
+     "c": "Caracas",
+     "u": "https://www.elnacional.com/2026/12/programa-de-formacion-en-derechos-humanos-de-la-ucv-proyecta-expansion-a-bolivar-y-al-resto-del-pais-en-2027-tras-juramentar-a-mas-de-300-voluntarios/",
+     "angolo": "",
+     "atlas": "Venezuela",
+     "t": "2026-12-12T18:35+00:00"
+    },
+    {
+     "n": "Téla Nón",
+     "p": "XX",
+     "c": "São Tomé",
+     "u": "https://www.telanon.info/politica/2026/12/11/55197/programa-do-xx-governo-prioriza-a-sustentabilidade-financeira-do-pais/",
+     "angolo": "",
+     "atlas": "São Tomé and Principe",
+     "t": "2026-12-11T11:15+00:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
    "id": "z9ba7c24a",
    "sez": "economia",
    "titolo": "Tassa sui ricchi a New York: Hong Kong ne approfitta per attirare capitali",
@@ -2333,6 +2608,15 @@ window.EDIZIONI["2026-12-12-sera"] = {
      "angolo": "",
      "atlas": "Qatar",
      "t": "2026-12-12T18:12+00:00"
+    },
+    {
+     "n": "The Straits Times",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.straitstimes.com/world/europe/uk-atomic-energy-authority-hit-by-cyberincident",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-12T22:29+08:00"
     }
    ],
    "data": "12 dic",
@@ -2930,48 +3214,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
    "uscita": "sera"
   },
   {
-   "id": "z048ae605",
-   "sez": "dibattito",
-   "titolo": "Roma: polemiche per le riprese di MrBeast al Colosseo",
-   "orig": "Clash over Beast Games filming new series in Rome's Colosseum",
-   "lead": "A Roma le riprese della finale del programma Beast Games dello YouTuber MrBeast dentro il Colosseo hanno acceso una dura contestazione. La produzione ha versato due milioni di euro al parco archeologico, ma il Campidoglio non è stato preventivamente informato, suscitando l'irritazione degli amministratori capitolini. Sullo sfondo, ai margini di una manifestazione contro il carovita nei pressi del monumento, la polizia ha utilizzato gli idranti per disperdere la folla. Molti criticano la concessione a fini di intrattenimento commerciale di un bene storico mondiale, mentre la direzione dell'area tutela l'accordo che assicura fondi alla tutela del sito.",
-   "more": [
-    "Il Colosseo è uno dei monumenti più celebri dell'antichità romana e patrimonio mondiale Unesco. La gestione dei grandi siti storici italiani compete spesso al ministero della Cultura attraverso istituti autonomi, i cui accordi per concessioni temporanee a produzioni cinematografiche o digitali possono creare tensioni con i Comuni per motivi di viabilità, immagine e destinazione del patrimonio."
-   ],
-   "fonti": [
-    {
-     "n": "BBC News",
-     "p": "UK",
-     "c": "Londra",
-     "u": "https://www.bbc.co.uk/news/articles/cqn0d7njnw0jo",
-     "angolo": "",
-     "atlas": "United Kingdom",
-     "t": "2026-12-11T11:14+00:00"
-    },
-    {
-     "n": "la Repubblica",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.repubblica.it/en/europe/news/2026/12/12/news/mrbeast_colosseum_beast_games_rome_archaeological_park_controversy-425788605/",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-12T00:00+00:00"
-    },
-    {
-     "n": "The Straits Times",
-     "p": "XX",
-     "c": "Singapore",
-     "u": "https://www.straitstimes.com/world/europe/rome-police-use-water-cannon-to-disperse-protesters-near-the-colosseum",
-     "angolo": "",
-     "atlas": "Singapore",
-     "t": "2026-12-13T01:00+08:00"
-    }
-   ],
-   "data": "12 dic",
-   "ora": "20:05",
-   "uscita": "sera"
-  },
-  {
    "id": "z37bd177c",
    "sez": "mondo",
    "titolo": "Iran: Mojtaba Khamenei rifiuta il ruolo di massima autorità religiosa sciita",
@@ -3132,6 +3374,15 @@ window.EDIZIONI["2026-12-12-sera"] = {
      "angolo": "",
      "atlas": "Germany",
      "t": "2026-12-12T19:57+01:00"
+    },
+    {
+     "n": "Deutsche Welle",
+     "p": "DE",
+     "c": "Bonn",
+     "u": "https://www.dw.com/en/germany-news-anti-afd-protests-expected-nationwide/live-80206830",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-12T11:19+00:00"
     }
    ],
    "data": "12 dic",
@@ -4669,30 +4920,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
    "uscita": "17"
   },
   {
-   "id": "zd0489560",
-   "sez": "tech",
-   "titolo": "L'autorità britannica per l'energia atomica colpita da un incidente informatico",
-   "orig": "UK Atomic Energy Authority hit by cyberincident",
-   "lead": "L'autorità britannica per l'energia atomica, la UK Atomic Energy Authority, ha subito un incidente informatico. Come misura precauzionale, l'ente ha chiuso alcuni dei suoi servizi Microsoft. Lo riferisce The Straits Times. Le fonti disponibili non spiegano la natura dell'attacco, chi ne sia responsabile, quali dati siano stati coinvolti né quando sia avvenuto. Resta quindi da chiarire se l'incidente abbia interessato attività sensibili o solo sistemi amministrativi. Lo riferisce The Straits Times.",
-   "more": [
-    "La UK Atomic Energy Authority è un ente pubblico britannico che si occupa di ricerca sull'energia da fusione nucleare. Quando si rileva un incidente informatico, la sospensione precauzionale dei servizi è una pratica comune per limitare eventuali danni e consentire verifiche sulla sicurezza dei sistemi."
-   ],
-   "fonti": [
-    {
-     "n": "The Straits Times",
-     "p": "XX",
-     "c": "Singapore",
-     "u": "https://www.straitstimes.com/world/europe/uk-atomic-energy-authority-hit-by-cyberincident",
-     "angolo": "",
-     "atlas": "Singapore",
-     "t": "2026-12-12T22:29+08:00"
-    }
-   ],
-   "data": "12 dic",
-   "ora": "17:04",
-   "uscita": "17"
-  },
-  {
    "id": "zfb26206e",
    "sez": "mondo",
    "titolo": "Cipro esprime solidarietà alla Serbia dopo l'esplosione in una fabbrica",
@@ -5574,30 +5801,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
    "uscita": "13",
    "sez_prima": "italia",
    "riempimento": true
-  },
-  {
-   "id": "z4d7f0183",
-   "sez": "mondo",
-   "titolo": "Germania, attese proteste in tutto il Paese contro l'AfD",
-   "orig": "Germany news: Anti-AfD protests expected nationwide",
-   "lead": "In Germania sono attese manifestazioni di massa in tutto il Paese contro l'AfD, dopo che nel Land orientale della Sassonia-Anhalt un premier di estrema destra è stato eletto con la maggioranza dell'assemblea legislativa. Lo riporta Deutsche Welle, che nello stesso notiziario segnala anche un nuovo aumento dei casi di mpox in Germania. Nel titolo e nell'occhiello la testata non indica i nomi dei protagonisti, la data delle proteste o le città coinvolte, ma parla di una mobilitazione a livello nazionale. Lo riferisce Deutsche Welle.",
-   "more": [
-    "L'AfD, Alternative für Deutschland, è un partito tedesco fondato nel 2013 e collocato all'estrema destra. In Germania i governi dei singoli Länder, come la Sassonia-Anhalt, sono guidati da un presidente del governo regionale eletto dal parlamento locale. L'mpox è una malattia virale, chiamata in passato vaiolo delle scimmie, che si trasmette per contatto stretto."
-   ],
-   "fonti": [
-    {
-     "n": "Deutsche Welle",
-     "p": "DE",
-     "c": "Bonn",
-     "u": "https://www.dw.com/en/germany-news-anti-afd-protests-expected-nationwide/live-80206830",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-12T11:19+00:00"
-    }
-   ],
-   "data": "12 dic",
-   "ora": "12:34",
-   "uscita": "13"
   },
   {
    "id": "zdc557b07",
@@ -6711,30 +6914,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
    "uscita": "13"
   },
   {
-   "id": "z66d6c5d5",
-   "sez": "italia",
-   "titolo": "Colosseo e MrBeast, scontro tra esponenti politici",
-   "orig": "“Svenduto il Colosseo”. Scintille nel governo sul monumento affittato a MrBeast",
-   "lead": "Scoppiano le polemiche tra esponenti politici sul Colosseo affittato a MrBeast, lo youtuber. Il titolare del Turismo, Mazzi, afferma che uno youtuber dovrebbe pagare 50 milioni. L'assessore Onorato chiede invece che gli venga affidata la gestione e attribuisce la vicenda a Giuli. Il titolo della Repubblica parla di un monumento «svenduto». Le dichiarazioni, riportate dal quotidiano, mostrano posizioni distanti sulla gestione del sito e sui compensi legati allo show. Lo riferisce la Repubblica.",
-   "more": [
-    "Il Colosseo è gestito dal Parco archeologico del Colosseo, struttura del Ministero della Cultura. Per girare video o show in un sito statale servono autorizzazioni e di solito si paga un canone: le regole sulle riprese nei beni culturali sono stabilite dalla normativa nazionale."
-   ],
-   "fonti": [
-    {
-     "n": "la Repubblica",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://roma.repubblica.it/cronaca/2026/12/12/news/colosseo_mrbeast_scontro_governo-425790131/",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-12T09:05+00:00"
-    }
-   ],
-   "data": "12 dic",
-   "ora": "12:34",
-   "uscita": "13"
-  },
-  {
    "id": "z5ee2207c",
    "sez": "dibattito",
    "titolo": "Ispezione in una scuola toscana per un fumetto sulle migrazioni",
@@ -6806,7 +6985,7 @@ window.EDIZIONI["2026-12-12-sera"] = {
   },
   {
    "id": "z8850e72d",
-   "sez": "italia",
+   "sez": "prima",
    "titolo": "MrBeast al Colosseo, spunta il «Project Goose»",
    "orig": "MrBeast al Colosseo, spunta il “Project Goose”: il nome in codice dello show nelle carte al Comune",
    "lead": "Sullo show di MrBeast al Colosseo emerge il nome in codice «Project Goose», usato nelle carte inviate al Comune. Il Parco archeologico sostiene che il Campidoglio fosse al corrente dell'iniziativa. Negli atti visionati da Repubblica, però, il nome dello youtuber non compare mai e la sinossi è vuota. L'assessore Smeriglio replica che «la parte politica non è mai stata informata». Le versioni divergono quindi su quanto l'amministrazione capitolina sapesse del progetto prima della concessione degli spazi. Lo riferisce la Repubblica.",
@@ -6822,11 +7001,49 @@ window.EDIZIONI["2026-12-12-sera"] = {
      "angolo": "",
      "atlas": "Italy",
      "t": "2026-12-12T08:55+00:00"
+    },
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/cqn0d7njnw0jo",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-11T11:14+00:00"
+    },
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/en/europe/news/2026/12/12/news/mrbeast_colosseum_beast_games_rome_archaeological_park_controversy-425788605/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-12T00:00+00:00"
+    },
+    {
+     "n": "The Straits Times",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.straitstimes.com/world/europe/rome-police-use-water-cannon-to-disperse-protesters-near-the-colosseum",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-13T01:00+08:00"
+    },
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://roma.repubblica.it/cronaca/2026/12/12/news/colosseo_mrbeast_scontro_governo-425790131/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-12T09:05+00:00"
     }
    ],
    "data": "12 dic",
    "ora": "12:34",
-   "uscita": "13"
+   "uscita": "13",
+   "sez_prima": "italia",
+   "riempimento": true
   },
   {
    "id": "z5a6d8a9f",
@@ -7922,7 +8139,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
  "quiz": [],
  "sguardi": {
   "zba976065": "ANSA mette in evidenza la spesa aggiuntiva complessiva e il rincaro medio per famiglia; Rai News sottolinea la percentuale di aumento e il legame con l'inflazione.",
-  "z4d7f0183": "Deutsche Welle collega l'elezione del premier di estrema destra alle proteste attese in tutto il Paese e aggiunge la notizia sull'mpox.",
   "zdc557b07": "Deutsche Welle sottolinea il contrasto tra la folla al comizio e le proteste dei manifestanti sikh.",
   "za59dc919": "Confidencial racconta una storia individuale per mostrare gli ostacoli di accesso alla sanità che incontrano i migranti nicaraguensi in Costa Rica.",
   "ze6efd102": "Seneweb presenta i fatti come un attacco che scuote la comunità musulmana di Milwaukee, riportando il bilancio di un morto e un ferito.",
@@ -7959,7 +8175,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
   "zcc5180c6": "Il Messaggero indica le date e la durata degli scioperi e i rischi per aerei e treni, senza specificarne i motivi.",
   "z7d9c039a": "Radio Prague International mette in evidenza la decisione del tribunale sull'obbligo di rendere noti gli stipendi dei manager dell'azienda municipale.",
   "z94e67841": "Vatican News sottolinea il taglio del libro, un'analisi senza aneddoti costruita su Agostino e Papa Pecci come figure essenziali per il Papa.",
-  "z66d6c5d5": "la Repubblica riporta la richiesta di Mazzi di un pagamento di 50 milioni e quella di Onorato di avere la gestione del monumento.",
   "z5ee2207c": "Orizzonte Scuola riporta la richiesta di chiarimenti di Irene Manzi sui presupposti dell'ispezione.",
   "z678fe213": "STAT evidenzia che gli esperti parlano di una nuova definizione di cura del mieloma, a lungo ritenuta fuori portata.",
   "z30480e40": "Antara News sottolinea che si tratta della prima visita di lavoro del vicepresidente in Papua e che al centro c'è una spinta economica olistica.",
@@ -8036,7 +8251,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
   "z568d9284": "La testata evidenzia la mancata presentazione in parlamento delle stime di entrate e spese per il 2027.",
   "z64a0a344": "La testata segnala la crescita delle richieste dei contribuenti ai garanti su tributi locali.",
   "zf37745fd": "La testata riporta le parole del procuratore generale sulla difficile eredità economica trovata da Tinubu.",
-  "zd0489560": "La testata sottolinea che la chiusura di alcuni servizi Microsoft è stata decisa in via precauzionale.",
   "zfb26206e": "Cyprus Mail dà rilievo alla vicinanza diplomatica di Nicosia a Belgrado dopo la tragedia industriale.",
   "z7b71c403": "Libération evidenzia il divario tra la mobilitazione online e la presenza effettiva nelle strade.",
   "z7be78f42": "The Irrawaddy, testata in esilio, mette in luce il rifiuto della giunta alle pressioni internazionali.",
@@ -8130,7 +8344,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
   "zd2ec4294": "La pubblicazione cilena riporta l'entità dei guasti alla rete elettrica e il persistere delle allerte per fenomeni meteo violenti.",
   "zb336e186": "Il portale ciadiano evidenzia la denuncia di brogli presentata dall'opposizione contro la gestione dei seggi nelle caserme.",
   "zd1ee96d0": "Il giornale boliviano descrive la cooperazione tra cittadini e istituzioni per risanare l'alveo del fiume dall'accumulo di immondizia.",
-  "z048ae605": "Le fonti mettono a confronto la rabbia dell'amministrazione locale per l'esclusione con il compenso milionario ottenuto dal sito.",
   "z37bd177c": "La stampa pone in evidenza la decisione del leader iraniano di sottrarsi all'investitura teologica suprema, lasciandola ai chierici anziani.",
   "z2ffeb250": "L'articolo richiama l'attenzione sulle proteste visibili dei migranti reclusi in attesa di provvedimenti di espulsione verso mete alternative.",
   "z33b7ec7d": "I media tedeschi e austriaci mettono in rilievo l'ampiezza delle mobilitazioni popolari nate in reazione all'ascesa politica dell'AfD nei governi locali.",
@@ -8176,7 +8389,15 @@ window.EDIZIONI["2026-12-12-sera"] = {
   "zbc53ed71": "L'emittente transalpina evidenzia le violazioni dei diritti umani e le accuse di crimini bellici a carico del governo etiope.",
   "ze858d471": "L'emittente pubblica tedesca offre un'analisi giornalistica sul contesto politico e sulle ripercussioni dell'incidente serbo.",
   "z76bd7620": "Il servizio radiotelevisivo pubblico portoghese mette a fuoco lo scontro politico interno sulla questione dell'accessibilità degli alloggi.",
-  "z5f7e1617": "L'informazione pubblica fiamminga pone l'accento sulla volontà congiunta di non disperdere il lavoro negoziale nonostante la crisi istituzionale."
+  "z5f7e1617": "L'informazione pubblica fiamminga pone l'accento sulla volontà congiunta di non disperdere il lavoro negoziale nonostante la crisi istituzionale.",
+  "z8c92f66e": "Al Jazeera sottolinea che il giudice potrà rivedere la decisione lunedì, se la famiglia garantirà una supervisione della ragazza.",
+  "z38901202": "Brújula Digital mette l'accento sull'obiettivo della missione: presentare a imprenditori e investitori le opportunità di investimento in Bolivia.",
+  "z4fc614bd": "NZ Herald presenta al-Ahmed come un eroe e ne racconta la storia attraverso un estratto di libro.",
+  "z2a0d4373": "La NOS evidenzia l'entità dei danni e la testimonianza degli abitanti, scioccati dall'esplosione; NRC e VRT sottolineano evacuazioni e ipotesi di sabotaggio.",
+  "z92e0d7b8": "Agência Brasil riporta l'annuncio del lutto nazionale da parte del primo ministro ad interim e il bilancio aggiornato delle vittime.",
+  "zf09476e1": "Iwacu evidenzia l'impegno dell'organizzazione nel rafforzare le famiglie per tutelare i bambini vulnerabili.",
+  "z97f4f1af": "La Nación evidenzia il numero dei soci con diritto di voto, oltre 60.000, e il fatto che si vota nella sede sociale di Avellaneda.",
+  "zde9555d3": "El Nacional evidenzia il giuramento di più di 300 volontari e il progetto di estendere il programma a livello nazionale nel 2027."
  },
  "contesti": {
   "za59dc919": "Le fonti non descrivono i giorni precedenti in dettaglio. La storia di Alejandra, migrante nicaraguense, dura da cinque anni: tanto è il tempo in cui cerca di accedere a un percorso di fertilità assistita in un ospedale di San José, tra ritardi della CCSS e, più di recente, la scadenza di un documento che complica ulteriormente la sua posizione.",
@@ -8195,7 +8416,8 @@ window.EDIZIONI["2026-12-12-sera"] = {
   "z5c75e35d": "In vista dell'imminente summit dei leader del G20 convocato negli Stati Uniti a Miami, le cancellerie internazionali hanno avviato serrati colloqui diplomatici per definire le rispettive agende bilaterali. Donald Trump ha confermato la sua fitta serie di incontri di vertice con i principali partner globali, annunciando un colloquio con la presidente del Consiglio italiana Giorgia Meloni e un bilaterale con Xi Jinping.",
   "zef8fdb5b": "Dopo la svolta politica determinata dalla cattura di Nicolás Maduro, l'amministrazione statunitense guidata da Donald Trump ha assunto il controllo finanziario diretto sui proventi derivanti dalle esportazioni petrolifere venezuelane. Per scongiurare il collasso del sistema economico locale e contrastare l'iperinflazione, le autorità americane hanno strutturato un piano di iniezioni di liquidità, organizzando trasporti aerei di banconote verso Caracas.",
   "z946ef46e": "La coalizione federale belga guidata dal leader della Nuova Alleanza Fiamminga Bart De Wever ha attraversato settimane di logoranti negoziati interni sulla manovra economica. Le profonde divergenze tra le diverse componenti politiche su tagli alla spesa, fisco e vincoli di bilancio hanno reso impossibile un accordo. Constatata la frattura insanabile, il primo ministro ha rassegnato le dimissioni, aprendo una fase di incertezza istituzionale.",
-  "z5c57b914": "Negli ultimi mesi le monarchie del Golfo hanno accelerato i programmi di diversificazione economica post-petrolio per attirare investitori internazionali. Mentre Abu Dhabi e Dubai hanno moltiplicato riforme fiscali e incentivi per i fondi sovrani e le multinazionali, Riyad affronta le complessità finanziarie di Vision 2030, appesantite dalle tensioni nel Mar Rosso e dall'impatto dei conflitti regionali sulle rotte commerciali e sulla spesa per la sicurezza."
+  "z5c57b914": "Negli ultimi mesi le monarchie del Golfo hanno accelerato i programmi di diversificazione economica post-petrolio per attirare investitori internazionali. Mentre Abu Dhabi e Dubai hanno moltiplicato riforme fiscali e incentivi per i fondi sovrani e le multinazionali, Riyad affronta le complessità finanziarie di Vision 2030, appesantite dalle tensioni nel Mar Rosso e dall'impatto dei conflitti regionali sulle rotte commerciali e sulla spesa per la sicurezza.",
+  "z8850e72d": "Lo show di MrBeast al Colosseo è al centro di un confronto sulle procedure autorizzative. Nelle carte inviate al Comune compare il nome in codice «Project Goose». Il Parco archeologico afferma che il Campidoglio fosse informato; secondo gli atti visionati da Repubblica, però, il nome dello youtuber non figura e la sinossi è vuota. L'assessore Smeriglio nega che la politica sia stata informata."
  },
  "cronologie": {
   "z94eb99e7": [
@@ -8400,6 +8622,20 @@ window.EDIZIONI["2026-12-12-sera"] = {
    [
     "Ottobre 2024",
     "Riyad rivede i tempi di spesa per i mega-progetti di Vision 2030 durante la conferenza Future Investment Initiative"
+   ]
+  ],
+  "z8850e72d": [
+   [
+    "Prima della concessione degli spazi",
+    "Al Comune arrivano carte con il nome in codice «Project Goose»: il nome di MrBeast non compare e la sinossi è vuota"
+   ],
+   [
+    "Dopo l'emergere del caso",
+    "Il Parco archeologico sostiene che il Campidoglio fosse al corrente dell'iniziativa"
+   ],
+   [
+    "Oggi",
+    "L'assessore Smeriglio replica: «la parte politica non è mai stata informata»"
    ]
   ]
  },
@@ -8688,6 +8924,39 @@ window.EDIZIONI["2026-12-12-sera"] = {
     }
    ],
    "divergono": "Le testate divergono innanzitutto nella definizione politica del premier: Deutsche Welle lo qualifica come esponente «di estrema destra», BBC News lo descrive come conservatore fiammingo ed euroscettico, mentre Dagens Nyheter lo definisce nazionalista fiammingo e talento prodigioso. Emergono differenze anche sui dettagli del negoziato fallito: Dagens Nyheter parla di una disputa sull'ultimo miliardo tra l'adeguamento dei salari chiesto da Vooruit e il no alle tasse sui ricchi di MR; BBC News si focalizza sul rifiuto dei tagli a pensioni e sanità da parte socialista; Deutsche Welle menziona invece esplicitamente tagli alla sanità e un rialzo dell'IVA. BBC News, infine, allarga la cornice alla contrarietà di De Wever sul sequestro dei fondi russi."
+  },
+  "z8850e72d": {
+   "voci": [
+    {
+     "n": "BBC News",
+     "c": "Londra",
+     "p": "UK",
+     "t": "Racconta in modo informativo e neutro la polemica sulle riprese della terza stagione di Beast Games al Colosseo. Riporta le posizioni del Parco archeologico (misure di tutela, riprese notturne), dell'assessore capitolino Smeriglio (nessuna richiesta al Comune) e i 2 milioni di euro incassati. Ricorda anche le critiche al programma.",
+     "b": "a"
+    },
+    {
+     "n": "la Repubblica",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Giudizio parziale: disponibili solo titolo e occhiello del primo pezzo. Dicono che l'ultimo episodio è stato girato al Colosseo senza avvisare l'amministrazione cittadina e che il sito ha ricevuto 2 milioni di euro. Il titolo indica Roma «furiosa».",
+     "b": "t"
+    },
+    {
+     "n": "la Repubblica",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Giudizio parziale: disponibili solo titolo e occhiello del secondo pezzo. Parla di «scintille nel governo» e di Colosseo «svenduto». Riporta il titolare del Turismo Mazzi, secondo cui uno youtuber dovrebbe pagare 50 milioni, e Onorato, che chiede la gestione e attribuisce la vicenda a Giuli.",
+     "b": "t"
+    },
+    {
+     "n": "The Straits Times",
+     "c": "Singapore",
+     "p": "XX",
+     "t": "Il testo, un dispaccio Reuters, non parla di MrBeast: racconta gli scontri del 12 dicembre vicino al Colosseo tra polizia e giovani incappucciati, ai margini di un corteo del sindacato USB contro il governo Meloni e il carovita. Tono informativo e neutro.",
+     "b": "a"
+    }
+   ],
+   "divergono": "La BBC News attribuisce le posizioni a due soggetti: il Parco archeologico, che difende le riprese, e il Comune di Roma, che lamenta di non essere stato consultato. La Repubblica, nei soli titoli e occhielli, sposta l'attenzione anche su uno scontro interno al governo e cita una cifra di 50 milioni indicata da Mazzi, assente nella BBC News. Entrambe riportano i 2 milioni di euro al Parco. La BBC News parla della terza stagione, la Repubblica dell'ultimo episodio. The Straits Times non tratta la vicenda. Il giudizio su la Repubblica è parziale."
   }
  },
  "luoghi": {
@@ -8695,13 +8964,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
    "n": "Italia",
    "p": [
     "Italy"
-   ],
-   "pt": []
-  },
-  "z4d7f0183": {
-   "n": "Sassonia-Anhalt",
-   "p": [
-    "Germany"
    ],
    "pt": []
   },
@@ -8948,13 +9210,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
    "pt": []
   },
   "z94e67841": {
-   "n": "Roma",
-   "p": [
-    "Italy"
-   ],
-   "pt": []
-  },
-  "z66d6c5d5": {
    "n": "Roma",
    "p": [
     "Italy"
@@ -9478,13 +9733,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
    "n": "Nigeria",
    "p": [
     "Nigeria"
-   ],
-   "pt": []
-  },
-  "zd0489560": {
-   "n": "Regno Unito",
-   "p": [
-    "United Kingdom"
    ],
    "pt": []
   },
@@ -10141,13 +10389,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
    ],
    "pt": []
   },
-  "z048ae605": {
-   "n": "Roma",
-   "p": [
-    "Italy"
-   ],
-   "pt": []
-  },
   "z37bd177c": {
    "n": "Teheran",
    "p": [
@@ -10472,11 +10713,66 @@ window.EDIZIONI["2026-12-12-sera"] = {
     "Belgium"
    ],
    "pt": []
+  },
+  "z8c92f66e": {
+   "n": "New York",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z38901202": {
+   "n": "Miami",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z4fc614bd": {
+   "n": "Bondi, Sydney",
+   "p": [
+    "Australia"
+   ],
+   "pt": []
+  },
+  "z2a0d4373": {
+   "n": "Barič",
+   "p": [
+    "Serbia"
+   ],
+   "pt": []
+  },
+  "z92e0d7b8": {
+   "n": "Belgrado",
+   "p": [
+    "Serbia"
+   ],
+   "pt": []
+  },
+  "zf09476e1": {
+   "n": "Burundi",
+   "p": [
+    "Burundi"
+   ],
+   "pt": []
+  },
+  "z97f4f1af": {
+   "n": "Avellaneda",
+   "p": [
+    "Argentina"
+   ],
+   "pt": []
+  },
+  "zde9555d3": {
+   "n": "Venezuela",
+   "p": [
+    "Venezuela"
+   ],
+   "pt": []
   }
  },
  "rilievo": {
   "zba976065": 2,
-  "z4d7f0183": 2,
   "zdc557b07": 1,
   "za59dc919": 1,
   "ze6efd102": 2,
@@ -10513,11 +10809,10 @@ window.EDIZIONI["2026-12-12-sera"] = {
   "zcc5180c6": 1,
   "z7d9c039a": 1,
   "z94e67841": 1,
-  "z66d6c5d5": 1,
   "z5ee2207c": 1,
   "z678fe213": 1,
   "z30480e40": 1,
-  "z8850e72d": 1,
+  "z8850e72d": 2,
   "z5a6d8a9f": 1,
   "ze51e7983": 1,
   "zb3f6ea75": 1,
@@ -10590,7 +10885,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
   "z568d9284": 1,
   "z64a0a344": 1,
   "zf37745fd": 1,
-  "zd0489560": 1,
   "zfb26206e": 1,
   "z7b71c403": 1,
   "z7be78f42": 1,
@@ -10657,7 +10951,7 @@ window.EDIZIONI["2026-12-12-sera"] = {
   "z45cd004d": 1,
   "z464932bf": 1,
   "zb4c3270e": 1,
-  "ze2ef468f": 1,
+  "ze2ef468f": 2,
   "zda1a003c": 1,
   "za6d5760b": 1,
   "zcbbfca3c": 1,
@@ -10684,7 +10978,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
   "zd2ec4294": 1,
   "zb336e186": 1,
   "zd1ee96d0": 1,
-  "z048ae605": 2,
   "z37bd177c": 2,
   "z2ffeb250": 1,
   "z33b7ec7d": 2,
@@ -10730,7 +11023,15 @@ window.EDIZIONI["2026-12-12-sera"] = {
   "zbc53ed71": 1,
   "ze858d471": 1,
   "z76bd7620": 1,
-  "z5f7e1617": 1
+  "z5f7e1617": 1,
+  "z8c92f66e": 1,
+  "z38901202": 1,
+  "z4fc614bd": 1,
+  "z2a0d4373": 2,
+  "z92e0d7b8": 2,
+  "zf09476e1": 1,
+  "z97f4f1af": 1,
+  "zde9555d3": 1
  },
  "video": {},
  "pillole": []
