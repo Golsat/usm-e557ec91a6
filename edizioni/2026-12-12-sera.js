@@ -3,6 +3,965 @@ window.EDIZIONI["2026-12-12-sera"] = {
  "tipo": "sera",
  "news": [
   {
+   "id": "z9ba7c24a",
+   "sez": "economia",
+   "titolo": "Tassa sui ricchi a New York: Hong Kong ne approfitta per attirare capitali",
+   "orig": "New York mayor’s tax-the-rich rally gives tailwind to Hong Kong’s wealth ambitions",
+   "lead": "Il sindaco di New York, Zohran Mamdani, ha promosso una manifestazione a Brooklyn per sostenere il suo piano di tassazione sui grandi patrimoni da 8 miliardi di dollari annui, attaccando Elon Musk. Nel frattempo, Hong Kong amplia le agevolazioni fiscali per i gestori di fondi per attrarre capitali globali. Lo riferisce South China Morning Post – Economia.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "South China Morning Post – Economia",
+     "p": "XX",
+     "c": "Hong Kong",
+     "u": "https://www.scmp.com/business/money/wealth/article/3377711/new-york-mayors-tax-rich-rally-gives-tailwind-hong-kongs-wealth-ambitions",
+     "angolo": "",
+     "atlas": "China",
+     "t": "2026-12-12T08:00+00:00"
+    },
+    {
+     "n": "El Comercio",
+     "p": "XX",
+     "c": "Lima",
+     "u": "https://elcomercio.pe/mag/usa/local-us/confirmado-5-lineas-del-metro-de-nueva-york-tendran-una-mayor-frecuencia-de-trenes-cuales-son-y-desde-cuando-nyc-subway-mta-estados-unidos-nnda-nnlt-noticia/",
+     "angolo": "",
+     "atlas": "Peru",
+     "t": "2026-12-12T18:48+00:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z8a887c77",
+   "sez": "mondo",
+   "titolo": "Francia: ecologisti spaccati sull'ipotesi di alleanza con La France Insoumise",
+   "orig": "Entre refus de «compromission» et crainte de «disparaître», les adhérents écologistes se déchirent sur le projet d’une coalition avec LFI",
+   "lead": "I circa dodicimila iscritti del partito ecologista francese sono chiamati a votare entro domenica sulla proposta di formare una coalizione guidata da La France Insoumise in vista delle elezioni presidenziali. La base della formazione resta fortemente divisa tra il timore della scomparsa politica e il rifiuto di scendere a compromessi. Lo riferisce Le Figaro.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Le Figaro",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lefigaro.fr/politique/entre-refus-de-compromission-et-crainte-de-disparaitre-les-adherents-ecologistes-se-dechirent-sur-le-projet-d-une-coalition-avec-lfi-20261212",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-12T14:58+01:00"
+    },
+    {
+     "n": "Seneweb",
+     "p": "XX",
+     "c": "Dakar",
+     "u": "https://www.seneweb.com/fr/news/Politique/une-coalition-avec-kiiraay-du-pr-diomaye-lannonce-officielle-du-parti-pur_n_999006271.html",
+     "angolo": "",
+     "atlas": "Senegal",
+     "t": "2026-12-12T18:39+00:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z7dcef562",
+   "sez": "mondo",
+   "titolo": "Uruguay: scontro a Montevideo su un progetto edilizio nella rambla del Buceo",
+   "orig": "Un nuevo proyecto para construir en altura en la rambla del Buceo genera polémica y vuelve a enfrentar a la IM, ediles y Patrimonio",
+   "lead": "Un nuovo piano per la costruzione di edifici in altezza lungo la rambla del Buceo, a Montevideo, ha riacceso le polemiche tra l'amministrazione cittadina, i consiglieri comunali e gli enti di tutela del patrimonio. La proposta sarà discussa all'inizio del nuovo anno presso la Giunta Dipartimentale della capitale uruguaiana. Lo riferisce El Observador.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "El Observador",
+     "p": "XX",
+     "c": "Montevideo",
+     "u": "https://www.elobservador.com.uy/nacional/un-nuevo-proyecto-construir-altura-la-rambla-del-buceo-genera-polemica-y-vuelve-enfrentar-la-im-ediles-y-patrimonio-n6066970",
+     "angolo": "",
+     "atlas": "Uruguay",
+     "t": "2026-12-12T05:00-03:00"
+    },
+    {
+     "n": "La Nación CR",
+     "p": "XX",
+     "c": "San José",
+     "u": "https://www.nacion.com/el-pais/mopt-inicia-proceso-para-construir-nuevo-paso/VWOAUNGUG5CJTCV4QYJYNCGZOM/story/",
+     "angolo": "",
+     "atlas": "Costa Rica",
+     "t": "2026-12-12T18:22+00:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z37a61ee3",
+   "sez": "ambiente",
+   "titolo": "Venezuela: Hidroven pianifica 770 interventi nel 2027 per la rete idrica",
+   "orig": "Hidroven anunció que ejecutará 770 acciones en 2027 para mejorar el suministro de agua potable en Venezuela",
+   "lead": "La compagnia statale Hidroven ha annunciato un piano da 770 interventi nel 2027 per migliorare la fornitura di acqua potabile in Venezuela. Il presidente della società, Claudio Bastiani, ha spiegato che il progetto prevede l'ottimizzazione della continuità del servizio, il rafforzamento di 1.200 stazioni di pompaggio e l'impiego di tecnologie intelligenti. Lo riferisce El Nacional.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "El Nacional",
+     "p": "XX",
+     "c": "Caracas",
+     "u": "https://www.elnacional.com/2026/12/hidroven-anuncio-que-ejecutara-770-acciones-en-2027-para-mejorar-el-suministro-de-agua-potable-en-venezuela/",
+     "angolo": "",
+     "atlas": "Venezuela",
+     "t": "2026-12-12T18:43+00:00"
+    },
+    {
+     "n": "El Universo",
+     "p": "XX",
+     "c": "Guayaquil",
+     "u": "https://eluniverso.com/comunidad/quito/quito-ecuador-bomberos-de-quito-abastecimiento-de-agua-potable-rio-machangara-bomberos-de-quito-rotura-de-tuberia-en-el-rio-machangara-nota/",
+     "angolo": "",
+     "atlas": "Ecuador",
+     "t": "2026-12-12T18:12+00:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z7bdcba69",
+   "sez": "mondo",
+   "titolo": "Ucraina: neutralizzati oltre 8.000 droni russi nell'ultima settimana",
+   "orig": "Ukraine destroyed, suppressed over 8,000 Russian drones in one week, General Staff says",
+   "lead": "Lo Stato maggiore ucraino ha reso noto che le forze di difesa aerea hanno distrutto o neutralizzato oltre 8.000 droni russi, compresi modelli Shahed e Molniya, nell'ultima settimana. Secondo Kyiv, Mosca ha lanciato quasi 1.800 velivoli senza pilota contro complessi residenziali, imprese, asili e infrastrutture energetiche in tutto il Paese.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "The Kyiv Independent",
+     "p": "XX",
+     "c": "Kyiv",
+     "u": "https://kyivindependent.com/ukraine-destroyed-suppressed-over-8-000-russian-drones-in-one-week-general-staff-says/",
+     "angolo": "",
+     "atlas": "Ukraine",
+     "t": "2026-12-12T18:09+00:00"
+    },
+    {
+     "n": "Ukrinform",
+     "p": "XX",
+     "c": "Kyiv",
+     "u": "https://www.ukrinform.net/rubric-ato/4194627-ukrainian-air-defenses-neutralize-over-8000-shahed-and-molniya-drones-over-past-week.html",
+     "angolo": "",
+     "atlas": "Ukraine",
+     "t": "2026-12-12T19:22+02:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "zbbcf67e7",
+   "sez": "mondo",
+   "titolo": "Nigeria: il vicepresidente Shettima apre la campagna elettorale 2027 a Kwara",
+   "orig": "2027: Shettima leads APC’s campaign in Kwara, lists Tinubu’s projects there",
+   "lead": "In vista delle elezioni del 2027, il vicepresidente nigeriano Kashim Shettima ha guidato il comizio della coalizione di governo APC a Ilorin, nello Stato di Kwara. Shettima ha presentato agli elettori i progetti stradali federali approvati dal presidente Bola Tinubu per un valore complessivo di 883 miliardi di naira.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Premium Times",
+     "p": "XX",
+     "c": "Abuja",
+     "u": "https://www.premiumtimesng.com/news/top-news/931985-2027-shettima-leads-apcs-campaign-in-kwara-lists-tinubus-projects-there.html",
+     "angolo": "",
+     "atlas": "Nigeria",
+     "t": "2026-12-12T18:54+00:00"
+    },
+    {
+     "n": "The Punch",
+     "p": "XX",
+     "c": "Lagos",
+     "u": "https://punchng.com/2027-shettima-woos-kwara-voters-with-n883bn-road-deals/?utm_source=rss.punchng.com&utm_medium=web",
+     "angolo": "",
+     "atlas": "Nigeria",
+     "t": "2026-12-12T19:09+00:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z0615b3f8",
+   "sez": "salute",
+   "titolo": "Brasile: aperta a Recife una nuova base sanitaria per le emergenze climatiche",
+   "orig": "Saúde inaugura base em Recife para agilizar resposta a emergências",
+   "lead": "Il Ministero della Salute brasiliano ha inaugurato a Recife una base regionale della Forza Nazionale del SUS, destinata ad accelerare i soccorsi per gli eventi climatici estremi nel Nordest. La struttura, costata complessivamente con le altre nove unità 31,5 milioni di real, moltiplica la capacità di risposta rapida della sanità pubblica.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Agência Brasil",
+     "p": "XX",
+     "c": "Brasília",
+     "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-inaugura-base-em-recife-para-agilizar-resposta-emergencias",
+     "angolo": "",
+     "atlas": "Brazil",
+     "t": "2026-12-12T14:09-03:00"
+    },
+    {
+     "n": "G1",
+     "p": "XX",
+     "c": "Rio de Janeiro",
+     "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/12/recife-ganha-base-da-forca-nacional-do-sus-para-situacoes-de-emergencia-em-pe-e-na-pb-e-rn.ghtml",
+     "angolo": "",
+     "atlas": "Brazil",
+     "t": "2026-12-12T18:47+00:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z5c57b914",
+   "sez": "prima",
+   "titolo": "Medio Oriente: la corsa dei Paesi del Golfo per attrarre capitali globali",
+   "orig": "Il Golfo va a caccia di capitali",
+   "lead": "I Paesi del Golfo cercano di trasformarsi da investitori internazionali a poli di attrazione finanziaria per capitali esteri. Abu Dhabi contende a Dubai il ruolo di centro nevralgico della regione, mentre l'Arabia Saudita risente delle spese legate ai conflitti regionali e agli attacchi Houthi, rendendo la transizione economica complessa.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/economia/2026/12/12/news/il_golfo_va_a_caccia_di_capitali-425788124/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-12T17:00+00:00"
+    },
+    {
+     "n": "la Repubblica – Economia",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/economia/2026/12/12/news/il_golfo_va_a_caccia_di_capitali-425788124/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-12T18:00+01:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera",
+   "sez_prima": "economia",
+   "riempimento": true
+  },
+  {
+   "id": "zd842f542",
+   "sez": "mondo",
+   "titolo": "Ghana: Basiera Saankara eletto coordinatore giovanile del partito NDC",
+   "orig": "Basiera Saankara wins NDC national youth organiser race",
+   "lead": "Basiera Saankara è stato eletto coordinatore nazionale dei giovani del Congresso Nazionale Democratico al termine delle votazioni svoltesi a Mampong-Akuapem, superando lo sfidante Emmanuel Okai Mintah. Contestualmente, Abigail Elorm Akwambea Mensah ha conquistato la guida della sezione femminile del partito, battendo l'ex parlamentare Betty Nana Efua Krosbi Mensah.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "3News",
+     "p": "XX",
+     "c": "Accra",
+     "u": "https://3news.com/news/politics/ndc-youth-organiser-basiera-saankara-wins",
+     "angolo": "",
+     "atlas": "Ghana",
+     "t": "2026-12-12T18:17+00:00"
+    },
+    {
+     "n": "MyJoyOnline",
+     "p": "XX",
+     "c": "Accra",
+     "u": "https://www.myjoyonline.com/basiera-saankara-defeats-okai-mintah-to-win-ndc-national-youth-organiser-race/",
+     "angolo": "",
+     "atlas": "Ghana",
+     "t": "2026-12-12T18:05+00:00"
+    },
+    {
+     "n": "MyJoyOnline",
+     "p": "XX",
+     "c": "Accra",
+     "u": "https://www.myjoyonline.com/abigail-elorm-defeats-betty-krosbi-in-ndc-womens-organiser-race/",
+     "angolo": "",
+     "atlas": "Ghana",
+     "t": "2026-12-12T18:03+00:00"
+    },
+    {
+     "n": "3News",
+     "p": "XX",
+     "c": "Accra",
+     "u": "https://3news.com/news/politics/defence-ministry-no-soldiers-ndc-youth-women-vote",
+     "angolo": "",
+     "atlas": "Ghana",
+     "t": "2026-12-12T17:57+00:00"
+    },
+    {
+     "n": "MyJoyOnline",
+     "p": "XX",
+     "c": "Accra",
+     "u": "https://www.myjoyonline.com/no-soldiers-deployed-for-ndc-youth-womens-elections-defence-ministry/",
+     "angolo": "",
+     "atlas": "Ghana",
+     "t": "2026-12-12T17:24+00:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z1a1e7b23",
+   "sez": "economia",
+   "titolo": "Bolivia: il governo fissa la ripresa economica al 2027 con dieci miliardi di dollari",
+   "orig": "Gobierno proyecta para 2027 la reactivación económica con créditos productivos y más de $us 10.000 millones comprometidos",
+   "lead": "Al termine dell'incontro nazionale a La Paz, il governo boliviano ha definito il programma di rilancio per il 2027, basato su oltre 10 miliardi di dollari di risorse impegnate. L'agenda punta a trasformare tali fondi in crediti produttivi, investimenti e opere pubbliche, consolidando il consenso sociale e il dialogo con gli enti autonomi.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Brújula Digital",
+     "p": "XX",
+     "c": "La Paz",
+     "u": "https://brujuladigital.net/politica/gobierno-proyecta-para-2027-la-reactivacion-economica-con-creditos-productivos-y-mas-de-us-10000-millones-comprometidos",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-12T13:17-04:00"
+    },
+    {
+     "n": "El Deber",
+     "p": "XX",
+     "c": "Santa Cruz",
+     "u": "https://eldeber.com.bo/pais/encuentro-patria-gobierno-reconoce-desafios-pendientes-fija-prioridades-2027_1797095994",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-12T17:20+00:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z67c2a805",
+   "sez": "mondo",
+   "titolo": "Serbia: oltre dieci scosse sismiche e detonazioni nella fabbrica di esplosivi",
+   "orig": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+   "lead": "I sopravvissuti alle esplosioni nella fabbrica serba di munizioni hanno descritto scene di panico, con case scosse e forti boati all'alba. Il servizio sismologico nazionale ha confermato la registrazione di oltre dieci detonazioni distinte concentrate nell'arco di soli quindici minuti nell'area colpita. Lo riferisce BBC News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-12T18:04+00:00"
+    },
+    {
+     "n": "Tagesschau",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.tagesschau.de/video/video-1700144.html",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-12T17:16+01:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z7eb7fd90",
+   "sez": "mondo",
+   "titolo": "Stretto di Hormuz: superpetroliera in fiamme con due milioni di barili di greggio",
+   "orig": "Hormuz, superpetroliera in fiamme",
+   "lead": "Un grave incendio è divampato a bordo di una superpetroliera nelle acque dello Stretto di Hormuz, punto cruciale per le rotte del petrolio mondiale. A bordo dell'imbarcazione si trovano circa due milioni di barili di greggio, alimentando forti timori per la sicurezza della navigazione nell'area. Lo riferisce Rai News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Rai News",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.rainews.it/articoli/ultimora/hormuz-superpetroliera-in-fiamme-a9258efe-95a1-43b1-ae70-c31e752b9ffd.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-12T18:16+00:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z84404929",
+   "sez": "mondo",
+   "titolo": "Stati Uniti: Vance sollecita una svolta populista nel Partito Repubblicano",
+   "orig": "Į Baltuosius rūmus nusitaikęs Vance'as ragina respublikonus keisti politinį kursą",
+   "lead": "Il vicepresidente statunitense J.D. Vance ha avvertito che il Paese rischia una crisi profonda se i repubblicani non proporranno chiare alternative populiste alle politiche dei democratici progressisti. La dichiarazione è letta dagli osservatori come il preludio alla sua possibile candidatura alla presidenza nel 2028. Lo riferisce LRT.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "LRT",
+     "p": "XX",
+     "c": "Vilnius",
+     "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3142153/i-baltuosius-rumus-nusitaikes-vance-as-ragina-respublikonus-keisti-politini-kursa",
+     "angolo": "",
+     "atlas": "Lithuania",
+     "t": "2026-12-12T20:36+02:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "zfc457bd8",
+   "sez": "economia",
+   "titolo": "Auto elettriche: la cinese BYD avvia trattative per acquisire uno stabilimento in Francia",
+   "orig": "Ar Europa turėtų užverti savo rinkas kinų automobiliams?",
+   "lead": "Il produttore cinese di veicoli elettrici BYD prosegue l'espansione nel mercato europeo e avvia trattative esclusive per acquisire l'impianto della britannica Ineos Automotive a Hambach, in Francia. L'operazione permetterebbe al gruppo di aprire la sua seconda fabbrica nel continente dopo quella già insediata in Ungheria. Lo riferisce LRT.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "LRT",
+     "p": "XX",
+     "c": "Vilnius",
+     "u": "https://www.lrt.lt/naujienos/eismas/7/3131314/ar-europa-turetu-uzverti-savo-rinkas-kinu-automobiliams",
+     "angolo": "",
+     "atlas": "Lithuania",
+     "t": "2026-12-12T20:24+02:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "ze8cb52b8",
+   "sez": "mondo",
+   "titolo": "Vela: la Lituania conquista la finale della SSL Gold Cup",
+   "orig": "Lietuvos buriuotojai ir toliau kuria istoriją: žengė į pasaulio taurės finalą",
+   "lead": "La nazionale lituana di vela ha raggiunto la finale della SSL Gold Cup dopo aver conquistato il secondo posto nella propria semifinale. L'equipaggio baltico scenderà in acqua domenica per contendersi le medaglie mondiali della competizione, proseguendo un cammino storico per la disciplina del Paese. Lo riferisce LRT.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "LRT",
+     "p": "XX",
+     "c": "Vilnius",
+     "u": "https://www.lrt.lt/naujienos/sportas/10/3142147/lietuvos-buriuotojai-ir-toliau-kuria-istorija-zenge-i-pasaulio-taures-finala",
+     "angolo": "",
+     "atlas": "Lithuania",
+     "t": "2026-12-12T20:05+02:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z360028c8",
+   "sez": "ambiente",
+   "titolo": "Nuova Zelanda: deviata l'autostrada di Northland sull'habitat delle rane",
+   "orig": "Brynderwyn Hills expressway re-routed through frogs' home after quarry commissioned engineering report",
+   "lead": "Il tracciato della nuova autostrada a quattro corsie nel Northland è stato deviato attraverso l'habitat delle rane autoctone dopo una perizia commissionata da una cava. Le autorità hanno preferito evitare l'area estrattiva, scatenando l'indignazione delle organizzazioni ambientaliste per l'impatto ecologico sulle colline di Brynderwyn. Lo riferisce RNZ.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "RNZ",
+     "p": "XX",
+     "c": "Wellington",
+     "u": "https://www.rnz.co.nz/news/political/3187697/brynderwyn-hills-expressway-re-routed-through-frogs-home-after-quarry-commissioned-engineering-report",
+     "angolo": "",
+     "atlas": "New Zealand",
+     "t": "2026-12-13T07:55+13:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "zd8276909",
+   "sez": "economia",
+   "titolo": "Nuova Zelanda: risale la produzione di agnelli con la ripresa dei prezzi",
+   "orig": "NZ's lamb crop nudges up as farmgate price recovers for wool and sheepmeat",
+   "lead": "La produzione di agnelli in Nuova Zelanda ha segnato un lieve incremento grazie al recupero dei prezzi alla produzione per carne ovina e lana. Nonostante questa parziale ripresa del mercato agricolo, la consistenza complessiva del patrimonio ovino nazionale registra un calo del due percento rispetto all'anno scorso. Lo riferisce RNZ.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "RNZ",
+     "p": "XX",
+     "c": "Wellington",
+     "u": "https://www.rnz.co.nz/news/country/3187141/nz-s-lamb-crop-nudges-up-as-farmgate-price-recovers-for-wool-and-sheepmeat",
+     "angolo": "",
+     "atlas": "New Zealand",
+     "t": "2026-12-13T07:10+13:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z11dfd6de",
+   "sez": "economia",
+   "titolo": "Grecia: Michailidou rivendica il sostegno sociale nella manovra di bilancio",
+   "orig": "Μιχαηλίδου: Ευθύνη μας να στηρίξουμε ακόμη περισσότερο εκείνους που δοκιμάζονται",
+   "lead": "Durante il dibattito sul bilancio statale greco per il 2027, la ministra della Coesione sociale e della Famiglia Domna Michailidou ha rivendicato l'azione governativa nel risanamento dei conti pubblici, con avanzi primari e tagli fiscali, sottolineando il dovere di incrementare il sostegno alle fasce più vulnerabili. Lo riferisce ERT News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "ERT News",
+     "p": "XX",
+     "c": "Atene",
+     "u": "https://www.ertnews.gr/eidiseis/ellada/politiki/mixailidou-eythyni-mas-na-stiriksoume-akomi-perissotero-ekeinous-pou-dokimazontai/",
+     "angolo": "",
+     "atlas": "Greece",
+     "t": "2026-12-12T18:44+00:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z938a99b6",
+   "sez": "mondo",
+   "titolo": "Egitto: scoperta a Luxor una tomba intatta di 3.500 anni fa",
+   "orig": "Αίγυπτος: Ασύλητος και σπάνιος τάφος 3.500 ετών ανακαλύφθηκε στο Λούξορ",
+   "lead": "Una missione archeologica egiziana guidata da Zahi Hawass ha scoperto a Luxor, nei pressi del tempio di Hatshepsut, una rara tomba intatta risalente a 3.500 anni fa. Il sepolcro appartiene a Teti Nefer, importante governatore locale della diciassettesima dinastia faraonica, ed è interamente scavato nella roccia. Lo riferisce ERT News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "ERT News",
+     "p": "XX",
+     "c": "Atene",
+     "u": "https://www.ertnews.gr/eidiseis/aigyptos-asylitos-kai-spanios-tafos-3-500-eton-anakalyfthike-sto-louksor/",
+     "angolo": "",
+     "atlas": "Greece",
+     "t": "2026-12-12T18:01+00:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z3fb34f09",
+   "sez": "mondo",
+   "titolo": "Serbia: convocato il Consiglio di sicurezza nazionale dopo le esplosioni vicino a Belgrado",
+   "orig": "Свикана седница на Советот за национална безбедност по експлозиите во фабриката кај Белград",
+   "lead": "Il presidente facente funzioni e presidente del parlamento serbo Aleksandar Čupić ha convocato d'urgenza il Consiglio di sicurezza nazionale a seguito delle violente esplosioni avvenute in una fabbrica nei pressi di Belgrado. Le autorità intendono valutare le conseguenze dell'incidente e i rischi per la sicurezza dei cittadini. Lo riferisce MIA.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "MIA (inglese)",
+     "p": "XX",
+     "c": "Skopje",
+     "u": "https://mia.mk/story/%D1%81%D0%B2%D0%B8%D0%BA%D0%B0%D0%BD%D0%B0-%D1%81%D0%B5%D0%B4%D0%BD%D0%B8%D1%86%D0%B0-%D0%BD%D0%B0-%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D0%BE%D1%82-%D0%B7%D0%B0-%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D0%BD%D0%B0-%D0%B1%D0%B5%D0%B7%D0%B1%D0%B5%D0%B4%D0%BD%D0%BE%D1%81%D1%82-%D0%BF%D0%BE-%D0%B5%D0%BA%D1%81%D0%BF%D0%BB%D0%BE%D0%B7%D0%B8%D0%B8%D1%82%D0%B5-%D0%B2%D0%BE-%D1%84%D0%B0%D0%B1%D1%80%D0%B8%D0%BA%D0%B0%D1%82%D0%B0-%D0%BA%D0%B0%D1%98-%D0%B1%D0%B5%D0%BB%D0%B3%D1%80%D0%B0%D0%B4",
+     "angolo": "",
+     "atlas": "Macedonia",
+     "t": "2026-12-12T19:48+01:00"
+    },
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/vid%C3%A9o/20261212-explosions-en-serbie-le-pays-d%C3%A9cr%C3%A8te-trois-jours-de-deuil-national",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-12T17:30+00:00"
+    },
+    {
+     "n": "Il Messaggero",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ilmessaggero.it/mondo/serbia_esplosione_case_spazzate_via_come_terremoto-9946738.html",
+     "angolo": "",
+     "atlas": "Italy"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z560a341a",
+   "sez": "mondo",
+   "titolo": "G20: Mosca promuove il ruolo di Armenia e Azerbaigian",
+   "orig": "Հայաստանի և Ադրբեջանի մասնակցությունը G20-ին ընդգծում է Եվրասիայի դերը համաշխարհային տնտեսությունում. ՌԴ ԱԳՆ",
+   "lead": "La partecipazione di Armenia e Azerbaigian al vertice del G20 evidenzia il crescente peso dell'Eurasia nell'economia mondiale: lo ha dichiarato il ministero degli Esteri russo, confermando che la delegazione di Mosca all'incontro internazionale sarà guidata dal ministro Sergej Lavrov. Lo riferisce Azatutyun.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Azatutyun (inglese)",
+     "p": "XX",
+     "c": "Erevan",
+     "u": "https://www.azatutyun.am/a/33918593.html",
+     "angolo": "",
+     "atlas": "Armenia",
+     "t": "2026-12-12T21:09+04:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z5535c5fe",
+   "sez": "mondo",
+   "titolo": "Usa: Trump riceverà i leader di Armenia, Azerbaigian e Asia Centrale",
+   "orig": "Թրամփը կընդունի Փաշինյանին ու Ալիևին, նաև Ուզբեկստանի, Ղազախստանի առաջնորդներին. փաստաթուղթ կստորագրվի",
+   "lead": "Il presidente statunitense Donald Trump riceverà martedì a Miami i leader di Armenia, Azerbaigian, Uzbekistan e Kazakistan per la firma di uno storico accordo multilaterale di pace e cooperazione economica. L'intesa mira a garantire stabilità al Caucaso meridionale e all'Asia Centrale promuovendo il progetto infrastrutturale TRIPP. Lo riferisce Azatutyun.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Azatutyun (inglese)",
+     "p": "XX",
+     "c": "Erevan",
+     "u": "https://www.azatutyun.am/a/33918579.html",
+     "angolo": "",
+     "atlas": "Armenia",
+     "t": "2026-12-12T20:17+04:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "za9c757d4",
+   "sez": "mondo",
+   "titolo": "Vaticano: colloquio telefonico tra il Papa e la presidente del Messico",
+   "orig": "Madonna di Guadalupe, telefonata del Papa con la presidente del Messico",
+   "lead": "In occasione della festa della Madonna di Guadalupe, il Pontefice ha espresso la propria vicinanza al popolo messicano durante un colloquio telefonico con la presidente del Messico. La conversazione ha affrontato la situazione sociopolitica regionale, ponendo l'accento sui conflitti e sulle minacce della criminalità legata al narcotraffico. Lo riferisce Vatican News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Vatican News (italiano)",
+     "p": "XX",
+     "c": "Città del Vaticano",
+     "u": "https://www.vaticannews.va/it/papa/news/2026-12/colloquio-telefonico-papa-leone-presidente-messico.html",
+     "angolo": "",
+     "atlas": "Vatican",
+     "t": "2026-12-12T18:00+01:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "zf5775e2e",
+   "sez": "salute",
+   "titolo": "Tanzania: presentato piano quinquennale per la sanità pubblica",
+   "orig": "Tanzania tables five-year strategy to expand its citizens’ access to quality healthcare",
+   "lead": "Il governo della Tanzania ha presentato a Tokyo il piano strategico quinquennale 2026-2031 per potenziare l'accesso alla sanità pubblica. L'iniziativa punta a rafforzare le cure primarie, aumentare il personale medico, assicurare forniture costanti di farmaci e abbattere i costi delle terapie per tutta la popolazione. Lo riferisce Daily News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Daily News (Tanzania)",
+     "p": "XX",
+     "c": "Dar es Salaam",
+     "u": "https://dailynews.co.tz/tanzania-tables-five-year-strategy-to-expand-its-citizens-access-to-quality-healthcare/",
+     "angolo": "",
+     "atlas": "Tanzania",
+     "t": "2026-12-12T17:54+00:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z79161a7d",
+   "sez": "economia",
+   "titolo": "Sudafrica: via libera all'ingresso pubblico nel salvataggio di Tongaat Hulett",
+   "orig": "Government clears way for IDC stake in Tongaat Hulett",
+   "lead": "Il governo sudafricano ha approvato con condizioni l'ingresso della Industrial Development Corporation nel capitale azionario per il salvataggio del colosso agroindustriale Tongaat Hulett. Il provvedimento include anche un incremento di trecentocinquanta milioni di rand nelle linee di finanziamento per sostenere il piano di risanamento societario. Lo riferisce Mail & Guardian.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Mail & Guardian",
+     "p": "XX",
+     "c": "Johannesburg",
+     "u": "https://mg.co.za/business/2026-12-12-government-clears-way-for-idc-stake-in-tongaat-hulett/",
+     "angolo": "",
+     "atlas": "South Africa",
+     "t": "2026-12-12T17:00+00:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z879c0bda",
+   "sez": "mondo",
+   "titolo": "Nigeria: l'esercito smentisce le accuse del clero sugli attacchi a Plateau",
+   "orig": "Military disputes cleric’s claims about Plateau attacks",
+   "lead": "L'esercito nigeriano ha respinto con fermezza le accuse del reverendo Ezekiel Dachomo, che aveva denunciato la mancata reazione delle truppe contro i gruppi armati responsabili delle violenze a Barkin Ladi. I vertici militari sostengono di aver ordinato tempestivi rinforzi per contenere l'ondata di attacchi nello Stato di Plateau. Lo riferisce Premium Times.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Premium Times",
+     "p": "XX",
+     "c": "Abuja",
+     "u": "https://www.premiumtimesng.com/news/top-news/931981-military-disputes-clerics-claims-about-plateau-attacks.html",
+     "angolo": "",
+     "atlas": "Nigeria",
+     "t": "2026-12-12T17:51+00:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "zd565903e",
+   "sez": "mondo",
+   "titolo": "Moldavia: cittadinanza onoraria al regista romeno Cristian Mungiu",
+   "orig": "Maia Sandu i-a acordat lui Cristian Mungiu cetățenia Republicii Moldova. Povestea străbunicii sale, rămasă la Cahul după ocupația sovietică din iunie 1940",
+   "lead": "La presidente moldava Maia Sandu ha conferito la cittadinanza della Repubblica di Moldavia al regista romeno Cristian Mungiu, vincitore di due Palme d'Oro a Cannes. Il provvedimento riconosce il valore artistico del cineasta europeo e i legami della sua famiglia materna, originaria di Cahul prima dell'occupazione sovietica. Lo riferisce HotNews.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "HotNews",
+     "p": "XX",
+     "c": "Bucarest",
+     "u": "https://hotnews.ro/maia-sandu-i-a-acordat-lui-cristian-mungiu-cetatenia-republicii-moldova-povestea-strabunicii-sale-ramasa-la-cahul-dupa-ocupatia-sovietica-din-iunie-1940-2430439",
+     "angolo": "",
+     "atlas": "Romania",
+     "t": "2026-12-12T18:21+00:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z3f53ccdf",
+   "sez": "salute",
+   "titolo": "Sanità: Romania prima nell'Ue per decessi da malattie curabili",
+   "orig": "România continuă să fie pe primul loc în UE la decese din cauze tratabile. Date alarmante dintr-un raport european",
+   "lead": "Quasi novantamila cittadini romeni muoiono ogni anno per patologie che potrebbero essere prevenute o curate: lo certifica il rapporto europeo sullo stato della salute nell'Unione. Il Paese balcanico detiene il triste primato comunitario di mortalità evitabile, scontando una grave carenza di esami diagnostici avanzati nonostante l'elevata disponibilità ospedaliera. Lo riferisce HotNews.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "HotNews",
+     "p": "XX",
+     "c": "Bucarest",
+     "u": "https://hotnews.ro/romania-continua-sa-fie-pe-primul-loc-in-ue-la-decese-din-cauze-tratabile-date-alarmante-dintr-un-raport-european-2418198",
+     "angolo": "",
+     "atlas": "Romania",
+     "t": "2026-12-12T18:06+00:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "zd48da844",
+   "sez": "mondo",
+   "titolo": "Ucraina: Kiev denuncia un tour di propaganda russa a Mariupol",
+   "orig": "Ucraina acuză „încă un turneu de presă regizat” într-un oraș aflat sub ocupație rusă, cu „jurnaliști și bloggeri străini loiali Kremlinului”",
+   "lead": "Il Centro ucraino per il contrasto alla disinformazione ha accusato la Russia di aver organizzato un tour di propaganda a Mariupol con blogger e reporter stranieri compiacenti. L'iniziativa, promossa dall'emittente RT, mirava a diffondere una rappresentazione distorta della città occupata per influenzare l'opinione pubblica internazionale. Lo riferisce HotNews.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "HotNews",
+     "p": "XX",
+     "c": "Bucarest",
+     "u": "https://hotnews.ro/ucraina-acuza-inca-un-turneu-de-presa-regizat-intr-un-oras-aflat-sub-ocupatie-rusa-cu-jurnalisti-si-bloggeri-straini-loiali-kremlinului-2430407",
+     "angolo": "",
+     "atlas": "Romania",
+     "t": "2026-12-12T17:08+00:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "zfa030ae5",
+   "sez": "ambiente",
+   "titolo": "Montenegro: esperti in allarme per la sicurezza sismica degli edifici",
+   "orig": "Koliko su bezbjedni objekti u Crnoj Gori: Ministarstvo više od...",
+   "lead": "Gli esperti lanciano l'allarme sull'elevato rischio sismico in Montenegro, criticando il ministero della Pianificazione territoriale per i ritardi nell'elaborazione del registro degli edifici pubblici, annunciato da oltre due anni. La lentezza burocratica alimenta forti preoccupazioni circa la reale vulnerabilità strutturale delle opere civili in caso di terremoto. Lo riferisce Vijesti.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Vijesti",
+     "p": "XX",
+     "c": "Podgorica",
+     "u": "https://www.vijesti.me/tv/emisije/841094/koliko-su-bezbjedni-objekti-u-crnoj-gori-ministarstvo-vise-od-dvije-godine-najavljuje-izradu-kataloga",
+     "angolo": "",
+     "atlas": "Montenegro",
+     "t": "2026-12-12T19:41+01:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z352be190",
+   "sez": "economia",
+   "titolo": "Montenegro: l'impatto dell'adesione all'Ue su prezzi e mercato immobiliare",
+   "orig": "Članstvo u EU ne znači nužno skuplji život, pojedini proizvodi...",
+   "lead": "L'ingresso del Montenegro nell'Unione Europea potrebbe favorire una riduzione dei prezzi per diverse categorie di prodotti di consumo, ma rischia di spingere verso l'alto il mercato immobiliare. Secondo le previsioni economiche per il 2027, l'adozione dell'annunciato modello europeo influenzerà significativamente il costo della vita nel Paese balcanico. Lo riferisce Vijesti.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Vijesti",
+     "p": "XX",
+     "c": "Podgorica",
+     "u": "https://www.vijesti.me/tv/emisije/841091/clanstvo-u-eu-ne-znaci-nuzno-skuplji-zivot-pojedini-proizvodi-mogli-bi-da-pojeftine",
+     "angolo": "",
+     "atlas": "Montenegro",
+     "t": "2026-12-12T19:17+01:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "zd9fae177",
+   "sez": "ambiente",
+   "titolo": "Antartide: esploratori percorrono oltre 3.000 chilometri in ottanta giorni senza carburanti fossili",
+   "orig": "Antarctique : des explorateurs parcourent plus de 3 000 kilomètres en 80 jours",
+   "lead": "Un gruppo di esploratori sta percorrendo tremilaquattrocento chilometri attraverso l'Antartide senza fare uso di combustibili fossili per spostarsi. La missione punta a completare l'itinerario in circa ottanta giorni, affidandosi unicamente a sistemi a impatto zero per sensibilizzare sulla sostenibilità e la tutela ambientale. Lo riferisce France 24.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/vid%C3%A9o/20261212-antarctique-des-explorateurs-parcourent-plus-de-3-000-kilom%C3%A8tres-en-80-jours",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-12T17:33+00:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "ze15c343c",
+   "sez": "ambiente",
+   "titolo": "Crisi idrica in Kenya: Nairobi rischia di rimanere senz'acqua entro aprile 2027",
+   "orig": "Kenya : Nairobi pourrait manquer d'eau d'ici avril 2027",
+   "lead": "A Nairobi le riserve idriche della capitale keniana rischiano di esaurirsi entro aprile 2027 se non caleranno i consumi. Il governatore Johnson Sakaja ha invitato i cittadini a risparmiare dopo che il bacino principale si è ridotto a meno della metà della capienza per scarse piogge. Lo riferisce France 24.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/vid%C3%A9o/20261212-kenya-nairobi-pourrait-manquer-d-eau-d-ici-avril-2027",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-12T17:28+00:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "zbc53ed71",
+   "sez": "mondo",
+   "titolo": "Etiopia: Human Rights Watch documenta possibili crimini di guerra nel sud del Tigrè",
+   "orig": "Éthiopie : Human Rights Watch documente de potentiels crimes de guerre au Tigré",
+   "lead": "L'organizzazione non governativa Human Rights Watch ha denunciato una campagna di bombardamenti aerei condotta dalle forze governative etiopi nel Tigrè meridionale. Secondo il rapporto, durante la ripresa degli scontri a fine settembre 2026 sono stati commessi potenziali crimini di guerra contro la popolazione civile. Lo riferisce France 24.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/vid%C3%A9o/20261212-%C3%A9thiopie-human-rights-watch-documente-de-potentiels-crimes-de-guerre-au-tigr%C3%A9",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-12T17:27+00:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "ze858d471",
+   "sez": "mondo",
+   "titolo": "Esplosioni in Serbia: le analisi e il quadro informativo dopo la tragedia",
+   "orig": "Andreas Bachmann, ARD Wien, mit Hintergrundinformationen nach Explosionsserie in Serbien",
+   "lead": "Il corrispondente Andreas Bachmann da Vienna ha delineato il quadro informativo e i retroscena successivi alla grave serie di esplosioni avvenuta in Serbia. Gli approfondimenti si concentrano sull'impatto delle detonazioni, sulla sicurezza degli impianti industriali e sulla gestione dell'emergenza da parte delle autorità. Lo riferisce Tagesschau.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Tagesschau",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.tagesschau.de/video/video-1700148.html",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-12T17:20+01:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z76bd7620",
+   "sez": "mondo",
+   "titolo": "Crisi degli alloggi in Portogallo: il leader socialista accusa il governo di indifferenza",
+   "orig": "Crise da habitação. Líder do PS acusa Governo de \"indiferença\"",
+   "lead": "In Portogallo il segretario generale del Partito Socialista José Luís Carneiro ha criticato aspramente l'esecutivo, accusandolo di manifestare totale indifferenza e insensibilità dinanzi alla grave crisi abitativa che colpisce la popolazione. L'opposizione contesta la mancanza di misure efficaci per mitigare i costi e le difficoltà degli inquilini. Lo riferisce RTP.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "RTP",
+     "p": "XX",
+     "c": "Lisbona",
+     "u": "https://www.rtp.pt/noticias/politica/crise-da-habitacao-lider-do-ps-acusa-governo-de-indiferenca_v1785106",
+     "angolo": "",
+     "atlas": "Portugal",
+     "t": "2026-12-12T18:26+00:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z5f7e1617",
+   "sez": "mondo",
+   "titolo": "Belgio: prorogata al 2027 l'intesa tra governo ed Engie sui reattori nucleari",
+   "orig": "Nieuwe datum om tot akkoord te komen over overname kernreactoren na verstrijken van deadline",
+   "lead": "In Belgio il governo dimissionario guidato da Bart De Wever e il gruppo energetico Engie hanno concordato di estendere fino al 30 giugno 2027 il termine per raggiungere un'intesa sull'acquisizione statale dei reattori nucleari. L'attuale instabilità politica impedisce la firma immediata, ma le trattative proseguono. Lo riferisce VRT NWS.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "VRT NWS",
+     "p": "XX",
+     "c": "Bruxelles",
+     "u": "https://www.vrt.be/vrtnws/nl/2026/12/12/nieuwe-deadline-om-tot-akkoord-te-komen-over-overname-kernreacto.rss.xml",
+     "angolo": "",
+     "atlas": "Belgium",
+     "t": "2026-12-12T18:54+00:00"
+    }
+   ],
+   "data": "12 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
    "id": "z97ff2d0d",
    "sez": "prima",
    "titolo": "Puigdemont rientra in Spagna dopo l'esilio e rilancia l'indipendenza catalana",
@@ -38,13 +997,56 @@ window.EDIZIONI["2026-12-12-sera"] = {
      "angolo": "",
      "atlas": "United States of America",
      "t": "2026-12-12T09:05-05:00"
+    },
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/vid%C3%A9o/20261212-de-retour-en-espagne-puigdemont-appelle-%C3%A0-relancer-le-mouvement-ind%C3%A9pendantiste-catalan",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-12T17:24+00:00"
+    },
+    {
+     "n": "Le Monde",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lemonde.fr/international/article/2026/12/12/de-retour-en-catalogne-l-independantiste-carles-puigdemont-est-confronte-a-un-avenir-sombre_6821200_3210.html",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-12T19:33+01:00"
+    },
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/vid%C3%A9o/20261212-carles-puigdemont-est-toujours-aussi-d%C3%A9termin%C3%A9-%C3%A0-porter-la-catalogne-%C3%A0-l-ind%C3%A9pendance",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-12T17:23+00:00"
+    },
+    {
+     "n": "NOS",
+     "p": "XX",
+     "c": "Hilversum",
+     "u": "https://nos.nl/l/2643521",
+     "angolo": "",
+     "atlas": "Netherlands",
+     "t": "2026-12-12T18:00+01:00"
+    },
+    {
+     "n": "la Repubblica – Esteri",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/esteri/2026/12/12/news/intervista_clara_uson_puigdemont_uomo_mediocre_non_e_stato_all_altezza_del_potere-425791091/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-12T19:36+01:00"
     }
    ],
    "data": "12 dic",
    "ora": "20:05",
-   "uscita": "sera",
-   "sez_prima": "mondo",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "z891da787",
@@ -257,7 +1259,7 @@ window.EDIZIONI["2026-12-12-sera"] = {
   },
   {
    "id": "z105c61cf",
-   "sez": "prima",
+   "sez": "economia",
    "titolo": "Teheran accusa Washington: 'Pressioni crudeli e blackout energetici'",
    "orig": "Tehran hits back after US taunts Iran over energy shortages and blackouts",
    "lead": "Il governo di Teheran ha duramente replicato alle dichiarazioni statunitensi che ironizzavano sui gravi problemi di approvvigionamento energetico e sui blackout che colpiscono l'Iran. Le autorità iraniane hanno condannato l'atteggiamento di Washington, sostenendo che l'amministrazione americana tragga compiacimento dagli effetti definiti crudeli delle sanzioni economiche su larga scala imposte contro la popolazione. L'inasprimento della crisi energetica sta mettendo a dura prova le infrastrutture del Paese e i residenti nel pieno dell'inverno.",
@@ -286,9 +1288,7 @@ window.EDIZIONI["2026-12-12-sera"] = {
    ],
    "data": "12 dic",
    "ora": "20:05",
-   "uscita": "sera",
-   "sez_prima": "economia",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "zf1aef5ef",
@@ -359,13 +1359,29 @@ window.EDIZIONI["2026-12-12-sera"] = {
      "angolo": "",
      "atlas": "Singapore",
      "t": "2026-12-13T02:03+08:00"
+    },
+    {
+     "n": "LRT",
+     "p": "XX",
+     "c": "Vilnius",
+     "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3142146/po-g20-susitikimo-majamyje-baltieji-rumai-pranesa-apie-trumpo-ir-xi-jinpingo-vakariene",
+     "angolo": "",
+     "atlas": "Lithuania",
+     "t": "2026-12-12T19:55+02:00"
+    },
+    {
+     "n": "MIA (inglese)",
+     "p": "XX",
+     "c": "Skopje",
+     "u": "https://mia.mk/story/%D1%82%D1%80%D0%B0%D0%BC%D0%BF-%D1%9C%D0%B5-%D0%BF%D1%80%D0%B8%D1%80%D0%B5%D0%B4%D0%B8-%D0%B2%D0%B5%D1%87%D0%B5%D1%80%D0%B0-%D0%B7%D0%B0-%D1%88%D1%98%D0%B8-%D1%9F%D1%98%D0%B8%D0%BD%D0%BF%D0%B8%D0%BD%D0%B3-%D0%B7%D0%B0-%D0%B2%D1%80%D0%B5%D0%BC%D0%B5-%D0%BD%D0%B0-%D1%81%D0%B0%D0%BC%D0%B8%D1%82%D0%BE%D1%82-%D0%BD%D0%B0-%D0%B320",
+     "angolo": "",
+     "atlas": "Macedonia",
+     "t": "2026-12-12T18:21+01:00"
     }
    ],
    "data": "12 dic",
    "ora": "20:05",
-   "uscita": "sera",
-   "sez_prima": "italia",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "z3264b1f6",
@@ -489,29 +1505,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
    "sub": "scuola"
   },
   {
-   "id": "zd936fb7c",
-   "sez": "mondo",
-   "titolo": "Serbia, devastanti esplosioni vicino a Belgrado: timori per nubi tossiche",
-   "orig": "«Le case spazzate via come dopo un terremoto». L'esplosione in Serbia, la città di Bari? distrutta e l'allarme nube tossica",
-   "lead": "Una catastrofica sequenza di almeno quattro o cinque potenti detonazioni ha scosso nella notte la località di Barič in Serbia, a meno di cinquanta chilometri dalla capitale Belgrado. I testimoni hanno raccontato di interi edifici sventrati e spazzati via con una violenza paragonabile agli effetti di un terremoto. Oltre ai gravissimi danni strutturali, le autorità hanno diramato un allarme per il rischio di esalazioni e la potenziale formazione di una nube tossica nell'area colpita. Lo riferisce Il Messaggero.",
-   "more": [
-    "Gli incidenti che coinvolgono impianti chimici o depositi industriali possono innescare esplosioni a catena con rilascio nell'aria di sostanze pericolose per la salute, rendendo indispensabili misure immediate di evacuazione e monitoraggio ambientale."
-   ],
-   "fonti": [
-    {
-     "n": "Il Messaggero",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.ilmessaggero.it/mondo/serbia_esplosione_case_spazzate_via_come_terremoto-9946738.html",
-     "angolo": "",
-     "atlas": "Italy"
-    }
-   ],
-   "data": "",
-   "ora": "20:05",
-   "uscita": "sera"
-  },
-  {
    "id": "z40eb4f33",
    "sez": "manga",
    "titolo": "Transformers, le cinque armi più potenti dell'universo robotico",
@@ -606,7 +1599,7 @@ window.EDIZIONI["2026-12-12-sera"] = {
   },
   {
    "id": "zef8fdb5b",
-   "sez": "prima",
+   "sez": "economia",
    "titolo": "Stati Uniti, oltre mezzo miliardo in contanti inviato alla banca centrale venezuelana",
    "orig": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
    "lead": "Il governo degli Stati Uniti ha trasferito in aereo oltre mezzo miliardo di dollari in banconote alla banca centrale del Venezuela. I fondi, spediti su pallet tra luglio e settembre dopo la cattura del presidente Nicolás Maduro, provengono dalla vendita di petrolio venezuelano a seguito dell'assunzione della gestione finanziaria delle risorse energetiche da parte dell'amministrazione Trump. Washington ha definito l'operazione un meccanismo necessario a garantire liquidità all'economia del Paese sudamericano.",
@@ -635,9 +1628,7 @@ window.EDIZIONI["2026-12-12-sera"] = {
    ],
    "data": "12 dic",
    "ora": "20:05",
-   "uscita": "sera",
-   "sez_prima": "economia",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "za08d1f81",
@@ -1213,6 +2204,15 @@ window.EDIZIONI["2026-12-12-sera"] = {
      "angolo": "",
      "atlas": "United Kingdom",
      "t": "2026-12-12T18:38+00:00"
+    },
+    {
+     "n": "VRT NWS",
+     "p": "XX",
+     "c": "Bruxelles",
+     "u": "https://www.vrt.be/vrtnws/nl/2026/12/12/bart-de-wever-reactie-ontslag-regering.rss.xml",
+     "angolo": "",
+     "atlas": "Belgium",
+     "t": "2026-12-12T18:18+00:00"
     }
    ],
    "data": "12 dic",
@@ -1446,30 +2446,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
     }
    ],
    "data": "",
-   "ora": "20:05",
-   "uscita": "sera"
-  },
-  {
-   "id": "z43086b40",
-   "sez": "cultura",
-   "titolo": "Clara Usón riflette sulla Catalogna e sul declino del progetto di Puigdemont",
-   "orig": "Clara Usón: “Puigdemont è un uomo mediocre che non è stato all’altezza del potere”",
-   "lead": "La scrittrice catalana Clara Usón, autrice dei romanzi La figlia e Le belve, ha espresso un giudizio molto critico sull'ex presidente della Generalitat Carles Puigdemont, definendolo un uomo mediocre non all'altezza del potere rivestito in occasione del suo rientro in Catalogna a nove anni dal tentativo fallito di secessione. Secondo l'autrice la società catalana è profondamente mutata: l'indipendenza non costituisce più la priorità centrale per la popolazione e ha perso gran parte del consenso che riscuoteva tra i giovani. Lo riferisce la Repubblica – Esteri.",
-   "more": [
-    "Nel 2017 la Catalogna fu teatro di un referendum sull'indipendenza dichiarato illegale dalla Corte Costituzionale spagnola, seguito dalla proclamazione unilaterale di una repubblica e dal commissariamento della regione da parte di Madrid. Negli anni successivi, la politica catalana ha visto alternarsi negoziati con il governo centrale e una progressiva ridefinizione delle rivendicazioni autonomiste regionali."
-   ],
-   "fonti": [
-    {
-     "n": "la Repubblica – Esteri",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.repubblica.it/esteri/2026/12/12/news/intervista_clara_uson_puigdemont_uomo_mediocre_non_e_stato_all_altezza_del_potere-425791091/?rss",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-12T19:36+01:00"
-    }
-   ],
-   "data": "12 dic",
    "ora": "20:05",
    "uscita": "sera"
   },
@@ -2225,6 +3201,24 @@ window.EDIZIONI["2026-12-12-sera"] = {
      "angolo": "",
      "atlas": "Germany",
      "t": "2026-12-12T12:27+00:00"
+    },
+    {
+     "n": "Tagesschau",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-gerichte-100.html",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-12T15:40+01:00"
+    },
+    {
+     "n": "Der Spiegel",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.spiegel.de/ausland/afd-und-rechtsextremismus-wie-polen-auf-deutschland-und-sachsen-anhalt-blickt-a-619aa40f-ed7d-4d6b-bb37-ebf407ae84a7#ref=rss",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-12T19:57+01:00"
     }
    ],
    "data": "12 dic",
@@ -2434,7 +3428,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
   "zc4fa363f": "NOS documenta la protesta nella capitale olandese e raccoglie le testimonianze degli organizzatori sulle discriminazioni quotidiane nei Paesi Bassi.",
   "zdecd74e7": "Dezeen pone l'accento sulla scelta dei pannelli in legno e sull'omaggio al modernismo giapponese degli spazi interni.",
   "z0628b7f6": "Orizzonte Scuola valorizza l'intento inclusivo e pedagogico della circolare scolastica toscana per le festività.",
-  "zd936fb7c": "Il Messaggero concentra l'attenzione sulla drammaticità delle testimonianze visive e sul pericolo di inquinamento tossico nell'aria circostante.",
   "z40eb4f33": "La testata analizza la gerarchia di potenza tra i congegni d'attacco apparsi nelle saghe animate dei celebri robot.",
   "z21c02ada": "I quotidiani sportivi internazionali elogiano la prestazione straordinaria di Veerman e l'efficienza realizzativa del Dortmund.",
   "zef8fdb5b": "Le fonti mettono in evidenza le modalità del trasferimento aereo di valuta e la gestione diretta statunitense dei proventi petroliferi venezuelani.",
@@ -2466,7 +3459,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
   "zb4c3270e": "Evidenzia il record di velocità e il movimento collettivo del microbo marino.",
   "ze2ef468f": "Mette in rilievo l'incursione informatica e la rassicurazione sulla tenuta degli impianti.",
   "zda1a003c": "Segnala il divario tra le promesse commerciali sui mitocondri e le evidenze scientifiche.",
-  "z43086b40": "Raccoglie l'analisi critica della scrittrice sulla parabola dell'indipendentismo catalano.",
   "za6d5760b": "Focalizza la conversazione sulle speculazioni e sul peso politico dei mercati crypto.",
   "zcbbfca3c": "Evidenzia il danno della pirateria locale sui ricavi digitali dei cineasti.",
   "zc91c03cb": "Pone l'accento sulla risposta presidenziale agli attacchi informatici ai sistemi statali.",
@@ -2501,7 +3493,44 @@ window.EDIZIONI["2026-12-12-sera"] = {
   "zfa4f2f35": "La rete pubblica americana pone l'accento sullo scontro tra i parlamentari afroamericani e la maggioranza repubblicana sui collegi elettorali.",
   "z31516a65": "Il giornale di Kyiv sottolinea l'elogio europeo per i passi avanti verso l'adesione accompagnato dall'allarme sui vuoti normativi anticorruzione.",
   "z4912eaf0": "Le fonti internazionali mettono l'accento sull'accordo unanime del Consiglio per preservare lo strumento delle sanzioni sulla crisi sudanese.",
-  "z9e0348d8": "Il quotidiano tunisino illustra i volumi finanziari raccolti dalle imprese innovative africane con particolare risalto alle operazioni di debito."
+  "z9e0348d8": "Il quotidiano tunisino illustra i volumi finanziari raccolti dalle imprese innovative africane con particolare risalto alle operazioni di debito.",
+  "z9ba7c24a": "Il quotidiano di Hong Kong mette a confronto la stretta fiscale newyorkese con la strategia asiatica volta ad attrarre grandi patrimoni.",
+  "z8a887c77": "Le Figaro evidenzia le tensioni interne e i dilemmi identitari dei militanti ecologisti di fronte alla leadership della sinistra radicale.",
+  "z7dcef562": "La testata uruguaiana si concentra sul dibattito urbanistico locale e sulle tensioni tra sviluppo immobiliare e vincoli paesaggistici.",
+  "z37a61ee3": "Il quotidiano venezuelano illustra i dettagli tecnici del programma infrastrutturale presentato dalle autorità idriche nazionali.",
+  "z7bdcba69": "Le fonti ucraine evidenziano l'intensità della campagna aerea russa contro bersagli civili e il rendimento dei sistemi di difesa.",
+  "zbbcf67e7": "La stampa nigeriana mette a fuoco l'avvio anticipato della campagna elettorale e l'uso degli investimenti infrastrutturali come leva politica.",
+  "z0615b3f8": "I media brasiliani pongono l'accento sul potenziamento del sistema sanitario pubblico di fronte ai disastri meteo nella regione nord-orientale.",
+  "z5c57b914": "La Repubblica analizza i mutamenti geopolitici ed economici che spingono le monarchie petrolifere a cercare liquidità esterna.",
+  "zd842f542": "I portali ghanesi si concentrano sui risultati dei congressi interni delle sezioni giovanili e femminili del principale partito al governo.",
+  "z1a1e7b23": "I giornali boliviani analizzano le priorità economiche fissate dall'esecutivo per superare la crisi e ripristinare la stabilità.",
+  "z67c2a805": "La BBC raccoglie le testimonianze dei residenti e i dati tecnici della rete sismologica serba sull'intensità dell'evento.",
+  "z7eb7fd90": "L'emittente pubblica italiana dà notizia urgente dell'incidente navale avvenuto in uno snodo marittimo altamente sensibile.",
+  "z84404929": "L'emittente lituana analizza il discorso del vicepresidente americano sotto la lente delle future elezioni presidenziali.",
+  "zfc457bd8": "L'emittente pubblica lituana inquadra la mossa societaria nel dibattito sulla concorrenza automobilistica tra Cina e Unione Europea.",
+  "ze8cb52b8": "L'emittente pubblica lituana celebra con enfasi il prestigioso traguardo sportivo della rappresentanza velica nazionale.",
+  "z360028c8": "L'emittente pubblica neozelandese mette in luce le contestazioni ecologiste di fronte alle pressioni dell'industria estrattiva locale.",
+  "zd8276909": "La testata di Wellington evidenzia l'andamento del comparto zootecnico, bilanciando il rimbalzo dei prezzi con il calo dei capi.",
+  "z11dfd6de": "L'emittente pubblica ellenica riporta la difesa della linea economica dell'esecutivo in vista dell'ultima legge di bilancio prima del voto.",
+  "z938a99b6": "La televisione pubblica greca sottolinea l'importanza scientifica del ritrovamento condotto dalla missione del noto archeologo Hawass.",
+  "z3fb34f09": "L'agenzia di Skopje segue con attenzione istituzionale la reazione delle autorità serbe all'incidente industriale alle porte della capitale.",
+  "z560a341a": "La testata armena riporta la lettura strategica del Cremlino sul vertice globale e sul coinvolgimento dei due Paesi caucasici.",
+  "z5535c5fe": "L'emittente armena sottolinea l'inedito vertice promosso da Washington con i leader caucasici e centroasiatici a margine del G20.",
+  "za9c757d4": "L'organo vaticano evidenzia l'attenzione pastorale e diplomatica della Santa Sede verso le sfide sociali e securitarie dell'America Latina.",
+  "zf5775e2e": "Il quotidiano governativo tanzaniano pone l'accento sui pilastri programmatici del piano sanitario lanciato in sede internazionale.",
+  "z79161a7d": "La testata di Johannesburg analizza l'intervento statale e le risorse finanziarie mobilitate per evitare il collasso del gruppo zuccheriero.",
+  "z879c0bda": "Il quotidiano nigeriano mette a confronto la versione della leadership religiosa locale con la replica ufficiale delle forze armate.",
+  "zd565903e": "La testata di Bucarest evidenzia il legame storico e culturale tra la Romania e Chisinau attraverso l'omaggio a uno dei massimi cineasti europei.",
+  "z3f53ccdf": "Il giornale romeno sottolinea i dati allarmanti del rapporto europeo, evidenziando il divario tra posti letto e qualità diagnostica.",
+  "zd48da844": "Il portale romeno riporta la dura reazione delle autorità ucraine alle operazioni di disinformazione del Cremlino nei territori occupati.",
+  "zfa030ae5": "Il quotidiano di Podgorica denuncia le inadempienze del governo nel censire e mettere in sicurezza gli edifici pubblici esposti ai terremoti.",
+  "z352be190": "Il media montenegrino esamina in modo pragmatico i riflessi economici dell'integrazione comunitaria sui bilanci delle famiglie e sui beni immobili.",
+  "zd9fae177": "L'emittente francese mette in risalto l'impresa ecologica e l'impegno per una mobilità a impatto zero nei territori polari.",
+  "ze15c343c": "Il canale francese mette l'accento sull'impatto della siccità e sull'allarme lanciato dalle autorità locali per scongiurare una crisi idrica estrema.",
+  "zbc53ed71": "L'emittente transalpina evidenzia le violazioni dei diritti umani e le accuse di crimini bellici a carico del governo etiope.",
+  "ze858d471": "L'emittente pubblica tedesca offre un'analisi giornalistica sul contesto politico e sulle ripercussioni dell'incidente serbo.",
+  "z76bd7620": "Il servizio radiotelevisivo pubblico portoghese mette a fuoco lo scontro politico interno sulla questione dell'accessibilità degli alloggi.",
+  "z5f7e1617": "L'informazione pubblica fiamminga pone l'accento sulla volontà congiunta di non disperdere il lavoro negoziale nonostante la crisi istituzionale."
  },
  "contesti": {
   "z97ff2d0d": "Negli ultimi anni la politica spagnola ha cercato faticosamente di normalizzare i rapporti con i partiti indipendentisti catalani, necessari anche per garantire la maggioranza parlamentare al governo centrale. Nel frattempo, i leader fuggiti all'estero hanno affrontato una lunga battaglia legale sull'applicazione dei mandati d'arresto europei.",
@@ -2511,7 +3540,8 @@ window.EDIZIONI["2026-12-12-sera"] = {
   "z105c61cf": "Negli ultimi mesi l'Iran ha affrontato una gravissima crisi energetica, acuita dal calo delle temperature invernali e dall'obsolescenza delle centrali, sottoposte al rigido regime di sanzioni economiche statunitensi. Il governo di Teheran ha imposto razionamenti di gas ed elettricità e chiusure programmate di uffici pubblici. I commenti sarcastici giunti da funzionari statunitensi sui frequenti blackout hanno innescato l'ira delle autorità iraniane, che denunciano l'impatto umanitario delle sanzioni.",
   "z5c75e35d": "In vista dell'imminente summit dei leader del G20 convocato negli Stati Uniti a Miami, le cancellerie internazionali hanno avviato serrati colloqui diplomatici per definire le rispettive agende bilaterali. Donald Trump ha confermato la sua fitta serie di incontri di vertice con i principali partner globali, annunciando un colloquio con la presidente del Consiglio italiana Giorgia Meloni e un bilaterale con Xi Jinping.",
   "zef8fdb5b": "Dopo la svolta politica determinata dalla cattura di Nicolás Maduro, l'amministrazione statunitense guidata da Donald Trump ha assunto il controllo finanziario diretto sui proventi derivanti dalle esportazioni petrolifere venezuelane. Per scongiurare il collasso del sistema economico locale e contrastare l'iperinflazione, le autorità americane hanno strutturato un piano di iniezioni di liquidità, organizzando trasporti aerei di banconote verso Caracas.",
-  "z946ef46e": "La coalizione federale belga guidata dal leader della Nuova Alleanza Fiamminga Bart De Wever ha attraversato settimane di logoranti negoziati interni sulla manovra economica. Le profonde divergenze tra le diverse componenti politiche su tagli alla spesa, fisco e vincoli di bilancio hanno reso impossibile un accordo. Constatata la frattura insanabile, il primo ministro ha rassegnato le dimissioni, aprendo una fase di incertezza istituzionale."
+  "z946ef46e": "La coalizione federale belga guidata dal leader della Nuova Alleanza Fiamminga Bart De Wever ha attraversato settimane di logoranti negoziati interni sulla manovra economica. Le profonde divergenze tra le diverse componenti politiche su tagli alla spesa, fisco e vincoli di bilancio hanno reso impossibile un accordo. Constatata la frattura insanabile, il primo ministro ha rassegnato le dimissioni, aprendo una fase di incertezza istituzionale.",
+  "z5c57b914": "Negli ultimi mesi le monarchie del Golfo hanno accelerato i programmi di diversificazione economica post-petrolio per attirare investitori internazionali. Mentre Abu Dhabi e Dubai hanno moltiplicato riforme fiscali e incentivi per i fondi sovrani e le multinazionali, Riyad affronta le complessità finanziarie di Vision 2030, appesantite dalle tensioni nel Mar Rosso e dall'impatto dei conflitti regionali sulle rotte commerciali e sulla spesa per la sicurezza."
  },
  "cronologie": {
   "z97ff2d0d": [
@@ -2613,6 +3643,20 @@ window.EDIZIONI["2026-12-12-sera"] = {
     "Oggi",
     "Bart De Wever rassegna le dimissioni del governo e apre la crisi politica"
    ]
+  ],
+  "z5c57b914": [
+   [
+    "Gennaio 2024",
+    "Scatta l'obbligo per le multinazionali di stabilire il quartier generale regionale a Riyad per ottenere commesse pubbliche saudite"
+   ],
+   [
+    "Maggio 2024",
+    "Abu Dhabi Global Market e Dubai International Financial Centre registrano un afflusso record di hedge fund e family office esteri"
+   ],
+   [
+    "Ottobre 2024",
+    "Riyad rivede i tempi di spesa per i mega-progetti di Vision 2030 durante la conferenza Future Investment Initiative"
+   ]
   ]
  },
  "confronti": {
@@ -2707,6 +3751,46 @@ window.EDIZIONI["2026-12-12-sera"] = {
     }
    ],
    "divergono": "Le testate divergono per angolatura e dettagli evidenziati. RTP isola esclusivamente la marcatura del portoghese Fábio Silva, mentre CNA, The Guardian e Citizen Digital mettono al centro la regia di Joey Veerman sulle palle inattive. Süddeutsche Zeitung si distingue per un'analisi più critica: richiama i precedenti storici del confronto, cita il tecnico Niko Kovac e imputa il calo della ripresa a due errori individuali di Waldemar Anton, elementi omessi dalle altre fonti. Infine, Citizen Digital è l'unica a specificare che Bellingham ha già subito tre cancellazioni di reti dal VAR in stagione."
+  },
+  "z946ef46e": {
+   "voci": [
+    {
+     "n": "DR Nyheder",
+     "c": "Copenaghen",
+     "p": "XX",
+     "t": "La testata adotta un tono puramente informativo e neutro. Mette al centro la rottura delle trattative sul bilancio e cita come fonti la casa reale belga e l'emittente RTBF. Sottolinea che il sovrano ha chiesto all'esecutivo uscente di gestire gli affari correnti.",
+     "b": "a"
+    },
+    {
+     "n": "Dagens Nyheter",
+     "c": "Stoccolma",
+     "p": "XX",
+     "t": "Focalizza l'attenzione su Bart De Wever, descritto come un «virtuoso» politico non ancora sconfitto. Dettaglia la rottura sull'ultimo miliardo di un piano di tagli da 10 miliardi, imputando lo stallo al disaccordo tra socialisti e liberali francofoni, e cita il politologo Bart Maddens.",
+     "b": "a"
+    },
+    {
+     "n": "Rai News",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Il testo completo non è disponibile e il giudizio è parziale. Titolo e occhiello riportano in modo sintetico e neutro l'accettazione delle dimissioni di De Wever da parte del sovrano dopo un ulteriore fallimento sul bilancio.",
+     "b": "t"
+    },
+    {
+     "n": "BBC News",
+     "c": "Londra",
+     "p": "UK",
+     "t": "Dà ampio spazio alla crisi finanziaria citando De Wever sul debito «divenuto insostenibile», accanto alle reazioni dell'alleato Verougstraete e dell'oppositore Magnette. Ripercorre i tagli da 10 miliardi, gli scioperi e il passato politico del premier, inclusa la sua prudenza sui beni russi congelati.",
+     "b": "a"
+    },
+    {
+     "n": "Deutsche Welle",
+     "c": "Bonn",
+     "p": "DE",
+     "t": "Evidenzia la caduta dell'esecutivo definendo De Wever un premier «di estrema destra». Attribuisce il fallimento della coalizione all'obiettivo di risparmiare 10 miliardi entro il 2029, citando divergenze sui tagli alla sanità e sull'aumento dell'IVA, oltre alle dichiarazioni della monarchia e del primo ministro.",
+     "b": "a"
+    }
+   ],
+   "divergono": "Le testate divergono innanzitutto nella definizione politica del premier: Deutsche Welle lo qualifica come esponente «di estrema destra», BBC News lo descrive come conservatore fiammingo ed euroscettico, mentre Dagens Nyheter lo definisce nazionalista fiammingo e talento prodigioso. Emergono differenze anche sui dettagli del negoziato fallito: Dagens Nyheter parla di una disputa sull'ultimo miliardo tra l'adeguamento dei salari chiesto da Vooruit e il no alle tasse sui ricchi di MR; BBC News si focalizza sul rifiuto dei tagli a pensioni e sanità da parte socialista; Deutsche Welle menziona invece esplicitamente tagli alla sanità e un rialzo dell'IVA. BBC News, infine, allarga la cornice alla contrarietà di De Wever sul sequestro dei fondi russi."
   }
  },
  "luoghi": {
@@ -2805,13 +3889,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
    "n": "Toscana",
    "p": [
     "Italy"
-   ],
-   "pt": []
-  },
-  "zd936fb7c": {
-   "n": "Barič",
-   "p": [
-    "Serbia"
    ],
    "pt": []
   },
@@ -3034,13 +4111,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
    "n": "Washington",
    "p": [
     "United States of America"
-   ],
-   "pt": []
-  },
-  "z43086b40": {
-   "n": "Barcellona",
-   "p": [
-    "Spain"
    ],
    "pt": []
   },
@@ -3293,6 +4363,266 @@ window.EDIZIONI["2026-12-12-sera"] = {
     "Tunisia"
    ],
    "pt": []
+  },
+  "z9ba7c24a": {
+   "n": "New York",
+   "p": [
+    "United States of America",
+    "China"
+   ],
+   "pt": []
+  },
+  "z8a887c77": {
+   "n": "Parigi",
+   "p": [
+    "France"
+   ],
+   "pt": []
+  },
+  "z7dcef562": {
+   "n": "Montevideo",
+   "p": [
+    "Uruguay"
+   ],
+   "pt": []
+  },
+  "z37a61ee3": {
+   "n": "Caracas",
+   "p": [
+    "Venezuela"
+   ],
+   "pt": []
+  },
+  "z7bdcba69": {
+   "n": "Kyiv",
+   "p": [
+    "Ukraine",
+    "Russia"
+   ],
+   "pt": []
+  },
+  "zbbcf67e7": {
+   "n": "Ilorin",
+   "p": [
+    "Nigeria"
+   ],
+   "pt": []
+  },
+  "z0615b3f8": {
+   "n": "Recife",
+   "p": [
+    "Brazil"
+   ],
+   "pt": []
+  },
+  "z5c57b914": {
+   "n": "Abu Dhabi",
+   "p": [
+    "United Arab Emirates",
+    "Saudi Arabia"
+   ],
+   "pt": []
+  },
+  "zd842f542": {
+   "n": "Mampong-Akuapem",
+   "p": [
+    "Ghana"
+   ],
+   "pt": []
+  },
+  "z1a1e7b23": {
+   "n": "La Paz",
+   "p": [
+    "Bolivia"
+   ],
+   "pt": []
+  },
+  "z67c2a805": {
+   "n": "Belgrado",
+   "p": [
+    "Serbia"
+   ],
+   "pt": []
+  },
+  "z7eb7fd90": {
+   "n": "Stretto di Hormuz",
+   "p": [
+    "Iran",
+    "Oman"
+   ],
+   "pt": []
+  },
+  "z84404929": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "zfc457bd8": {
+   "n": "Hambach",
+   "p": [
+    "France",
+    "China"
+   ],
+   "pt": []
+  },
+  "ze8cb52b8": {
+   "n": "Vilnius",
+   "p": [
+    "Lithuania"
+   ],
+   "pt": []
+  },
+  "z360028c8": {
+   "n": "Brynderwyn Hills",
+   "p": [
+    "New Zealand"
+   ],
+   "pt": []
+  },
+  "zd8276909": {
+   "n": "Wellington",
+   "p": [
+    "New Zealand"
+   ],
+   "pt": []
+  },
+  "z11dfd6de": {
+   "n": "Atene",
+   "p": [
+    "Greece"
+   ],
+   "pt": []
+  },
+  "z938a99b6": {
+   "n": "Luxor",
+   "p": [
+    "Egypt"
+   ],
+   "pt": []
+  },
+  "z3fb34f09": {
+   "n": "Belgrado",
+   "p": [
+    "Serbia"
+   ],
+   "pt": []
+  },
+  "z560a341a": {
+   "n": "Mosca",
+   "p": [
+    "Russia"
+   ],
+   "pt": []
+  },
+  "z5535c5fe": {
+   "n": "Miami",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "za9c757d4": {
+   "n": "Città del Vaticano",
+   "p": [],
+   "pt": []
+  },
+  "zf5775e2e": {
+   "n": "Tokyo",
+   "p": [
+    "Japan"
+   ],
+   "pt": []
+  },
+  "z79161a7d": {
+   "n": "Johannesburg",
+   "p": [
+    "South Africa"
+   ],
+   "pt": []
+  },
+  "z879c0bda": {
+   "n": "Barkin Ladi",
+   "p": [
+    "Nigeria"
+   ],
+   "pt": []
+  },
+  "zd565903e": {
+   "n": "Chișinău",
+   "p": [
+    "Moldova"
+   ],
+   "pt": []
+  },
+  "z3f53ccdf": {
+   "n": "Bucarest",
+   "p": [
+    "Romania"
+   ],
+   "pt": []
+  },
+  "zd48da844": {
+   "n": "Mariupol",
+   "p": [
+    "Ukraine"
+   ],
+   "pt": []
+  },
+  "zfa030ae5": {
+   "n": "Podgorica",
+   "p": [
+    "Montenegro"
+   ],
+   "pt": []
+  },
+  "z352be190": {
+   "n": "Podgorica",
+   "p": [
+    "Montenegro"
+   ],
+   "pt": []
+  },
+  "zd9fae177": {
+   "n": "Antartide",
+   "p": [],
+   "pt": []
+  },
+  "ze15c343c": {
+   "n": "Nairobi",
+   "p": [
+    "Kenya"
+   ],
+   "pt": []
+  },
+  "zbc53ed71": {
+   "n": "Tigrè",
+   "p": [
+    "Ethiopia"
+   ],
+   "pt": []
+  },
+  "ze858d471": {
+   "n": "Serbia",
+   "p": [
+    "Serbia"
+   ],
+   "pt": []
+  },
+  "z76bd7620": {
+   "n": "Lisbona",
+   "p": [
+    "Portugal"
+   ],
+   "pt": []
+  },
+  "z5f7e1617": {
+   "n": "Bruxelles",
+   "p": [
+    "Belgium"
+   ],
+   "pt": []
   }
  },
  "rilievo": {
@@ -3310,7 +4640,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
   "zc4fa363f": 1,
   "zdecd74e7": 1,
   "z0628b7f6": 1,
-  "zd936fb7c": 1,
   "z40eb4f33": 1,
   "z21c02ada": 2,
   "zef8fdb5b": 2,
@@ -3342,7 +4671,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
   "zb4c3270e": 1,
   "ze2ef468f": 1,
   "zda1a003c": 1,
-  "z43086b40": 1,
   "za6d5760b": 1,
   "zcbbfca3c": 1,
   "zc91c03cb": 1,
@@ -3377,7 +4705,44 @@ window.EDIZIONI["2026-12-12-sera"] = {
   "zfa4f2f35": 1,
   "z31516a65": 1,
   "z4912eaf0": 2,
-  "z9e0348d8": 1
+  "z9e0348d8": 1,
+  "z9ba7c24a": 1,
+  "z8a887c77": 1,
+  "z7dcef562": 1,
+  "z37a61ee3": 1,
+  "z7bdcba69": 1,
+  "zbbcf67e7": 1,
+  "z0615b3f8": 1,
+  "z5c57b914": 2,
+  "zd842f542": 2,
+  "z1a1e7b23": 1,
+  "z67c2a805": 2,
+  "z7eb7fd90": 1,
+  "z84404929": 1,
+  "zfc457bd8": 1,
+  "ze8cb52b8": 1,
+  "z360028c8": 1,
+  "zd8276909": 1,
+  "z11dfd6de": 1,
+  "z938a99b6": 1,
+  "z3fb34f09": 2,
+  "z560a341a": 1,
+  "z5535c5fe": 1,
+  "za9c757d4": 1,
+  "zf5775e2e": 1,
+  "z79161a7d": 1,
+  "z879c0bda": 1,
+  "zd565903e": 1,
+  "z3f53ccdf": 1,
+  "zd48da844": 1,
+  "zfa030ae5": 1,
+  "z352be190": 1,
+  "zd9fae177": 1,
+  "ze15c343c": 1,
+  "zbc53ed71": 1,
+  "ze858d471": 1,
+  "z76bd7620": 1,
+  "z5f7e1617": 1
  },
  "video": {},
  "pillole": []
