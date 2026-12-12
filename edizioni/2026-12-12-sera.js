@@ -114,46 +114,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
    "uscita": "sera"
   },
   {
-   "id": "z2a0d4373",
-   "sez": "mondo",
-   "titolo": "Serbia, la fabbrica di munizioni di Barič distrutta dalle esplosioni",
-   "orig": "Inwoners weggeslingerd door enorme explosie in Servië: 'Ben nog steeds in shock'",
-   "lead": "L'impianto è stato quasi raso al suolo e le case della zona hanno subito danni gravi. Migliaia di abitanti sono stati evacuati e, secondo il ministero dell'Interno, nessun edificio è rimasto intatto. Un residente, Vukasin Djurovic, ha detto alla BBC di aver pensato a un terremoto. Il sabotaggio non è escluso, e il Paese ha proclamato tre giorni di lutto nazionale.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "NOS",
-     "p": "XX",
-     "c": "Hilversum",
-     "u": "https://nos.nl/l/2643531",
-     "angolo": "",
-     "atlas": "Netherlands",
-     "t": "2026-12-12T18:55+01:00"
-    },
-    {
-     "n": "NRC",
-     "p": "XX",
-     "c": "Rotterdam",
-     "u": "https://www.nrc.nl/nieuws/2026/12/12/doden-en-zevenhonderd-gewonden-bij-ontploffingen-in-explosievenfabriek-in-servie-a4943670",
-     "angolo": "",
-     "atlas": "Netherlands",
-     "t": "2026-12-12T10:05+01:00"
-    },
-    {
-     "n": "VRT NWS",
-     "p": "XX",
-     "c": "Bruxelles",
-     "u": "https://www.vrt.be/vrtnws/nl/2026/12/12/krachtige-ontploffingen-nabij-explosievenfabriek-in-servie-eers.rss.xml",
-     "angolo": "",
-     "atlas": "Belgium",
-     "t": "2026-12-12T06:45+00:00"
-    }
-   ],
-   "data": "12 dic",
-   "ora": "20:19",
-   "uscita": "sera"
-  },
-  {
    "id": "z92e0d7b8",
    "sez": "mondo",
    "titolo": "La Serbia proclama tre giorni di lutto nazionale dopo l'esplosione in fabbrica",
@@ -341,7 +301,7 @@ window.EDIZIONI["2026-12-12-sera"] = {
   },
   {
    "id": "z7dcef562",
-   "sez": "mondo",
+   "sez": "ingegneria",
    "titolo": "Uruguay: scontro a Montevideo su un progetto edilizio nella rambla del Buceo",
    "orig": "Un nuevo proyecto para construir en altura en la rambla del Buceo genera polémica y vuelve a enfrentar a la IM, ediles y Patrimonio",
    "lead": "Un nuovo piano per la costruzione di edifici in altezza lungo la rambla del Buceo, a Montevideo, ha riacceso le polemiche tra l'amministrazione cittadina, i consiglieri comunali e gli enti di tutela del patrimonio. La proposta sarà discussa all'inizio del nuovo anno presso la Giunta Dipartimentale della capitale uruguaiana. Lo riferisce El Observador.",
@@ -610,37 +570,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
      "angolo": "",
      "atlas": "Bolivia",
      "t": "2026-12-12T17:20+00:00"
-    }
-   ],
-   "data": "12 dic",
-   "ora": "20:09",
-   "uscita": "sera"
-  },
-  {
-   "id": "z67c2a805",
-   "sez": "mondo",
-   "titolo": "Serbia: oltre dieci scosse sismiche e detonazioni nella fabbrica di esplosivi",
-   "orig": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-   "lead": "I sopravvissuti alle esplosioni nella fabbrica serba di munizioni hanno descritto scene di panico, con case scosse e forti boati all'alba. Il servizio sismologico nazionale ha confermato la registrazione di oltre dieci detonazioni distinte concentrate nell'arco di soli quindici minuti nell'area colpita. Lo riferisce BBC News.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "BBC News",
-     "p": "UK",
-     "c": "Londra",
-     "u": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o",
-     "angolo": "",
-     "atlas": "United Kingdom",
-     "t": "2026-12-12T18:04+00:00"
-    },
-    {
-     "n": "Tagesschau",
-     "p": "DE",
-     "c": "Amburgo",
-     "u": "https://www.tagesschau.de/video/video-1700144.html",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-12T17:16+01:00"
     }
    ],
    "data": "12 dic",
@@ -1164,28 +1093,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
      "angolo": "",
      "atlas": "France",
      "t": "2026-12-12T17:27+00:00"
-    }
-   ],
-   "data": "12 dic",
-   "ora": "20:09",
-   "uscita": "sera"
-  },
-  {
-   "id": "ze858d471",
-   "sez": "mondo",
-   "titolo": "Esplosioni in Serbia: le analisi e il quadro informativo dopo la tragedia",
-   "orig": "Andreas Bachmann, ARD Wien, mit Hintergrundinformationen nach Explosionsserie in Serbien",
-   "lead": "Il corrispondente Andreas Bachmann da Vienna ha delineato il quadro informativo e i retroscena successivi alla grave serie di esplosioni avvenuta in Serbia. Gli approfondimenti si concentrano sull'impatto delle detonazioni, sulla sicurezza degli impianti industriali e sulla gestione dell'emergenza da parte delle autorità. Lo riferisce Tagesschau.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "Tagesschau",
-     "p": "DE",
-     "c": "Amburgo",
-     "u": "https://www.tagesschau.de/video/video-1700148.html",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-12T17:20+01:00"
     }
    ],
    "data": "12 dic",
@@ -2312,102 +2219,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
    "uscita": "sera"
   },
   {
-   "id": "z946ef46e",
-   "sez": "prima",
-   "titolo": "Crisi di governo in Belgio: si dimette l'esecutivo De Wever",
-   "orig": "Belgiens premierminister og regering går af",
-   "lead": "In Belgio il governo federale guidato dal nazionalista fiammingo Bart De Wever è caduto dopo il fallimento dei negoziati dedicati alla manovra di bilancio per il prossimo anno. Lo stallo tra i partiti della coalizione sui conti pubblici ha spinto il primo ministro a rassegnare le dimissioni del proprio esecutivo. Il Paese si trova ora dinanzi alla possibilità di nuove consultazioni esplorative tra le forze politiche oppure allo scioglimento del parlamento per indire elezioni anticipate, mentre gli osservatori sottolineano che De Wever rimane una figura centrale.",
-   "more": [
-    "Il sistema politico belga è caratterizzato da una complessa frammentazione linguistica e ideologica tra Fiandre e Vallonia, che rende tradizionalmente difficile la formazione e la tenuta delle coalizioni di governo. La definizione della legge di bilancio richiede compromessi rigorosi sulla spesa pubblica e sul debito, la cui assenza porta spesso a prolungate crisi istituzionali."
-   ],
-   "fonti": [
-    {
-     "n": "DR Nyheder",
-     "p": "XX",
-     "c": "Copenaghen",
-     "u": "https://www.dr.dk/nyheder/seneste/belgiens-premierminister-og-regering-gaar-af",
-     "angolo": "",
-     "atlas": "Denmark",
-     "t": "2026-12-12T14:53+00:00"
-    },
-    {
-     "n": "Dagens Nyheter",
-     "p": "XX",
-     "c": "Stoccolma",
-     "u": "https://www.dn.se/varlden/sigrid-melchior-belgiens-regering-har-fallit-men-rakna-inte-ut-underbarnet-de-wever/",
-     "angolo": "",
-     "atlas": "Sweden",
-     "t": "2026-12-12T18:26+01:00"
-    },
-    {
-     "n": "Rai News",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.rainews.it/articoli/ultimora/belgio-re-accetta-dimissioni-de-wever-a40af7a7-e15e-467b-9fed-7b6b51dd9654.html",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-12T15:35+00:00"
-    },
-    {
-     "n": "ANSA",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/in-belgio-cade-de-wever.-il-re-accetta-le-dimissioni-si-rischia-il-voto_5c04a2e7-7f3b-4612-84c0-9e858550dcea.html",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-12T18:45+01:00"
-    },
-    {
-     "n": "BBC News",
-     "p": "UK",
-     "c": "Londra",
-     "u": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o",
-     "angolo": "",
-     "atlas": "United Kingdom",
-     "t": "2026-12-12T17:15+00:00"
-    },
-    {
-     "n": "Deutsche Welle",
-     "p": "DE",
-     "c": "Bonn",
-     "u": "https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-12T16:41+00:00"
-    },
-    {
-     "n": "la Repubblica – Esteri",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.repubblica.it/esteri/2026/12/12/news/belgio_nuova_crisi_politica_premier_si_dimette_dopo_stallo_su_bilancio-425790863/?rss",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-12T17:39+01:00"
-    },
-    {
-     "n": "The Guardian",
-     "p": "UK",
-     "c": "Londra",
-     "u": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
-     "angolo": "",
-     "atlas": "United Kingdom",
-     "t": "2026-12-12T18:38+00:00"
-    },
-    {
-     "n": "VRT NWS",
-     "p": "XX",
-     "c": "Bruxelles",
-     "u": "https://www.vrt.be/vrtnws/nl/2026/12/12/bart-de-wever-reactie-ontslag-regering.rss.xml",
-     "angolo": "",
-     "atlas": "Belgium",
-     "t": "2026-12-12T18:18+00:00"
-    }
-   ],
-   "data": "12 dic",
-   "ora": "20:05",
-   "uscita": "sera"
-  },
-  {
    "id": "z97b547b2",
    "sez": "cultura",
    "titolo": "Tunisi, al via il Festival Moncef El Haj Yahia tra marionette giganti e teatro",
@@ -2489,7 +2300,7 @@ window.EDIZIONI["2026-12-12-sera"] = {
   },
   {
    "id": "z46ca65fb",
-   "sez": "tech",
+   "sez": "ambiente",
    "titolo": "DNA nelle stalagmiti: un cronometro naturale per datare il materiale genetico antico",
    "orig": "DNA hidden in stalagmite may lead to new way to date ancient genetic material",
    "lead": "La scoperta di tracce di materiale genetico conservate all'interno di una stalagmite naturale potrebbe offrire agli scienziati un metodo innovativo per determinare l'età del DNA antico. La struttura a strati geologici della roccia carsica fornisce un modello di degradazione graduale che i ricercatori intendono utilizzare come cronometro naturale per stimare l'epoca di reperti biologici molto risalenti. Questa tecnica potrebbe superare i limiti delle attuali analisi sui campioni genetici degradati nel corso dei millenni. Lo riferisce Science (AAAS).",
@@ -2672,7 +2483,7 @@ window.EDIZIONI["2026-12-12-sera"] = {
   },
   {
    "id": "zcbbfca3c",
-   "sez": "economia",
+   "sez": "cultura",
    "titolo": "Ghana: la pirateria televisiva danneggia i registi indipendenti su YouTube",
    "orig": "Chike Daniels says TV piracy is costing Ghana&#39;s YouTube film makers their audience",
    "lead": "L'attore nigeriano di Nollywood Chike Daniels, durante la sua prima visita in Ghana, ha denunciato che la pirateria televisiva sta danneggiando gravemente i registi e i produttori ghanesi che diffondono i propri film su YouTube. Secondo Daniels, diverse emittenti televisive locali trasmettono illegalmente le pellicole caricate online, privando gli autori delle visualizzazioni iniziali necessarie per far premiare i contenuti dall'algoritmo della piattaforma. Questa pratica sottrae pubblico e monetizzazione a chi investe nella produzione cinematografica indipendente. Lo riferisce 3News.",
@@ -3760,6 +3571,87 @@ window.EDIZIONI["2026-12-12-sera"] = {
      "angolo": "",
      "atlas": "France",
      "t": "2026-12-12T15:10+01:00"
+    },
+    {
+     "n": "DR Nyheder",
+     "p": "XX",
+     "c": "Copenaghen",
+     "u": "https://www.dr.dk/nyheder/seneste/belgiens-premierminister-og-regering-gaar-af",
+     "angolo": "",
+     "atlas": "Denmark",
+     "t": "2026-12-12T14:53+00:00"
+    },
+    {
+     "n": "Dagens Nyheter",
+     "p": "XX",
+     "c": "Stoccolma",
+     "u": "https://www.dn.se/varlden/sigrid-melchior-belgiens-regering-har-fallit-men-rakna-inte-ut-underbarnet-de-wever/",
+     "angolo": "",
+     "atlas": "Sweden",
+     "t": "2026-12-12T18:26+01:00"
+    },
+    {
+     "n": "Rai News",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.rainews.it/articoli/ultimora/belgio-re-accetta-dimissioni-de-wever-a40af7a7-e15e-467b-9fed-7b6b51dd9654.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-12T15:35+00:00"
+    },
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/in-belgio-cade-de-wever.-il-re-accetta-le-dimissioni-si-rischia-il-voto_5c04a2e7-7f3b-4612-84c0-9e858550dcea.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-12T18:45+01:00"
+    },
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-12T17:15+00:00"
+    },
+    {
+     "n": "Deutsche Welle",
+     "p": "DE",
+     "c": "Bonn",
+     "u": "https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-12T16:41+00:00"
+    },
+    {
+     "n": "la Repubblica – Esteri",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/esteri/2026/12/12/news/belgio_nuova_crisi_politica_premier_si_dimette_dopo_stallo_su_bilancio-425790863/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-12T17:39+01:00"
+    },
+    {
+     "n": "The Guardian",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-12T18:38+00:00"
+    },
+    {
+     "n": "VRT NWS",
+     "p": "XX",
+     "c": "Bruxelles",
+     "u": "https://www.vrt.be/vrtnws/nl/2026/12/12/bart-de-wever-reactie-ontslag-regering.rss.xml",
+     "angolo": "",
+     "atlas": "Belgium",
+     "t": "2026-12-12T18:18+00:00"
     }
    ],
    "data": "12 dic",
@@ -8309,7 +8201,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
   "z5a54de49": "Le testate mettono a fuoco i progetti dei leader regionali per attrarre fondi esteri destinati allo sviluppo economico e verde.",
   "z31ea77cc": "Mette in risalto come densità dell'aria e anatomia abbiano favorito i primi volatori.",
   "zd124280b": "Evidenzia l'invito a non usare la sanità pubblica per dispute elettorali.",
-  "z946ef46e": "Sottolinea la caduta dell'esecutivo belga dopo il mancato accordo sulla legge finanziaria.",
   "z97b547b2": "Pone in luce l'impatto visivo e festoso delle marionette giganti all'apertura del festival.",
   "z7a89548d": "Segnala l'allarme dei rilevatori robotici sulla rapida acidificazione delle acque antartiche.",
   "z04e0d44c": "Sottolinea la sequenza di attacchi informatici ai danni dei ministeri economici francesi.",
@@ -8363,7 +8254,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
   "z5c57b914": "La Repubblica analizza i mutamenti geopolitici ed economici che spingono le monarchie petrolifere a cercare liquidità esterna.",
   "zd842f542": "I portali ghanesi si concentrano sui risultati dei congressi interni delle sezioni giovanili e femminili del principale partito al governo.",
   "z1a1e7b23": "I giornali boliviani analizzano le priorità economiche fissate dall'esecutivo per superare la crisi e ripristinare la stabilità.",
-  "z67c2a805": "La BBC raccoglie le testimonianze dei residenti e i dati tecnici della rete sismologica serba sull'intensità dell'evento.",
   "z7eb7fd90": "L'emittente pubblica italiana dà notizia urgente dell'incidente navale avvenuto in uno snodo marittimo altamente sensibile.",
   "z84404929": "L'emittente lituana analizza il discorso del vicepresidente americano sotto la lente delle future elezioni presidenziali.",
   "zfc457bd8": "L'emittente pubblica lituana inquadra la mossa societaria nel dibattito sulla concorrenza automobilistica tra Cina e Unione Europea.",
@@ -8387,13 +8277,11 @@ window.EDIZIONI["2026-12-12-sera"] = {
   "zd9fae177": "L'emittente francese mette in risalto l'impresa ecologica e l'impegno per una mobilità a impatto zero nei territori polari.",
   "ze15c343c": "Il canale francese mette l'accento sull'impatto della siccità e sull'allarme lanciato dalle autorità locali per scongiurare una crisi idrica estrema.",
   "zbc53ed71": "L'emittente transalpina evidenzia le violazioni dei diritti umani e le accuse di crimini bellici a carico del governo etiope.",
-  "ze858d471": "L'emittente pubblica tedesca offre un'analisi giornalistica sul contesto politico e sulle ripercussioni dell'incidente serbo.",
   "z76bd7620": "Il servizio radiotelevisivo pubblico portoghese mette a fuoco lo scontro politico interno sulla questione dell'accessibilità degli alloggi.",
   "z5f7e1617": "L'informazione pubblica fiamminga pone l'accento sulla volontà congiunta di non disperdere il lavoro negoziale nonostante la crisi istituzionale.",
   "z8c92f66e": "Al Jazeera sottolinea che il giudice potrà rivedere la decisione lunedì, se la famiglia garantirà una supervisione della ragazza.",
   "z38901202": "Brújula Digital mette l'accento sull'obiettivo della missione: presentare a imprenditori e investitori le opportunità di investimento in Bolivia.",
   "z4fc614bd": "NZ Herald presenta al-Ahmed come un eroe e ne racconta la storia attraverso un estratto di libro.",
-  "z2a0d4373": "La NOS evidenzia l'entità dei danni e la testimonianza degli abitanti, scioccati dall'esplosione; NRC e VRT sottolineano evacuazioni e ipotesi di sabotaggio.",
   "z92e0d7b8": "Agência Brasil riporta l'annuncio del lutto nazionale da parte del primo ministro ad interim e il bilancio aggiornato delle vittime.",
   "zf09476e1": "Iwacu evidenzia l'impegno dell'organizzazione nel rafforzare le famiglie per tutelare i bambini vulnerabili.",
   "z97f4f1af": "La Nación evidenzia il numero dei soci con diritto di voto, oltre 60.000, e il fatto che si vota nella sede sociale di Avellaneda.",
@@ -8415,7 +8303,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
   "z105c61cf": "Negli ultimi mesi l'Iran ha affrontato una gravissima crisi energetica, acuita dal calo delle temperature invernali e dall'obsolescenza delle centrali, sottoposte al rigido regime di sanzioni economiche statunitensi. Il governo di Teheran ha imposto razionamenti di gas ed elettricità e chiusure programmate di uffici pubblici. I commenti sarcastici giunti da funzionari statunitensi sui frequenti blackout hanno innescato l'ira delle autorità iraniane, che denunciano l'impatto umanitario delle sanzioni.",
   "z5c75e35d": "In vista dell'imminente summit dei leader del G20 convocato negli Stati Uniti a Miami, le cancellerie internazionali hanno avviato serrati colloqui diplomatici per definire le rispettive agende bilaterali. Donald Trump ha confermato la sua fitta serie di incontri di vertice con i principali partner globali, annunciando un colloquio con la presidente del Consiglio italiana Giorgia Meloni e un bilaterale con Xi Jinping.",
   "zef8fdb5b": "Dopo la svolta politica determinata dalla cattura di Nicolás Maduro, l'amministrazione statunitense guidata da Donald Trump ha assunto il controllo finanziario diretto sui proventi derivanti dalle esportazioni petrolifere venezuelane. Per scongiurare il collasso del sistema economico locale e contrastare l'iperinflazione, le autorità americane hanno strutturato un piano di iniezioni di liquidità, organizzando trasporti aerei di banconote verso Caracas.",
-  "z946ef46e": "La coalizione federale belga guidata dal leader della Nuova Alleanza Fiamminga Bart De Wever ha attraversato settimane di logoranti negoziati interni sulla manovra economica. Le profonde divergenze tra le diverse componenti politiche su tagli alla spesa, fisco e vincoli di bilancio hanno reso impossibile un accordo. Constatata la frattura insanabile, il primo ministro ha rassegnato le dimissioni, aprendo una fase di incertezza istituzionale.",
   "z5c57b914": "Negli ultimi mesi le monarchie del Golfo hanno accelerato i programmi di diversificazione economica post-petrolio per attirare investitori internazionali. Mentre Abu Dhabi e Dubai hanno moltiplicato riforme fiscali e incentivi per i fondi sovrani e le multinazionali, Riyad affronta le complessità finanziarie di Vision 2030, appesantite dalle tensioni nel Mar Rosso e dall'impatto dei conflitti regionali sulle rotte commerciali e sulla spesa per la sicurezza.",
   "z8850e72d": "Lo show di MrBeast al Colosseo è al centro di un confronto sulle procedure autorizzative. Nelle carte inviate al Comune compare il nome in codice «Project Goose». Il Parco archeologico afferma che il Campidoglio fosse informato; secondo gli atti visionati da Repubblica, però, il nome dello youtuber non figura e la sinossi è vuota. L'assessore Smeriglio nega che la politica sia stata informata."
  },
@@ -8594,20 +8481,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
    [
     "Nelle ultime ore",
     "Emergono i dettagli operativi sui trasferimenti di valuta destinati alla banca centrale"
-   ]
-  ],
-  "z946ef46e": [
-   [
-    "Nelle scorse settimane",
-    "Trattative serrate tra i partiti della coalizione federale sulla legge di bilancio"
-   ],
-   [
-    "Nei giorni scorsi",
-    "Rottura definitiva dei colloqui su riforme fiscali e contenimento della spesa"
-   ],
-   [
-    "Oggi",
-    "Bart De Wever rassegna le dimissioni del governo e apre la crisi politica"
    ]
   ],
   "z5c57b914": [
@@ -8884,46 +8757,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
     }
    ],
    "divergono": "Le testate divergono per angolatura e dettagli evidenziati. RTP isola esclusivamente la marcatura del portoghese Fábio Silva, mentre CNA, The Guardian e Citizen Digital mettono al centro la regia di Joey Veerman sulle palle inattive. Süddeutsche Zeitung si distingue per un'analisi più critica: richiama i precedenti storici del confronto, cita il tecnico Niko Kovac e imputa il calo della ripresa a due errori individuali di Waldemar Anton, elementi omessi dalle altre fonti. Infine, Citizen Digital è l'unica a specificare che Bellingham ha già subito tre cancellazioni di reti dal VAR in stagione."
-  },
-  "z946ef46e": {
-   "voci": [
-    {
-     "n": "DR Nyheder",
-     "c": "Copenaghen",
-     "p": "XX",
-     "t": "La testata adotta un tono puramente informativo e neutro. Mette al centro la rottura delle trattative sul bilancio e cita come fonti la casa reale belga e l'emittente RTBF. Sottolinea che il sovrano ha chiesto all'esecutivo uscente di gestire gli affari correnti.",
-     "b": "a"
-    },
-    {
-     "n": "Dagens Nyheter",
-     "c": "Stoccolma",
-     "p": "XX",
-     "t": "Focalizza l'attenzione su Bart De Wever, descritto come un «virtuoso» politico non ancora sconfitto. Dettaglia la rottura sull'ultimo miliardo di un piano di tagli da 10 miliardi, imputando lo stallo al disaccordo tra socialisti e liberali francofoni, e cita il politologo Bart Maddens.",
-     "b": "a"
-    },
-    {
-     "n": "Rai News",
-     "c": "Roma",
-     "p": "IT",
-     "t": "Il testo completo non è disponibile e il giudizio è parziale. Titolo e occhiello riportano in modo sintetico e neutro l'accettazione delle dimissioni di De Wever da parte del sovrano dopo un ulteriore fallimento sul bilancio.",
-     "b": "t"
-    },
-    {
-     "n": "BBC News",
-     "c": "Londra",
-     "p": "UK",
-     "t": "Dà ampio spazio alla crisi finanziaria citando De Wever sul debito «divenuto insostenibile», accanto alle reazioni dell'alleato Verougstraete e dell'oppositore Magnette. Ripercorre i tagli da 10 miliardi, gli scioperi e il passato politico del premier, inclusa la sua prudenza sui beni russi congelati.",
-     "b": "a"
-    },
-    {
-     "n": "Deutsche Welle",
-     "c": "Bonn",
-     "p": "DE",
-     "t": "Evidenzia la caduta dell'esecutivo definendo De Wever un premier «di estrema destra». Attribuisce il fallimento della coalizione all'obiettivo di risparmiare 10 miliardi entro il 2029, citando divergenze sui tagli alla sanità e sull'aumento dell'IVA, oltre alle dichiarazioni della monarchia e del primo ministro.",
-     "b": "a"
-    }
-   ],
-   "divergono": "Le testate divergono innanzitutto nella definizione politica del premier: Deutsche Welle lo qualifica come esponente «di estrema destra», BBC News lo descrive come conservatore fiammingo ed euroscettico, mentre Dagens Nyheter lo definisce nazionalista fiammingo e talento prodigioso. Emergono differenze anche sui dettagli del negoziato fallito: Dagens Nyheter parla di una disputa sull'ultimo miliardo tra l'adeguamento dei salari chiesto da Vooruit e il no alle tasse sui ricchi di MR; BBC News si focalizza sul rifiuto dei tagli a pensioni e sanità da parte socialista; Deutsche Welle menziona invece esplicitamente tagli alla sanità e un rialzo dell'IVA. BBC News, infine, allarga la cornice alla contrarietà di De Wever sul sequestro dei fondi russi."
   },
   "z8850e72d": {
    "voci": [
@@ -10143,13 +9976,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
    ],
    "pt": []
   },
-  "z946ef46e": {
-   "n": "Bruxelles",
-   "p": [
-    "Belgium"
-   ],
-   "pt": []
-  },
   "z97b547b2": {
    "n": "Tunisi",
    "p": [
@@ -10527,13 +10353,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
    ],
    "pt": []
   },
-  "z67c2a805": {
-   "n": "Belgrado",
-   "p": [
-    "Serbia"
-   ],
-   "pt": []
-  },
   "z7eb7fd90": {
    "n": "Stretto di Hormuz",
    "p": [
@@ -10693,13 +10512,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
    ],
    "pt": []
   },
-  "ze858d471": {
-   "n": "Serbia",
-   "p": [
-    "Serbia"
-   ],
-   "pt": []
-  },
   "z76bd7620": {
    "n": "Lisbona",
    "p": [
@@ -10732,13 +10544,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
    "n": "Bondi, Sydney",
    "p": [
     "Australia"
-   ],
-   "pt": []
-  },
-  "z2a0d4373": {
-   "n": "Barič",
-   "p": [
-    "Serbia"
    ],
    "pt": []
   },
@@ -10943,7 +10748,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
   "z5a54de49": 1,
   "z31ea77cc": 1,
   "zd124280b": 1,
-  "z946ef46e": 3,
   "z97b547b2": 1,
   "z7a89548d": 1,
   "z04e0d44c": 1,
@@ -10997,7 +10801,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
   "z5c57b914": 2,
   "zd842f542": 2,
   "z1a1e7b23": 1,
-  "z67c2a805": 2,
   "z7eb7fd90": 1,
   "z84404929": 1,
   "zfc457bd8": 1,
@@ -11021,13 +10824,11 @@ window.EDIZIONI["2026-12-12-sera"] = {
   "zd9fae177": 1,
   "ze15c343c": 1,
   "zbc53ed71": 1,
-  "ze858d471": 1,
   "z76bd7620": 1,
   "z5f7e1617": 1,
   "z8c92f66e": 1,
   "z38901202": 1,
   "z4fc614bd": 1,
-  "z2a0d4373": 2,
   "z92e0d7b8": 2,
   "zf09476e1": 1,
   "z97f4f1af": 1,
