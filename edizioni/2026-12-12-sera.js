@@ -47,99 +47,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
    "riempimento": true
   },
   {
-   "id": "z23e886ff",
-   "sez": "prima",
-   "titolo": "Esplosioni in una fabbrica serba: 300 feriti",
-   "orig": "Esplosioni in fabbrica serba: 300 feriti",
-   "lead": "Esplosioni in una fabbrica in Serbia hanno provocato circa 300 feriti, secondo Rai News. L'incidente è avvenuto nell'area metropolitana di Belgrado, la capitale del Paese. Si tratta quindi di un primo bilancio, che può essere aggiornato quando arriveranno informazioni ufficiali più complete. Lo riferisce Rai News.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "Rai News",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.rainews.it/articoli/ultimora/esplosioni-in-fabbrica-serba-300-feriti-7461efb3-30b1-4564-be67-62049f06e911.html",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-12T06:45+00:00"
-    },
-    {
-     "n": "La Tercera",
-     "p": "XX",
-     "c": "Santiago",
-     "u": "https://www.latercera.com/mundo/noticia/explosiones-en-fabrica-de-serbia-obligan-a-evacuar-localidad-y-dejan-mas-de-700-heridos/",
-     "angolo": "",
-     "atlas": "Chile",
-     "t": "2026-12-12T10:47+00:00"
-    },
-    {
-     "n": "El Tiempo",
-     "p": "XX",
-     "c": "Bogotá",
-     "u": "https://www.eltiempo.com/mundo/europa/explosiones-en-fabrica-de-explosivos-cerca-de-belgrado-serbia-dejan-unos-700-heridos-y-victimas-mortales-declaran-emergencia-y-evacuan-la-zona-3608869",
-     "angolo": "",
-     "atlas": "Colombia",
-     "t": "2026-12-12T05:50-05:00"
-    },
-    {
-     "n": "ABC Color",
-     "p": "XX",
-     "c": "Asunción",
-     "u": "https://www.abc.com.py/nacionales/2026/12/12/video-graves-inundaciones-en-san-estanislao-obligan-a-evacuar-a-decenas-de-familias/",
-     "angolo": "",
-     "atlas": "Paraguay",
-     "t": "2026-12-12T11:09+00:00"
-    },
-    {
-     "n": "Der Spiegel",
-     "p": "DE",
-     "c": "Amburgo",
-     "u": "https://www.spiegel.de/ausland/serbien-hunderte-verletzte-bei-explosion-in-ruestungsfabrik-nahe-belgrad-a-fe812ccb-66b7-4570-bcd5-3c58e85d166a#ref=rss",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-12T12:00+01:00"
-    },
-    {
-     "n": "NZZ",
-     "p": "XX",
-     "c": "Zurigo",
-     "u": "https://www.nzz.ch/international/explosion-in-fabrik-bei-belgrad-hunderte-personen-verletzt-ld.10090586",
-     "angolo": "",
-     "atlas": "Switzerland",
-     "t": "2026-12-12T11:25+00:00"
-    },
-    {
-     "n": "Il Fatto Quotidiano",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.ilfattoquotidiano.it/2026/12/12/esplosione-fabbrica-serbia-ordigni-video-notizie/8600637/",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-12T10:41+00:00"
-    },
-    {
-     "n": "Il Messaggero",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.ilmessaggero.it/mondo/serbia_esplosione_case_spazzate_via_come_terremoto-9946738.html",
-     "angolo": "",
-     "atlas": "Italy"
-    },
-    {
-     "n": "Rai News",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.rainews.it/articoli/ultimora/esplosioni-serbia-non-escluso-sabotaggio-6d898418-ecab-4d5d-a573-4515cbbcff0d.html",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-12T11:00+00:00"
-    }
-   ],
-   "data": "12 dic",
-   "ora": "12:34",
-   "uscita": "13"
-  },
-  {
    "id": "z4d7f0183",
    "sez": "mondo",
    "titolo": "Germania, attese proteste in tutto il Paese contro l'AfD",
@@ -766,7 +673,7 @@ window.EDIZIONI["2026-12-12-sera"] = {
   },
   {
    "id": "z3f46b436",
-   "sez": "ambiente",
+   "sez": "economia",
    "titolo": "Tanzania, le imprese biologiche chiedono certificazioni più economiche e capitali accessibili",
    "orig": "Organic businesses seek cheaper certification, affordable capital and stronger market access",
    "lead": "In Tanzania le imprese che trasformano prodotti biologici in merci da vendere chiedono certificazioni meno costose, capitali accessibili e un accesso più solido ai mercati. Secondo il Daily News, i vantaggi dell'agricoltura biologica per suolo, salute e ambiente sono noti, ma servono anche materie prime a prezzi accessibili e finanziamenti. Per gli imprenditori tanzaniani che lavorano prodotti biologici, le debolezze in questi ambiti frenano la produzione e la competitività. Il tema è emerso in un incontro tra le parti interessate nell'ambito del progetto Organic Value Chain. Lo riferisce Daily News (Tanzania).",
@@ -1820,7 +1727,7 @@ window.EDIZIONI["2026-12-12-sera"] = {
   },
   {
    "id": "z82eada9c",
-   "sez": "mondo",
+   "sez": "salute",
    "titolo": "A Monaco un'asta a sostegno della ricerca sui tumori pediatrici",
    "orig": "Une vente aux enchères s’est tenue à Monaco en soutien à la recherche qui lutte contre les cancers pédiatriques",
    "lead": "A Monaco si è svolta un'asta di beneficenza a favore della ricerca contro i tumori infantili. All'incanto sono state messe in vendita opere donate dall'associazione delle arti plastiche del Principato. L'iniziativa unisce arte e solidarietà per raccogliere fondi destinati alla lotta contro le forme di cancro che colpiscono i più piccoli. Lo riferisce Monaco Matin.",
@@ -2441,7 +2348,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
  "quiz": [],
  "sguardi": {
   "zba976065": "ANSA mette in evidenza la spesa aggiuntiva complessiva e il rincaro medio per famiglia; Rai News sottolinea la percentuale di aumento e il legame con l'inflazione.",
-  "z23e886ff": "Rai News punta sul numero dei feriti e sulla localizzazione nell'area metropolitana di Belgrado.",
   "z4d7f0183": "Deutsche Welle collega l'elezione del premier di estrema destra alle proteste attese in tutto il Paese e aggiunge la notizia sull'mpox.",
   "zdc557b07": "Deutsche Welle sottolinea il contrasto tra la folla al comizio e le proteste dei manifestanti sikh.",
   "za59dc919": "Confidencial racconta una storia individuale per mostrare gli ostacoli di accesso alla sanità che incontrano i migranti nicaraguensi in Costa Rica.",
@@ -2520,7 +2426,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
   "ze6efd102": "Un attacco contro la comunità musulmana a Milwaukee, negli Stati Uniti, è stato segnalato dalla testata senegalese Seneweb. Nel titolo e nell'occhiello non sono forniti dettagli su autore, movente o dinamica. Nello stesso notiziario compaiono altre notizie internazionali, tra cui la partnership tra Gabon e Unione europea sul legno e il malcontento di alcuni sostenitori Maga verso Trump.",
   "z94eb99e7": "Nel 2017 la Catalogna votò sull'indipendenza, proclamata senza successo, e Puigdemont lasciò la Spagna per il Belgio. Per quasi nove anni è rimasto lontano dal Paese. Una legge di amnistia, ricordata dalla NZZ, ha ora reso possibile il suo ritorno, avvenuto in un momento che lo Spiegel definisce politicamente delicato.",
   "zba976065": "Lo studio della Cgia di Mestre, rilanciato da ANSA e Rai News, stima per le famiglie italiane una spesa aggiuntiva di circa 10 miliardi di euro per le bollette entro fine anno. Il rincaro medio annuo sarebbe di 367 euro a nucleo familiare. Rai News parla di un aumento del 22,2%, che secondo l'associazione alimenta anche l'inflazione. Le fonti non precisano il peso di luce e gas.",
-  "z23e886ff": "Esplosioni in una fabbrica nell'area metropolitana di Belgrado hanno provocato circa 300 feriti, secondo il primo bilancio riferito da Rai News. Il dato è provvisorio e potrà cambiare quando arriveranno informazioni ufficiali più complete. Al momento le fonti disponibili non indicano le cause delle esplosioni, né il tipo di stabilimento coinvolto o le condizioni dei feriti.",
   "zc2b98ec8": "In Giappone i visitatori hanno reso omaggio a Punch, macaco di 16 mesi diventato un fenomeno online per essersi stretto a un peluche a forma di orango di IKEA. Secondo il Sydney Morning Herald, i fan hanno portato fiori, mele e altri doni, deponendoli su un tavolo con fotografie incorniciate dell'animale, rimasto orfano. Le fonti non indicano la causa della morte né la località."
  },
  "cronologie": {
@@ -2546,16 +2451,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
    [
     "Oggi",
     "ANSA e Rai News rilanciano la stima: +367 euro medi annui a famiglia, circa 10 miliardi in più in totale"
-   ]
-  ],
-  "z23e886ff": [
-   [
-    "Oggi",
-    "Esplosioni in una fabbrica nell'area metropolitana di Belgrado"
-   ],
-   [
-    "Primo bilancio",
-    "Rai News riferisce di circa 300 feriti; il dato resta provvisorio"
    ]
   ],
   "ze6efd102": [
@@ -2606,46 +2501,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
    ],
    "divergono": ""
   },
-  "z23e886ff": {
-   "voci": [
-    {
-     "n": "Rai News",
-     "c": "Roma",
-     "p": "IT",
-     "t": "Giudizio parziale: il testo non era leggibile, restano titolo e occhiello. Parlano di esplosioni in una fabbrica serba con 300 feriti, nell'area metropolitana di Belgrado. Non ci sono altri dettagli.",
-     "b": "t"
-    },
-    {
-     "n": "La Tercera",
-     "c": "Santiago",
-     "p": "XX",
-     "t": "Riferisce un morto, un vigile del fuoco, e oltre 700 feriti, tra cui più di 60 minori, a Baric, evacuata e in stato di eccezione. Cita un direttore della fabbrica, i responsabili sanitari e l'istituto sismologico (scosse di magnitudo 2,8). Tono informativo.",
-     "b": "a"
-    },
-    {
-     "n": "El Tiempo",
-     "c": "Bogotá",
-     "p": "XX",
-     "t": "Il testo disponibile è quasi solo l'avvio: esplosioni verso le 3:40 e incendio nella fabbrica statale Prva Iskra a Barič, circa 24 km a sudovest di Belgrado. Il titolo parla di circa 700 feriti e vittime mortali. Giudizio parziale sul corpo dell'articolo.",
-     "b": "a"
-    },
-    {
-     "n": "ABC Color",
-     "c": "Asunción",
-     "p": "XX",
-     "t": "L'articolo non riguarda la Serbia: tratta le inondazioni a San Estanislao, in Paraguay, con circa 200 famiglie colpite. Non è utilizzabile per questa storia.",
-     "b": "a"
-    },
-    {
-     "n": "Der Spiegel",
-     "c": "Amburgo",
-     "p": "DE",
-     "t": "Giudizio parziale: il testo non era accessibile (solo avviso di accesso). Il titolo parla di centinaia di feriti nelle esplosioni a Barič, in un aggiornamento in diretta.",
-     "b": "a"
-    }
-   ],
-   "divergono": "Il bilancio dei feriti varia: Rai News titola 300 feriti, La Tercera e El Tiempo circa 700, Der Spiegel «centinaia». La Tercera spiega che 300 pazienti erano arrivati nella prima ondata, quindi le cifre possono riferirsi a momenti diversi. La distanza da Belgrado è 30 km per La Tercera e 24 km per El Tiempo. Sulle vittime, La Tercera parla di un morto, il titolo di El Tiempo di «víctimas mortales» al plurale."
-  },
   "ze6efd102": {
    "voci": [
     {
@@ -2685,13 +2540,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
    "n": "Italia",
    "p": [
     "Italy"
-   ],
-   "pt": []
-  },
-  "z23e886ff": {
-   "n": "Belgrado",
-   "p": [
-    "Serbia"
    ],
    "pt": []
   },
@@ -3197,7 +3045,6 @@ window.EDIZIONI["2026-12-12-sera"] = {
  },
  "rilievo": {
   "zba976065": 2,
-  "z23e886ff": 3,
   "z4d7f0183": 2,
   "zdc557b07": 1,
   "za59dc919": 1,
