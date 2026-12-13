@@ -703,30 +703,6 @@ window.EDIZIONI["2026-12-13"] = {
    "uscita": "mattino"
   },
   {
-   "id": "zbd49c200",
-   "sez": "sport",
-   "titolo": "Black Caps frenati dalla resistenza del capitano australiano",
-   "orig": "Black Caps being kept at bay by Australian skipper’s rearguard",
-   "lead": "A Perth è in corso il primo dei quattro Test tra Australia e Nuova Zelanda. Secondo il titolo della testata neozelandese, i Black Caps sono tenuti a bada dalla resistenza dell'Australia, nella quale il capitano fa da retroguardia e rallenta i tentativi degli avversari di chiudere la partita. La testata propone la cronaca in diretta dell'incontro, che apre una serie di quattro sfide tra le due nazionali di cricket e che i neozelandesi cercano di indirizzare a proprio favore. Lo riferisce Stuff NZ.",
-   "more": [
-    "Il Test è la forma più lunga del cricket internazionale: si gioca fino a cinque giorni e ogni squadra ha due turni in battuta. Se il tempo finisce prima che tutti i turni siano completati, la partita si chiude in pareggio. Per questo la capacità di resistere in battuta può contare quanto quella di eliminare gli avversari."
-   ],
-   "fonti": [
-    {
-     "n": "Stuff NZ",
-     "p": "XX",
-     "c": "Wellington",
-     "u": "https://www.stuff.co.nz/sport/361064945/live-black-caps-v-australia-first-test-perth",
-     "angolo": "",
-     "atlas": "New Zealand",
-     "t": "2026-12-13T05:56+00:00"
-    }
-   ],
-   "data": "13 dic",
-   "ora": "07:38",
-   "uscita": "mattino"
-  },
-  {
    "id": "zf6ac2f59",
    "sez": "sport",
    "titolo": "Australia-Nuova Zelanda, primo Test: quinto giorno in diretta",
@@ -753,6 +729,15 @@ window.EDIZIONI["2026-12-13"] = {
      "angolo": "",
      "atlas": "Australia",
      "t": "2026-12-13T17:14+11:00"
+    },
+    {
+     "n": "Stuff NZ",
+     "p": "XX",
+     "c": "Wellington",
+     "u": "https://www.stuff.co.nz/sport/361064945/live-black-caps-v-australia-first-test-perth",
+     "angolo": "",
+     "atlas": "New Zealand",
+     "t": "2026-12-13T05:56+00:00"
     }
    ],
    "data": "13 dic",
@@ -2480,7 +2465,6 @@ window.EDIZIONI["2026-12-13"] = {
   "z0e826ad4": "Dezeen evidenzia il contrasto tra l'estetica scandinava e il fast food, con grafiche bicolori e arredi in rovere e acciaio.",
   "z7d7f836f": "Orizzonte Scuola riporta la posizione di Gilda: niente nuovo concorso, ma cattedre orario esterne.",
   "z25b83fd8": "Rolling Stone Italia presenta il libro come un percorso ventennale nel rapporto degli artisti con la pellicola.",
-  "zbd49c200": "La testata neozelandese mette in evidenza la difficoltà dei Black Caps di superare la difesa del capitano australiano.",
   "zf6ac2f59": "Il Guardian dà spazio ai commenti dei lettori e all'ipotesi del pareggio; il Sydney Morning Herald insiste sul calo del punteggio australiano e sulla ricerca di eliminazioni da parte dei neozelandesi.",
   "zde62ab69": "La testata sottolinea il forte aumento di valore rispetto all'ultima vendita e le caratteristiche di lusso della casa.",
   "z286eb7b2": "La BBC usa la storia di uno studente per mostrare il calo di fiducia nel valore della laurea.",
@@ -3050,13 +3034,6 @@ window.EDIZIONI["2026-12-13"] = {
    ],
    "pt": []
   },
-  "zbd49c200": {
-   "n": "Perth",
-   "p": [
-    "Australia"
-   ],
-   "pt": []
-  },
   "zf6ac2f59": {
    "n": "Perth",
    "p": [
@@ -3363,7 +3340,6 @@ window.EDIZIONI["2026-12-13"] = {
   "z0e826ad4": 1,
   "z7d7f836f": 1,
   "z25b83fd8": 1,
-  "zbd49c200": 1,
   "zf6ac2f59": 1,
   "zde62ab69": 1,
   "z286eb7b2": 1,
