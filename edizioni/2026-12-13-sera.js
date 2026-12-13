@@ -3,6 +3,767 @@ window.EDIZIONI["2026-12-13-sera"] = {
  "tipo": "sera",
  "news": [
   {
+   "id": "z656703c2",
+   "sez": "mondo",
+   "titolo": "Teheran: petroliere colpite da mine nello stretto di Hormuz",
+   "orig": "Irão diz que cinco petroleiros detonaram minas no estreito de Ormuz",
+   "lead": "L'Iran ha dichiarato che alcune petroliere sono state danneggiate dall'esplosione di mine nello stretto di Hormuz, prendendo fuoco nonostante la scorta statunitense nell'area. L'annuncio della Guardia Rivoluzionaria giunge nel pieno delle crescenti tensioni bilaterali, alimentate dalle recenti dichiarazioni di Donald Trump su possibili attacchi a installazioni nucleari iraniane.",
+   "more": [
+    "Lo stretto di Hormuz rappresenta uno dei passaggi marittimi più strategici al mondo per il traffico petrolifero globale, costantemente al centro delle tensioni tra Washington e Teheran che rischiano di destabilizzare i corridoi commerciali."
+   ],
+   "fonti": [
+    {
+     "n": "Público",
+     "p": "XX",
+     "c": "Lisbona",
+     "u": "https://www.publico.pt/2026/12/13/mundo/noticia/irao-cinco-petroleiros-embateram-minas-estreito-ormuz-2198173",
+     "angolo": "",
+     "atlas": "Portugal",
+     "t": "2026-12-13T17:09+00:00"
+    },
+    {
+     "n": "El Tiempo",
+     "p": "XX",
+     "c": "Bogotá",
+     "u": "https://www.eltiempo.com/mundo/medio-oriente/iran-asegura-que-tres-buques-petroleros-sufrieron-explosiones-y-se-incendiaron-tras-chocar-con-minas-en-el-estrecho-de-ormuz-3609002",
+     "angolo": "",
+     "atlas": "Colombia",
+     "t": "2026-12-13T06:12-05:00"
+    }
+   ],
+   "data": "13 dic",
+   "ora": "20:10",
+   "uscita": "sera"
+  },
+  {
+   "id": "zf7a421ee",
+   "sez": "economia",
+   "titolo": "Bolivia: il governo stima oltre due miliardi di riserve liquide a fine 2026",
+   "orig": "Paz dice que el país cerrará 2026 con más de $us 2.000 millones “líquidos” en reservas internacionales",
+   "lead": "Il presidente della Bolivia ha annunciato che il Paese chiuderà il 2026 con oltre due miliardi di dollari liquidi di riserve internazionali, puntando a superare i 4,5 miliardi complessivi con oro e altri asset. Il capo di Stato ha inoltre evidenziato una riduzione del deficit fiscale pari al 30%.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "El Deber",
+     "p": "XX",
+     "c": "Santa Cruz",
+     "u": "https://eldeber.com.bo/economia/paz-dice-pais-cerrara-2026-us-2-000-millones-liquidos-reservas-internacionales_1797180636",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-13T16:50+00:00"
+    },
+    {
+     "n": "Diario Libre",
+     "p": "XX",
+     "c": "Santo Domingo",
+     "u": "https://www.diariolibre.com/economia/finanzas/2026/12/13/remesas-superarian-los-us12600-millones-en-2026/3748078",
+     "angolo": "",
+     "atlas": "Dominican Rep.",
+     "t": "2026-12-13T10:00+00:00"
+    }
+   ],
+   "data": "13 dic",
+   "ora": "20:10",
+   "uscita": "sera"
+  },
+  {
+   "id": "zf714af78",
+   "sez": "mondo",
+   "titolo": "Tennis: lo spagnolo Landaluce vince le Next Gen ATP Finals",
+   "orig": "Landaluce downs Blanch to clinch Next Gen ATP Finals title",
+   "lead": "Il tennista spagnolo Martín Landaluce ha conquistato le Next Gen ATP Finals sconfiggendo in finale lo statunitense Darwin Blanch. Il diciannovenne madrileno è diventato il secondo atleta iberico a vincere il prestigioso torneo riservato ai migliori talenti del circuito mondiale, ripetendo l'impresa riuscita a Carlos Alcaraz nel 2021.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "CNA",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.channelnewsasia.com/sport/landaluce-downs-blanch-clinch-next-gen-atp-finals-title-6713546",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-14T02:25+08:00"
+    },
+    {
+     "n": "El País",
+     "p": "XX",
+     "c": "Madrid",
+     "u": "https://elpais.com/deportes/tenis/2026-12-13/martin-landaluce-gana-el-next-gen-atp-finals-tras-derrotar-en-la-final-a-darwin-blanch.html",
+     "angolo": "",
+     "atlas": "Spain",
+     "t": "2026-12-13T18:56+00:00"
+    }
+   ],
+   "data": "13 dic",
+   "ora": "20:10",
+   "uscita": "sera"
+  },
+  {
+   "id": "z9b4dfbfd",
+   "sez": "mondo",
+   "titolo": "Israele: Eisenkot atteso in Florida per un incontro con Trump",
+   "orig": "Israel's Eisenkot expected to meet Trump in Florida this month, official says",
+   "lead": "L'esponente politico israeliano Gadi Eisenkot è atteso questo mese in Florida per incontrare Donald Trump, secondo quanto riferito da fonti ufficiali. Il faccia a faccia segue un recente colloquio telefonico avvenuto dopo il giuramento del nuovo esecutivo israeliano, durante il quale il leader repubblicano si è congratulato per il risultato conseguito.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "CNA",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.channelnewsasia.com/world/israel-eisenkot-meet-donald-trump-florida-6713566",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-14T02:53+08:00"
+    },
+    {
+     "n": "Haaretz",
+     "p": "XX",
+     "c": "Tel Aviv",
+     "u": "https://www.haaretz.com/israel-news/israel-politics/2026-12-13/ty-article/.premium/eisenkot-is-expected-to-meet-with-trump-in-florida-next-week/000001a2-7078-dfa0-a5f2-f4fa08030000",
+     "angolo": "",
+     "atlas": "Israel",
+     "t": "2026-12-13T19:46+02:00"
+    }
+   ],
+   "data": "13 dic",
+   "ora": "20:10",
+   "uscita": "sera"
+  },
+  {
+   "id": "z89dbe5d5",
+   "sez": "mondo",
+   "titolo": "Aliyev: il ruolo regionale di Trump si estenderà dall'Asia centrale all'Europa",
+   "orig": "Trump’s active role in region will cover broader region, stretching from Central Asia to Europe - President Ilham Aliyev",
+   "lead": "Il presidente azero Ilham Aliyev ha affermato che il rinnovato protagonismo internazionale di Donald Trump interesserà un quadrante strategico allargato, esteso dall'Asia centrale fino all'Europa. Nel contempo, in Iraq, il leader curdo Masoud Barzani ha sollecitato un ruolo più incisivo e strutturato per le donne nella gestione degli affari pubblici nazionali.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Trend",
+     "p": "XX",
+     "c": "Baku",
+     "u": "https://www.trend.az/azerbaijan/4257135.html",
+     "angolo": "",
+     "atlas": "Azerbaijan",
+     "t": "2026-12-13T21:56+04:00"
+    },
+    {
+     "n": "Kurdistan24",
+     "p": "XX",
+     "c": "Baghdad",
+     "u": "https://www.kurdistan24.net/en/story/959909/president-barzani-calls-for-greater-role-for-women-in-serving-kurdistan-region",
+     "angolo": "",
+     "atlas": "Iraq",
+     "t": "2026-12-13T18:55+03:00"
+    }
+   ],
+   "data": "13 dic",
+   "ora": "20:10",
+   "uscita": "sera"
+  },
+  {
+   "id": "z3b2d3e3a",
+   "sez": "mondo",
+   "titolo": "Il presidente portoghese Seguro a Bucarest: la pace si raggiunge solo con la diplomazia",
+   "orig": "\"É a paz que nos move\", afirma Seguro em Bucareste",
+   "lead": "Il presidente portoghese Seguro ha lanciato un fermo appello a favore della pace al termine del vertice bilaterale con l'omologo romeno a Bucarest. Il capo di Stato di Lisbona ha sottolineato che la risoluzione dei conflitti attuali può scaturire esclusivamente attraverso percorsi diplomatici e negoziati politici condotti d'intesa tra partner europei.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "RTP",
+     "p": "XX",
+     "c": "Lisbona",
+     "u": "https://www.rtp.pt/noticias/mundo/e-a-paz-que-nos-move-afirma-seguro-em-bucareste_n1785220",
+     "angolo": "",
+     "atlas": "Portugal",
+     "t": "2026-12-13T17:10+00:00"
+    },
+    {
+     "n": "Público",
+     "p": "XX",
+     "c": "Lisbona",
+     "u": "https://www.publico.pt/2026/12/13/sociedade/noticia/paz-so-alcancada-via-diplomatica-afirma-seguro-bucareste-2198174",
+     "angolo": "",
+     "atlas": "Portugal",
+     "t": "2026-12-13T17:30+00:00"
+    }
+   ],
+   "data": "13 dic",
+   "ora": "20:10",
+   "uscita": "sera"
+  },
+  {
+   "id": "z36f6690d",
+   "sez": "salute",
+   "titolo": "Sanità: la Tunisia punta sui partenariati internazionali per accelerare le riforme",
+   "orig": "Accélérer la réforme du système sanitaire: la Tunisie mise sur les partenariats internationaux",
+   "lead": "Il governo tunisino punta a diversificare le cooperazioni internazionali e attrarre nuovi finanziamenti per modernizzare il sistema sanitario nazionale. La strategia è stata illustrata dal ministro della Sanità Mustapha Ferjani in occasione della sua partecipazione al Forum di alto livello incentrato sul raggiungimento della copertura sanitaria universale nel Paese.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "La Presse de Tunisie",
+     "p": "XX",
+     "c": "Tunisi",
+     "u": "https://www.lapresse.tn/2026/12/13/accelerer-la-reforme-du-systeme-sanitaire-la-tunisie-mise-sur-les-partenariats-internationaux/",
+     "angolo": "",
+     "atlas": "Tunisia",
+     "t": "2026-12-13T18:27+00:00"
+    },
+    {
+     "n": "Kapitalis",
+     "p": "XX",
+     "c": "Tunisi",
+     "u": "https://kapitalis.com/tunisie/2026/12/12/paris-loim-tunisie-mise-sur-linvestissement-et-les-competences-des-tre/",
+     "angolo": "",
+     "atlas": "Tunisia",
+     "t": "2026-12-12T20:54+00:00"
+    }
+   ],
+   "data": "13 dic",
+   "ora": "20:10",
+   "uscita": "sera"
+  },
+  {
+   "id": "zc2bd8a8e",
+   "sez": "mondo",
+   "titolo": "Serbia: l'analista Djovic evoca l'ipotesi sabotaggio sugli impianti",
+   "orig": "Serbia, l’analista Djovic: “Il sabotaggio è una ipotesi credibile e un messaggio agli Studenti”",
+   "lead": "L'analista serbo Djovic ritiene plausibile la pista del sabotaggio dietro gli incidenti agli stabilimenti produttivi nazionali, considerandola un avvertimento politico. Secondo l'esperto, qualsiasi soggetto interessato a interrompere i flussi di armi destinati all'Ucraina disporrebbe di un movente concreto, collocando Mosca in cima ai possibili mandanti. Lo riferisce la Repubblica.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/esteri/2026/12/13/news/esplosione_serbia_intervista_analista_djovic_ipotesi_sabotaggio-425792756/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-13T17:27+00:00"
+    },
+    {
+     "n": "la Repubblica – Esteri",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/esteri/2026/12/13/news/esplosione_serbia_intervista_analista_djovic_ipotesi_sabotaggio-425792756/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-13T18:27+01:00"
+    }
+   ],
+   "data": "13 dic",
+   "ora": "20:10",
+   "uscita": "sera"
+  },
+  {
+   "id": "zf1a419ad",
+   "sez": "salute",
+   "titolo": "Farmaco contro la leucemia efficace contro l'osteosarcoma nei topi",
+   "orig": "Spanish scientists test leukaemia drug to reverse chemo resistance in childhood bone cancer",
+   "lead": "Un'équipe di scienziati spagnoli è riuscita a superare la resistenza alla chemioterapia nell'osteosarcoma, il tumore osseo primitivo più comune in età pediatrica e adolescenziale, testando un farmaco impiegato contro la leucemia su modelli murini. Parallelamente, un'altra ricerca ha decodificato la formula biologica del Taxol mediante ingegnerizzazione vegetale.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Euronews",
+     "p": "XX",
+     "c": "Lione",
+     "u": "https://www.euronews.com/2026/12/13/spanish-scientists-test-leukaemia-drug-to-reverse-chemo-resistance-in-childhood-bone-cance",
+     "angolo": "",
+     "atlas": "",
+     "t": "2026-12-13T17:48+01:00"
+    },
+    {
+     "n": "ScienceDaily – Medicina",
+     "p": "US",
+     "c": "Rockville",
+     "u": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-12T21:00-05:00"
+    }
+   ],
+   "data": "13 dic",
+   "ora": "20:10",
+   "uscita": "sera"
+  },
+  {
+   "id": "z86ca7c48",
+   "sez": "economia",
+   "titolo": "Bolivia: il governo aumenta le indennità per gli anziani a dicembre",
+   "orig": "El presidente anuncia que adultos mayores recibirán Bs 750 en diciembre por la Renta Dignidad y un pago adicional",
+   "lead": "Il presidente boliviano ha annunciato che gli anziani beneficeranno a dicembre di un assegno complessivo di 750 bolivianos, grazie all'incremento della Renta Dignidad a 500 bolivianos e a un versamento straordinario di 250. Il provvedimento si affianca all'aumento a 300 bolivianos del sussidio scolastico Juancito Pinto, destinato alle famiglie.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "El Deber",
+     "p": "XX",
+     "c": "Santa Cruz",
+     "u": "https://eldeber.com.bo/economia/presidente-anuncia-adultos-mayores-recibiran-bs-750-diciembre-renta-dignidad-pago-adicional_1797186102",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-13T18:21+00:00"
+    },
+    {
+     "n": "Opinión (Bolivia)",
+     "p": "XX",
+     "c": "La Paz",
+     "u": "https://www.opinion.com.bo/cochabamba/adultos-mayores-personas-discapacidad-accederan-evaluacion-visual-lentes-gratuitos-14-16-diciembre-sacaba/202612131411051000451.html",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-13T14:11-04:00"
+    }
+   ],
+   "data": "13 dic",
+   "ora": "20:10",
+   "uscita": "sera"
+  },
+  {
+   "id": "zba9022a6",
+   "sez": "mondo",
+   "titolo": "Repubblica Ceca: l'opposizione attacca Babiš sulla sicurezza cibernetica",
+   "orig": "Opposition criticises Babiš over remarks about cybersecurity agency",
+   "lead": "Le forze di opposizione nella Repubblica Ceca hanno contestato duramente l'ex premier Andrej Babiš a seguito dei suoi commenti critici sull'agenzia nazionale per la sicurezza informatica. Gli schieramenti rivali accusano il leader politico di minare la fiducia nelle istituzioni preposte alla protezione delle infrastrutture digitali del Paese. Lo riferisce Radio Prague International.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Radio Prague International",
+     "p": "XX",
+     "c": "Praga",
+     "u": "https://english.radio.cz/opposition-criticises-babis-over-remarks-about-cybersecurity-agency-8905135",
+     "angolo": "",
+     "atlas": "Czechia",
+     "t": "2026-12-13T17:08+01:00"
+    }
+   ],
+   "data": "13 dic",
+   "ora": "20:10",
+   "uscita": "sera"
+  },
+  {
+   "id": "ze6f10314",
+   "sez": "mondo",
+   "titolo": "Usa: lo speaker Johnson valuta un futuro politico fuori dal Congresso",
+   "orig": "Johnson says he's assessing whether he can have 'a bigger influence on things' from outside Congress",
+   "lead": "Lo speaker della Camera statunitense Mike Johnson ha annunciato di voler valutare se potrà esercitare un impatto politico più rilevante al di fuori del parlamento federale. Il deputato repubblicano, rieletto a novembre per un sesto mandato, ha spiegato all'emittente Fox News che scioglierà le riserve durante le vacanze natalizie. Lo riferisce PBS NewsHour.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "PBS NewsHour",
+     "p": "US",
+     "c": "Arlington",
+     "u": "https://www.pbs.org/newshour/politics/johnson-says-hes-assessing-whether-he-can-have-a-bigger-influence-on-things-from-outside-congress",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-13T13:23-05:00"
+    }
+   ],
+   "data": "13 dic",
+   "ora": "20:10",
+   "uscita": "sera"
+  },
+  {
+   "id": "z56cd757c",
+   "sez": "economia",
+   "titolo": "Usa, le banche si mobilitano contro il tetto ai tassi delle carte di credito",
+   "orig": "Banks scramble to block a credit card rate cap as Washington eyes a crackdown",
+   "lead": "Il settore bancario statunitense si mobilita per contrastare l'iniziativa di Washington volta a imporre un tetto ai tassi d'interesse sulle carte di credito. Gli istituti di credito stanno arruolando lobbisti, cercando alleati politici e avviando campagne per difendere una delle loro principali fonti di profitto. Lo riferisce PBS NewsHour.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "PBS NewsHour",
+     "p": "US",
+     "c": "Arlington",
+     "u": "https://www.pbs.org/newshour/economy/banks-scramble-to-block-a-credit-card-rate-cap-as-washington-eyes-a-crackdown",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-13T11:54-05:00"
+    }
+   ],
+   "data": "13 dic",
+   "ora": "20:10",
+   "uscita": "sera"
+  },
+  {
+   "id": "z01a1f495",
+   "sez": "mondo",
+   "titolo": "Figi, l'ex procuratore generale Sayed-Khaiyum alla guida di un nuovo partito",
+   "orig": "Fiji's Aiyaz Sayed-Khaiyum makes political comeback as leader of new party",
+   "lead": "L'ex procuratore generale delle Figi, Aiyaz Sayed-Khaiyum, ha ufficializzato il proprio ritorno sulla scena politica assumendo la guida di una nuova formazione partitica nazionale. L'annuncio della sua leadership giunge alla vigilia dell'ultima seduta plenaria del parlamento figiano, segnando una riorganizzazione degli equilibri politici nell'arcipelago. Lo riferisce RNZ.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "RNZ",
+     "p": "XX",
+     "c": "Wellington",
+     "u": "https://www.rnz.co.nz/news/pacific/3193666/fiji-s-aiyaz-sayed-khaiyum-makes-political-comeback-as-leader-of-new-party",
+     "angolo": "",
+     "atlas": "New Zealand",
+     "t": "2026-12-14T07:24+13:00"
+    }
+   ],
+   "data": "13 dic",
+   "ora": "20:10",
+   "uscita": "sera"
+  },
+  {
+   "id": "zf2c7f14b",
+   "sez": "mondo",
+   "titolo": "Grecia, scontro in parlamento sul caso intercettazioni durante il bilancio",
+   "orig": "Γεωργιάδης: Ο Ταλ Ντίλιαν είναι η καινούργια ελπίδα της αντιπολίτευσης – Ο κόσμος θα ξαναψηφίσει Μητσοτάκη",
+   "lead": "Durante il dibattito parlamentare sulla legge di bilancio per il 2027 ad Atene, il ministro Adonis Georgiadis ha duramente attaccato l'opposizione di sinistra sul caso intercettazioni. L'esponente di Nuova Democrazia ha accusato i rivali di cercare scorciatoie politiche per battere il premier Kyriakos Mitsotakis. Lo riferisce ERT News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "ERT News",
+     "p": "XX",
+     "c": "Atene",
+     "u": "https://www.ertnews.gr/eidiseis/ellada/politiki/georgiadis-o-tal-ntilian-einai-i-kainourgia-elpida-tis-antipoliteysis-o-kosmos-tha-ksanapsifisei-mitsotaki/",
+     "angolo": "",
+     "atlas": "Greece",
+     "t": "2026-12-13T18:38+00:00"
+    }
+   ],
+   "data": "13 dic",
+   "ora": "20:10",
+   "uscita": "sera"
+  },
+  {
+   "id": "z1f9696a0",
+   "sez": "mondo",
+   "titolo": "Sanzioni alla Russia, la Bulgaria ottiene modifiche all'ultimo pacchetto Ue",
+   "orig": "Бугарија побарала измени во новиот пакет санкции на ЕУ против Русија, нема да има забрана за туристички визи",
+   "lead": "La Bulgaria ha chiesto e ottenuto modifiche alla nuova serie di sanzioni dell'Unione Europea contro la Russia dovute alla guerra in Ucraina. In base alle richieste presentate da Sofia, il pacchetto di restrizioni comunitarie non includerà il divieto totale al rilascio di visti turistici per i cittadini russi. Lo riferisce MIA.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "MIA (inglese)",
+     "p": "XX",
+     "c": "Skopje",
+     "u": "https://mia.mk/story/%D0%B1%D1%83%D0%B3%D0%B0%D1%80%D0%B8%D1%98%D0%B0-%D0%BF%D0%BE%D0%B1%D0%B0%D1%80%D0%B0%D0%BB%D0%B0-%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B8-%D0%B2%D0%BE-%D0%BD%D0%BE%D0%B2%D0%B8%D0%BE%D1%82-%D0%BF%D0%B0%D0%BA%D0%B5%D1%82-%D1%81%D0%B0%D0%BD%D0%BA%D1%86%D0%B8%D0%B8-%D0%BD%D0%B0-%D0%B5%D1%83-%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2-%D1%80%D1%83%D1%81%D0%B8%D1%98%D0%B0-%D0%BD%D0%B5%D0%BC%D0%B0-%D0%B4%D0%B0-%D0%B8%D0%BC%D0%B0-%D0%B7%D0%B0%D0%B1%D1%80%D0%B0%D0%BD%D0%B0-%D0%B7%D0%B0-%D1%82%D1%83%D1%80%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%BA%D0%B8-%D0%B2%D0%B8%D0%B7%D0%B8",
+     "angolo": "",
+     "atlas": "Macedonia",
+     "t": "2026-12-13T19:50+01:00"
+    }
+   ],
+   "data": "13 dic",
+   "ora": "20:10",
+   "uscita": "sera"
+  },
+  {
+   "id": "z6d6f1e62",
+   "sez": "mondo",
+   "titolo": "Papa alla parrocchia di Santa Lucia: riscoprire silenzio e preghiera nella frenesia",
+   "orig": "Pope at Mass: In frenzy of daily life, we risk losing sight of what truly matters",
+   "lead": "Celebrando la messa nella parrocchia di Santa Lucia a Roma, Papa Leone XIV ha invitato i fedeli a recuperare il silenzio e la preghiera per non smarrire le priorità esistenziali. Il Pontefice ha avvertito che la frenesia quotidiana allontana da ciò che conta, disperdendo legami e senso autentico. Lo riferisce Vatican News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Vatican News (inglese)",
+     "p": "XX",
+     "c": "Città del Vaticano",
+     "u": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-mass-rome-parish-saint-lucy.html",
+     "angolo": "",
+     "atlas": "Vatican",
+     "t": "2026-12-13T17:11+01:00"
+    }
+   ],
+   "data": "13 dic",
+   "ora": "20:10",
+   "uscita": "sera"
+  },
+  {
+   "id": "z698bf864",
+   "sez": "mondo",
+   "titolo": "Papa Leone XIV: «Nessuno si senta invisibile, guardiamo ai bisogni degli altri»",
+   "orig": "Leone XIV: nessuno si senta invisibile, guardiamo ai bisogni degli altri",
+   "lead": "Durante la messa alla parrocchia romana di Santa Lucia, Papa Leone XIV ha esortato la comunità a prendersi cura del prossimo, chiedendo che gli anziani siano valorizzati, i giovani trovino spazio e i bisognosi inclusione. Il Pontefice ha invitato a fermarsi per non smarrire relazioni e vicinanza umana. Lo riferisce Vatican News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Vatican News (italiano)",
+     "p": "XX",
+     "c": "Città del Vaticano",
+     "u": "https://www.vaticannews.va/it/papa/news/2026-12/leone-nessuno-si-senta-invisibile-parrocchia-giovani-anziani.html",
+     "angolo": "",
+     "atlas": "Vatican",
+     "t": "2026-12-13T17:35+01:00"
+    },
+    {
+     "n": "Vatican News (inglese)",
+     "p": "XX",
+     "c": "Città del Vaticano",
+     "u": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-parish-groups-children-saint-lucy-rome.html",
+     "angolo": "",
+     "atlas": "Vatican",
+     "t": "2026-12-13T18:14+01:00"
+    }
+   ],
+   "data": "13 dic",
+   "ora": "20:10",
+   "uscita": "sera"
+  },
+  {
+   "id": "za79a5faf",
+   "sez": "ambiente",
+   "titolo": "Figi, verso l'estensione nazionale del programma di riciclo dei contenitori",
+   "orig": "Fiji moves towards nationwide container recycling",
+   "lead": "Il governo delle Figi sta definendo le norme per estendere a tutto il territorio nazionale il programma di restituzione e riciclo dei contenitori per bevande. I regolamenti per la cauzione sono all'esame dell'ufficio del Solicitor-General per la stesura legislativa, dopo i vertici tra ministri ed esecutori dell'iniziativa. Lo riferisce FBC News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "FBC News",
+     "p": "XX",
+     "c": "Suva",
+     "u": "https://www.fbcnews.com.fj/news/fiji-moves-towards-nationwide-container-recycling/",
+     "angolo": "",
+     "atlas": "Fiji",
+     "t": "2026-12-13T18:05+00:00"
+    }
+   ],
+   "data": "13 dic",
+   "ora": "20:10",
+   "uscita": "sera"
+  },
+  {
+   "id": "z5d60cd00",
+   "sez": "ambiente",
+   "titolo": "Figi, allarme El Niño: chiesta priorità per sicurezza idrica e alimentare",
+   "orig": "National security above politics",
+   "lead": "Nelle Figi si moltiplicano gli appelli a mettere la preparazione nazionale sopra le contese politiche per fronteggiare la minaccia del fenomeno climatico El Niño. Gli esperti avvertono che l'intensificarsi della crisi mette a rischio le riserve di acqua, cibo ed energia, richiedendo risposte immediate da parte del governo. Lo riferisce FBC News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "FBC News",
+     "p": "XX",
+     "c": "Suva",
+     "u": "https://www.fbcnews.com.fj/news/national-security-above-politics/",
+     "angolo": "",
+     "atlas": "Fiji",
+     "t": "2026-12-13T18:00+00:00"
+    }
+   ],
+   "data": "13 dic",
+   "ora": "20:10",
+   "uscita": "sera"
+  },
+  {
+   "id": "z4b394193",
+   "sez": "mondo",
+   "titolo": "Israele, il nuovo ministro degli Esteri promette una svolta diplomatica",
+   "orig": "Noul ministru de Externe al Israelului promite ieșirea din „cea mai gravă criză diplomatică din istoria” țării",
+   "lead": "In Israele il nuovo ministro degli Esteri, Yair Lapid, ha annunciato l'intenzione di superare la grave crisi diplomatica del Paese e di ricostruire l'immagine internazionale compromessa dall'esecutivo precedente guidato da Benjamin Netanyahu. Lapid ha assunto l'incarico dal predecessore Gideon Saar criticando la passata gestione. Lo riferisce HotNews.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "HotNews",
+     "p": "XX",
+     "c": "Bucarest",
+     "u": "https://hotnews.ro/noul-ministru-de-externe-al-israelului-promite-iesirea-din-cea-mai-grava-criza-diplomatica-din-istoria-tarii-2430879",
+     "angolo": "",
+     "atlas": "Romania",
+     "t": "2026-12-13T17:48+00:00"
+    }
+   ],
+   "data": "13 dic",
+   "ora": "20:10",
+   "uscita": "sera"
+  },
+  {
+   "id": "z40800b24",
+   "sez": "economia",
+   "titolo": "Romania al nono posto globale per rendimento degli investimenti immobiliari",
+   "orig": "România, în Topul lumii la randamentele investițiilor imobiliare din ultimii 10 ani",
+   "lead": "Negli ultimi dieci anni la Romania si è posizionata al nono posto su sessanta Paesi per rendimenti degli investimenti immobiliari, registrando un guadagno medio annuo stimato all'11,25 per cento. La classifica, dominata dall'Europa centro-orientale, include l'aumento dei prezzi e gli affitti, escludendo tasse e spese. Lo riferisce HotNews.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "HotNews",
+     "p": "XX",
+     "c": "Bucarest",
+     "u": "https://hotnews.ro/romania-in-topul-lumii-la-randamentele-investitiilor-imobiliare-din-ultimii-10-ani-2430875",
+     "angolo": "",
+     "atlas": "Romania",
+     "t": "2026-12-13T17:38+00:00"
+    }
+   ],
+   "data": "13 dic",
+   "ora": "20:10",
+   "uscita": "sera"
+  },
+  {
+   "id": "z479abe00",
+   "sez": "mondo",
+   "titolo": "Romania, Cristian Bușoi giura come nuovo ministro dell'Energia",
+   "orig": "Noul ministru al Energiei, Cristian Buşoi, a depus jurământul",
+   "lead": "A Bucarest il nuovo ministro dell'Energia, Cristian Bușoi, ha prestato giuramento al Palazzo Cotroceni davanti al presidente della Romania Nicușor Dan. La nomina, giunta in seguito alle dimissioni di Dumitru Chisăliță, si è svolta durante una cerimonia istituzionale alla quale ha preso parte anche il premier. Lo riferisce HotNews.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "HotNews",
+     "p": "XX",
+     "c": "Bucarest",
+     "u": "https://hotnews.ro/noul-ministru-al-energiei-cristian-busoi-depune-azi-juramantul-2430531",
+     "angolo": "",
+     "atlas": "Romania",
+     "t": "2026-12-13T17:08+00:00"
+    }
+   ],
+   "data": "13 dic",
+   "ora": "20:10",
+   "uscita": "sera"
+  },
+  {
+   "id": "z287ca6f9",
+   "sez": "mondo",
+   "titolo": "Romania, vertice con il Portogallo: allarme sulle minacce ibride",
+   "orig": "Nicușor Dan, despre importanța solidarității, după întâlnirea cu liderul Portugaliei: „Războiul hibrid încearcă să slăbească încrederea cetățenilor europeni în democrație”",
+   "lead": "Il presidente romeno Nicușor Dan ha rimarcato l'importanza della solidarietà tra gli Stati membri dell'Unione europea e della Nato, intervenendo a Bucarest al fianco dell'omologo portoghese António José Martins Seguro. Dan ha avvertito che la guerra ibrida mira a indebolire la fiducia dei cittadini nella democrazia. Lo riferisce HotNews.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "HotNews",
+     "p": "XX",
+     "c": "Bucarest",
+     "u": "https://hotnews.ro/nicusor-dan-despre-importanta-solidaritatii-dupa-intalnirea-cu-liderul-portugaliei-razboiul-hibrid-incearca-sa-slabeasca-increderea-cetatenilor-europeni-in-democratie-2430855",
+     "angolo": "",
+     "atlas": "Romania",
+     "t": "2026-12-13T17:01+00:00"
+    }
+   ],
+   "data": "13 dic",
+   "ora": "20:10",
+   "uscita": "sera"
+  },
+  {
+   "id": "ze8239acb",
+   "sez": "mondo",
+   "titolo": "Montenegro verso l'Ue, attiviste avvertono sui nodi aperti",
+   "orig": "Bajramspahić i Marović: Članstvo Crne Gore u EU nije \"završena...",
+   "lead": "Le attiviste civiche montenegrine Dina Bajramspahić e Jovana Marović hanno dichiarato che la controversia bilaterale con la Croazia non rappresenta l'unico ostacolo verso l'Unione europea. Secondo le analiste resta aperta anche la questione di un possibile status con diritti e obblighi differenziati per Podgorica. Lo riferisce Vijesti.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Vijesti",
+     "p": "XX",
+     "c": "Podgorica",
+     "u": "https://www.vijesti.me/vijesti/politika/841236/bajramspahic-i-marovic-clanstvo-crne-gore-u-eu-nije-zavrsena-stvar-vlada-da-sprijeci-blokadu-okoncanja-eu-puta",
+     "angolo": "",
+     "atlas": "Montenegro",
+     "t": "2026-12-13T19:56+01:00"
+    }
+   ],
+   "data": "13 dic",
+   "ora": "20:10",
+   "uscita": "sera"
+  },
+  {
+   "id": "zb7a70965",
+   "sez": "economia",
+   "titolo": "Montenegro, ombre sui dettagli dell'accordo con Wizz Air",
+   "orig": "Wizz Airu pogodnosti, ali do ugovora se ne može: Koliko aranžman...",
+   "lead": "In Montenegro restano riservati i dettagli economici dell'intesa tra le autorità nazionali e il vettore low-cost Wizz Air. Le risposte fornite dal ministero dei Trasporti e dalla società di gestione aeroportuale hanno svelato soltanto una parte del piano finanziario, mantenendo segrete le cifre decisive. Lo riferisce Vijesti.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Vijesti",
+     "p": "XX",
+     "c": "Podgorica",
+     "u": "https://www.vijesti.me/tv/emisije/841235/wizz-airu-pogodnosti-ali-do-ugovora-se-ne-moze-koliko-aranzman-zaista-kosta-crnu-goru",
+     "angolo": "",
+     "atlas": "Montenegro",
+     "t": "2026-12-13T19:46+01:00"
+    }
+   ],
+   "data": "13 dic",
+   "ora": "20:10",
+   "uscita": "sera"
+  },
+  {
+   "id": "zfe80faae",
+   "sez": "mondo",
+   "titolo": "Corea del Nord, ispezione a sorpresa in una fabbrica di Pyongsong",
+   "orig": "Pyongsong factory inspection targets padded equipment records",
+   "lead": "In Corea del Nord le autorità hanno avviato un'ispezione imprevista in uno stabilimento di Pyongsong, sospettato di aver falsificato i registri di produzione per ottenere un riconoscimento statale per i macchinari. La verifica, ordinata dal Partito dei Lavoratori, ha colto di sorpresa i dirigenti locali. Lo riferisce Daily NK.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Daily NK",
+     "p": "XX",
+     "c": "Seul",
+     "u": "https://www.dailynk.com/english/pyongsong-factory-inspection-model-machine-award/",
+     "angolo": "",
+     "atlas": "North Korea",
+     "t": "2026-12-13T17:36+00:00"
+    }
+   ],
+   "data": "13 dic",
+   "ora": "20:10",
+   "uscita": "sera"
+  },
+  {
+   "id": "z90c58da6",
+   "sez": "mondo",
+   "titolo": "Turkmenistan, il presidente concede la grazia a 193 condannati",
+   "orig": "В честь Дня нейтралитета президент Туркменистана помиловал 193 осужденных",
+   "lead": "In occasione della Giornata della Neutralità, il presidente del Turkmenistan Serdar Berdimuhamedov ha firmato un decreto per concedere la grazia a 193 persone detenute. Le autorità giudiziarie e di polizia sono state incaricate di coordinare le procedure necessarie per il rilascio immediato dei beneficiari. Lo riferisce Chronicles of Turkmenistan.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Chronicles of Turkmenistan",
+     "p": "XX",
+     "c": "Ashgabat",
+     "u": "https://www.hronikatm.com/2026/12/the-president-of-turkmenistan-pardoned-193-convicts-on-neutrality-day/",
+     "angolo": "",
+     "atlas": "Turkmenistan",
+     "t": "2026-12-13T18:04+00:00"
+    }
+   ],
+   "data": "13 dic",
+   "ora": "20:10",
+   "uscita": "sera"
+  },
+  {
+   "id": "za368edb6",
+   "sez": "salute",
+   "titolo": "Turkmenistan, grave carenza di personale sanitario a Turkmenabat",
+   "orig": "Обостряется проблема нехватки медперсонала",
+   "lead": "Nella città turkmena di Turkmenabat il policlinico numero due affronta una grave carenza di organico, con soli venticinque operatori rimasti compreso il personale tecnico. La struttura, che nel 2019 contava centoventi lavoratori, registra continue dimissioni annuali che minano il funzionamento della sanità locale. Lo riferisce Chronicles of Turkmenistan.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Chronicles of Turkmenistan",
+     "p": "XX",
+     "c": "Ashgabat",
+     "u": "https://www.hronikatm.com/2026/12/the-shortage-of-medical-personnel-is-becoming-more-acute/",
+     "angolo": "",
+     "atlas": "Turkmenistan",
+     "t": "2026-12-13T18:02+00:00"
+    }
+   ],
+   "data": "13 dic",
+   "ora": "20:10",
+   "uscita": "sera"
+  },
+  {
+   "id": "z20a7fe63",
+   "sez": "mondo",
+   "titolo": "Senegal, 32 persone a processo per omosessualità a Louga",
+   "orig": "Être homosexuel au Sénégal : \"Je n'ai pas choisi de souffrir comme ça\"",
+   "lead": "In Senegal trentadue persone compariranno il 14 dicembre davanti al tribunale di Louga con l'accusa di atti contro natura e associazione a delinquere. La vicenda segue il recente inasprimento delle norme contro l'omosessualità nel Paese africano, accompagnato da crescenti arresti e testimonianze di discriminazioni. Lo riferisce France 24.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/afrique/20261213-%C3%AAtre-homosexuel-senegal-sonko-je-n-ai-pas-choisi-souffrir-lgbt",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-13T18:46+00:00"
+    }
+   ],
+   "data": "13 dic",
+   "ora": "20:10",
+   "uscita": "sera"
+  },
+  {
    "id": "zeb9a786b",
    "sez": "prima",
    "titolo": "I repubblicani vincono gli ultimi due seggi della Camera nei ballottaggi in Louisiana",
@@ -62,13 +823,56 @@ window.EDIZIONI["2026-12-13-sera"] = {
      "angolo": "",
      "atlas": "Germany",
      "t": "2026-12-13T08:44+00:00"
+    },
+    {
+     "n": "Tagesschau",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.tagesschau.de/ausland/europa/serbien-sicherheitsvorkehrungen-sprengstofffabrik-explosionen-100.html",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-13T19:45+01:00"
+    },
+    {
+     "n": "ORF",
+     "p": "XX",
+     "c": "Vienna",
+     "u": "https://orf.at/stories/3450917/",
+     "angolo": "",
+     "atlas": "Austria",
+     "t": "2026-12-13T18:06+01:00"
+    },
+    {
+     "n": "Telex English",
+     "p": "XX",
+     "c": "Budapest",
+     "u": "https://telex.hu/kulfold/2026/12/13/szerbia-robbanas-aleksandar-cupic",
+     "angolo": "",
+     "atlas": "Hungary",
+     "t": "2026-12-13T18:28+01:00"
+    },
+    {
+     "n": "Rai News",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.rainews.it/articoli/ultimora/serbia-rafforzata-sicurezza-impianti-ab648aad-bdb5-4c91-9199-bb812dcfc73a.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-13T18:25+00:00"
+    },
+    {
+     "n": "Il Post",
+     "p": "IT",
+     "c": "Milano",
+     "u": "https://www.ilpost.it/2026/12/13/situazione-evacuati-esplosione-serbia/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-13T18:28+00:00"
     }
    ],
    "data": "13 dic",
    "ora": "20:05",
-   "uscita": "sera",
-   "sez_prima": "mondo",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "z9f775ee4",
@@ -159,13 +963,38 @@ window.EDIZIONI["2026-12-13-sera"] = {
      "angolo": "",
      "atlas": "United States of America",
      "t": "2026-12-13T12:58-05:00"
+    },
+    {
+     "n": "Le Figaro",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lefigaro.fr/actualite-france/pourquoi-le-pape-a-nomme-cardinal-l-archeveque-de-paris-laurent-ulrich-20261213",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-13T19:14+01:00"
+    },
+    {
+     "n": "Le Figaro",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lefigaro.fr/flash-actu/leon-xiv-annonce-l-imminente-creation-de-sept-nouveaux-cardinaux-dont-l-actuel-archeveque-de-paris-laurent-ulrich-20261213",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-13T13:51+01:00"
+    },
+    {
+     "n": "Libération",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.liberation.fr/societe/larcheveque-de-paris-laurent-ulrich-nomme-cardinal-in-extremis-20261213_PNG4WH7WL5BKJOBE7OFFOMQ6CI/",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-13T17:44+00:00"
     }
    ],
    "data": "13 dic",
    "ora": "20:05",
-   "uscita": "sera",
-   "sez_prima": "mondo",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "z7239759a",
@@ -733,6 +1562,15 @@ window.EDIZIONI["2026-12-13-sera"] = {
      "angolo": "",
      "atlas": "Egypt",
      "t": "2026-12-13T18:39+00:00"
+    },
+    {
+     "n": "Daily News Egypt",
+     "p": "XX",
+     "c": "Il Cairo",
+     "u": "https://dailynewsegypt.com/2026/12/13/cairo-seeks-eu-partnerships-to-boost-industrial-innovation-technology-transfer/",
+     "angolo": "",
+     "atlas": "Egypt",
+     "t": "2026-12-13T18:51+00:00"
     }
    ],
    "data": "13 dic",
@@ -998,30 +1836,6 @@ window.EDIZIONI["2026-12-13-sera"] = {
      "angolo": "",
      "atlas": "Ecuador",
      "t": "2026-12-13T18:15+00:00"
-    }
-   ],
-   "data": "13 dic",
-   "ora": "20:05",
-   "uscita": "sera"
-  },
-  {
-   "id": "z3f1f3e1b",
-   "sez": "economia",
-   "titolo": "Egitto: il ministero dell'Industria cerca partnership con l'Unione Europea",
-   "orig": "Cairo seeks EU partnerships to boost industrial innovation, technology transfer",
-   "lead": "Il ministero dell'Industria egiziano intende rafforzare la cooperazione con l'Unione Europea per promuovere la ricerca industriale, l'innovazione e il trasferimento di tecnologie verso il mercato locale. Nell'ambito delle sessioni dedicate ai rapporti commerciali ed economici con l'Europa, Il Cairo punta ad attrarre imprese europee ad alta tecnologia e a migliorare la competitività delle aziende manifatturiere nazionali. Le iniziative mirano a sostenere il settore privato attraverso la condivisione di conoscenze e investimenti strategici capaci di ammodernare la filiera produttiva del Paese. Lo riferisce Daily News Egypt.",
-   "more": [
-    "Le relazioni commerciali tra l'Egitto e l'Unione Europea sono regolate da accordi di associazione volti a facilitare l'interscambio e gli investimenti. Per i Paesi della sponda sud del Mediterraneo, l'adozione di standard europei e il partenariato industriale sono essenziali per favorire l'occupazione e la diversificazione delle esportazioni."
-   ],
-   "fonti": [
-    {
-     "n": "Daily News Egypt",
-     "p": "XX",
-     "c": "Il Cairo",
-     "u": "https://dailynewsegypt.com/2026/12/13/cairo-seeks-eu-partnerships-to-boost-industrial-innovation-technology-transfer/",
-     "angolo": "",
-     "atlas": "Egypt",
-     "t": "2026-12-13T18:51+00:00"
     }
    ],
    "data": "13 dic",
@@ -2205,7 +3019,7 @@ window.EDIZIONI["2026-12-13-sera"] = {
   },
   {
    "id": "z336f0a6c",
-   "sez": "mondo",
+   "sez": "prima",
    "titolo": "Il presidente keniota Ruto e il leader vietnamita To Lam arrivano a Miami per il vertice G20",
    "orig": "President Ruto arrives in USA ahead of 2026 G20 Leaders' Summit",
    "lead": "Il presidente del Kenya William Ruto e la first lady Rachel Ruto sono giunti negli Stati Uniti in vista del vertice dei leader del G20 del 2026 a Miami, in Florida, al quale il Paese africano partecipa come ospite invitato. Negli stessi momenti è arrivato in città anche il segretario generale e presidente del Vietnam To Lam per prendere parte ai lavori del summit e condurre incontri bilaterali. I capi di Stato discuteranno di crescita economica globale, sicurezza energetica, tecnologie emergenti e commercio internazionale equo.",
@@ -2257,6 +3071,15 @@ window.EDIZIONI["2026-12-13-sera"] = {
      "angolo": "",
      "atlas": "India",
      "t": "2026-12-13T23:31+05:30"
+    },
+    {
+     "n": "ERT News",
+     "p": "XX",
+     "c": "Atene",
+     "u": "https://www.ertnews.gr/eidiseis/o-si-tzinpingk-eftase-sto-maiami-gia-ti-synodo-koryfis-tis-g20/",
+     "angolo": "",
+     "atlas": "Greece",
+     "t": "2026-12-13T18:52+00:00"
     }
    ],
    "data": "13 dic",
@@ -2563,39 +3386,6 @@ window.EDIZIONI["2026-12-13-sera"] = {
    "uscita": "sera"
   },
   {
-   "id": "z37f4e056",
-   "sez": "mondo",
-   "titolo": "Serbia: potenziata la sicurezza militare e industriale dopo l'esplosione nella fabbrica di armi",
-   "orig": "Serbien verstärkt Sicherheitsvorkehrungen an Militäreinrichtungen",
-   "lead": "Le autorità della Serbia hanno disposto un rafforzamento immediato delle misure di sicurezza attorno a tutte le installazioni militari e industriali del Paese, all'indomani della devastante esplosione avvenuta in uno stabilimento per la produzione di esplosivi. La decisione è stata annunciata dal presidente ad interim Aleksandar Cupic al termine di una riunione d'urgenza dei massimi vertici della difesa. Il Paese resta scosso dall'incidente, mentre gli inquirenti proseguono le verifiche per determinare l'origine della deflagrazione, al momento ancora del tutto sconosciuta.",
-   "more": [
-    "L'industria della difesa serba produce munizioni ed esplosivi esportati in diversi mercati internazionali. La tutela degli impianti strategici e il rispetto dei protocolli di stoccaggio dei materiali bellici sono elementi fondamentali per prevenire gravi disastri o potenziali atti di sabotaggio."
-   ],
-   "fonti": [
-    {
-     "n": "Tagesschau",
-     "p": "DE",
-     "c": "Amburgo",
-     "u": "https://www.tagesschau.de/ausland/europa/serbien-sicherheitsvorkehrungen-sprengstofffabrik-explosionen-100.html",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-13T19:45+01:00"
-    },
-    {
-     "n": "ORF",
-     "p": "XX",
-     "c": "Vienna",
-     "u": "https://orf.at/stories/3450917/",
-     "angolo": "",
-     "atlas": "Austria",
-     "t": "2026-12-13T18:06+01:00"
-    }
-   ],
-   "data": "13 dic",
-   "ora": "20:05",
-   "uscita": "sera"
-  },
-  {
    "id": "z9ca313cc",
    "sez": "cultura",
    "titolo": "Musica elettronica: Tomorrowland Thailandia conferma una seconda edizione nel 2027",
@@ -2663,7 +3453,6 @@ window.EDIZIONI["2026-12-13-sera"] = {
   "zf4df6dea": "Le cronache mettono in primo piano i successi nelle finali di conference e l'approdo alla sfida decisiva per il trofeo.",
   "z61e5de46": "I commentatori celebrano la figura del finanziere e l'attualità dei suoi insegnamenti per il mercato azionario.",
   "zc1c3b3db": "Le testate ripercorrono le principali tappe e la crescita artistica della cantante in occasione del compleanno.",
-  "z3f1f3e1b": "L'articolo pone in risalto l'intenzione del governo egiziano di modernizzare l'industria tramite accordi con l'Europa.",
   "zb6c09c8b": "Il quotidiano australiano evidenzia la rilevanza storica e visiva degli scatti che testimoniano la dura costruzione della rete.",
   "z3bcbfee1": "La testata fa luce sui dubbi ricorrenti del personale docente riguardo ai diritti contrattuali e alle assenze a Natale.",
   "z8fff9dfe": "Viene sottolineata l'elevata articolazione del modello da collezione destinato a ricreare le scene clou dell'anime.",
@@ -2718,15 +3507,45 @@ window.EDIZIONI["2026-12-13-sera"] = {
   "z486bd8bf": "I media internazionali pongono in luce lo scetticismo tedesco e la determinazione a porre la questione ucraina al centro del summit in Florida.",
   "z8e1fd96d": "La testata ucraina concentra l'attenzione sulle dichiarazioni del capo della diplomazia contro lo sfruttamento bellico di lavoratori stranieri da parte russa.",
   "zc173987d": "L'emittente regionale africana mette in evidenza la pressione esercitata sulle leadership partitiche per l'attuazione degli accordi sull'inclusione.",
-  "z37f4e056": "I media di lingua tedesca riferiscono dei controlli rafforzati ordinati dai vertici di sicurezza serbi subito dopo la catastrofe.",
-  "z9ca313cc": "La stampa belga e thailandese celebra la riuscita del festival musicale e la conferma della replica biennale nel Sud-est asiatico."
+  "z9ca313cc": "La stampa belga e thailandese celebra la riuscita del festival musicale e la conferma della replica biennale nel Sud-est asiatico.",
+  "z656703c2": "La stampa lusitana e colombiana riportano le accuse iraniane evidenziando l'escalation retorica e militare nel Golfo.",
+  "zf7a421ee": "I media latinoamericani analizzano le proiezioni macroeconomiche e il rafforzamento dei flussi valutari nei rispettivi Paesi.",
+  "zf714af78": "La stampa spagnola e internazionale mette in risalto il successo del giovane madrileno nella rassegna giovanile mondiale.",
+  "z9b4dfbfd": "Le testate estere analizzano l'avvio delle interlocuzioni dirette tra esponenti israeliani e il team di Donald Trump.",
+  "z89dbe5d5": "I media caucasici e mediorientali osservano le manovre geopolitiche regionali e il dibattito sulla partecipazione istituzionale.",
+  "z3b2d3e3a": "Le testate portoghesi evidenziano l'impegno diplomatico del presidente nel consolidare la coesione tra gli alleati europei.",
+  "z36f6690d": "I media tunisini sottolineano la mobilitazione di fondi esteri e competenze della diaspora per modernizzare il settore pubblico.",
+  "zc2bd8a8e": "Il quotidiano romano raccoglie l'analisi geopolitica sui risvolti della crisi industriale serba e le pressioni russe.",
+  "zf1a419ad": "Le pubblicazioni scientifiche celebrano i progressi terapeutici nella lotta contro i tumori infantili e la produzione di farmaci.",
+  "z86ca7c48": "La stampa boliviana sottolinea le nuove misure di sostegno economico dirette alle fasce vulnerabili della popolazione.",
+  "zba9022a6": "L'emittente ceca evidenzia lo scontro istituzionale tra opposizione e leadership politica sulla difesa informatica statale.",
+  "ze6f10314": "I media statunitensi pongono l'accento sulle riflessioni del presidente della Camera riguardo al proprio futuro istituzionale.",
+  "z56cd757c": "Analisi dell'emittente statunitense sulle manovre di pressione della finanza per tutelare i propri margini operativi.",
+  "z01a1f495": "Copertura dell'emittente pubblica neozelandese sull'evoluzione del quadro politico nelle nazioni insulari del Pacifico.",
+  "zf2c7f14b": "Cronaca parlamentare del servizio pubblico ellenico focalizzata sulla polemica politica attorno allo scandalo dei controlli informatici.",
+  "z1f9696a0": "Focus dell'agenzia macedone sui negoziati diplomatici e le posizioni degli Stati membri dell'Unione Europea verso Mosca.",
+  "z6d6f1e62": "Riflessione pastorale evidenziata dai media pontifici sui rischi della vita moderna e il bisogno di spiritualità.",
+  "z698bf864": "L'organo informativo della Santa Sede sottolinea l'appello papale contro la solitudine e a favore della solidarietà sociale.",
+  "za79a5faf": "Dettaglio dell'emittente figiana sui passi istituzionali intrapresi per ridurre i rifiuti e tutelare l'ecosistema.",
+  "z5d60cd00": "Riflessione della testata locale sulla necessità di prevenire emergenze climatiche prima che colpiscano le comunità vulnerabili.",
+  "z4b394193": "La testata romena evidenzia le critiche rivolte da Lapid alla precedente amministrazione israeliana.",
+  "z40800b24": "Il media romeno pone in luce il primato regionale dell'Europa orientale nella redditività immobiliare.",
+  "z479abe00": "La testata segue i passaggi formali del rimpasto governativo romeno e le presenze istituzionali.",
+  "z287ca6f9": "Il giornale evidenzia le dichiarazioni congiunte a sostegno dell'unità euroatlantica di fronte alle crisi.",
+  "ze8239acb": "Il quotidiano di Podgorica riporta i dubbi della società civile sulla complessità dell'integrazione europea.",
+  "zb7a70965": "La testata montenegrina sollecita maggiore trasparenza sulla gestione dei fondi pubblici nel trasporto aereo.",
+  "zfe80faae": "Il sito informativo con sede a Seul segue i controlli del regime nordcoreano sull'apparato produttivo.",
+  "z90c58da6": "La pubblicazione indipendente documenta le decisioni presidenziali legate alle ricorrenze nazionali turkmene.",
+  "za368edb6": "La testata indipendente mette in luce le difficoltà strutturali del sistema sanitario nelle province turkmene.",
+  "z20a7fe63": "L'emittente francese raccoglie le testimonianze sulle ripercussioni dell'inasprimento legislativo sui diritti civili in Senegal."
  },
  "contesti": {
   "zeb9a786b": "Nelle elezioni di metà mandato negli Stati Uniti, la Louisiana adotta un particolare sistema elettorale a turno unico aperto, che prevede il ballottaggio qualora nessun candidato superi il cinquanta per cento dei voti a novembre. Nelle scorse settimane lo spoglio nazionale aveva già assegnato la maggioranza della Camera ai repubblicani, ma restava aperta l'assegnazione dei due collegi statali contesi, dove i ballottaggi di sabato hanno infine decretato la vittoria repubblicana.",
   "z2737780e": "Nelle scorse ore una serie di devastanti deflagrazioni ha scosso un impianto di produzione di esplosivi nei pressi di Belgrado, provocando vittime, numerosi feriti e gravi distruzioni alle infrastrutture circostanti. Le autorità serbe hanno immediatamente evacuato le aree residenziali vicine, allestendo rifugi temporanei e proclamando tre giorni di lutto nazionale. Sul fronte investigativo, la magistratura ha aperto un fascicolo per chiarire se la tragedia sia dovuta a un incidente o a un sabotaggio.",
   "z9fe17dc1": "Nelle ultime settimane in Vaticano si erano intensificate le speculazioni sulla composizione del Collegio cardinalizio e sulla necessità di coprire importanti sedi metropolitane rimaste prive della porpora. La decisione papale giunge dopo un periodo di attenta valutazione degli equilibri geografici ed ecclesiali della Chiesa cattolica, culminata con la designazione a sorpresa di sette nuovi porporati, tra cui i titolari delle storiche e influenti arcidiocesi di New York, Parigi e Londra in vista del concistoro.",
   "z0d04621f": "Nelle scorse settimane la vita parlamentare senegalese ha visto una riorganizzazione interna del partito al potere PASTEF-Les Patriotes in seguito alle elezioni legislative. Le dimissioni o il passaggio ad altri incarichi istituzionali di Félicité Mbougar Sarr e Djiby Ciss hanno reso necessaria la surroga dei seggi della circoscrizione di Mbour. L’Assemblea nazionale ha quindi proceduto alla convalida dei primi non eletti, formalizzando l'insediamento di Oumy Boye e Saliou Ndiaye.",
-  "z76c57996": "Negli ultimi mesi le crescenti tensioni in Cisgiordania e l'aumento delle violenze perpetrate da gruppi estremisti di coloni contro comunità palestinesi hanno attirato aspre condanne internazionali e acceso il dibattito politico in Israele. La leadership israeliana si è trovata sotto forte pressione diplomatica per fermare le aggressioni illegali, mentre al contempo ribadisce la propria linea intransigente sulla sicurezza nazionale, escludendo aperture verso il riconoscimento o la creazione di uno Stato palestinese sovrano."
+  "z76c57996": "Negli ultimi mesi le crescenti tensioni in Cisgiordania e l'aumento delle violenze perpetrate da gruppi estremisti di coloni contro comunità palestinesi hanno attirato aspre condanne internazionali e acceso il dibattito politico in Israele. La leadership israeliana si è trovata sotto forte pressione diplomatica per fermare le aggressioni illegali, mentre al contempo ribadisce la propria linea intransigente sulla sicurezza nazionale, escludendo aperture verso il riconoscimento o la creazione di uno Stato palestinese sovrano.",
+  "z336f0a6c": "Nelle settimane precedenti il vertice del G20 negli Stati Uniti, la diplomazia internazionale ha definito l'agenda dei lavori concentrata su crescita economica, sicurezza energetica e tecnologie emergenti. I Paesi organizzatori hanno esteso gli inviti a nazioni strategiche del Sud globale, tra cui Kenya e Vietnam. I rispettivi governi hanno finalizzato dossier bilaterali e priorità commerciali prima della partenza delle delegazioni presidenziali guidate da William Ruto e To Lam verso la Florida."
  },
  "cronologie": {
   "zeb9a786b": [
@@ -2797,6 +3616,20 @@ window.EDIZIONI["2026-12-13-sera"] = {
    [
     "Nelle ultime ore",
     "Dichiarazioni di Lapid che definisce terroristi i responsabili ed esclude lo Stato palestinese"
+   ]
+  ],
+  "z336f0a6c": [
+   [
+    "Nelle scorse settimane",
+    "Formalizzazione degli inviti al vertice G20 per i Paesi ospiti del Sud globale"
+   ],
+   [
+    "Nei giorni scorsi",
+    "Definizione delle priorità economiche e commerciali nei ministeri a Nairobi e Hanoi"
+   ],
+   [
+    "Nelle ultime ore",
+    "Arrivo a Miami del presidente keniota William Ruto e del leader vietnamita To Lam"
    ]
   ]
  },
@@ -2873,6 +3706,119 @@ window.EDIZIONI["2026-12-13-sera"] = {
     }
    ],
    "divergono": "RNZ Pacific diverge completamente affrontando una crisi in Indonesia estranea al Medio Oriente. Sulle dichiarazioni di Lapid, ANSA sceglie una cornice incentrata sulla «svolta» rispetto alla linea di Netanyahu, evidenziando la commissione d'inchiesta sul 7 ottobre e l'apertura diplomatica con Europa ed Egitto. Al Jazeera focalizza invece la propria attenzione sulla dura smentita di Lapid verso le accuse internazionali di genocidio e apartheid, che il ministro respinge con forza, e sulla sua conferma che Hamas controlla ancora Gaza. Rai News, nei limiti dei soli elementi visibili, condivide con ANSA la centralità della formula «tragedia umana»."
+  },
+  "z2737780e": {
+   "voci": [
+    {
+     "n": "Al Jazeera",
+     "c": "Doha",
+     "p": "QA",
+     "t": "L'articolo è accessibile solo da titolo e occhiello, pertanto il giudizio è parziale. La testata si concentra sui soccorsi comunitari per i sopravvissuti, evidenziando la trasformazione di un palazzetto dello sport nel centro principale degli aiuti dopo le esplosioni mortali vicino a Belgrado.",
+     "b": "t"
+    },
+    {
+     "n": "Deutsche Welle",
+     "c": "Bonn",
+     "p": "DE",
+     "t": "Con tono neutro e dettagliato, la testata riferisce dell'indagine per sabotaggio dopo l'esplosione costata 13 morti e 1.772 feriti, inclusi operai cinesi. Riporta gli appelli alla calma del presidente Cupic, l'offerta di solidarietà russa e il contesto di transizione politica serba.",
+     "b": "a"
+    },
+    {
+     "n": "ORF",
+     "c": "Vienna",
+     "p": "XX",
+     "t": "La testata mette al centro il rafforzamento della sicurezza militare e il lutto nazionale. Riferisce di 13 o 14 vittime e oltre 1.800 feriti. Dà ampio spazio ad analisti militari che denunciano l'eccessivo stoccaggio di esplosivi e i timori di ritorsioni russe.",
+     "b": "a"
+    },
+    {
+     "n": "Telex English",
+     "c": "Budapest",
+     "p": "XX",
+     "t": "Disponendo solo di titolo e occhiello, il giudizio è parziale. Il pezzo, di taglio informativo, pone al centro il rafforzamento della protezione dei siti militari serbi dopo l'esplosione, sottolineando che le autorità contano 13 vittime e non escludono alcuna pista.",
+     "b": "t"
+    },
+    {
+     "n": "Rai News",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Essendo presenti unicamente titolo e sommario, il giudizio resta parziale. La testata offre una sintesi essenziale e neutra, mettendo in rilievo l'innalzamento della sicurezza negli impianti serbi e la dichiarazione del presidente ad interim Cupic su nessuna causa esclusa.",
+     "b": "t"
+    }
+   ],
+   "divergono": "ORF oscilla tra 14 e 13 vittime con oltre 1.800 feriti e 340 sfollati, mentre Deutsche Welle fissa il bilancio a 13 morti e 1.772 feriti, dettagliando la presenza di 41 bambini e oltre 20 operai cinesi coinvolti. Sul piano delle ipotesi, ORF mette in risalto le critiche di esperti militari sull'eccessivo accumulo di esplosivo e le minacce passate di Mosca sulle munizioni inviate all'Ucraina. Al contrario, Deutsche Welle segnala i messaggi russi di solidarietà e inquadra la crisi nella delicata transizione politica interna serba. Al Jazeera, a differenza delle altre testate focalizzate sulla sicurezza, mette in risalto esclusivo la mobilitazione umanitaria."
+  },
+  "z9fe17dc1": {
+   "voci": [
+    {
+     "n": "Deutsche Welle",
+     "c": "Bonn",
+     "p": "DE",
+     "t": "Con impostazione puramente informativa, l'emittente illustra la nomina di sette cardinali da parte di Leone XIV. Riporta la lista dei prelati, tra cui Charles Moth a Londra, spiegando il funzionamento del conclave e il superamento temporaneo della soglia di 120 elettori.",
+     "b": "a"
+    },
+    {
+     "n": "NPR",
+     "c": "Washington",
+     "p": "US",
+     "t": "L'articolo privilegia la prospettiva statunitense, dedicando ampio spazio alla reazione e alle parole dell'arcivescovo newyorkese Ronald Hicks. Menziona la lista completa degli eletti, tra cui Richard Moth, e accenna ai trascorsi chirurgici per tumore polmonare del pontefice.",
+     "b": "a"
+    },
+    {
+     "n": "Le Figaro",
+     "c": "Parigi",
+     "p": "XX",
+     "t": "Il primo articolo analizza la nomina definendola una «sorpresa», concentrandosi sull'arcivescovo parigino Laurent Ulrich, giunto al limite di età episcopale. Nel secondo pezzo, puramente informativo, passa in rassegna i sette profili indicati per il concistoro e ricorda la recente operazione polmonare del papa.",
+     "b": "a"
+    },
+    {
+     "n": "Libération",
+     "c": "Parigi",
+     "p": "XX",
+     "t": "Dato l'accesso limitato al solo occhiello e titolo, il giudizio è parziale. La testata sottolinea la nomina «in extremis» dell'arcivescovo di Parigi Laurent Ulrich, presentandola come una «sorpresa» dovuta al raggiungimento dell'età limite e come segno d'interesse vaticano verso la Francia.",
+     "b": "t"
+    }
+   ],
+   "divergono": "Le Figaro e Libération costruiscono il racconto attorno all'inattesa scelta dell'arcivescovo di Parigi Laurent Ulrich, interpretata come una sorpresa legata all'età canonica e all'attenzione per la Chiesa francese. All'opposto, NPR pone in primo piano l'americano Ronald Hicks, riportando ampiamente i suoi commenti e la sua carriera. Emergono inoltre discrepanze sui nomi e sui dettagli: Deutsche Welle e il secondo pezzo di Le Figaro identificano il vescovo britannico come Charles Moth, mentre NPR e il primo articolo di Le Figaro lo chiamano Richard Moth, arcivescovo di Westminster. Infine, NPR e Le Figaro collocano il concistoro nel febbraio 2027, dettaglio assente nella cronaca di Deutsche Welle."
+  },
+  "z336f0a6c": {
+   "voci": [
+    {
+     "n": "Citizen Digital",
+     "c": "Nairobi",
+     "p": "XX",
+     "t": "Informativo e sobrio, mette al centro l'arrivo a Miami del presidente William Ruto per il vertice G20 2026 presieduto da Donald Trump. Sottolinea che il Kenya è tra i soli \"due paesi africani\" invitati come ospiti e ne evidenzia il ruolo diplomatico, citando temi come debito e investimenti.",
+     "b": "a"
+    },
+    {
+     "n": "VnExpress",
+     "c": "Hanoi",
+     "p": "XX",
+     "t": "Con tono informativo e dettagliato, l'articolo cita la \"VNA\" e fonti governative per descrivere l'arrivo del leader To Lam a Miami. Riporta date, sede dell'evento, composizione della delegazione e i \"quattro pilastri chiave\" del vertice, ricordando che gli Stati Uniti hanno invitato sedici paesi non membri.",
+     "b": "a"
+    },
+    {
+     "n": "The Standard (Kenya)",
+     "c": "Nairobi",
+     "p": "XX",
+     "t": "Basandosi solo su titolo e occhiello, il giudizio è parziale. Il testo, puramente informativo, annuncia l'arrivo a Miami di William Ruto e della First Lady per il vertice G20 del 2026, evidenziando che il Kenya vi partecipa come uno dei due selezionati \"paesi ospiti africani\".",
+     "b": "t"
+    },
+    {
+     "n": "UzDaily",
+     "c": "Tashkent",
+     "p": "XX",
+     "t": "Con tono analitico e neutro, la testata non cita il vertice G20 ma riporta la revisione dell'accordo aereo del 1995 tra Uzbekistan e Vietnam discussa a Malabo. Fornisce cifre dettagliate: aumento da 14 a \"28 voli settimanali\" per parte (56 complessivi) e la completa liberalizzazione del traffico cargo.",
+     "b": "a"
+    },
+    {
+     "n": "Times of India",
+     "c": "Mumbai",
+     "p": "XX",
+     "t": "Disponendo unicamente di titolo e occhiello, il giudizio è parziale. La testata, con approccio puramente informativo, mette in primo piano il primo ministro Modi, la sua partenza per il G20 di Miami e l'incontro con Trump legato all'andamento dei bilaterali \"negoziati commerciali\" tra i due paesi.",
+     "b": "t"
+    }
+   ],
+   "divergono": "Le testate incorniciano il contesto da prospettive nazionali differenti, concentrandosi ciascuna esclusivamente sul proprio leader ed escludendo gli altri. Citizen Digital e The Standard (Kenya) focalizzano l'attenzione su William Ruto e sullo status di nazione ospite africana. Al contrario, VnExpress si concentra unicamente su To Lam, fornendo dettagli organizzativi sul resort Trump Doral e sui sedici paesi invitati. Times of India guarda invece a Narendra Modi e al negoziato commerciale con Trump. UzDaily diverge totalmente dal resto delle fonti: ignora il summit di Miami e riferisce solo degli accordi sui servizi aerei tra Tashkent e Hanoi concordati a Malabo."
   }
  },
  "luoghi": {
@@ -3095,13 +4041,6 @@ window.EDIZIONI["2026-12-13-sera"] = {
    "n": "Los Angeles",
    "p": [
     "United States of America"
-   ],
-   "pt": []
-  },
-  "z3f1f3e1b": {
-   "n": "Il Cairo",
-   "p": [
-    "Egypt"
    ],
    "pt": []
   },
@@ -3490,24 +4429,230 @@ window.EDIZIONI["2026-12-13-sera"] = {
    ],
    "pt": []
   },
-  "z37f4e056": {
-   "n": "Belgrado",
-   "p": [
-    "Serbia"
-   ],
-   "pt": []
-  },
   "z9ca313cc": {
    "n": "Chon Buri",
    "p": [
     "Thailand"
    ],
    "pt": []
+  },
+  "z656703c2": {
+   "n": "Stretto di Hormuz",
+   "p": [
+    "Iran",
+    "Oman"
+   ],
+   "pt": []
+  },
+  "zf7a421ee": {
+   "n": "La Paz",
+   "p": [
+    "Bolivia"
+   ],
+   "pt": []
+  },
+  "zf714af78": {
+   "n": "Madrid",
+   "p": [
+    "Spain"
+   ],
+   "pt": []
+  },
+  "z9b4dfbfd": {
+   "n": "Florida",
+   "p": [
+    "United States of America",
+    "Israel"
+   ],
+   "pt": []
+  },
+  "z89dbe5d5": {
+   "n": "Baku",
+   "p": [
+    "Azerbaijan"
+   ],
+   "pt": []
+  },
+  "z3b2d3e3a": {
+   "n": "Bucarest",
+   "p": [
+    "Romania",
+    "Portugal"
+   ],
+   "pt": []
+  },
+  "z36f6690d": {
+   "n": "Tunisi",
+   "p": [
+    "Tunisia"
+   ],
+   "pt": []
+  },
+  "zc2bd8a8e": {
+   "n": "Belgrado",
+   "p": [
+    "Serbia"
+   ],
+   "pt": []
+  },
+  "zf1a419ad": {
+   "n": "Lione",
+   "p": [
+    "Spain"
+   ],
+   "pt": []
+  },
+  "z86ca7c48": {
+   "n": "Santa Cruz de la Sierra",
+   "p": [
+    "Bolivia"
+   ],
+   "pt": []
+  },
+  "zba9022a6": {
+   "n": "Praga",
+   "p": [
+    "Czechia"
+   ],
+   "pt": []
+  },
+  "ze6f10314": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z56cd757c": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z01a1f495": {
+   "n": "Suva",
+   "p": [
+    "Fiji"
+   ],
+   "pt": []
+  },
+  "zf2c7f14b": {
+   "n": "Atene",
+   "p": [
+    "Greece"
+   ],
+   "pt": []
+  },
+  "z1f9696a0": {
+   "n": "Sofia",
+   "p": [
+    "Bulgaria"
+   ],
+   "pt": []
+  },
+  "z6d6f1e62": {
+   "n": "Roma",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z698bf864": {
+   "n": "Roma",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "za79a5faf": {
+   "n": "Suva",
+   "p": [
+    "Fiji"
+   ],
+   "pt": []
+  },
+  "z5d60cd00": {
+   "n": "Suva",
+   "p": [
+    "Fiji"
+   ],
+   "pt": []
+  },
+  "z4b394193": {
+   "n": "Gerusalemme",
+   "p": [
+    "Israel"
+   ],
+   "pt": []
+  },
+  "z40800b24": {
+   "n": "Bucarest",
+   "p": [
+    "Romania"
+   ],
+   "pt": []
+  },
+  "z479abe00": {
+   "n": "Bucarest",
+   "p": [
+    "Romania"
+   ],
+   "pt": []
+  },
+  "z287ca6f9": {
+   "n": "Bucarest",
+   "p": [
+    "Romania"
+   ],
+   "pt": []
+  },
+  "ze8239acb": {
+   "n": "Podgorica",
+   "p": [
+    "Montenegro"
+   ],
+   "pt": []
+  },
+  "zb7a70965": {
+   "n": "Podgorica",
+   "p": [
+    "Montenegro"
+   ],
+   "pt": []
+  },
+  "zfe80faae": {
+   "n": "Pyongsong",
+   "p": [
+    "North Korea"
+   ],
+   "pt": []
+  },
+  "z90c58da6": {
+   "n": "Ashgabat",
+   "p": [
+    "Turkmenistan"
+   ],
+   "pt": []
+  },
+  "za368edb6": {
+   "n": "Turkmenabat",
+   "p": [
+    "Turkmenistan"
+   ],
+   "pt": []
+  },
+  "z20a7fe63": {
+   "n": "Louga",
+   "p": [
+    "Senegal"
+   ],
+   "pt": []
   }
  },
  "rilievo": {
   "zeb9a786b": 2,
-  "z2737780e": 2,
+  "z2737780e": 3,
   "z9f775ee4": 2,
   "z5f229949": 2,
   "z9fe17dc1": 2,
@@ -3538,7 +4683,6 @@ window.EDIZIONI["2026-12-13-sera"] = {
   "zf4df6dea": 2,
   "z61e5de46": 2,
   "zc1c3b3db": 2,
-  "z3f1f3e1b": 1,
   "zb6c09c8b": 1,
   "z3bcbfee1": 1,
   "z8fff9dfe": 1,
@@ -3593,8 +4737,37 @@ window.EDIZIONI["2026-12-13-sera"] = {
   "z486bd8bf": 2,
   "z8e1fd96d": 1,
   "zc173987d": 1,
-  "z37f4e056": 2,
-  "z9ca313cc": 2
+  "z9ca313cc": 2,
+  "z656703c2": 1,
+  "zf7a421ee": 1,
+  "zf714af78": 1,
+  "z9b4dfbfd": 1,
+  "z89dbe5d5": 1,
+  "z3b2d3e3a": 1,
+  "z36f6690d": 1,
+  "zc2bd8a8e": 1,
+  "zf1a419ad": 1,
+  "z86ca7c48": 1,
+  "zba9022a6": 1,
+  "ze6f10314": 1,
+  "z56cd757c": 1,
+  "z01a1f495": 1,
+  "zf2c7f14b": 1,
+  "z1f9696a0": 1,
+  "z6d6f1e62": 1,
+  "z698bf864": 2,
+  "za79a5faf": 1,
+  "z5d60cd00": 1,
+  "z4b394193": 1,
+  "z40800b24": 1,
+  "z479abe00": 1,
+  "z287ca6f9": 1,
+  "ze8239acb": 1,
+  "zb7a70965": 1,
+  "zfe80faae": 1,
+  "z90c58da6": 1,
+  "za368edb6": 1,
+  "z20a7fe63": 1
  },
  "video": {},
  "pillole": []
