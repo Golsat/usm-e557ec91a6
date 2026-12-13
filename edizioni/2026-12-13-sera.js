@@ -3,6 +3,308 @@ window.EDIZIONI["2026-12-13-sera"] = {
  "tipo": "sera",
  "news": [
   {
+   "id": "z3ec9054e",
+   "sez": "prima",
+   "titolo": "In Israele manifestazioni contro il nuovo governo guidato da Eisenkot",
+   "orig": "Jerusalem Daily: Israelis protest new government",
+   "lead": "Manifestanti si sono radunati in Israele per protestare contro la formazione del nuovo esecutivo guidato da Gadi Eisenkot. Durante le manifestazioni a Tel Aviv, diversi cittadini hanno bloccato l'autostrada principale della città, portando all'intervento della polizia e all'arresto di alcune persone. Tra i partecipanti alle proteste figura anche il politico estromesso Itamar Ben-Gvir. Contemporaneamente, si è tenuto un raduno a favore del nuovo governo, in cui i sostenitori hanno espresso sollievo per l'uscita di scena di Benjamin Netanyahu.",
+   "more": [
+    "Il quadro politico israeliano è caratterizzato da una spiccata frammentazione e da frequenti cambi di maggioranza. La formazione di nuove coalizioni governative genera spesso accesi dibattiti sociali e dimostrazioni di piazza, sia da parte dell'opposizione di destra o religiosa, sia da parte di gruppi progressisti o moderati, riflettendo profonde divisioni sul futuro istituzionale e sulla sicurezza del Paese."
+   ],
+   "fonti": [
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/13/jerusalem-daily-israelis-protest-new-government",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-13T16:32+00:00"
+    },
+    {
+     "n": "NPR",
+     "p": "US",
+     "c": "Washington",
+     "u": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-13T06:52-05:00"
+    }
+   ],
+   "data": "13 dic",
+   "ora": "20:27",
+   "uscita": "sera",
+   "sez_prima": "mondo",
+   "riempimento": true
+  },
+  {
+   "id": "z8cf9ac30",
+   "sez": "sport",
+   "titolo": "L'Italia vince il Mondiale Under 17 battendo la Spagna in finale",
+   "orig": "España llora por quinta vez ante el maldito Mundial sub'17 que se lleva Italia",
+   "lead": "La nazionale italiana Under 17 si è aggiudicata per la prima volta nella sua storia il Campionato mondiale di categoria, superando la Spagna con il punteggio di 3-1 nella finalissima disputata allo stadio Ahmed bin Ali in Qatar. La selezione guidata da Daniele Franceschini ha preso il controllo del match dopo la rete iniziale di Landi, lasciando agli spagnoli guidati da Cubillo la quinta sconfitta in una finale iridata. Nella medesima competizione il Senegal ha conquistato il terzo posto.",
+   "more": [
+    "Il Mondiale di calcio Under 17 è una competizione giovanile organizzata dalla FIFA con cadenza periodica, che mette di fronte i migliori talenti mondiali della categoria. Il torneo rappresenta una vetrina fondamentale per le selezioni giovanili nazionali, permettendo ai giovani calciatori di acquisire esperienza internazionale prima del loro inserimento definitivo nel calcio professionistico di alto livello."
+   ],
+   "fonti": [
+    {
+     "n": "El Mundo",
+     "p": "XX",
+     "c": "Madrid",
+     "u": "https://www.elmundo.es/deportes/futbol/2026/12/13/6b1ec06be4d4d8391f8b4575.html",
+     "angolo": "",
+     "atlas": "Spain",
+     "t": "2026-12-13T18:55+01:00"
+    },
+    {
+     "n": "La Nación",
+     "p": "XX",
+     "c": "Buenos Aires",
+     "u": "https://www.lanacion.com.ar/deportes/futbol/asi-quedo-la-tabla-historica-de-campeones-del-mundial-sub-17-tras-el-titulo-de-italia-en-qatar-2026-nid13122026/",
+     "angolo": "",
+     "atlas": "Argentina",
+     "t": "2026-12-13T18:19+00:00"
+    },
+    {
+     "n": "La Tercera",
+     "p": "XX",
+     "c": "Santiago",
+     "u": "https://www.latercera.com/el-deportivo/noticia/italia-supera-a-espana-y-gana-el-primer-mundial-sub-17-de-su-historia/",
+     "angolo": "",
+     "atlas": "Chile",
+     "t": "2026-12-13T17:55+00:00"
+    },
+    {
+     "n": "El Comercio",
+     "p": "XX",
+     "c": "Lima",
+     "u": "https://elcomercio.pe/deporte-total/futbol-mundial/espana-vs-italia-en-vivo-directo-hoy-horarios-canales-tv-y-donde-ver-la-final-del-mundial-sub-17-noticia/",
+     "angolo": "",
+     "atlas": "Peru",
+     "t": "2026-12-13T18:58+00:00"
+    },
+    {
+     "n": "MIA (inglese)",
+     "p": "XX",
+     "c": "Skopje",
+     "u": "https://mia.mk/story/%D0%B8%D1%82%D0%B0%D0%BB%D0%B8%D1%98%D0%B0-%D0%B3%D0%BE-%D0%BE%D1%81%D0%B2%D0%BE%D0%B8-%D1%81%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D1%82%D0%BE-%D0%BF%D1%80%D0%B2%D0%B5%D0%BD%D1%81%D1%82%D0%B2%D0%BE-%D0%BD%D0%B0-%D1%84%D0%B8%D1%84%D0%B0-%D0%B4%D0%BE-17-%D0%B3%D0%BE%D0%B4%D0%B8%D0%BD%D0%B8",
+     "angolo": "",
+     "atlas": "Macedonia",
+     "t": "2026-12-13T19:10+01:00"
+    },
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/sport/calcio/nazionale/2026/12/13/diretta/spagna_italia_finale_mondiale_u17-425792559/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-13T15:40+00:00"
+    },
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/mondiale-under-17-litalia-batte-la-spagna-3-1-per-la-prima-volta-e-campione-del_47c3a679-ecc2-4d0f-8726-88c511d952e9.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-13T19:45+01:00"
+    },
+    {
+     "n": "Seneweb",
+     "p": "XX",
+     "c": "Dakar",
+     "u": "https://www.seneweb.com/fr/news/Sport/mondial-u17-2026-sega-fall-mbodji-termine-meilleur-buteur-avec-8-realisations_n_999006340.html",
+     "angolo": "",
+     "atlas": "Senegal",
+     "t": "2026-12-13T18:19+00:00"
+    },
+    {
+     "n": "Journal du Mali",
+     "p": "XX",
+     "c": "Bamako",
+     "u": "https://journaldumali.com/mondial-u17-2026-les-lecons-dune-desillusion-pour-le-mali/",
+     "angolo": "",
+     "atlas": "Mali",
+     "t": "2026-12-10T16:29+00:00"
+    }
+   ],
+   "data": "13 dic",
+   "ora": "20:27",
+   "uscita": "sera"
+  },
+  {
+   "id": "zf9229895",
+   "sez": "mondo",
+   "titolo": "Esplosione in una miniera di carbone in India: decine di dispersi",
+   "orig": "Explosion in indischer Kohlegrube",
+   "lead": "Un'esplosione si è verificata all'interno di una miniera sotterranea di carbone nello Stato del Bengala Occidentale, in India. Secondo quanto riferito dai media locali e dalle squadre di soccorso, almeno sessanta minatori risultano dispersi sotto le macerie, mentre è stata confermata la morte di almeno un lavoratore. I soccorritori sono al lavoro per tentare di rintracciare i lavoratori rimasti intrappolati all'interno della struttura, mentre residenti e organizzazioni sindacali sollevano interrogativi sull'adeguatezza delle misure di sicurezza adottate nella miniera.",
+   "more": [
+    "Le miniere di carbone sotterranee presentano elevati rischi legati all'accumulo di gas infiammabili come il metano e alle polveri combustibili, che possono causare violente esplosioni. Nei Paesi in via di sviluppo, la gestione delle cave minerarie è spesso al centro di dibattiti per via degli standard di sicurezza talvolta carenti, che espongono la forza lavoro a gravi pericoli di crollo e incidente."
+   ],
+   "fonti": [
+    {
+     "n": "ORF",
+     "p": "XX",
+     "c": "Vienna",
+     "u": "https://orf.at/stories/3450940/",
+     "angolo": "",
+     "atlas": "Austria",
+     "t": "2026-12-13T19:03+01:00"
+    },
+    {
+     "n": "Der Spiegel",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.spiegel.de/ausland/indien-explosion-in-kohlegrube-dutzende-vermisste-a-89455c5f-4b06-49c4-9fc1-5290c004c23b#ref=rss",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-13T19:31+01:00"
+    },
+    {
+     "n": "NZZ",
+     "p": "XX",
+     "c": "Zurigo",
+     "u": "https://www.nzz.ch/panorama/dutzende-personen-nach-explosion-in-indischer-kohlegrube-vermisst-ld.10091385",
+     "angolo": "",
+     "atlas": "Switzerland",
+     "t": "2026-12-13T18:33+00:00"
+    }
+   ],
+   "data": "13 dic",
+   "ora": "20:27",
+   "uscita": "sera"
+  },
+  {
+   "id": "z93540538",
+   "sez": "prima",
+   "titolo": "La sinistra radicale francese accoglie il sostegno dei Verdi a Mélenchon",
+   "orig": "France's hard left hails Greens' backing of Melenchon for president",
+   "lead": "Il partito dei Verdi francese ha deciso di sostenere la candidatura di Jean-Luc Mélenchon per le elezioni presidenziali, fornendo una spinta alla sinistra radicale a poco più di quattro mesi dal voto. La leader ecologista Marine Tondelier ha ritirato la propria candidatura con l'obiettivo di concentrare i voti ed evitare un'affermazione dell'estrema destra. Nei sondaggi relativi alla successione del presidente centrista Emmanuel Macron, la candidata di destra Marine Le Pen risulta attualmente in testa, con Mélenchon al secondo posto.",
+   "more": [
+    "La corsa verso l'Eliseo prevede un sistema a doppio turno dove solo i primi due candidati del primo turno accedono al ballottaggio decisivo. Di conseguenza, le trattative per formare un fronte unico a sinistra puntano a superare la concorrenza interna e a garantire l'accesso al secondo turno elettorale contro l'estrema destra."
+   ],
+   "fonti": [
+    {
+     "n": "Deutsche Welle",
+     "p": "DE",
+     "c": "Bonn",
+     "u": "https://www.dw.com/en/france-s-hard-left-hails-greens-backing-of-melenchon-for-president/a-80212184",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-13T11:59+00:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2026/12/13/frances-greens-vote-to-back-melenchon-for-president",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-13T16:47+00:00"
+    },
+    {
+     "n": "Euronews",
+     "p": "XX",
+     "c": "Lione",
+     "u": "https://www.euronews.com/2026/12/13/french-greens-back-hard-left-melenchon-in-presidential-race",
+     "angolo": "",
+     "atlas": "",
+     "t": "2026-12-13T16:10+01:00"
+    },
+    {
+     "n": "Libération",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.liberation.fr/idees-et-debats/tribunes/apres-laccord-entre-lfi-et-marine-tondelier-nous-militants-de-lecologie-politique-quittons-le-parti-20261213_6B2VSM4GDBEAJIKRAOE6UDWFBU/",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-13T15:29+00:00"
+    },
+    {
+     "n": "Mosaïque Guinée",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://mosaiqueguinee.com/2026/12/accord-de-155-millions-avec-la-badea-le-veritable-bilan-de-cet-emprunt-se-lira-dans-nos-villages-cest-sur-ces-resultats-que-nous-voulons-etre-juges-mefb/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-13T16:36+00:00"
+    },
+    {
+     "n": "Guinée News",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://guineenews.org/2026/12/12/agriculture-un-projet-de-155-millions-de-dollars-pour-moderniser-les-infrastructures-rurales-en-guinee/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-12T23:44+00:00"
+    },
+    {
+     "n": "Africaguinee",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://www.africaguinee.com/accord-de-pret-badea-693-millions-de-dollars-de-surcout-epingles/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-13T09:00+00:00"
+    },
+    {
+     "n": "Le Monde",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-2027-apres-leur-ralliement-a-jean-luc-melenchon-les-ecologistes-esperent-ne-pas-etre-dilues-dans-la-campagne-de-lfi_6821410_823448.html",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-13T19:06+01:00"
+    },
+    {
+     "n": "Libération",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.liberation.fr/politique/presidentielle-2027-les-militants-ecologistes-valident-lalliance-avec-jean-luc-melenchon-20261213_Q7TN3WRIZNEH5GG5JO3YB2NVPQ/",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-13T16:31+00:00"
+    }
+   ],
+   "data": "13 dic",
+   "ora": "20:27",
+   "uscita": "sera"
+  },
+  {
+   "id": "zb53a22ff",
+   "sez": "sport",
+   "titolo": "I cavalli locali dominano le Hong Kong International Races",
+   "orig": "Rain can’t dampen spirits as local horses dominate Hong Kong International Races",
+   "lead": "I cavalli locali hanno dominato l'edizione delle Hong Kong International Races, aggiudicandosi tutti e quattro i premi principali in palio per la prima volta dal 2018. Tra i protagonisti dell'evento, il cavallo Ka Ying Rising ha conquistato per la terza volta consecutiva l'Hong Kong Sprint. Nonostante la pioggia battente della mattina, l'amministratore delegato dell'Hong Kong Jockey Club, Winfried Engelbrecht-Bresges, si è detto soddisfatto del successo del pubblico e ha annunciato l'intenzione di aumentare gli investimenti nell'ippica cittadina.",
+   "more": [
+    "Le Hong Kong International Races rappresentano uno degli appuntamenti più prestigiosi del calendario ippico mondiale, attirando gare di altissimo livello e ingenti scommesse sportive. Il settore delle corse dei cavalli a Hong Kong costituisce un'importante attrattiva economica e turistica per l'intera regione ad amministrazione speciale."
+   ],
+   "fonti": [
+    {
+     "n": "South China Morning Post",
+     "p": "XX",
+     "c": "Hong Kong",
+     "u": "https://www.scmp.com/sport/hong-kong/article/3377910/rain-cant-dampen-spirits-local-horses-dominate-hong-kong-international-races",
+     "angolo": "",
+     "atlas": "China",
+     "t": "2026-12-13T16:24+00:00"
+    },
+    {
+     "n": "South China Morning Post – Sport",
+     "p": "XX",
+     "c": "Hong Kong",
+     "u": "https://www.scmp.com/sport/racing/article/3377902/jockey-club-boss-hails-hong-kong-international-races-success-despite-wet-weather",
+     "angolo": "",
+     "atlas": "China",
+     "t": "2026-12-13T12:20+00:00"
+    }
+   ],
+   "data": "13 dic",
+   "ora": "20:27",
+   "uscita": "sera"
+  },
+  {
    "id": "z656703c2",
    "sez": "mondo",
    "titolo": "Teheran: petroliere colpite da mine nello stretto di Hormuz",
@@ -804,97 +1106,6 @@ window.EDIZIONI["2026-12-13-sera"] = {
    "uscita": "sera"
   },
   {
-   "id": "z5f229949",
-   "sez": "sport",
-   "titolo": "Mondiale Under 17, l'Italia supera la Spagna 3-1 e conquista il suo primo titolo",
-   "orig": "Italia-Spagna 3-1, finale Mondiale U17: azzurrini campioni per la prima volta nella storia",
-   "lead": "La Nazionale italiana Under 17 ha conquistato per la prima volta nella sua storia il titolo di campione del mondo di calcio giovanile. Nella finale disputata a Doha, in Qatar, gli azzurrini hanno sconfitto la Spagna con il risultato di 3-1 nell'ultimo atto della competizione internazionale. La vittoria segna un risultato inedito negli annali del calcio per la rappresentativa giovanile italiana, che ha superato la selezione iberica al termine del torneo mondiale di categoria.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "la Repubblica",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.repubblica.it/sport/calcio/nazionale/2026/12/13/diretta/spagna_italia_finale_mondiale_u17-425792559/",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-13T15:40+00:00"
-    },
-    {
-     "n": "ANSA",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/mondiale-under-17-litalia-batte-la-spagna-3-1-per-la-prima-volta-e-campione-del_47c3a679-ecc2-4d0f-8726-88c511d952e9.html",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-13T19:45+01:00"
-    }
-   ],
-   "data": "13 dic",
-   "ora": "20:05",
-   "uscita": "sera"
-  },
-  {
-   "id": "z9fe17dc1",
-   "sez": "prima",
-   "titolo": "Papa Leone XIV nomina sette nuovi cardinali: tra loro gli arcivescovi di New York, Parigi e Londra",
-   "orig": "Pope Leo XIV appoints 7 new cardinals in first papal picks",
-   "lead": "Papa Leone XIV ha annunciato la nomina di sette nuovi cardinali, designando le sue prime scelte pontificie per l'ampliamento del Collegio cardinalizio. Tra i prelati selezionati, che saranno creati cardinali nel mese di febbraio, figurano gli arcivescovi delle diocesi di New York, Parigi e Londra. Tra le personalità designate c'è anche l'arcivescovo della città statunitense Ronald Hicks, secondo quanto comunicato ufficialmente domenica durante gli annunci pontifici.",
-   "more": [
-    "Il Collegio cardinalizio è l'organo della Chiesa cattolica incaricato di consigliare il Papa e di eleggere il nuovo pontefice durante il conclave. La porpora cardinalizia viene concessa a vescovi e arcivescovi scelti liberamente dal Papa in virtù del loro ruolo o ministero pastorale."
-   ],
-   "fonti": [
-    {
-     "n": "Deutsche Welle",
-     "p": "DE",
-     "c": "Bonn",
-     "u": "https://www.dw.com/en/pope-leo-xiv-appoints-7-new-cardinals-in-first-papal-picks/a-80212320",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-13T13:24+00:00"
-    },
-    {
-     "n": "NPR",
-     "p": "US",
-     "c": "Washington",
-     "u": "https://www.npr.org/2026/12/13/nx-s1-6077452/new-york-archbishop-named-among-pope-leos-first-new-cardinals",
-     "angolo": "",
-     "atlas": "United States of America",
-     "t": "2026-12-13T12:58-05:00"
-    },
-    {
-     "n": "Le Figaro",
-     "p": "XX",
-     "c": "Parigi",
-     "u": "https://www.lefigaro.fr/actualite-france/pourquoi-le-pape-a-nomme-cardinal-l-archeveque-de-paris-laurent-ulrich-20261213",
-     "angolo": "",
-     "atlas": "France",
-     "t": "2026-12-13T19:14+01:00"
-    },
-    {
-     "n": "Le Figaro",
-     "p": "XX",
-     "c": "Parigi",
-     "u": "https://www.lefigaro.fr/flash-actu/leon-xiv-annonce-l-imminente-creation-de-sept-nouveaux-cardinaux-dont-l-actuel-archeveque-de-paris-laurent-ulrich-20261213",
-     "angolo": "",
-     "atlas": "France",
-     "t": "2026-12-13T13:51+01:00"
-    },
-    {
-     "n": "Libération",
-     "p": "XX",
-     "c": "Parigi",
-     "u": "https://www.liberation.fr/societe/larcheveque-de-paris-laurent-ulrich-nomme-cardinal-in-extremis-20261213_PNG4WH7WL5BKJOBE7OFFOMQ6CI/",
-     "angolo": "",
-     "atlas": "France",
-     "t": "2026-12-13T17:44+00:00"
-    }
-   ],
-   "data": "13 dic",
-   "ora": "20:05",
-   "uscita": "sera"
-  },
-  {
    "id": "z7239759a",
    "sez": "mondo",
    "titolo": "Australia, Woolworths segnala carenze di prodotti nei supermercati dopo attacchi informatici",
@@ -910,28 +1121,6 @@ window.EDIZIONI["2026-12-13-sera"] = {
      "angolo": "",
      "atlas": "United Kingdom",
      "t": "2026-12-13T06:43+00:00"
-    }
-   ],
-   "data": "13 dic",
-   "ora": "20:05",
-   "uscita": "sera"
-  },
-  {
-   "id": "z7a2605e2",
-   "sez": "mondo",
-   "titolo": "Iran, visita ufficiale del ministro degli Esteri in Libia e Niger",
-   "orig": "Iran’s FM makes historic Libya visit in push for African ties",
-   "lead": "Il ministro degli Esteri dell'Iran, Abbas Araghchi, ha iniziato una storica visita diplomatica in Libia e Niger. Il viaggio istituzionale rientra in un piano d'azione promosso da Teheran per consolidare le relazioni politiche e commerciali con il continente africano e ricercare nuovi mercati di esportazione, in una fase internazionale segnata dalla presenza di un blocco navale imposto dagli Stati Uniti. Lo riferisce Al Jazeera.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "Al Jazeera",
-     "p": "QA",
-     "c": "Doha",
-     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/13/irans-fm-makes-historic-libya-visit-in-push-for-african-ties",
-     "angolo": "",
-     "atlas": "Qatar",
-     "t": "2026-12-13T16:41+00:00"
     }
    ],
    "data": "13 dic",
@@ -1029,7 +1218,7 @@ window.EDIZIONI["2026-12-13-sera"] = {
   },
   {
    "id": "zdc47c329",
-   "sez": "mondo",
+   "sez": "prima",
    "titolo": "Scoperto in Nord America un antico coccodrillo terrestre grande quanto un gatto",
    "orig": "Rare cat-sized crocodile roamed land in North America 100m years ago, study finds",
    "lead": "Uno studio scientifico ha documentato la presenza in Nord America, circa cento milioni di anni fa, di un raro antenato del coccodrillo della taglia di un gatto domestico, i cui resti fossili sono stati individuati nell'odierno Stato dell'Idaho. A differenza dei moderni discendenti che popolano paludi e fiumi, questo animale cacciava piccoli animali sulla terraferma. Si tratta della prima evidenza nel continente nordamericano di questa specie estinta, precedentemente identificata esclusivamente in Asia e in Europa. Lo riferisce The Guardian.",
@@ -1083,7 +1272,9 @@ window.EDIZIONI["2026-12-13-sera"] = {
    ],
    "data": "13 dic",
    "ora": "20:05",
-   "uscita": "sera"
+   "uscita": "sera",
+   "sez_prima": "mondo",
+   "riempimento": true
   },
   {
    "id": "zcd13c1eb",
@@ -2432,30 +2623,6 @@ window.EDIZIONI["2026-12-13-sera"] = {
    "uscita": "sera"
   },
   {
-   "id": "zded7ebf0",
-   "sez": "sport",
-   "titolo": "Premier League: l'Arsenal travolge il Bournemouth 4-1 e resta in vetta",
-   "orig": "Arsenal goleia Bournemouth e garante que passa o natal na liderança",
-   "lead": "L'Arsenal ha battuto nettamente il Bournemouth con il risultato di 4-1 nella quindicesima giornata del campionato di calcio inglese di Premier League. Con questa vittoria casalinga i Gunners hanno interrotto una striscia negativa di quattro pareggi consecutivi, blindando il primo posto in graduatoria e assicurandosi matematicamente di trascorrere le festività natalizie al vertice della classifica. La prestazione offensiva convincente della squadra londinese ha permesso di allontanare i dubbi emersi nelle ultime settimane, rilanciando le ambizioni della formazione per la conquista del titolo nazionale britannico. Lo riferisce RTP.",
-   "more": [
-    "La Premier League inglese è considerata il campionato calcistico più competitivo al mondo. Passare le festività natalizie in vetta alla classifica ha tradizionalmente un valore statistico e psicologico rilevante nella corsa finale per la vittoria del campionato."
-   ],
-   "fonti": [
-    {
-     "n": "RTP",
-     "p": "XX",
-     "c": "Lisbona",
-     "u": "https://www.rtp.pt/noticias/futebol-internacional/arsenal-goleia-bournemouth-e-garante-que-passa-o-natal-na-lideranca_d1785219",
-     "angolo": "",
-     "atlas": "Portugal",
-     "t": "2026-12-13T16:54+00:00"
-    }
-   ],
-   "data": "13 dic",
-   "ora": "20:05",
-   "uscita": "sera"
-  },
-  {
    "id": "z8ae7edc1",
    "sez": "economia",
    "titolo": "In Kenya il parlamentare Ndindi Nyoro chiede un taglio dei prezzi dei carburanti",
@@ -3569,6 +3736,51 @@ window.EDIZIONI["2026-12-13-sera"] = {
      "angolo": "",
      "atlas": "Romania",
      "t": "2026-12-13T14:26+00:00"
+    },
+    {
+     "n": "Deutsche Welle",
+     "p": "DE",
+     "c": "Bonn",
+     "u": "https://www.dw.com/en/pope-leo-xiv-appoints-7-new-cardinals-in-first-papal-picks/a-80212320",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-13T13:24+00:00"
+    },
+    {
+     "n": "NPR",
+     "p": "US",
+     "c": "Washington",
+     "u": "https://www.npr.org/2026/12/13/nx-s1-6077452/new-york-archbishop-named-among-pope-leos-first-new-cardinals",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-13T12:58-05:00"
+    },
+    {
+     "n": "Le Figaro",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lefigaro.fr/actualite-france/pourquoi-le-pape-a-nomme-cardinal-l-archeveque-de-paris-laurent-ulrich-20261213",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-13T19:14+01:00"
+    },
+    {
+     "n": "Le Figaro",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lefigaro.fr/flash-actu/leon-xiv-annonce-l-imminente-creation-de-sept-nouveaux-cardinaux-dont-l-actuel-archeveque-de-paris-laurent-ulrich-20261213",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-13T13:51+01:00"
+    },
+    {
+     "n": "Libération",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.liberation.fr/societe/larcheveque-de-paris-laurent-ulrich-nomme-cardinal-in-extremis-20261213_PNG4WH7WL5BKJOBE7OFFOMQ6CI/",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-13T17:44+00:00"
     }
    ],
    "data": "13 dic",
@@ -4185,6 +4397,15 @@ window.EDIZIONI["2026-12-13-sera"] = {
      "angolo": "",
      "atlas": "United Kingdom",
      "t": "2026-12-13T15:48+00:00"
+    },
+    {
+     "n": "RTP",
+     "p": "XX",
+     "c": "Lisbona",
+     "u": "https://www.rtp.pt/noticias/futebol-internacional/arsenal-goleia-bournemouth-e-garante-que-passa-o-natal-na-lideranca_d1785219",
+     "angolo": "",
+     "atlas": "Portugal",
+     "t": "2026-12-13T16:54+00:00"
     }
    ],
    "data": "13 dic",
@@ -6618,6 +6839,15 @@ window.EDIZIONI["2026-12-13-sera"] = {
      "angolo": "",
      "atlas": "Qatar",
      "t": "2026-12-13T10:53+00:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/13/irans-fm-makes-historic-libya-visit-in-push-for-african-ties",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-13T16:41+00:00"
     }
    ],
    "data": "13 dic",
@@ -7904,9 +8134,6 @@ window.EDIZIONI["2026-12-13-sera"] = {
   "z4796249f": "La testata irachena riprende l'analisi di un think tank statunitense sulla disputa tra il governo centrale e il Kurdistan.",
   "zeb9a786b": "I media evidenziano il completamento dell'assegnazione dei seggi al Congresso statunitense dopo i ballottaggi in Louisiana.",
   "z9f775ee4": "Il pareggio rocambolesco tra Inter e Torino e il rallentamento dei nerazzurri in classifica.",
-  "z5f229949": "Il trionfo storico della nazionale italiana di calcio Under 17 nella finale contro la Spagna.",
-  "z9fe17dc1": "La prima serie di nomine cardinalizie voluta da papa Leone XIV per i vertici della Chiesa cattolica.",
-  "z7a2605e2": "I tentativi della diplomazia iraniana di ampliare i legami economici in Africa per aggirare le sanzioni.",
   "z0d04621f": "I cambi di deputati all'Assemblea nazionale del Senegal tra le file del partito di governo.",
   "zdc47c329": "I risultati delle ricerche paleontologiche sui fossili di rettili terrestri rinvenuti in Nord America.",
   "zcd13c1eb": "Le difficoltà di riappacificazione tra i fondatori dello storico gruppo comico britannico.",
@@ -7957,7 +8184,6 @@ window.EDIZIONI["2026-12-13-sera"] = {
   "z563a7c54": "RTP riporta i dettagli della sfida di campionato e la situazione di classifica del Porto.",
   "zdef4040f": "Il Messaggero – Tecnologia evidenzia le quotazioni record e i modelli più ricercati dai collezionisti.",
   "z66023f5a": "Daily Maverick illustra i fattori economici e logistici che hanno favorito le performance delle imprese minerarie.",
-  "zded7ebf0": "RTP evidenzia la goleada della squadra londinese che interrompe la serie di pareggi e assicura il primo posto.",
   "z8ae7edc1": "Citizen Digital mette in risalto la richiesta politica di adeguare i prezzi dei carburanti al calo del greggio.",
   "z93423ecf": "La Presse de Tunisie evidenzia la finalità sociale del mercato a filiera corta istituito per calmierare i prezzi.",
   "za2ee4977": "Philippine Daily Inquirer riporta le previsioni degli analisti sul ciclo di politica monetaria della banca centrale filippina.",
@@ -8012,7 +8238,12 @@ window.EDIZIONI["2026-12-13-sera"] = {
   "zfe80faae": "Il sito informativo con sede a Seul segue i controlli del regime nordcoreano sull'apparato produttivo.",
   "z90c58da6": "La pubblicazione indipendente documenta le decisioni presidenziali legate alle ricorrenze nazionali turkmene.",
   "za368edb6": "La testata indipendente mette in luce le difficoltà strutturali del sistema sanitario nelle province turkmene.",
-  "z20a7fe63": "L'emittente francese raccoglie le testimonianze sulle ripercussioni dell'inasprimento legislativo sui diritti civili in Senegal."
+  "z20a7fe63": "L'emittente francese raccoglie le testimonianze sulle ripercussioni dell'inasprimento legislativo sui diritti civili in Senegal.",
+  "z3ec9054e": "Al Jazeera evidenzia la partecipazione dell'esponente politico Itamar Ben-Gvir alla manifestazione contro il nuovo governo.",
+  "z8cf9ac30": "El Mundo sottolinea l'ennesima amara sconfitta per la Spagna, giunta alla sua quinta finale persa nel Mondiale Under 17.",
+  "zf9229895": "Der Spiegel evidenzia la presenza di almeno una vittima accertata e le decine di lavoratori rimasti bloccati sotto terra.",
+  "z93540538": "Deutsche Welle evidenzia il rilancio della candidatura di Mélenchon grazie al sostegno dei Verdi, mentre Marine Le Pen guida i sondaggi.",
+  "zb53a22ff": "South China Morning Post mette in evidenza la vittoria dei cavalli locali e la determinazione dell'Hong Kong Jockey Club nel potenziare il settore."
  },
  "contesti": {
   "zefe322a6": "Le fonti indicano che il Burkina Faso ha celebrato il 66° anniversario dell'indipendenza con una grande parata militare a Ouagadougou venerdì. Alle cerimonie hanno partecipato i presidenti di Ghana, Botswana e Benin, partiti tra venerdì sera e sabato mattina. Sabato il presidente ghanese Mahama ha visitato lo stabilimento Texforces a Bobo-Dioulasso.",
@@ -8027,9 +8258,13 @@ window.EDIZIONI["2026-12-13-sera"] = {
   "z066df2c6": "Un uomo di 19 anni ha compiuto un attacco contro una moschea di Milwaukee, che la polizia definisce «mirato» contro la comunità musulmana. Era armato con più armi e indossava un giubbotto antiproiettile con una svastica. Il giorno seguente il luogo di culto ha riaperto. L'imam Mohamed Camara ha invitato i fedeli a non lasciarsi cambiare dalla paura e a non abbandonare la preghiera.",
   "zb1af45e1": "In Giappone la successione al trono è regolata dalla legge sulla Casa imperiale del 1947, che riserva il trono ai maschi della linea paterna. Per questo la principessa Aiko, nata nel 2001 e unica figlia dell'imperatore Naruhito e dell'imperatrice Masako, non poteva ereditarlo. Una nuova legge impedisce ora che diventi imperatrice, suscitando proteste, secondo NPR.",
   "zeb9a786b": "Nelle elezioni di metà mandato negli Stati Uniti, la Louisiana adotta un particolare sistema elettorale a turno unico aperto, che prevede il ballottaggio qualora nessun candidato superi il cinquanta per cento dei voti a novembre. Nelle scorse settimane lo spoglio nazionale aveva già assegnato la maggioranza della Camera ai repubblicani, ma restava aperta l'assegnazione dei due collegi statali contesi, dove i ballottaggi di sabato hanno infine decretato la vittoria repubblicana.",
-  "z9fe17dc1": "Nelle ultime settimane in Vaticano si erano intensificate le speculazioni sulla composizione del Collegio cardinalizio e sulla necessità di coprire importanti sedi metropolitane rimaste prive della porpora. La decisione papale giunge dopo un periodo di attenta valutazione degli equilibri geografici ed ecclesiali della Chiesa cattolica, culminata con la designazione a sorpresa di sette nuovi porporati, tra cui i titolari delle storiche e influenti arcidiocesi di New York, Parigi e Londra in vista del concistoro.",
   "z0d04621f": "Nelle scorse settimane la vita parlamentare senegalese ha visto una riorganizzazione interna del partito al potere PASTEF-Les Patriotes in seguito alle elezioni legislative. Le dimissioni o il passaggio ad altri incarichi istituzionali di Félicité Mbougar Sarr e Djiby Ciss hanno reso necessaria la surroga dei seggi della circoscrizione di Mbour. L’Assemblea nazionale ha quindi proceduto alla convalida dei primi non eletti, formalizzando l'insediamento di Oumy Boye e Saliou Ndiaye.",
-  "z336f0a6c": "Nelle settimane precedenti il vertice del G20 negli Stati Uniti, la diplomazia internazionale ha definito l'agenda dei lavori concentrata su crescita economica, sicurezza energetica e tecnologie emergenti. I Paesi organizzatori hanno esteso gli inviti a nazioni strategiche del Sud globale, tra cui Kenya e Vietnam. I rispettivi governi hanno finalizzato dossier bilaterali e priorità commerciali prima della partenza delle delegazioni presidenziali guidate da William Ruto e To Lam verso la Florida."
+  "z336f0a6c": "Nelle settimane precedenti il vertice del G20 negli Stati Uniti, la diplomazia internazionale ha definito l'agenda dei lavori concentrata su crescita economica, sicurezza energetica e tecnologie emergenti. I Paesi organizzatori hanno esteso gli inviti a nazioni strategiche del Sud globale, tra cui Kenya e Vietnam. I rispettivi governi hanno finalizzato dossier bilaterali e priorità commerciali prima della partenza delle delegazioni presidenziali guidate da William Ruto e To Lam verso la Florida.",
+  "z8cf9ac30": "Nel corso del torneo disputato in Qatar nel 2026, la selezione italiana ha superato i turni ad eliminazione diretta mostrando solidità difensiva e un attacco efficace, mentre il Mali è stato eliminato nei quarti dal Senegal. La Spagna ha raggiunto la finale battendo i propri avversari con prestazioni convincenti, arrivando alla sfida decisiva da favorita prima della sconfitta subita contro l'Azzurrina.",
+  "zf9229895": "Nelle ore successive all'esplosione avvenuta nella miniera di carbone nel Bengala Occidentale, le squadre d'emergenza si sono mobilitate per le operazioni di scavo. Nel frattempo, i sindacati locali e gli abitanti della zona hanno iniziato a sollecitare verifiche ufficiali sul rispetto delle norme di sicurezza all'interno del sito minerario.",
+  "z93540538": "Con l'avvicinarsi delle elezioni presidenziali francesi e Marine Le Pen stabilmente in testa nei sondaggi, il fronte progressista ha intensificato i confronti per scongiurare una nuova frammentazione del voto. La leader ecologista Marine Tondelier ha avviato trattative con La France Insoumise di Jean-Luc Mélenchon, valutando l'opportunità di una convergenza strategica. La decisione di ritirarsi a favore di Mélenchon punta a consolidare l'elettorato di sinistra per garantirne l'accesso al ballottaggio.",
+  "z3ec9054e": "Dopo mesi di forti tensioni politiche e prolungati negoziati, la coalizione di destra guidata da Benjamin Netanyahu ha perso la maggioranza alla Knesset. Le forze di opposizione e i partiti centristi hanno trovato un accordo per dare vita a un nuovo esecutivo guidato dall'ex capo di stato maggiore Gadi Eisenkot. L'estromissione dei leader dell'estrema destra dal potere ha innescato una dura reazione dell'opposizione uscente, culminata nella mobilitazione di piazza.",
+  "zdc47c329": "Negli ultimi anni, un gruppo di paleontologi ha condotto approfonditi scavi geologici nelle formazioni rocciose dell'Idaho risalenti al Cretaceo, portando alla luce minuscoli frammenti fossili. Le successive analisi comparative e di datazione hanno rivelato l'appartenenza dei resti a una linea evolutiva di piccoli rettili terrestri finora ritenuta assente dal continente nordamericano. Il completamento delle analisi anatomiche ha consentito la validazione scientifica della scoperta e la sua divulgazione sulla stampa specializzata."
  },
  "cronologie": {
   "zefe322a6": [
@@ -8192,20 +8427,6 @@ window.EDIZIONI["2026-12-13-sera"] = {
     "Voto decisivo e vittoria dei candidati repubblicani"
    ]
   ],
-  "z9fe17dc1": [
-   [
-    "Nelle scorse settimane",
-    "Consultazioni in Vaticano per l'aggiornamento del Collegio cardinalizio"
-   ],
-   [
-    "Domenica",
-    "Annuncio pontificio della nomina di sette nuovi cardinali"
-   ],
-   [
-    "Febbraio",
-    "Celebrazione prevista del concistoro per la creazione dei cardinali"
-   ]
-  ],
   "z0d04621f": [
    [
     "Novembre",
@@ -8232,6 +8453,58 @@ window.EDIZIONI["2026-12-13-sera"] = {
    [
     "Nelle ultime ore",
     "Arrivo a Miami del presidente keniota William Ruto e del leader vietnamita To Lam"
+   ]
+  ],
+  "z8cf9ac30": [
+   [
+    "12 dicembre 2026",
+    "Il Senegal conquista il terzo posto al Mondiale Under 17."
+   ],
+   [
+    "13 dicembre 2026",
+    "L'Italia sconfigge la Spagna per 3-1 nella finale giocata in Qatar e vince il torneo."
+   ]
+  ],
+  "z3ec9054e": [
+   [
+    "Settimane scorse",
+    "Crisi di maggioranza e caduta del governo Netanyahu"
+   ],
+   [
+    "Giorni scorsi",
+    "Accordo parlamentare per un esecutivo guidato da Eisenkot"
+   ],
+   [
+    "Ieri",
+    "Chiusura ufficiale dell'intesa ed esclusione dell'estrema destra"
+   ]
+  ],
+  "z93540538": [
+   [
+    "Nelle ultime settimane",
+    "Crescita di Marine Le Pen nei sondaggi per l'Eliseo"
+   ],
+   [
+    "Nei giorni scorsi",
+    "Confronto interno ai Verdi sulla strategia elettorale comune"
+   ],
+   [
+    "Ieri",
+    "Ritiro della candidatura di Marine Tondelier"
+   ]
+  ],
+  "zdc47c329": [
+   [
+    "Mesi scorsi",
+    "Identificazione dei microfossili durante gli scavi in Idaho"
+   ],
+   [
+    "Settimane scorse",
+    "Analisi anatomica comparativa con i reperti asiatici ed europei"
+   ],
+   [
+    "Nei giorni scorsi",
+    "Pubblicazione e diffusione dei risultati della ricerca"
    ]
   ]
  },
@@ -8474,39 +8747,6 @@ window.EDIZIONI["2026-12-13-sera"] = {
    ],
    "divergono": "Le testate mostrano una divergenza radicale di tema: mentre Le Soleil e Seneweb trattano della politica interna senegalese, Tchadinfos, Mosaïque Guinée e Guinée News riferiscono di vicende giudiziarie, parlamentari e di bilancio della Guinea. Nel merito del caso senegalese, Le Soleil spiega nel dettaglio il fondamento giuridico della decadenza dei due deputati decisa dal Bureau presieduto da Sonko. Al contrario, Seneweb qualifica gli uscenti come «pro Diomaye» e collega la vicenda al dibattito sulle azioni legali contro Cheikh Bara Ndiaye sotto la presidenza di El Malick Ndiaye."
   },
-  "z9fe17dc1": {
-   "voci": [
-    {
-     "n": "Deutsche Welle",
-     "c": "Bonn",
-     "p": "DE",
-     "t": "Con impostazione puramente informativa, l'emittente illustra la nomina di sette cardinali da parte di Leone XIV. Riporta la lista dei prelati, tra cui Charles Moth a Londra, spiegando il funzionamento del conclave e il superamento temporaneo della soglia di 120 elettori.",
-     "b": "a"
-    },
-    {
-     "n": "NPR",
-     "c": "Washington",
-     "p": "US",
-     "t": "L'articolo privilegia la prospettiva statunitense, dedicando ampio spazio alla reazione e alle parole dell'arcivescovo newyorkese Ronald Hicks. Menziona la lista completa degli eletti, tra cui Richard Moth, e accenna ai trascorsi chirurgici per tumore polmonare del pontefice.",
-     "b": "a"
-    },
-    {
-     "n": "Le Figaro",
-     "c": "Parigi",
-     "p": "XX",
-     "t": "Il primo articolo analizza la nomina definendola una «sorpresa», concentrandosi sull'arcivescovo parigino Laurent Ulrich, giunto al limite di età episcopale. Nel secondo pezzo, puramente informativo, passa in rassegna i sette profili indicati per il concistoro e ricorda la recente operazione polmonare del papa.",
-     "b": "a"
-    },
-    {
-     "n": "Libération",
-     "c": "Parigi",
-     "p": "XX",
-     "t": "Dato l'accesso limitato al solo occhiello e titolo, il giudizio è parziale. La testata sottolinea la nomina «in extremis» dell'arcivescovo di Parigi Laurent Ulrich, presentandola come una «sorpresa» dovuta al raggiungimento dell'età limite e come segno d'interesse vaticano verso la Francia.",
-     "b": "t"
-    }
-   ],
-   "divergono": "Le Figaro e Libération costruiscono il racconto attorno all'inattesa scelta dell'arcivescovo di Parigi Laurent Ulrich, interpretata come una sorpresa legata all'età canonica e all'attenzione per la Chiesa francese. All'opposto, NPR pone in primo piano l'americano Ronald Hicks, riportando ampiamente i suoi commenti e la sua carriera. Emergono inoltre discrepanze sui nomi e sui dettagli: Deutsche Welle e il secondo pezzo di Le Figaro identificano il vescovo britannico come Charles Moth, mentre NPR e il primo articolo di Le Figaro lo chiamano Richard Moth, arcivescovo di Westminster. Infine, NPR e Le Figaro collocano il concistoro nel febbraio 2027, dettaglio assente nella cronaca di Deutsche Welle."
-  },
   "z336f0a6c": {
    "voci": [
     {
@@ -8546,6 +8786,126 @@ window.EDIZIONI["2026-12-13-sera"] = {
     }
    ],
    "divergono": "Le testate incorniciano il contesto da prospettive nazionali differenti, concentrandosi ciascuna esclusivamente sul proprio leader ed escludendo gli altri. Citizen Digital e The Standard (Kenya) focalizzano l'attenzione su William Ruto e sullo status di nazione ospite africana. Al contrario, VnExpress si concentra unicamente su To Lam, fornendo dettagli organizzativi sul resort Trump Doral e sui sedici paesi invitati. Times of India guarda invece a Narendra Modi e al negoziato commerciale con Trump. UzDaily diverge totalmente dal resto delle fonti: ignora il summit di Miami e riferisce solo degli accordi sui servizi aerei tra Tashkent e Hanoi concordati a Malabo."
+  },
+  "z93540538": {
+   "voci": [
+    {
+     "n": "Deutsche Welle",
+     "c": "Bonn",
+     "p": "DE",
+     "t": "Deutsche Welle, come voce pubblica della Germania, riferisce dell'accoglienza di France Insoumise alla «decisione storica» dei Verdi di sostenere Jean-Luc Mélenchon nel 2027. Citando Manuel Bompard e Marine Tondelier, segnala l'approvazione del 67% e i sondaggi guidati da Le Pen. L'articolo è neutro e informativo.",
+     "b": "a"
+    },
+    {
+     "n": "Al Jazeera",
+     "c": "Doha",
+     "p": "QA",
+     "t": "La voce del Qatar, Al Jazeera, analizza l'accordo approvato dal 67% dei Verdi per appoggiare Mélenchon contro l'estrema destra nell'«elezione più pericolosa». Cita i sondaggi Ipsos con Mélenchon al 17,5% e Marine Le Pen al 29,5%, evidenziando l'impatto su Raphaël Glucksmann. Il tono è puramente informativo.",
+     "b": "a"
+    },
+    {
+     "n": "Euronews",
+     "c": "Lione",
+     "p": "XX",
+     "t": "Euronews illustra l'alleanza tra Verdi e France Insoumise, evidenziando le 95 circoscrizioni riservate agli ecologisti. Riporta sia l'intesa di governo sia le critiche interne, le contestazioni per presunto antisemitismo verso Mélenchon e le relative proteste durante la conferenza stampa. L'articolo offre un resoconto neutro e informativo.",
+     "b": "a"
+    },
+    {
+     "n": "Libération",
+     "c": "Parigi",
+     "p": "XX",
+     "t": "Avendo a disposizione solo titolo e occhiello, il giudizio è parziale. Libération riferisce della decisione di circa 70 eletti ecologisti di lasciare il partito dopo l'accordo con LFI. I firmatari sostengono che Mélenchon non permetta di conciliare ecologia e giustizia sociale.",
+     "b": "t"
+    },
+    {
+     "n": "Mosaïque Guinée",
+     "c": "Conakry",
+     "p": "XX",
+     "t": "Mosaïque Guinée riporta l'esame parlamentare in Guinea di un accordo di prestito da 155 milioni di dollari con la BADEA e altri fondi per il settore agricolo. Cita le spiegazioni della ministra Mariama Ciré Sylla su infrastrutture e 5.000 beneficiari. L'articolo è neutro e informativo.",
+     "b": "a"
+    }
+   ],
+   "divergono": "Deutsche Welle, Al Jazeera ed Euronews concordano sui punti chiave dell'accordo tra Verdi e France Insoumise, citando l'approvazione del 67% dei votanti e i sondaggi che vedono Mélenchon secondo dietro Le Pen. Euronews arricchisce il quadro riportando le polemiche su presunti contenuti antisemiti attribuiti a Mélenchon e le proteste durante la conferenza stampa. Libération, con un giudizio parziale basato su titolo e occhiello, pone l'accento sulla frattura nei Verdi con la fuoriuscita di circa 70 eletti. Mosaïque Guinée riporta invece notizie del tutto estranee relative a finanziamenti agricoli in Guinea."
+  },
+  "zdc47c329": {
+   "voci": [
+    {
+     "n": "The Guardian",
+     "c": "Londra",
+     "p": "UK",
+     "t": "The Guardian riferisce della scoperta in Idaho del *Florencechampsa bobsimoni*, un predatore terrestre lungo circa un metro, insieme a un gigante crocodilomorfo. Citando i paleontologi Krumenacker e Irmis, il testo evidenzia come i fossili smentiscano l'idea di «fossili viventi» immutati. L'articolo è informativo e neutro.",
+     "b": "a"
+    },
+    {
+     "n": "Medical Xpress",
+     "c": "Douglas",
+     "p": "US",
+     "t": "Disponendo unicamente di titolo e occhiello, il giudizio è parziale. Medical Xpress segnala uno studio della UCLA Health pubblicato sul Journal of Clinical Investigation, incentrato sull'identificazione di una delezione del gene SULT2A1 associata allo sviluppo dei calcoli biliari.",
+     "b": "t"
+    },
+    {
+     "n": "Malay Mail",
+     "c": "Kuala Lumpur",
+     "p": "XX",
+     "t": "Malay Mail riporta l'intervento del ministro dell'Economia malese Akmal Nasrullah sulla trasparenza retributiva e le proposte salariali degli studenti. L'articolo sottolinea la necessità di ottenere il consenso dei datori di lavoro prima di introdurre leggi stringenti. Il resoconto è neutro e informativo.",
+     "b": "a"
+    },
+    {
+     "n": "3News",
+     "c": "Accra",
+     "p": "XX",
+     "t": "3News analizza uno studio svolto in Ghana che mostra come il 99% dei lavoratori dell'olio di palma incassi il salario minimo, ma solo il 29% raggiunga un «salario vitale». Citando i dati di WageIndicator, il testo presenta un'analisi puramente informativa e neutra.",
+     "b": "a"
+    },
+    {
+     "n": "The Guardian",
+     "c": "Londra",
+     "p": "UK",
+     "t": "The Guardian presenta uno studio pubblicato su Nature Communications dai ricercatori Gianni Castiglione e Kaitlin Taylor della Vanderbilt University. La ricerca spiega come la duplicazione del gene Cars1 permetta ai cavalli di convertire composti del solfo in energia. L'articolo è neutro e informativo.",
+     "b": "a"
+    }
+   ],
+   "divergono": ""
+  },
+  "z2c26be1b": {
+   "voci": [
+    {
+     "n": "Rai News",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Come voce pubblica dell'Italia, il titolo e l'occhiello segnalano che Eisenkot ha approvato una commissione d'inchiesta sull'attacco di Hamas del 7 ottobre. Mancando il testo dell'articolo, il giudizio è parziale.",
+     "b": "t"
+    },
+    {
+     "n": "Fox News",
+     "c": "New York",
+     "p": "US",
+     "t": "Analizza il \"reset diplomatico\" del nuovo premier Eisenkot focalizzandosi sul rapporto con gli USA e Trump. Cita esperti come Schenker e dati sul gradimento americano (56% per il taglio degli aiuti militari), evidenziando il contrasto alla violenza dei coloni e il piano su Gaza.",
+     "b": "a"
+    },
+    {
+     "n": "Cyprus Mail",
+     "c": "Nicosia",
+     "p": "XX",
+     "t": "Riferisce la telefonata con cui von der Leyen si dice pronta ad \"aprire un nuovo capitolo\" nei rapporti UE-Israele con Eisenkot. Con testo assente oltre a titolo e occhiello, il giudizio è parziale.",
+     "b": "t"
+    },
+    {
+     "n": "Vatican News (italiano)",
+     "c": "Città del Vaticano",
+     "p": "XX",
+     "t": "Come voce della Santa Sede, pone al centro l'auspicio del cardinale Pizzaballa per una \"svolta\" di pace e la drammatica situazione a Gaza. Cita i dati del ministero palestinese (74.883 morti) e riferisce di 120.000 tende allagate definite \"immagini strazianti\".",
+     "b": "a"
+    },
+    {
+     "n": "El País",
+     "c": "Madrid",
+     "p": "XX",
+     "t": "Si concentra sull'annuncio del ministro Lapid di reinviare l'ambasciatore in Spagna e riaprire l'ambasciata in Irlanda. Cita Lapid sulla necessità di affrontare le crisi e definisce le sofferenze a Gaza una \"tragedia umana\", ricordando comunque 20 morti dopo il giuramento del governo.",
+     "b": "a"
+    }
+   ],
+   "divergono": "Le testate offrono inquadramenti molto diversi del nuovo governo Eisenkot. Fox News si concentra sulla politica estera e sul ricucire i rapporti con Washington e Trump, ponendo l'accento sulla sicurezza e la diplomazia regionale. Vatican News (italiano) focalizza l'attenzione sulle conseguenze umanitarie della guerra a Gaza e sull'appello per la pace del cardinale Pizzaballa, citando oltre 74.000 vittime. El País mette in risalto il ripristino delle relazioni diplomatiche con Spagna e Irlanda annunciato dal ministro Lapid, sottolineando al contempo la prosecuzione dei bombardamenti a Gaza. Rai News e Cyprus Mail offrono dettagli unici (la commissione sul 7 ottobre e il messaggio di von der Leyen), ma la valutazione resta parziale per l'assenza del testo completo."
   }
  },
  "luoghi": {
@@ -9446,25 +9806,6 @@ window.EDIZIONI["2026-12-13-sera"] = {
    ],
    "pt": []
   },
-  "z5f229949": {
-   "n": "Doha",
-   "p": [
-    "Qatar"
-   ],
-   "pt": []
-  },
-  "z9fe17dc1": {
-   "n": "Città del Vaticano",
-   "p": [],
-   "pt": []
-  },
-  "z7a2605e2": {
-   "n": "Tripoli",
-   "p": [
-    "Libya"
-   ],
-   "pt": []
-  },
   "z0d04621f": {
    "n": "Dakar",
    "p": [
@@ -9813,13 +10154,6 @@ window.EDIZIONI["2026-12-13-sera"] = {
    "n": "Johannesburg",
    "p": [
     "South Africa"
-   ],
-   "pt": []
-  },
-  "zded7ebf0": {
-   "n": "Londra",
-   "p": [
-    "United Kingdom"
    ],
    "pt": []
   },
@@ -10216,6 +10550,41 @@ window.EDIZIONI["2026-12-13-sera"] = {
     "Senegal"
    ],
    "pt": []
+  },
+  "z3ec9054e": {
+   "n": "Tel Aviv",
+   "p": [
+    "Israel"
+   ],
+   "pt": []
+  },
+  "z8cf9ac30": {
+   "n": "Qatar",
+   "p": [
+    "Qatar"
+   ],
+   "pt": []
+  },
+  "zf9229895": {
+   "n": "West Bengal",
+   "p": [
+    "India"
+   ],
+   "pt": []
+  },
+  "z93540538": {
+   "n": "France",
+   "p": [
+    "France"
+   ],
+   "pt": []
+  },
+  "zb53a22ff": {
+   "n": "Hong Kong",
+   "p": [
+    "Hong Kong"
+   ],
+   "pt": []
   }
  },
  "rilievo": {
@@ -10311,7 +10680,7 @@ window.EDIZIONI["2026-12-13-sera"] = {
   "z193bc1ce": 1,
   "z78d1319d": 2,
   "zc7979dcd": 1,
-  "z5a8b3163": 1,
+  "z5a8b3163": 2,
   "z670a177d": 2,
   "zba19a5f2": 1,
   "z1efa9085": 1,
@@ -10352,11 +10721,8 @@ window.EDIZIONI["2026-12-13-sera"] = {
   "z4796249f": 1,
   "zeb9a786b": 2,
   "z9f775ee4": 2,
-  "z5f229949": 2,
-  "z9fe17dc1": 2,
-  "z7a2605e2": 1,
   "z0d04621f": 2,
-  "zdc47c329": 1,
+  "zdc47c329": 2,
   "zcd13c1eb": 2,
   "z77d8bb61": 2,
   "zbd492683": 2,
@@ -10405,7 +10771,6 @@ window.EDIZIONI["2026-12-13-sera"] = {
   "z563a7c54": 1,
   "zdef4040f": 1,
   "z66023f5a": 1,
-  "zded7ebf0": 1,
   "z8ae7edc1": 1,
   "z93423ecf": 1,
   "za2ee4977": 1,
@@ -10460,7 +10825,12 @@ window.EDIZIONI["2026-12-13-sera"] = {
   "zfe80faae": 1,
   "z90c58da6": 1,
   "za368edb6": 1,
-  "z20a7fe63": 1
+  "z20a7fe63": 1,
+  "z3ec9054e": 2,
+  "z8cf9ac30": 2,
+  "zf9229895": 1,
+  "z93540538": 3,
+  "zb53a22ff": 1
  },
  "video": {},
  "pillole": []
