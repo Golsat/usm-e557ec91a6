@@ -3,6 +3,59 @@ window.EDIZIONI["2026-12-14-sera"] = {
  "tipo": "sera",
  "news": [
   {
+   "id": "z1f53525a",
+   "sez": "mondo",
+   "titolo": "Trump ospita in Florida il G20, mentre la Casa Bianca tiene un'audizione per Lisa Cook",
+   "orig": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
+   "lead": "Trump ospita in Florida il vertice del G20, dove si parlerà di temi come l'intelligenza artificiale, ma con assenze pesanti: Putin partecipa solo in video e Trump ha escluso Ramaphosa. Intanto la Casa Bianca tiene un'audizione per Lisa Cook, dopo il tentativo di Trump di rimuoverla per presunte frodi sui mutui. Lo riferisce NPR.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "NPR",
+     "p": "US",
+     "c": "Washington",
+     "u": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-14T07:02-05:00"
+    },
+    {
+     "n": "NPR",
+     "p": "US",
+     "c": "Washington",
+     "u": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-14T04:03-05:00"
+    }
+   ],
+   "data": "14 dic",
+   "ora": "20:29",
+   "uscita": "sera"
+  },
+  {
+   "id": "z7e68ee8a",
+   "sez": "mondo",
+   "titolo": "La Nigeria è il secondo Paese più letale per conflitti dopo l'Ucraina, secondo un rapporto",
+   "orig": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+   "lead": "Secondo un rapporto, la Nigeria è il secondo Paese al mondo per letalità dei conflitti, dopo l'Ucraina. Il rapporto segnala un quadro di violenza diffusa nel Paese africano. Le violenze hanno suscitato preoccupazioni in vista delle presidenziali di gennaio 2027. Lo riferisce BBC News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-14T18:06+00:00"
+    }
+   ],
+   "data": "14 dic",
+   "ora": "20:29",
+   "uscita": "sera"
+  },
+  {
    "id": "za6082fc3",
    "sez": "economia",
    "titolo": "Brasile, il governo esclude l'acquisto del Banco de Brasília da parte di Caixa",
@@ -931,7 +984,7 @@ window.EDIZIONI["2026-12-14-sera"] = {
   },
   {
    "id": "z97e2b62e",
-   "sez": "mondo",
+   "sez": "prima",
    "titolo": "Spd, dibattito sulla futura leadership bicipite dopo la candidatura di Schwesig",
    "orig": "SPD: Hubertus Heil löst wenig Fantasie aus. Muss er auch nicht",
    "lead": "Nel Partito Socialdemocratico tedesco si apre il confronto sulla composizione della futura co-presidenza dopo la candidatura della governatrice Manuela Schwesig alla guida del partito. Il dibattito interno valuta figure d'esperienza come Hubertus Heil per affiancare Schwesig, nel tentativo di bilanciare la dirigenza ed evitare ulteriori divisioni prima della riorganizzazione prevista a gennaio.",
@@ -976,7 +1029,9 @@ window.EDIZIONI["2026-12-14-sera"] = {
    ],
    "data": "14 dic",
    "ora": "20:12",
-   "uscita": "sera"
+   "uscita": "sera",
+   "sez_prima": "mondo",
+   "riempimento": true
   },
   {
    "id": "ze9b3a383",
@@ -1282,28 +1337,6 @@ window.EDIZIONI["2026-12-14-sera"] = {
      "angolo": "",
      "atlas": "Guinea",
      "t": "2026-12-14T14:42+00:00"
-    }
-   ],
-   "data": "14 dic",
-   "ora": "20:12",
-   "uscita": "sera"
-  },
-  {
-   "id": "z3b3af766",
-   "sez": "mondo",
-   "titolo": "Giappone, 'tempesta' è il kanji simbolo dell'anno",
-   "orig": "Japanese choose 'storm' as nation's word of the year",
-   "lead": "I cittadini giapponesi hanno scelto la parola \"arashi\", che significa tempesta, come termine più rappresentativo dell'anno trascorso. Il vocabolo è stato selezionato perché riflette fedelmente il clima emotivo e sociale della nazione dopo mesi segnati da profonde turbolenze e da frequenti eventi meteorologici particolarmente distruttivi. Lo riferisce BBC News.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "BBC News",
-     "p": "UK",
-     "c": "Londra",
-     "u": "https://www.bbc.co.uk/news/articles/cw7823kyn30xo",
-     "angolo": "",
-     "atlas": "United Kingdom",
-     "t": "2026-12-14T17:17+00:00"
     }
    ],
    "data": "14 dic",
@@ -1763,7 +1796,7 @@ window.EDIZIONI["2026-12-14-sera"] = {
   },
   {
    "id": "z10616aae",
-   "sez": "mondo",
+   "sez": "prima",
    "titolo": "L'Unione Europea sanziona hacker iraniani per attacchi ai supermercati francesi",
    "orig": "EU imposes new sanctions on Iran citing supermarket hacks",
    "lead": "L'Unione Europea ha annunciato nuove sanzioni contro l'unità cibernetica offensiva dei Guardiani della Rivoluzione iraniana, nota come Shahid Kaveh, e tre suoi funzionari. Secondo Bruxelles, il gruppo è responsabile di una serie di attacchi informatici sferrati contro catene di supermercati francesi. Le incursioni digitali hanno causato l'innalzamento delle temperature di frigoriferi e congelatori, costringendo i punti vendita a gettare grandi quantità di generi alimentari deperibili, oltre ad aver innescato alcuni principi d'incendio. Le misure restrittive puntano a colpire le attività ostili condotte nello spazio virtuale europeo.",
@@ -1792,7 +1825,9 @@ window.EDIZIONI["2026-12-14-sera"] = {
    ],
    "data": "14 dic",
    "ora": "20:04",
-   "uscita": "sera"
+   "uscita": "sera",
+   "sez_prima": "mondo",
+   "riempimento": true
   },
   {
    "id": "z2fc36784",
@@ -2055,6 +2090,24 @@ window.EDIZIONI["2026-12-14-sera"] = {
      "angolo": "",
      "atlas": "Ghana",
      "t": "2026-12-14T18:09+00:00"
+    },
+    {
+     "n": "ORF",
+     "p": "XX",
+     "c": "Vienna",
+     "u": "https://orf.at/stories/3451019/",
+     "angolo": "",
+     "atlas": "Austria",
+     "t": "2026-12-14T14:35+01:00"
+    },
+    {
+     "n": "Süddeutsche Zeitung",
+     "p": "DE",
+     "c": "Monaco",
+     "u": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-waffenruhe-weihnachten-li.3585810",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-14T13:43+00:00"
     }
    ],
    "data": "14 dic",
@@ -2234,6 +2287,15 @@ window.EDIZIONI["2026-12-14-sera"] = {
      "u": "https://www.ilmessaggero.it/sport/formula1/vasseur_dimesso_ecclestone_leclerc_hamilton_volevano_farlo_fuori_ferrari_cosa_ha_detto-9951093.html",
      "angolo": "",
      "atlas": "Italy"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/sports/2026/12/14/fred-vasseur-resigns-as-ferrari-formula-one-team-principal",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-14T10:53+00:00"
     }
    ],
    "data": "14 dic",
@@ -2442,30 +2504,6 @@ window.EDIZIONI["2026-12-14-sera"] = {
      "angolo": "",
      "atlas": "Italy",
      "t": "2026-12-14T16:53+00:00"
-    }
-   ],
-   "data": "14 dic",
-   "ora": "20:04",
-   "uscita": "sera"
-  },
-  {
-   "id": "z83e8dd6e",
-   "sez": "salute",
-   "titolo": "I commercianti di kratom a Praga protestano contro il piano di divieto",
-   "orig": "Kratom sellers criticise planned ban, warning it will fuel black market",
-   "lead": "Nella Repubblica Ceca i commercianti e i distributori di kratom hanno contestato la decisione del governo di introdurre un divieto totale sulla vendita di questa sostanza naturale di origine asiatica. Gli operatori del settore avvertono che una misura proibizionistica non fermerà il consumo tra i cittadini, ma finirà per alimentare rapidamente il mercato nero illegale, privando i prodotti di ogni forma di controllo qualitativo e sanitario. I venditori chiedono invece alle autorità di adottare un modello basato sulla regolamentazione trasparente e sui limiti di età per l'acquisto. Lo riferisce Radio Prague International.",
-   "more": [
-    "Il kratom è una pianta originaria del sud-est asiatico le cui foglie possiedono proprietà stimolanti o sedative a seconda del dosaggio. In diversi Paesi europei il dibattito sulla sua classificazione è aperto, oscillando tra la richiesta di bandire la sostanza per i potenziali rischi di dipendenza e la proposta di regolarne rigidamente la composizione e la vendita."
-   ],
-   "fonti": [
-    {
-     "n": "Radio Prague International",
-     "p": "XX",
-     "c": "Praga",
-     "u": "https://english.radio.cz/kratom-sellers-criticise-planned-ban-warning-it-will-fuel-black-market-8905259",
-     "angolo": "",
-     "atlas": "Czechia",
-     "t": "2026-12-14T18:09+01:00"
     }
    ],
    "data": "14 dic",
@@ -3127,6 +3165,15 @@ window.EDIZIONI["2026-12-14-sera"] = {
      "angolo": "",
      "atlas": "Italy",
      "t": "2026-12-14T17:57+00:00"
+    },
+    {
+     "n": "Orizzonte Scuola",
+     "p": "IT",
+     "c": "Italia",
+     "u": "https://www.orizzontescuola.it/concorso-docenti-infanzia-e-primaria-2027-aperto-ai-laureati-in-scienze-della-formazione-primaria-non-servono-tre-anni-di-servizio-pillole-di-question-time/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-14T15:45+00:00"
     }
    ],
    "data": "14 dic",
@@ -5310,29 +5357,6 @@ window.EDIZIONI["2026-12-14-sera"] = {
    "uscita": "17"
   },
   {
-   "id": "ze9b1a09c",
-   "sez": "adolescenti",
-   "titolo": "Concorso docenti 2027 infanzia e primaria: aperto ai laureati in Scienze della formazione primaria",
-   "orig": "Concorso docenti infanzia e primaria 2027 aperto ai laureati in Scienze della formazione primaria: non servono tre anni di servizio. Pillole di Question Time",
-   "lead": "Il concorso per docenti della scuola dell'infanzia e primaria previsto per il 2027 sarà aperto ai laureati in Scienze della formazione primaria, senza che servano tre anni di servizio. Lo hanno chiarito Andrea Carlino, conduttore, e Chiara Cozzetto, della segreteria nazionale del sindacato Anief, nel Question Time del 12 dicembre 2026 su Orizzonte Scuola. Nel programma sono stati approfonditi i requisiti di accesso, la compilazione della domanda di partecipazione e la valutazione dei titoli. Lo riferisce Orizzonte Scuola.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "Orizzonte Scuola",
-     "p": "IT",
-     "c": "Italia",
-     "u": "https://www.orizzontescuola.it/concorso-docenti-infanzia-e-primaria-2027-aperto-ai-laureati-in-scienze-della-formazione-primaria-non-servono-tre-anni-di-servizio-pillole-di-question-time/",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-14T15:45+00:00"
-    }
-   ],
-   "data": "14 dic",
-   "ora": "17:04",
-   "uscita": "17",
-   "sub": "scuola"
-  },
-  {
    "id": "ze9cff375",
    "sez": "musica",
    "titolo": "Rosalía, il concerto di «Lux» in streaming dal 25 dicembre",
@@ -5747,7 +5771,7 @@ window.EDIZIONI["2026-12-14-sera"] = {
   },
   {
    "id": "z4df04761",
-   "sez": "italia",
+   "sez": "prima",
    "titolo": "Mattarella: divario insostenibile tra poveri e ricchi, richiama l'ancien régime",
    "orig": "Mattarella: 'Divario insostenibile tra poveri e ricchi, ricorda 'ancien regime''",
    "lead": "Il presidente della Repubblica Sergio Mattarella ha parlato di un divario insostenibile tra poveri e ricchi, che ricorda l'ancien régime, il sistema sociale precedente alla Rivoluzione francese. Secondo l'ANSA, il capo dello Stato ha aggiunto che la capacità di scrivere le regole insieme oggi si è appannata, e che l'equilibrio tra i poteri istituzionali distingue la democrazia dalla prevaricazione. Le fonti disponibili non indicano la sede né l'occasione in cui le parole sono state pronunciate. Il discorso richiama dunque sia il tema delle disuguaglianze economiche, sia quello del rapporto tra le istituzioni. Lo riferisce ANSA.",
@@ -5776,7 +5800,9 @@ window.EDIZIONI["2026-12-14-sera"] = {
    ],
    "data": "14 dic",
    "ora": "17:04",
-   "uscita": "17"
+   "uscita": "17",
+   "sez_prima": "italia",
+   "riempimento": true
   },
   {
    "id": "zd84d8203",
@@ -6871,37 +6897,6 @@ window.EDIZIONI["2026-12-14-sera"] = {
    "uscita": "17"
   },
   {
-   "id": "za3c65266",
-   "sez": "mondo",
-   "titolo": "Russia annuncia una tregua in Ucraina anche per Natale",
-   "orig": "Russland kündigt Waffenruhe auch über Weihnachten an",
-   "lead": "Il Ministero della Difesa russo ha annunciato una tregua nella guerra in Ucraina durante le festività natalizie, il 24 e 25 dicembre. L'annuncio è stato diffuso da Mosca e riportato da più testate europee, tra cui l'ORF e la Süddeutsche Zeitung.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "ORF",
-     "p": "XX",
-     "c": "Vienna",
-     "u": "https://orf.at/stories/3451019/",
-     "angolo": "",
-     "atlas": "Austria",
-     "t": "2026-12-14T14:35+01:00"
-    },
-    {
-     "n": "Süddeutsche Zeitung",
-     "p": "DE",
-     "c": "Monaco",
-     "u": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-waffenruhe-weihnachten-li.3585810",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-14T13:43+00:00"
-    }
-   ],
-   "data": "14 dic",
-   "ora": "17:04",
-   "uscita": "17"
-  },
-  {
    "id": "z2efd15af",
    "sez": "mondo",
    "titolo": "Burundi, El Niño minaccia oltre due milioni di bambini",
@@ -6957,6 +6952,15 @@ window.EDIZIONI["2026-12-14-sera"] = {
      "angolo": "",
      "atlas": "Czechia",
      "t": "2026-12-14T13:42+01:00"
+    },
+    {
+     "n": "Radio Prague International",
+     "p": "XX",
+     "c": "Praga",
+     "u": "https://english.radio.cz/kratom-sellers-criticise-planned-ban-warning-it-will-fuel-black-market-8905259",
+     "angolo": "",
+     "atlas": "Czechia",
+     "t": "2026-12-14T18:09+01:00"
     }
    ],
    "data": "14 dic",
@@ -7039,30 +7043,6 @@ window.EDIZIONI["2026-12-14-sera"] = {
    "uscita": "13",
    "sez_prima": "italia",
    "riempimento": true
-  },
-  {
-   "id": "z35f48aa8",
-   "sez": "sport",
-   "titolo": "Fred Vasseur lascia la guida della Ferrari in Formula 1",
-   "orig": "Fred Vasseur resigns as Ferrari Formula One team principal",
-   "lead": "Fred Vasseur si è dimesso da team principal della Ferrari in Formula 1. La scuderia di Maranello ha chiuso il 2026 al secondo posto nel campionato costruttori, a quasi 200 punti dalla Mercedes. Il testo disponibile non indica le ragioni delle dimissioni né chi prenderà il suo posto. Il piazzamento nella classifica costruttori è l’unico elemento fornito dalla fonte per inquadrare l’addio. La notizia riguarda il vertice sportivo della squadra più titolata della storia della Formula 1. Lo riferisce Al Jazeera.",
-   "more": [
-    "Il francese Frédéric Vasseur guidava la Ferrari dal 2023, quando sostituì Mattia Binotto. La scuderia di Maranello non vince il titolo costruttori dal 2008 e quello piloti dal 2007, con Kimi Räikkönen. Il team principal coordina la strategia sportiva e tecnica della squadra e risponde ai vertici dell’azienda."
-   ],
-   "fonti": [
-    {
-     "n": "Al Jazeera",
-     "p": "QA",
-     "c": "Doha",
-     "u": "https://www.aljazeera.com/sports/2026/12/14/fred-vasseur-resigns-as-ferrari-formula-one-team-principal",
-     "angolo": "",
-     "atlas": "Qatar",
-     "t": "2026-12-14T10:53+00:00"
-    }
-   ],
-   "data": "14 dic",
-   "ora": "12:36",
-   "uscita": "13"
   },
   {
    "id": "zd926fca5",
@@ -7812,6 +7792,15 @@ window.EDIZIONI["2026-12-14-sera"] = {
      "angolo": "",
      "atlas": "Japan",
      "t": "2026-12-14T10:00+00:00"
+    },
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/cw7823kyn30xo",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-14T17:17+00:00"
     }
    ],
    "data": "14 dic",
@@ -9407,7 +9396,6 @@ window.EDIZIONI["2026-12-14-sera"] = {
   "zcb53720e": "L'apertura della prima indagine ufficiale sulle falle di sicurezza del 7 ottobre.",
   "z8f5d4950": "Il Guardian presenta l’episodio come il primo attacco noto di questo tipo contro la Gran Bretagna; la Deutsche Welle lo lega al G20 e a precedenti attacchi in Polonia.",
   "z0f23a1a0": "L’ANSA mette in evidenza il resort di Castelvetrano posto sotto sigillo; Rai News l’entità complessiva dei beni sequestrati.",
-  "z35f48aa8": "Al Jazeera ricorda il secondo posto della Ferrari nel mondiale costruttori 2026, a quasi 200 punti dalla Mercedes.",
   "zd926fca5": "Al Jazeera mette in evidenza il lavoro degli ingegneri, che smontano macchinari danneggiati a al-Shifa per tenere in funzione le attrezzature essenziali.",
   "zf7b638bf": "Al Jazeera descrive i 54 accordi in 18 Paesi come una strategia delle aziende israeliane per aggirare boicottaggi e sanzioni.",
   "z2bc04ebe": "Mimi Mefo Info presenta la riunione di Maroua come una chiamata alla mobilitazione su sicurezza, economia ed elezioni; Actu Cameroun racconta la morte di due militanti in viaggio.",
@@ -9506,7 +9494,6 @@ window.EDIZIONI["2026-12-14-sera"] = {
   "z1f58374d": "RNZ evidenzia che non è chiaro se qualche paziente sia rimasto escluso del tutto dal voto.",
   "z2102ed3c": "Keep Talking Greece riporta orari e durata dello sciopero deciso dal sindacato dei tassisti dell'Attica.",
   "z496cd6d4": "The Straits Times evidenzia la divisione tra chi spera nel recupero della coalizione e chi ritiene inevitabili nuove elezioni.",
-  "ze9b1a09c": "Orizzonte Scuola evidenzia che per i laureati in Scienze della formazione primaria non è richiesto il triennio di servizio.",
   "ze9cff375": "Rolling Stone Italia presenta lo streaming come un'occasione per chi ha visto il concerto solo in parte e per chi non c'era.",
   "zfb2132ac": "Al Jazeera e Naharnet descrivono il blocco degli ingressi della banca centrale e la risposta dell'istituto ai manifestanti.",
   "z72183816": "Repubblica e Il Messaggero evidenziano il coinvolgimento del numero due romano di Futuro Nazionale nell'inchiesta.",
@@ -9551,7 +9538,6 @@ window.EDIZIONI["2026-12-14-sera"] = {
   "z1e2c9db6": "El Mundo dà spazio alla posizione della dirigenza popolare spagnola su Venezuela e sanzioni europee.",
   "zc4fd46ca": "Lefaso.net dà voce al passeggero bloccato e alla richiesta di intervento dei governi di origine.",
   "zdd4e3ec4": "La Nouvelle Tribune presenta il dato come parte della strategia di finanziamento del bilancio beninese.",
-  "za3c65266": "ORF riporta l'annuncio russo in forma essenziale, senza ulteriori commenti.",
   "z2efd15af": "UN News richiama l'attenzione sull'impatto di El Niño sull'infanzia in Burundi.",
   "z5d8492e6": "Radio Prague International riporta il progetto governativo con attenzione alla sua entrata in vigore nel 2027.",
   "z10616aae": "L'imposizione di sanzioni europee contro hacker iraniani per attacchi alla grande distribuzione.",
@@ -9566,7 +9552,6 @@ window.EDIZIONI["2026-12-14-sera"] = {
   "z42a720a4": "L'annuncio dell'adattamento animato televisivo per il manga Spring Storm and Monster.",
   "z6f6bbbd0": "Gli ottant'anni dell'UNICEF e l'appello per la tutela dei bambini nelle crisi globali.",
   "zdf5cc845": "Le particolarità naturali della spiaggia di Gulpiyuri e il successo vinicolo nelle Langhe.",
-  "z83e8dd6e": "Le critiche dei commercianti al piano di vietare la vendita di kratom a Praga.",
   "zd90849f0": "La bocciatura da parte di esperti dei test Hiv obbligatori a Nauru.",
   "zd08cca71": "Le dichiarazioni del ministro Valditara sul gradimento delle imprese per la riforma 4+2.",
   "za0acd9e5": "La pubblicazione dei piani regionali per il dimensionamento scolastico del 2027/2028.",
@@ -9682,7 +9667,6 @@ window.EDIZIONI["2026-12-14-sera"] = {
   "z2f6d74f5": "I quotidiani francesi mettono in rilievo lo scontro interno alla maggioranza e l'accelerazione della corsa all'Eliseo.",
   "z48742582": "Le testate del principato descrivono il cronoprogramma governativo per l'accesso universale alle prestazioni sanitarie.",
   "zceb14c13": "I portali d'informazione guineani seguono l'organizzazione logistica della consultazione elettorale a pochi giorni dal voto.",
-  "z3b3af766": "L'emittente britannica analizza il legame tra il termine scelto dal pubblico e le recenti difficoltà socioeconomiche e climatiche nipponiche.",
   "zb0e46739": "Il reportage della BBC documenta il deterioramento delle relazioni tra il governo di Lusaka, la società civile e l'opposizione.",
   "z3ab61165": "L'emittente evidenzia lo shock istituzionale per il coinvolgimento diretto di figure chiave dell'anticorruzione londinese.",
   "zef621ad7": "La stampa lituana illustra le fratture personali e politiche che scuotono la leadership dissidente bielorussa a Bruxelles.",
@@ -9700,7 +9684,9 @@ window.EDIZIONI["2026-12-14-sera"] = {
   "z646a8184": "L'edizione vaticana valorizza i riferimenti mistici e teologici formulati dal Pontefice davanti al pubblico dell'Aula Paolo VI.",
   "z3bd18724": "La testata vaticana approfondisce le conclusioni del simposio culturale curato dal cardinale de Mendonça.",
   "z64025642": "Il canale isolano mette in luce il monito delle istituzioni locali a mantenere l'uguaglianza tra le diverse comunità dell'arcipelago.",
-  "za3a8852d": "L'articolo analizza con spirito critico la presunta decifrazione tecnologica a confronto con la comunità storica dei radioamatori."
+  "za3a8852d": "L'articolo analizza con spirito critico la presunta decifrazione tecnologica a confronto con la comunità storica dei radioamatori.",
+  "z1f53525a": "NPR privilegia il taglio politico-istituzionale, collegando il vertice G20 alle polemiche sulla rimozione di Lisa Cook.",
+  "z7e68ee8a": "BBC News inquadra la questione come dato globale sulla violenza, legandola alle elezioni presidenziali del 2027."
  },
  "contesti": {
   "z2bc04ebe": "Secondo Actu Cameroun, Gabriel Haya e un altro militante del Mrc, indicato come M. Lagassou, sono morti mentre si recavano sulla strada di Maroua al tribunale amministrativo, per difendere i propri dossier in vista delle elezioni municipali del 7 febbraio 2027. Mimi Mefo Info riferisce che la riunione semestrale dei comitati regionali di sicurezza ha messo al centro sicurezza, economia ed elezioni.",
@@ -9718,7 +9704,9 @@ window.EDIZIONI["2026-12-14-sera"] = {
   "z10616aae": "Negli ultimi mesi l'Unione Europea e l'intelligence francese hanno intensificato le indagini su una serie di sabotaggi digitali mirati ai sistemi di refrigerazione della grande distribuzione in Francia. Le perizie tecniche hanno ricondotto le intrusioni al gruppo Shahid Kaveh, braccio cibernetico dei Pasdaran già segnalato da analisti internazionali. Di fronte al rischio crescente per le infrastrutture critiche e la sicurezza alimentare, Bruxelles ha coordinato la risposta diplomatica e predisposto il regime sanzionatorio.",
   "z77280ed4": "Nelle elezioni comunali di novembre a Los Angeles, Nithya Raman aveva ribaltato i pronostici sconfiggendo la sindaca uscente in una competizione interna al fronte democratico. La vittoria ha aperto una nuova fase politica per la città, culminata nella cerimonia di insediamento e nella definizione delle priorità programmatiche per fronteggiare l'emergenza abitativa e sociale.",
   "z065c8d27": "I parlamenti statali di Louisiana e Texas avevano approvato leggi per rendere obbligatoria la presenza dei Dieci Comandamenti nelle scuole pubbliche. Diversi comitati civici e organizzazioni per i diritti costituzionali avevano promosso ricorsi d'urgenza davanti ai tribunali federali, fino a sollecitare l'intervento definitivo della Corte Suprema per bloccare le normative statali.",
-  "za16a25a0": "Negli ultimi anni CNews ha subito diversi richiami e multe da parte dell'organismo di vigilanza dei media francesi per dichiarazioni pronunciate dai suoi commentatori. L'emittente conservatrice ha più volte contestato le decisioni dell'Arcom, difendendo la libertà di espressione e ricorrendo agli organi della giustizia amministrativa per opporsi alle sanzioni pecuniarie."
+  "za16a25a0": "Negli ultimi anni CNews ha subito diversi richiami e multe da parte dell'organismo di vigilanza dei media francesi per dichiarazioni pronunciate dai suoi commentatori. L'emittente conservatrice ha più volte contestato le decisioni dell'Arcom, difendendo la libertà di espressione e ricorrendo agli organi della giustizia amministrativa per opporsi alle sanzioni pecuniarie.",
+  "z97e2b62e": "Nei giorni scorsi la governatrice del Meclemburgo-Pomerania Anteriore, Manuela Schwesig, ha candidato se stessa alla guida della Spd. Da allora il partito discute su come comporre la futura co-presidenza: tra le figure d'esperienza valutate per affiancarla c'è Hubertus Heil. L'obiettivo è bilanciare la dirigenza ed evitare nuove divisioni in vista della riorganizzazione prevista a gennaio.",
+  "z4df04761": "Il presidente della Repubblica Sergio Mattarella ha parlato di un divario insostenibile tra poveri e ricchi, paragonandolo all'ancien régime, l'ordine sociale precedente alla Rivoluzione francese. Secondo l'ANSA ha aggiunto che la capacità di scrivere le regole insieme si è appannata e che l'equilibrio tra i poteri distingue la democrazia dalla prevaricazione. Le fonti non precisano sede e occasione dell'intervento."
  },
  "cronologie": {
   "zcb53720e": [
@@ -9887,6 +9875,34 @@ window.EDIZIONI["2026-12-14-sera"] = {
    [
     "14 dicembre 2026",
     "L'Arcom infligge 650.000 euro di sanzioni a CNews, che annuncia ricorso al Consiglio di Stato."
+   ]
+  ],
+  "z97e2b62e": [
+   [
+    "Giorni scorsi",
+    "Manuela Schwesig si candida alla guida della Spd"
+   ],
+   [
+    "Dopo la candidatura",
+    "Si apre il confronto interno sulla co-presidenza, con Hubertus Heil tra i nomi valutati"
+   ],
+   [
+    "Gennaio",
+    "Prevista la riorganizzazione della dirigenza del partito"
+   ]
+  ],
+  "z4df04761": [
+   [
+    "Oggi",
+    "Mattarella denuncia un divario insostenibile tra poveri e ricchi, richiamando l'ancien régime"
+   ],
+   [
+    "Oggi",
+    "Il capo dello Stato osserva che la capacità di scrivere le regole insieme si è appannata"
+   ],
+   [
+    "Oggi",
+    "Sottolinea che l'equilibrio tra i poteri distingue la democrazia dalla prevaricazione"
    ]
   ]
  },
@@ -10128,6 +10144,65 @@ window.EDIZIONI["2026-12-14-sera"] = {
     }
    ],
    "divergono": "Le testate divergono soprattutto sull'enfasi e sulle interpretazioni dell'addio. ANSA traccia un consuntivo fortemente critico del quadriennio di Vasseur, enfatizzando il richiamo di John Elkann sui risultati mancati e parlando persino di una monoposto scivolata al quarto posto senza successi, mentre ABC News Australia e The Guardian ricordano il secondo posto nel campionato costruttori. Sulle cause della rottura, The Guardian e ABC News Australia ricostruiscono i duelli interni tra Leclerc e Hamilton; Il Messaggero – Sport si spinge oltre riportando la tesi di Bernie Ecclestone, secondo cui i piloti avrebbero manovrato per esautorare Vasseur. Infine, sul futuro, The Guardian approfondisce i vincoli di Horner e Stella, mentre ANSA e Il Messaggero danno risalto a candidature italiane come Rivola e Coletta."
+  },
+  "z97e2b62e": {
+   "voci": [
+    {
+     "n": "Süddeutsche Zeitung",
+     "c": "Monaco",
+     "p": "DE",
+     "t": "È un commento: sostiene che la Spd dovrebbe scegliere il futuro co-presidente accanto a Schwesig con criteri razionali, non illusioni. Cita i nomi Bovenschulte, Pistorius e Jung, e dice che Schwesig, data per certa, vorrebbe un tandem con Heil, ma c'è «resistenza».",
+     "b": "a"
+    },
+    {
+     "n": "Der Standard",
+     "c": "Vienna",
+     "p": "XX",
+     "t": "Il testo fornito non riguarda la Spd: è un commento sulla ministra austriaca dell'Integrazione Claudia Bauer, che ha scritto «paese cristiano» su X e chiede un divieto dell'islam politico. Non è pertinente alla notizia; il resto è un avviso sui cookie.",
+     "b": "a"
+    },
+    {
+     "n": "la Repubblica – Esteri",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Articolo non leggibile: giudizio parziale, basato solo su titolo e occhiello. Presenta Schwesig come candidata alla guida della Spd; l'occhiello dice che potrebbe risollevare il calo di consensi e diventare la rappresentante alla cancelleria per il 2029.",
+     "b": "t"
+    },
+    {
+     "n": "Deutsche Welle",
+     "c": "Bonn",
+     "p": "DE",
+     "t": "Profilo ampio di Schwesig, 52 anni, data per attesa alla co-presidenza a metà gennaio. Riporta sondaggi Spd al 13-14%, il 35,5% ottenuto nel suo Land, la vicenda Nord Stream 2 con ammissione di errori e le tensioni con Merz. Tono prevalentemente informativo, con descrizioni di lei come tenace e «pragmatica».",
+     "b": "a"
+    }
+   ],
+   "divergono": "Le testate si concentrano su aspetti diversi. La Süddeutsche Zeitung, in un commento, pone al centro la scelta del secondo co-presidente e cita nomi alternativi a Heil. La Deutsche Welle racconta invece soprattutto il percorso di Schwesig, il Nord Stream 2, i sondaggi e i rapporti con Merz, senza elencare i candidati. Repubblica, nel solo occhiello disponibile, parla di candidatura alla cancelleria per il 2029, aspetto che non compare nei testi di Süddeutsche e Deutsche Welle. Der Standard non tratta la notizia."
+  },
+  "z88913b3c": {
+   "voci": [
+    {
+     "n": "The Irrawaddy",
+     "c": "Yangon (in esilio)",
+     "p": "XX",
+     "t": "Il testo fornito non riguarda il Manchester City: sono frammenti di articoli sul capo della giunta del Myanmar Min Aung Hlaing, su corruzione, sconfitte militari e arresti. Non è pertinente alla notizia.",
+     "b": "a"
+    },
+    {
+     "n": "The Guardian",
+     "c": "Londra",
+     "p": "UK",
+     "t": "Riporta l'inizio dell'udienza a Londra e la fiducia dell'avvocato di City David Pannick («sono sempre fiducioso»). Indica più di 100 capi di accusa, una decisione attesa il mese prossimo e le parole di Maresca, che non vuole sprecare energie sull'esito. Tono informativo, con molto spazio al campo.",
+     "b": "a"
+    },
+    {
+     "n": "South China Morning Post – Sport",
+     "c": "Hong Kong",
+     "p": "XX",
+     "t": "Informa dell'apertura dell'appello contro il verdetto di colpevolezza su oltre 100 capi. Riferisce che la commissione ha rilevato accordi «fittizi» per gonfiare ricavi e ridurre costi per oltre 900 milioni di sterline in nove stagioni. Decisione attesa a inizio anno prossimo; tono informativo.",
+     "b": "a"
+    }
+   ],
+   "divergono": "The Guardian e South China Morning Post – Sport indicano tempi diversi per la decisione: «il mese prossimo» per il primo, «inizio anno prossimo» per il secondo. Il Guardian dà spazio alla fiducia di Pannick e alle dichiarazioni di Maresca sui risultati della squadra; il South China Morning Post – Sport dettaglia invece le accuse, con la cifra di oltre 900 milioni di sterline e la proprietà degli Emirati. The Irrawaddy non tratta la notizia."
   }
  },
  "luoghi": {
@@ -10147,13 +10222,6 @@ window.EDIZIONI["2026-12-14-sera"] = {
   },
   "z0f23a1a0": {
    "n": "Castelvetrano",
-   "p": [
-    "Italy"
-   ],
-   "pt": []
-  },
-  "z35f48aa8": {
-   "n": "Maranello",
    "p": [
     "Italy"
    ],
@@ -10805,13 +10873,6 @@ window.EDIZIONI["2026-12-14-sera"] = {
    ],
    "pt": []
   },
-  "ze9b1a09c": {
-   "n": "Italia",
-   "p": [
-    "Italy"
-   ],
-   "pt": []
-  },
   "ze9cff375": {
    "n": "Miami",
    "p": [
@@ -11120,13 +11181,6 @@ window.EDIZIONI["2026-12-14-sera"] = {
    ],
    "pt": []
   },
-  "za3c65266": {
-   "n": "Ucraina",
-   "p": [
-    "Ukraine"
-   ],
-   "pt": []
-  },
   "z2efd15af": {
    "n": "Burundi",
    "p": [
@@ -11230,13 +11284,6 @@ window.EDIZIONI["2026-12-14-sera"] = {
    "p": [
     "Spain",
     "Italy"
-   ],
-   "pt": []
-  },
-  "z83e8dd6e": {
-   "n": "Praga",
-   "p": [
-    "Czechia"
    ],
    "pt": []
   },
@@ -12065,13 +12112,6 @@ window.EDIZIONI["2026-12-14-sera"] = {
    ],
    "pt": []
   },
-  "z3b3af766": {
-   "n": "Tokyo",
-   "p": [
-    "Japan"
-   ],
-   "pt": []
-  },
   "zb0e46739": {
    "n": "Lusaka",
    "p": [
@@ -12200,13 +12240,26 @@ window.EDIZIONI["2026-12-14-sera"] = {
     "Russia"
    ],
    "pt": []
+  },
+  "z1f53525a": {
+   "n": "Florida, Stati Uniti",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z7e68ee8a": {
+   "n": "Nigeria",
+   "p": [
+    "Nigeria"
+   ],
+   "pt": []
   }
  },
  "rilievo": {
   "zcb53720e": 3,
   "z8f5d4950": 3,
   "z0f23a1a0": 2,
-  "z35f48aa8": 2,
   "zd926fca5": 1,
   "zf7b638bf": 1,
   "z2bc04ebe": 1,
@@ -12225,7 +12278,7 @@ window.EDIZIONI["2026-12-14-sera"] = {
   "zcf5ebda6": 2,
   "z4b16c119": 2,
   "zdcce75e3": 1,
-  "z1750e099": 1,
+  "z1750e099": 2,
   "zfb19071c": 2,
   "z78c108dc": 1,
   "z35abd023": 1,
@@ -12305,7 +12358,6 @@ window.EDIZIONI["2026-12-14-sera"] = {
   "z1f58374d": 1,
   "z2102ed3c": 1,
   "z496cd6d4": 2,
-  "ze9b1a09c": 1,
   "ze9cff375": 1,
   "zfb2132ac": 2,
   "z72183816": 2,
@@ -12350,9 +12402,8 @@ window.EDIZIONI["2026-12-14-sera"] = {
   "z1e2c9db6": 1,
   "zc4fd46ca": 1,
   "zdd4e3ec4": 1,
-  "za3c65266": 1,
   "z2efd15af": 1,
-  "z5d8492e6": 1,
+  "z5d8492e6": 2,
   "z10616aae": 2,
   "z2fc8a7b3": 1,
   "z276bf4a9": 3,
@@ -12365,7 +12416,6 @@ window.EDIZIONI["2026-12-14-sera"] = {
   "z42a720a4": 2,
   "z6f6bbbd0": 2,
   "zdf5cc845": 1,
-  "z83e8dd6e": 1,
   "zd90849f0": 1,
   "zd08cca71": 1,
   "za0acd9e5": 1,
@@ -12481,7 +12531,6 @@ window.EDIZIONI["2026-12-14-sera"] = {
   "z2f6d74f5": 1,
   "z48742582": 1,
   "zceb14c13": 1,
-  "z3b3af766": 1,
   "zb0e46739": 1,
   "z3ab61165": 1,
   "zef621ad7": 1,
@@ -12499,7 +12548,9 @@ window.EDIZIONI["2026-12-14-sera"] = {
   "z646a8184": 1,
   "z3bd18724": 1,
   "z64025642": 1,
-  "za3a8852d": 1
+  "za3a8852d": 1,
+  "z1f53525a": 1,
+  "z7e68ee8a": 1
  },
  "video": {},
  "pillole": []
