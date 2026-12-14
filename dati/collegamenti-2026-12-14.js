@@ -1,1 +1,1 @@
-window.COLLEGAMENTI = Object.assign(window.COLLEGAMENTI||{}, {});
+window.COLLEGAMENTI = Object.assign(window.COLLEGAMENTI||{}, {"zc81d9c14":[["2026-12-09","z321ee60f","9 dic","DC Comics Panini: i fumetti in uscita dal 7 al 13 dicembre"],["2026-12-05","z08f5fdb1","5 dic","I fumetti Bonelli in uscita a febbraio 2027"]]});
