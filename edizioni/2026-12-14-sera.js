@@ -2405,39 +2405,6 @@ window.EDIZIONI["2026-12-14-sera"] = {
    "uscita": "13"
   },
   {
-   "id": "z6a3b4d2b",
-   "sez": "mondo",
-   "titolo": "L'Iran attacca di nuovo il Kuwait, colpita anche una petroliera a Hormuz",
-   "orig": "Iran bestookt Koeweit opnieuw, ook tanker in Straat van Hormuz getroffen",
-   "lead": "Le forze armate iraniane hanno compiuto per la terza volta in un mese un attacco aereo contro il Kuwait. Secondo l'Iran è stata colpita una base aerea dove opera l'esercito americano, e l'obiettivo sarebbe stato un centro di comunicazione per il controllo dei droni statunitensi. Non è chiaro se la base di Ali Al Salem sia stata davvero colpita: l'esercito del Kuwait dice solo di aver usato l'artiglieria antiaerea contro droni iraniani. Il sito Trend riferisce inoltre di un quarto incendio su una petroliera nello stretto di Hormuz dopo l'urto con una mina marina.",
-   "more": [
-    "Lo stretto di Hormuz, tra Iran e Oman, è uno dei passaggi marittimi più importanti del mondo per il trasporto di petrolio. Qualsiasi incidente alle navi in quest'area può avere conseguenze sui traffici energetici e sui prezzi, oltre che sulla sicurezza dei Paesi del Golfo."
-   ],
-   "fonti": [
-    {
-     "n": "NOS",
-     "p": "XX",
-     "c": "Hilversum",
-     "u": "https://nos.nl/l/2643772",
-     "angolo": "",
-     "atlas": "Netherlands",
-     "t": "2026-12-14T09:53+01:00"
-    },
-    {
-     "n": "Trend",
-     "p": "XX",
-     "c": "Baku",
-     "u": "https://www.trend.az/iran/4257405.html",
-     "angolo": "",
-     "atlas": "Azerbaijan",
-     "t": "2026-12-14T14:41+04:00"
-    }
-   ],
-   "data": "14 dic",
-   "ora": "12:36",
-   "uscita": "13"
-  },
-  {
    "id": "z6021c921",
    "sez": "mondo",
    "titolo": "Nel 2026 la violenza politica nel mondo cresce del 16% e coinvolge 1,4 miliardi di persone",
@@ -2729,7 +2696,6 @@ window.EDIZIONI["2026-12-14-sera"] = {
   "zb14c81e9": "La testata presenta il rapporto come un ampliamento della ricerca di Galt & Taggart sull'Asia centrale.",
   "zde1ad588": "La testata ospita un'opinione che attribuisce agli studenti, più che all'islam politico, il peso maggiore per i timori del potere.",
   "zb214b7d4": "La testata riporta le parole di Frei sul numero di leggi in arrivo, come risposta al tema dello stallo delle riforme.",
-  "z6a3b4d2b": "Le testate riportano la versione iraniana dell'attacco e le incertezze sull'esito, insieme alle notizie sulle petroliere colpite a Hormuz.",
   "z6021c921": "Le testate lusofone mettono in primo piano l'aumento del 16% e il passaggio del Myanmar in cima alla classifica dei conflitti.",
   "ze80d51c9": "Il Guardian racconta la serata dal lato dello spettacolo e dei titoli più attesi, mentre TVN24 si concentra sul casting di Lady Gaga.",
   "zfffe0007": "VnExpress riporta l'offerta così come formulata dall'agenzia russa per l'export di armi.",
@@ -3320,14 +3286,6 @@ window.EDIZIONI["2026-12-14-sera"] = {
    ],
    "pt": []
   },
-  "z6a3b4d2b": {
-   "n": "Kuwait",
-   "p": [
-    "Kuwait",
-    "Iran"
-   ],
-   "pt": []
-  },
   "z6021c921": {
    "n": "Myanmar",
    "p": [
@@ -3449,7 +3407,6 @@ window.EDIZIONI["2026-12-14-sera"] = {
   "zb14c81e9": 1,
   "zde1ad588": 1,
   "zb214b7d4": 1,
-  "z6a3b4d2b": 2,
   "z6021c921": 2,
   "ze80d51c9": 1,
   "zfffe0007": 1,
