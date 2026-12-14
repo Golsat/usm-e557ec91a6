@@ -295,6 +295,24 @@ window.EDIZIONI["2026-12-14"] = {
      "angolo": "",
      "atlas": "North Korea",
      "t": "2026-12-11T10:12+00:00"
+    },
+    {
+     "n": "Le Monde",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lemonde.fr/international/article/2026/12/14/en-serbie-apres-l-explosion-l-ampleur-des-devastations-sidere-c-etait-comme-une-tempete-orange-avec-des-objets-volants-dans-les-airs_6821501_3210.html",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-14T05:00+01:00"
+    },
+    {
+     "n": "Libération",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.liberation.fr/international/europe/en-serbie-la-stupeur-apres-lexplosion-devastatrice-dune-usine-de-munitions-que-fait-cet-endroit-au-milieu-dune-zone-industrielle-20261213_ENKARLGSZRFYNOI255HHJBQ77A/",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-13T18:34+00:00"
     }
    ],
    "data": "14 dic",
@@ -489,39 +507,6 @@ window.EDIZIONI["2026-12-14"] = {
      "angolo": "",
      "atlas": "Ghana",
      "t": "2026-12-14T06:23+00:00"
-    }
-   ],
-   "data": "14 dic",
-   "ora": "07:39",
-   "uscita": "mattino"
-  },
-  {
-   "id": "z9e2b7dac",
-   "sez": "mondo",
-   "titolo": "Serbia, dopo l'esplosione l'ampiezza dei danni lascia sgomenti",
-   "orig": "En Serbie, après l’explosion, l’ampleur des dévastations sidère : « c’était comme une tempête orange avec des objets volants dans les airs »",
-   "lead": "Dopo le esplosioni che sabato 12 dicembre hanno colpito una fabbrica di esplosivi in Serbia, i residenti raccontano devastazioni impressionanti. Secondo Le Monde, un villaggio a ridosso dello stabilimento è stato spazzato via da una serie di potenti deflagrazioni; un testimone parla di «una tempesta arancione con oggetti volanti nell'aria». Libération precisa che la catastrofe, avvenuta nella notte tra l'11 e il 12 dicembre, ha distrutto gran parte di Baric, vicino a Belgrado, e che gli abitanti, alcuni dei quali hanno vissuto la guerra, cominciano a tornare. L'inchiesta ufficiale esamina tre ipotesi: guasto tecnico, errore umano o sabotaggio.",
-   "more": [
-    "I depositi e le fabbriche di esplosivi sono soggetti a regole severe perché una detonazione può produrre onde d'urto, incendi e proiettili capaci di danneggiare edifici lontani. Dopo incidenti di questo tipo le autorità aprono inchieste per accertare le cause, che possono essere tecniche, umane o dolose, e per valutare danni e responsabilità."
-   ],
-   "fonti": [
-    {
-     "n": "Le Monde",
-     "p": "XX",
-     "c": "Parigi",
-     "u": "https://www.lemonde.fr/international/article/2026/12/14/en-serbie-apres-l-explosion-l-ampleur-des-devastations-sidere-c-etait-comme-une-tempete-orange-avec-des-objets-volants-dans-les-airs_6821501_3210.html",
-     "angolo": "",
-     "atlas": "France",
-     "t": "2026-12-14T05:00+01:00"
-    },
-    {
-     "n": "Libération",
-     "p": "XX",
-     "c": "Parigi",
-     "u": "https://www.liberation.fr/international/europe/en-serbie-la-stupeur-apres-lexplosion-devastatrice-dune-usine-de-munitions-que-fait-cet-endroit-au-milieu-dune-zone-industrielle-20261213_ENKARLGSZRFYNOI255HHJBQ77A/",
-     "angolo": "",
-     "atlas": "France",
-     "t": "2026-12-13T18:34+00:00"
     }
    ],
    "data": "14 dic",
@@ -864,7 +849,7 @@ window.EDIZIONI["2026-12-14"] = {
   },
   {
    "id": "zd1242fb7",
-   "sez": "cultura",
+   "sez": "mondo",
    "titolo": "L'ambasciatore del Bahrein in Giappone racconta i legami tra i due Paesi",
    "orig": "Merchants, Fabric, and Road Trips: Bahraini Ambassador Ahmed Aldoseri on Japan-Bahrain Ties",
    "lead": "Ahmed Aldoseri, ambasciatore del Regno del Bahrein in Giappone, è stato intervistato da Nippon.com a Tokyo. Nel colloquio ha parlato della vita della sua famiglia nella capitale giapponese e dei viaggi compiuti in diverse zone del Paese. L'intervista ripercorre anche la lunga storia che unisce Bahrein e Giappone, con riferimenti ai mercanti e ai tessuti, come indicato nel titolo. Il testo disponibile non fornisce altri dettagli sui contenuti specifici dei rapporti bilaterali. Lo riferisce Nippon.com.",
@@ -1123,7 +1108,7 @@ window.EDIZIONI["2026-12-14"] = {
   },
   {
    "id": "zf596de29",
-   "sez": "cultura",
+   "sez": "mondo",
    "titolo": "Nancy Ip confermata alla guida dell'Università HKUST",
    "orig": "Nancy Ip reappointed as HKUST president",
    "lead": "Il consiglio della Hong Kong University of Science and Technology (HKUST) ha annunciato lunedì la riconferma di Nancy Ip come presidente per altri cinque anni, dal 19 ottobre 2027 al 18 ottobre 2032. Il presidente del consiglio, Harry Shum, ha sottolineato la sua leadership e la visione strategica, ricordando i progressi compiuti dall'ateneo durante il mandato. Ip è la quinta presidente dell'università ed è in carica dal 2022. Lo riferisce RTHK.",
@@ -1660,45 +1645,6 @@ window.EDIZIONI["2026-12-14"] = {
    "uscita": "mattino"
   },
   {
-   "id": "zced7fc8a",
-   "sez": "mondo",
-   "titolo": "Trump indebolito va al G20 in Florida",
-   "orig": "Weakened Trump goes to G20 in Florida",
-   "lead": "Il presidente statunitense Donald Trump ospita questa settimana in Florida il vertice del G20, cercando un successo diplomatico dopo i pesanti risultati delle elezioni di metà mandato. Attesi incontri con il presidente cinese Xi Jinping, ma i progressi su Ucraina, Cina e intelligenza artificiale restano incerti.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "FBC News",
-     "p": "XX",
-     "c": "Suva",
-     "u": "https://www.fbcnews.com.fj/world/weakened-trump-goes-to-g20-in-florida/",
-     "angolo": "",
-     "atlas": "Fiji",
-     "t": "2026-12-14T06:00+00:00"
-    },
-    {
-     "n": "The Globe and Mail",
-     "p": "XX",
-     "c": "Toronto",
-     "u": "https://www.theglobeandmail.com/world/article-trump-florida-g20-trade/",
-     "angolo": "",
-     "atlas": "Canada",
-     "t": "2026-12-13T15:23+00:00"
-    },
-    {
-     "n": "The Kathmandu Post",
-     "p": "XX",
-     "c": "Kathmandu",
-     "u": "https://kathmandupost.com/world/2026/12/14/weakened-trump-goes-to-g20-in-florida-in-search-of-win",
-     "angolo": "",
-     "atlas": "Nepal"
-    }
-   ],
-   "data": "14 dic",
-   "ora": "07:39",
-   "uscita": "mattino"
-  },
-  {
    "id": "zc3acf6fc",
    "sez": "mondo",
    "titolo": "Isole Marianne Settentrionali senza voli diretti da Manila fino a fine anno",
@@ -1812,46 +1758,6 @@ window.EDIZIONI["2026-12-14"] = {
      "angolo": "",
      "atlas": "Cyprus",
      "t": "2026-12-14T07:58+02:00"
-    }
-   ],
-   "data": "14 dic",
-   "ora": "07:39",
-   "uscita": "mattino"
-  },
-  {
-   "id": "z6b656904",
-   "sez": "mondo",
-   "titolo": "Al via il G20 di Miami, un vertice su misura per Trump",
-   "orig": "G20 in Miami - Trumps etwas anderer Gipfel",
-   "lead": "Oggi si apre il G20 nei pressi di Miami, nel resort di golf Doral di Donald Trump. Gli Stati Uniti, padroni di casa, fissano priorità diverse da quelle dei precedenti anfitrioni. Al centro dell'attenzione c'è l'incontro previsto con il presidente cinese Xi Jinping.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "Tagesschau",
-     "p": "DE",
-     "c": "Amburgo",
-     "u": "https://www.tagesschau.de/ausland/amerika/usa-g20-gipfel-100.html",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-14T05:28+01:00"
-    },
-    {
-     "n": "Der Spiegel",
-     "p": "DE",
-     "c": "Amburgo",
-     "u": "https://www.spiegel.de/ausland/g20-treffen-in-trump-resort-in-florida-gipfel-nach-donald-trumps-gusto-a-be42c1fe-93b9-4108-a62c-16b418991ce9#ref=rss",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-14T06:11+01:00"
-    },
-    {
-     "n": "Der Standard",
-     "p": "XX",
-     "c": "Vienna",
-     "u": "https://www.derstandard.at/story/3000000353726/trump-laedt-nur-19-laender-zum-g20-gipfel-ein-sehr-wohl-aber-russland?ref=rss",
-     "angolo": "",
-     "atlas": "Austria",
-     "t": "2026-12-13T17:00+00:00"
     }
    ],
    "data": "14 dic",
@@ -2676,6 +2582,59 @@ window.EDIZIONI["2026-12-14"] = {
      "angolo": "",
      "atlas": "Belize",
      "t": "2026-12-13T20:49+00:00"
+    },
+    {
+     "n": "Tagesschau",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.tagesschau.de/ausland/amerika/usa-g20-gipfel-100.html",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-14T05:28+01:00"
+    },
+    {
+     "n": "Der Spiegel",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.spiegel.de/ausland/g20-treffen-in-trump-resort-in-florida-gipfel-nach-donald-trumps-gusto-a-be42c1fe-93b9-4108-a62c-16b418991ce9#ref=rss",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-14T06:11+01:00"
+    },
+    {
+     "n": "Der Standard",
+     "p": "XX",
+     "c": "Vienna",
+     "u": "https://www.derstandard.at/story/3000000353726/trump-laedt-nur-19-laender-zum-g20-gipfel-ein-sehr-wohl-aber-russland?ref=rss",
+     "angolo": "",
+     "atlas": "Austria",
+     "t": "2026-12-13T17:00+00:00"
+    },
+    {
+     "n": "FBC News",
+     "p": "XX",
+     "c": "Suva",
+     "u": "https://www.fbcnews.com.fj/world/weakened-trump-goes-to-g20-in-florida/",
+     "angolo": "",
+     "atlas": "Fiji",
+     "t": "2026-12-14T06:00+00:00"
+    },
+    {
+     "n": "The Globe and Mail",
+     "p": "XX",
+     "c": "Toronto",
+     "u": "https://www.theglobeandmail.com/world/article-trump-florida-g20-trade/",
+     "angolo": "",
+     "atlas": "Canada",
+     "t": "2026-12-13T15:23+00:00"
+    },
+    {
+     "n": "The Kathmandu Post",
+     "p": "XX",
+     "c": "Kathmandu",
+     "u": "https://kathmandupost.com/world/2026/12/14/weakened-trump-goes-to-g20-in-florida-in-search-of-win",
+     "angolo": "",
+     "atlas": "Nepal"
     }
    ],
    "data": "14 dic",
@@ -2753,7 +2712,6 @@ window.EDIZIONI["2026-12-14"] = {
   "ze423ccce": "I media ucraini sottolineano il legame dello stabilimento con la produzione militare russa, mentre il governatore parla di fiamme domate.",
   "za7387366": "Daily Maverick e Sky News mettono in risalto le parole di Netanyahu dopo la manifestazione, tra arresti e scontri.",
   "z49736e46": "Il Guardian e 3News raccontano un film che accumula riconoscimenti, dalla classifica britannica ai premi dei critici statunitensi.",
-  "z9e2b7dac": "Le Monde e Libération raccontano lo choc degli abitanti e le tre piste dell'inchiesta: guasto, errore umano o sabotaggio.",
   "z0d681a9b": "El País ed El Mundo evidenziano la tensione tra Moncloa e PP, nonostante l'intesa attesa sulle squadre di transizione.",
   "zb67c13c3": "Radio Okapi riporta l'allarme della società civile sulle conseguenze dello sciopero per i pazienti.",
   "z0873476c": "La Cucina Italiana richiama l'attenzione sul maggior consumo di sale durante le feste e sui cibi da limitare con l'ipertensione.",
@@ -2792,11 +2750,9 @@ window.EDIZIONI["2026-12-14"] = {
   "z49bec4ce": "Il Consiglio sottolinea sia la semplificazione sia la tutela dell'obiettivo contro frode, evasione ed elusione.",
   "zaecbefcb": "La BBC mette in evidenza il carattere trasversale dei colloqui e la scadenza della prima parte della revisione.",
   "z48b34a25": "PBS affida la spiegazione a uno scienziato che collega il fenomeno climatico alla sicurezza in montagna.",
-  "zced7fc8a": "FBC News inquadra il vertice come occasione di rilancio per un Trump indebolito dalle sconfitte interne.",
   "zc3acf6fc": "RNZ Pacific si concentra sulle ricadute dei disservizi aeroportuali per i collegamenti nel Pacifico.",
   "zbd7797de": "Il Moscow Times, testata in esilio, riporta l'annuncio del Cremlino citando la fonte TASS.",
   "za4b4f214": "Daily Maverick riprende il lancio Reuters concentrandosi sulla posizione britannica.",
-  "z6b656904": "Tagesschau sottolinea le differenze di priorità rispetto alle presidenze del G20 degli anni passati.",
   "ze3ac6003": "El País ricorda la figura di Maragall con tono commemorativo e biografico.",
   "z7e8a138c": "NPR racconta la vicenda attraverso la storia personale di uno dei detenuti coinvolti.",
   "z7930cc37": "Deutsche Welle privilegia l'appello di Zelensky agli alleati in vista del G20.",
@@ -3263,13 +3219,6 @@ window.EDIZIONI["2026-12-14"] = {
    ],
    "pt": []
   },
-  "z9e2b7dac": {
-   "n": "Baric",
-   "p": [
-    "Serbia"
-   ],
-   "pt": []
-  },
   "z0d681a9b": {
    "n": "Madrid",
    "p": [
@@ -3538,13 +3487,6 @@ window.EDIZIONI["2026-12-14"] = {
    ],
    "pt": []
   },
-  "zced7fc8a": {
-   "n": "Florida",
-   "p": [
-    "United States of America"
-   ],
-   "pt": []
-  },
   "zc3acf6fc": {
    "n": "Saipan",
    "p": [
@@ -3561,13 +3503,6 @@ window.EDIZIONI["2026-12-14"] = {
   },
   "za4b4f214": {
    "n": "Miami",
-   "p": [
-    "United States of America"
-   ],
-   "pt": []
-  },
-  "z6b656904": {
-   "n": "Doral, Miami",
    "p": [
     "United States of America"
    ],
@@ -3672,7 +3607,6 @@ window.EDIZIONI["2026-12-14"] = {
   "ze423ccce": 2,
   "za7387366": 2,
   "z49736e46": 1,
-  "z9e2b7dac": 2,
   "z0d681a9b": 2,
   "zb67c13c3": 1,
   "z0873476c": 1,
@@ -3711,11 +3645,9 @@ window.EDIZIONI["2026-12-14"] = {
   "z49bec4ce": 1,
   "zaecbefcb": 2,
   "z48b34a25": 1,
-  "zced7fc8a": 1,
   "zc3acf6fc": 1,
   "zbd7797de": 1,
   "za4b4f214": 1,
-  "z6b656904": 1,
   "ze3ac6003": 1,
   "z7e8a138c": 2,
   "z7930cc37": 2,
