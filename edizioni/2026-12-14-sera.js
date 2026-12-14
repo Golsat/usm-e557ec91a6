@@ -912,46 +912,6 @@ window.EDIZIONI["2026-12-14-sera"] = {
    "uscita": "sera"
   },
   {
-   "id": "za285fd5a",
-   "sez": "mondo",
-   "titolo": "Ue, nuove sanzioni contro Mosca: mirati funzionari e sport russi",
-   "orig": "Sanktionen gegen Moskau: EU nimmt Sport ins Visier",
-   "lead": "L'Unione Europea ha varato un nuovo pacchetto di sanzioni contro Mosca estendendo le misure restrittive al comparto sportivo e ai suoi dirigenti, mentre la nazionale russa di hockey su ghiaccio è stata esclusa dai Mondiali in Germania. La diplomazia comunitaria chiede anche alla Svizzera di allinearsi al bando sui funzionari sportivi.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "Tagesschau",
-     "p": "DE",
-     "c": "Amburgo",
-     "u": "https://www.tagesschau.de/video/video-1700816.html",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-14T10:54+01:00"
-    },
-    {
-     "n": "NZZ",
-     "p": "XX",
-     "c": "Zurigo",
-     "u": "https://www.nzz.ch/international/sanktionen-gegen-russland-was-die-eu-von-der-schweiz-erwartet-ld.10091456",
-     "angolo": "",
-     "atlas": "Switzerland",
-     "t": "2026-12-14T16:34+00:00"
-    },
-    {
-     "n": "Deutsche Welle",
-     "p": "DE",
-     "c": "Bonn",
-     "u": "https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-14T16:31+00:00"
-    }
-   ],
-   "data": "14 dic",
-   "ora": "20:12",
-   "uscita": "sera"
-  },
-  {
    "id": "z0a57ffee",
    "sez": "mondo",
    "titolo": "Israele, il premier Eisenkot valuta una svolta diplomatica sul dossier iraniano",
@@ -1821,6 +1781,15 @@ window.EDIZIONI["2026-12-14-sera"] = {
      "angolo": "",
      "atlas": "Germany",
      "t": "2026-12-14T14:24+00:00"
+    },
+    {
+     "n": "Consiglio dell'Unione europea",
+     "p": "XX",
+     "c": "Bruxelles",
+     "u": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/cyber-attacks-council-lists-four-iranian-individuals-and-entity-over-recent-hacks-against-france-and-the-eu/",
+     "angolo": "",
+     "atlas": "",
+     "t": "2026-12-14T12:21+01:00"
     }
    ],
    "data": "14 dic",
@@ -4773,6 +4742,33 @@ window.EDIZIONI["2026-12-14-sera"] = {
      "angolo": "",
      "atlas": "Uzbekistan",
      "t": "2026-12-14T12:32+05:00"
+    },
+    {
+     "n": "Tagesschau",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.tagesschau.de/video/video-1700816.html",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-14T10:54+01:00"
+    },
+    {
+     "n": "NZZ",
+     "p": "XX",
+     "c": "Zurigo",
+     "u": "https://www.nzz.ch/international/sanktionen-gegen-russland-was-die-eu-von-der-schweiz-erwartet-ld.10091456",
+     "angolo": "",
+     "atlas": "Switzerland",
+     "t": "2026-12-14T16:34+00:00"
+    },
+    {
+     "n": "Deutsche Welle",
+     "p": "DE",
+     "c": "Bonn",
+     "u": "https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-14T16:31+00:00"
     }
    ],
    "data": "14 dic",
@@ -7808,30 +7804,6 @@ window.EDIZIONI["2026-12-14-sera"] = {
    "uscita": "13"
   },
   {
-   "id": "zfb19071c",
-   "sez": "organizzazioni",
-   "titolo": "Attacchi informatici, il Consiglio Ue sanziona persone ed entità iraniane",
-   "orig": "Cyber-attacks: Council lists four Iranian individuals and entity over recent hacks against France and the EU",
-   "lead": "Il Consiglio dell'Unione europea ha imposto misure restrittive a tre persone e a un'entità responsabili di recenti attacchi informatici di rilievo. Gli attacchi, compiuti contro la filiera alimentare della Francia, sono definiti dal Consiglio come hack recenti contro la Francia e l'Ue. Il titolo ufficiale parla di quattro soggetti iraniani inseriti nell'elenco. Le fonti disponibili non indicano il tipo di sanzioni, i nomi dei destinatari né le date degli attacchi. Lo riferisce Consiglio dell'Unione europea.",
-   "more": [
-    "Il Consiglio dell'Ue riunisce i governi degli Stati membri e può adottare misure restrittive, come il congelamento dei beni e il divieto di ingresso, contro chi è ritenuto responsabile di attacchi informatici. Tali misure fanno parte di un quadro di sanzioni specifico per le attività informatiche malevole."
-   ],
-   "fonti": [
-    {
-     "n": "Consiglio dell'Unione europea",
-     "p": "XX",
-     "c": "Bruxelles",
-     "u": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/cyber-attacks-council-lists-four-iranian-individuals-and-entity-over-recent-hacks-against-france-and-the-eu/",
-     "angolo": "",
-     "atlas": "",
-     "t": "2026-12-14T12:21+01:00"
-    }
-   ],
-   "data": "14 dic",
-   "ora": "12:36",
-   "uscita": "13"
-  },
-  {
    "id": "z78c108dc",
    "sez": "salute",
    "titolo": "Al via l'informazione elettronica sui farmaci: si parte dai vaccini",
@@ -9415,7 +9387,6 @@ window.EDIZIONI["2026-12-14-sera"] = {
   "z4b16c119": "Il Guardian mette in evidenza la rarità del fenomeno e i danni minimi, il Daily Tribune le evacuazioni.",
   "zdcce75e3": "Il Sole 24 Ore evidenzia la crescita del 25% e il ruolo del retail nei volumi di investimento.",
   "z1750e099": "Nippon.com, Japan Times e SoraNews24 collegano il kanji agli eventi dell'anno, tra gruppo idol, sport, economia e maltempo.",
-  "zfb19071c": "Il Consiglio presenta le misure come risposta ad attacchi informatici significativi contro la filiera alimentare francese.",
   "z78c108dc": "L'Ema sottolinea i benefici per i pazienti e il collegamento con la nuova legislazione farmaceutica europea.",
   "z35abd023": "NPR evidenzia sia l'arrivo nei ristoranti sia le domande e le opposizioni che lo accompagnano.",
   "zb1a3b778": "Rai News riporta la richiesta di Tajani e il legame da lui indicato tra sicurezza e ricostruzione di Gaza.",
@@ -9654,7 +9625,6 @@ window.EDIZIONI["2026-12-14-sera"] = {
   "z374b92aa": "La testata congolese mette in risalto gli impegni istituzionali e i piani di sviluppo annunciati dal capo di Stato nel discorso alla Nazione.",
   "zce945b5e": "L'organo vaticano pone l'accento sulla drammatica situazione umanitaria dei profughi e sul rischio di destabilizzazione nell'area di confine.",
   "ze355b04a": "La testata indipendente mediorientale esamina i margini effettivi di discontinuità diplomatica tra la nuova guida politica israeliana e la presidenza siriana.",
-  "za285fd5a": "Il canale tedesco sottolinea l'inedita stretta comunitaria sui vertici dello sport di Mosca all'interno della risposta diplomatica alla Russia.",
   "z0a57ffee": "Il quotidiano newyorkese mette a fuoco le differenze strategiche tra il nuovo esecutivo e la precedente dottrina basata sul solo uso della forza.",
   "z97e2b62e": "Il giornale di Monaco riflette sui criteri di scelta per la dirigenza socialdemocratica, sollecitando pragmatismo politico invece di compromessi di facciata.",
   "ze9b3a383": "La testata argentina segue in tempo reale la missione presidenziale a Miami, evidenziando le trattative per rafforzare l'asse politico con Washington.",
@@ -10341,13 +10311,6 @@ window.EDIZIONI["2026-12-14-sera"] = {
    "n": "Giappone",
    "p": [
     "Japan"
-   ],
-   "pt": []
-  },
-  "zfb19071c": {
-   "n": "Bruxelles",
-   "p": [
-    "Belgium"
    ],
    "pt": []
   },
@@ -12016,14 +11979,6 @@ window.EDIZIONI["2026-12-14-sera"] = {
    ],
    "pt": []
   },
-  "za285fd5a": {
-   "n": "Bruxelles",
-   "p": [
-    "Belgium",
-    "Russia"
-   ],
-   "pt": []
-  },
   "z0a57ffee": {
    "n": "Gerusalemme",
    "p": [
@@ -12279,7 +12234,6 @@ window.EDIZIONI["2026-12-14-sera"] = {
   "z4b16c119": 2,
   "zdcce75e3": 1,
   "z1750e099": 2,
-  "zfb19071c": 2,
   "z78c108dc": 1,
   "z35abd023": 1,
   "zb1a3b778": 1,
@@ -12518,7 +12472,6 @@ window.EDIZIONI["2026-12-14-sera"] = {
   "z374b92aa": 1,
   "zce945b5e": 1,
   "ze355b04a": 1,
-  "za285fd5a": 2,
   "z0a57ffee": 1,
   "z97e2b62e": 2,
   "ze9b3a383": 1,
