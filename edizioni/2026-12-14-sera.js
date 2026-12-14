@@ -46,39 +46,6 @@ window.EDIZIONI["2026-12-14-sera"] = {
    "top": true
   },
   {
-   "id": "z1f53525a",
-   "sez": "mondo",
-   "titolo": "Al via il G20 di Trump in Florida, tra assenze e udienza su Lisa Cook",
-   "orig": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
-   "lead": "Il G20 ospitato dal presidente Donald Trump in Florida si apre lunedì con alcune assenze notevoli. Il principe ereditario saudita non partecipa, il presidente russo Vladimir Putin interverrà solo in collegamento e Trump ha impedito l'accesso al sudafricano Cyril Ramaphosa. I leader dovrebbero discutere di temi come l'intelligenza artificiale. Nello stesso giorno la Casa Bianca tiene un'udienza su Lisa Cook, dopo che Trump ha cercato di licenziarla con l'accusa di frode sui mutui. Lo riferisce NPR.",
-   "more": [
-    "Lisa Cook è componente del consiglio dei governatori della Federal Reserve, la banca centrale statunitense. Il G20 riunisce le maggiori economie del mondo e si tiene ogni anno sotto la presidenza a rotazione di uno dei Paesi membri; quest'anno spetta agli Stati Uniti."
-   ],
-   "fonti": [
-    {
-     "n": "NPR",
-     "p": "US",
-     "c": "Washington",
-     "u": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
-     "angolo": "",
-     "atlas": "United States of America",
-     "t": "2026-12-14T07:02-05:00"
-    },
-    {
-     "n": "NPR",
-     "p": "US",
-     "c": "Washington",
-     "u": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit",
-     "angolo": "",
-     "atlas": "United States of America",
-     "t": "2026-12-14T04:03-05:00"
-    }
-   ],
-   "data": "14 dic",
-   "ora": "17:04",
-   "uscita": "17"
-  },
-  {
    "id": "z2fc36784",
    "sez": "economia",
    "titolo": "AJ Bell colpita da un sospetto attacco informatico",
@@ -5193,7 +5160,6 @@ window.EDIZIONI["2026-12-14-sera"] = {
   "z2c063ccf": "Il Post-Courier informa sulle tempistiche governative della cessione, con attenzione alle priorità riservate alle province.",
   "z03a8b560": "Il Luxembourg Times dà voce alla protesta dei residenti e alle richieste di maggiore repressione.",
   "z91b1e7e9": "Al Jazeera guarda alle sfide che attendono la federazione, ANSA alle parole di Galliani sul mandato di due anni, Rai News al risultato del voto.",
-  "z1f53525a": "NPR mette in evidenza le assenze al vertice e il caso Cook, che si intreccia con l'agenda della giornata alla Casa Bianca.",
   "z2fc36784": "La BBC riporta la dichiarazione dell'azienda, che parla di incidente di sicurezza, e il fatto che stia avvisando i clienti coinvolti.",
   "z4847eedd": "The Guardian evidenzia il carattere sperimentale del test e il rischio che l'H5N1 rappresenta per una specie già minacciata.",
   "z4125e3f9": "Al Jazeera riporta il parere degli analisti, secondo cui l'appoggio dei Verdi non cambierà in modo decisivo la corsa del 2027.",
@@ -6062,13 +6028,6 @@ window.EDIZIONI["2026-12-14-sera"] = {
    ],
    "pt": []
   },
-  "z1f53525a": {
-   "n": "Florida",
-   "p": [
-    "United States of America"
-   ],
-   "pt": []
-  },
   "z2fc36784": {
    "n": "Regno Unito",
    "p": [
@@ -6657,7 +6616,6 @@ window.EDIZIONI["2026-12-14-sera"] = {
   "z2c063ccf": 1,
   "z03a8b560": 1,
   "z91b1e7e9": 3,
-  "z1f53525a": 2,
   "z2fc36784": 1,
   "z4847eedd": 1,
   "z4125e3f9": 1,
