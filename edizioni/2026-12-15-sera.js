@@ -3,6 +3,200 @@ window.EDIZIONI["2026-12-15-sera"] = {
  "tipo": "sera",
  "news": [
   {
+   "id": "z24854043",
+   "sez": "prima",
+   "titolo": "Due cittadini statunitensi condannati a Mosca in due giorni per traffico di droga",
+   "orig": "Two US citizens sentenced in Moscow within two days on drug smuggling charges",
+   "lead": "Il tribunale del distretto Solncevskij di Mosca ha condannato il cittadino statunitense Jonathan Ditmer a sette anni e mezzo di carcere con l'accusa di traffico di droga. Lo ha comunicato l'ufficio stampa dei tribunali della capitale russa. Secondo il titolo, si tratta del secondo cittadino americano condannato a Mosca per reati di droga nel giro di due giorni. Le altre voci raccolte riguardano casi diversi di condanne in altri Paesi e non sono collegate a questa vicenda. Lo riferisce Meduza.",
+   "more": [
+    "Negli ultimi anni diversi cittadini statunitensi sono stati arrestati e condannati in Russia, in un contesto di forti tensioni tra Mosca e Washington. Le pene per traffico di stupefacenti in Russia sono severe e possono arrivare a lunghi periodi di detenzione."
+   ],
+   "fonti": [
+    {
+     "n": "Meduza",
+     "p": "XX",
+     "c": "Riga (in esilio)",
+     "u": "https://meduza.io/en/news/2026/12/15/two-us-citizens-sentenced-in-moscow-within-two-days-on-drug-smuggling-charges",
+     "angolo": "",
+     "atlas": "Russia",
+     "t": "2026-12-15T16:34+03:00"
+    },
+    {
+     "n": "South China Morning Post",
+     "p": "XX",
+     "c": "Hong Kong",
+     "u": "https://www.scmp.com/news/world/americas/article/3378222/us-ex-missionary-who-sexually-abused-boys-haiti-sentenced-33-years-prison",
+     "angolo": "",
+     "atlas": "China",
+     "t": "2026-12-15T18:05+00:00"
+    },
+    {
+     "n": "Civil.ge",
+     "p": "XX",
+     "c": "Tbilisi",
+     "u": "https://civil.ge/archives/764083",
+     "angolo": "",
+     "atlas": "Georgia",
+     "t": "2026-12-14T14:13+00:00"
+    },
+    {
+     "n": "OC Media",
+     "p": "XX",
+     "c": "Baku",
+     "u": "https://oc-media.org/ivanishvilis-former-associate-sentenced-to-10-years-in-prison-on-espionage-charges/",
+     "angolo": "",
+     "atlas": "Azerbaijan",
+     "t": "2026-12-15T14:51+00:00"
+    },
+    {
+     "n": "Moscow Times",
+     "p": "XX",
+     "c": "Amsterdam (in esilio)",
+     "u": "https://www.themoscowtimes.com/2026/12/15/american-man-jailed-7-5-years-in-russia-for-drug-smuggling-a812527",
+     "angolo": "",
+     "atlas": "Russia",
+     "t": "2026-12-15T11:18+00:00"
+    },
+    {
+     "n": "The Straits Times",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.straitstimes.com/world/europe/russian-court-jails-us-citizen-for-7-5-years-in-drug-smuggling-case",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-15T18:28+08:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:29",
+   "uscita": "sera"
+  },
+  {
+   "id": "z0a77d64e",
+   "sez": "prima",
+   "titolo": "Meloni: se la Russia vuole la pace lo dimostri",
+   "orig": "Meloni: se Russia vuole pace lo dimostri",
+   "lead": "La presidente del Consiglio Giorgia Meloni ha detto che, se la Russia vuole davvero la pace, deve dimostrarlo smettendo di bombardare i civili. La premier ha parlato di colloqui cordiali con il presidente statunitense Donald Trump. Ha aggiunto che avrebbe invitato il presidente ucraino Zelensky e, sul detto secondo cui il tango si balla in due, ha osservato che è Putin a non ballare. Le dichiarazioni sono riportate da Rai News e ANSA.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Rai News",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.rainews.it/articoli/ultimora/meloni-se-russia-vuole-pace-lo-dimostri-17add940-9569-40f6-b4ae-3dfbd883e0ee.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-15T18:07+00:00"
+    },
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/sito/notizie/mondo/2026/12/15/meloni-se-mosca-vuole-la-pace-lo-dimostri-smettendo-di-bombardare-i-civili_da633ee8-4053-4bab-9f71-9595b8480a03.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-15T19:49+01:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:29",
+   "uscita": "sera",
+   "sez_prima": "italia",
+   "riempimento": true
+  },
+  {
+   "id": "z7540ef01",
+   "sez": "viaggi",
+   "titolo": "Paziente in dialisi rinuncia alle vacanze per ostacoli «impossibili»",
+   "orig": "Dialysis patient abandons holiday travel over 'impossible' hurdles",
+   "lead": "Un paziente in dialisi neozelandese, Jobson-Beasley, ha deciso di non partire per le vacanze di quest'anno e di restare a casa. Secondo il titolo, la scelta dipende da ostacoli che definisce «impossibili» da superare per viaggiare. L'occhiello non aggiunge altri dettagli sulle difficoltà incontrate. Lo riferisce RNZ.",
+   "more": [
+    "Chi si sottopone a dialisi deve seguire sedute regolari più volte a settimana, quindi spostarsi richiede di organizzare trattamenti in altre strutture. Questo può rendere complicato viaggiare."
+   ],
+   "fonti": [
+    {
+     "n": "RNZ",
+     "p": "XX",
+     "c": "Wellington",
+     "u": "https://www.rnz.co.nz/news/health/3226981/dialysis-patient-abandons-holiday-travel-over-impossible-hurdles",
+     "angolo": "",
+     "atlas": "New Zealand",
+     "t": "2026-12-16T07:16+13:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:29",
+   "uscita": "sera"
+  },
+  {
+   "id": "z64add387",
+   "sez": "cultura",
+   "titolo": "IFFK 2026, recensione di «Fjord»: il film di Mungiu si presenta equilibrato ma prende posizione",
+   "orig": "IFFK 2026 | ‘Fjord’ movie review: Cristian Mungiu’s film is dressed up as a balanced take, but clearly takes a side",
+   "lead": "Al festival internazionale del cinema del Kerala (IFFK) 2026 è stato presentato «Fjord», film del regista Cristian Mungiu. Secondo la recensione di The Hindu, l'opera appare come uno sguardo equilibrato sul confronto tra valori conservatori e progressisti, ma il peso degli argomenti e dei personaggi ben costruiti a favore del fronte conservatore non passa inosservato. Per il recensore, il film finisce quindi per schierarsi. Lo riferisce The Hindu.",
+   "more": [
+    "Cristian Mungiu è un regista romeno, vincitore della Palma d'oro a Cannes nel 2007 con «4 mesi, 3 settimane, 2 giorni». Il Festival internazionale del cinema del Kerala si tiene ogni anno a Thiruvananthapuram, in India."
+   ],
+   "fonti": [
+    {
+     "n": "The Hindu",
+     "p": "XX",
+     "c": "Chennai",
+     "u": "https://www.thehindu.com/entertainment/movies/iffk-2026-fjord-movie-review-cristian-mungius-film-is-dressed-up-as-a-balanced-take-but-clearly-takes-a-side/article71814711.ece",
+     "angolo": "",
+     "atlas": "India",
+     "t": "2026-12-16T00:21+05:30"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:29",
+   "uscita": "sera"
+  },
+  {
+   "id": "zcb740e1f",
+   "sez": "italia",
+   "titolo": "Meloni incontra il presidente coreano Lee al G20 di Miami",
+   "orig": "Il presidente coreano mostra il disegno che la figlia di Meloni ha fatto per lui al G20: “Ama il nostro Paese”",
+   "lead": "A margine del vertice G20 di Miami, la presidente del Consiglio Giorgia Meloni ha incontrato il presidente della Corea del Sud Lee Jae-myung. Palazzo Chigi ha spiegato in una nota che i due leader hanno espresso soddisfazione per i progressi del Partenariato strategico speciale da loro annunciato in occasione di una visita. Il presidente coreano ha anche mostrato un disegno realizzato per lui dalla figlia di Meloni, dicendo che «ama il nostro Paese». Lo riferisce Il Fatto Quotidiano.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Il Fatto Quotidiano",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ilfattoquotidiano.it/2026/12/15/meloni-figlia-disegno-presidente-coreano-notizie/8603764/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-15T18:52+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:29",
+   "uscita": "sera"
+  },
+  {
+   "id": "z433d6995",
+   "sez": "italia",
+   "titolo": "Spara in Comune dopo l'allontanamento della famiglia: ferita un'assistente sociale",
+   "orig": "Famiglia allontanata perchè violento, entra in Comune e spara",
+   "lead": "Un uomo è entrato in un Comune e ha sparato, ferendo un'assistente sociale. Secondo ANSA, la moglie e i figli erano stati allontanati da casa perché l'uomo era violento, e lui voleva sapere dove fossero stati portati. Titolo e occhiello non indicano il Comune interessato né le condizioni della ferita. Lo riferisce ANSA.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/famiglia-allontanata-perche-violento-entra-in-comune-e-spara-_a7575f4a-5823-426b-b350-619be739a0c6.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-15T19:05+01:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:29",
+   "uscita": "sera"
+  },
+  {
    "id": "zb6dc294d",
    "sez": "economia",
    "titolo": "Verston Group raccoglie 14,3 milioni di euro per l'espansione internazionale",
@@ -571,17 +765,33 @@ window.EDIZIONI["2026-12-15-sera"] = {
      "angolo": "",
      "atlas": "Armenia",
      "t": "2026-12-15T20:03+04:00"
+    },
+    {
+     "n": "Meduza",
+     "p": "XX",
+     "c": "Riga (in esilio)",
+     "u": "https://meduza.io/en/news/2026/12/15/trump-says-turkey-agreed-to-give-up-russian-s-400s-in-exchange-for-delivery-of-american-f-35-fighter-jets",
+     "angolo": "",
+     "atlas": "Russia",
+     "t": "2026-12-15T12:00+03:00"
+    },
+    {
+     "n": "Turkish Minute",
+     "p": "XX",
+     "c": "Istanbul",
+     "u": "https://www.turkishminute.com/2026/12/14/trump-says-us-can-now-sell-f-35-fighter-jets-to-turkey/",
+     "angolo": "",
+     "atlas": "Turkey",
+     "t": "2026-12-14T22:05+00:00"
     }
    ],
    "data": "15 dic",
    "ora": "20:19",
-   "uscita": "sera",
-   "sez_prima": "mondo",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "zb1e96d88",
-   "sez": "prima",
+   "sez": "mondo",
    "titolo": "Stati Uniti, Trump accetta di deporre sotto giuramento nella causa per diffamazione contro la BBC",
    "orig": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
    "lead": "Il presidente degli Stati Uniti Donald Trump ha raggiunto un accordo legale per deporre sotto giuramento a partire dal 19 gennaio nell'ambito della causa per diffamazione da 10 miliardi di dollari intentata contro la BBC. Un giudice federale statunitense ha convalidato il calendario dell'audizione al termine di una breve udienza procedurale a Washington. La deposizione sotto giuramento vedrà il capo di Stato rispondere direttamente ai quesiti formulati dai legali del network televisivo britannico sul caso giudiziario in corso.",
@@ -619,9 +829,7 @@ window.EDIZIONI["2026-12-15-sera"] = {
    ],
    "data": "15 dic",
    "ora": "20:19",
-   "uscita": "sera",
-   "sez_prima": "mondo",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "zce1d4822",
@@ -1319,7 +1527,7 @@ window.EDIZIONI["2026-12-15-sera"] = {
   },
   {
    "id": "z7e87ea35",
-   "sez": "prima",
+   "sez": "mondo",
    "titolo": "Sud Sudan, polemiche sui costi di iscrizione alle elezioni politiche del 2027",
    "orig": "High nomination fees, banking hurdles raise concerns among E. Equatoria election hopefuls",
    "lead": "I candidati dello Stato dell'Equatoria Orientale e i rappresentanti del Partito del Cambiamento Democratico hanno sollevato forti proteste contro le elevate quote d'iscrizione fissate dalla Commissione elettorale nazionale per le elezioni del 2027. Le formazioni politiche chiedono una drastica riduzione delle tariffe e la semplificazione delle procedure bancarie.",
@@ -1364,9 +1572,7 @@ window.EDIZIONI["2026-12-15-sera"] = {
    ],
    "data": "15 dic",
    "ora": "20:19",
-   "uscita": "sera",
-   "sez_prima": "mondo",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "zb4a414cb",
@@ -1842,28 +2048,6 @@ window.EDIZIONI["2026-12-15-sera"] = {
      "angolo": "",
      "atlas": "Greece",
      "t": "2026-12-15T18:25+00:00"
-    }
-   ],
-   "data": "15 dic",
-   "ora": "20:19",
-   "uscita": "sera"
-  },
-  {
-   "id": "za9f16d73",
-   "sez": "tech",
-   "titolo": "Francia: sanzione da 275 milioni di euro a Meta dall'Antitrust",
-   "orig": "Франција ја казни Мета со 275 милиони евра поради злоупотреба на доминантната позиција на пазарот за онлајн рекламирање",
-   "lead": "L'Autorità per la concorrenza della Francia ha inflitto una sanzione di 275 milioni di euro a Meta. Il garante antitrust francese ha motivato la maximulta sanzionando la società tecnologica per abuso di posizione dominante nel mercato pubblicitario online. Lo riferisce MIA.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "MIA (inglese)",
-     "p": "XX",
-     "c": "Skopje",
-     "u": "https://mia.mk/story/%D1%84%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%98%D0%B0-%D1%98%D0%B0-%D0%BA%D0%B0%D0%B7%D0%BD%D0%B8-%D0%BC%D0%B5%D1%82%D0%B0-%D1%81%D0%BE-275-%D0%BC%D0%B8%D0%BB%D0%B8%D0%BE%D0%BD%D0%B8-%D0%B5%D0%B2%D1%80%D0%B0-%D0%BF%D0%BE%D1%80%D0%B0%D0%B4%D0%B8-%D0%B7%D0%BB%D0%BE%D1%83%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%B0-%D0%BD%D0%B0-%D0%B4%D0%BE%D0%BC%D0%B8%D0%BD%D0%B0%D0%BD%D1%82%D0%BD%D0%B0%D1%82%D0%B0-%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D0%B8%D1%98%D0%B0-%D0%BD%D0%B0-%D0%BF%D0%B0%D0%B7%D0%B0%D1%80%D0%BE%D1%82-%D0%B7%D0%B0-%D0%BE%D0%BD%D0%BB%D0%B0%D1%98%D0%BD-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B8%D1%80%D0%B0%D1%9A%D0%B5",
-     "angolo": "",
-     "atlas": "Macedonia",
-     "t": "2026-12-15T19:46+01:00"
     }
    ],
    "data": "15 dic",
@@ -3950,29 +4134,6 @@ window.EDIZIONI["2026-12-15-sera"] = {
    "uscita": "sera"
   },
   {
-   "id": "z10796579",
-   "sez": "economia",
-   "titolo": "Nigeria, la commissione del Senato diffida sedici compagnie petrolifere assenti all'audit NEITI",
-   "orig": "NEITI audit: Senate threatens 16 oil firms over hearing snub",
-   "lead": "La commissione per i conti pubblici del Senato della Nigeria ha avvertito che sedici compagnie petrolifere potrebbero essere costrette a comparire davanti all'organismo parlamentare dopo aver disertato le audizioni sull'audit NEITI per gli anni 2021-2023. Il presidente della commissione ha sottolineato la necessità di accertare la trasparenza finanziaria e fiscale dei proventi energetici. La relazione conclusiva del Parlamento sui pagamenti e sui conti del comparto petrolifero è attesa entro il mese di dicembre. Lo riferisce The Punch.",
-   "more": [
-    "L'iniziativa NEITI rappresenta l'articolazione nigeriana dell'Extractive Industries Transparency Initiative, standard globale che promuove la trasparenza sui ricavi generati da petrolio, gas e risorse minerarie nei Paesi produttori."
-   ],
-   "fonti": [
-    {
-     "n": "The Punch",
-     "p": "XX",
-     "c": "Lagos",
-     "u": "https://punchng.com/neiti-audit-senate-threatens-16-oil-firms-over-hearing-snub/?utm_source=rss.punchng.com&utm_medium=web",
-     "angolo": "",
-     "atlas": "Nigeria"
-    }
-   ],
-   "data": "",
-   "ora": "20:12",
-   "uscita": "sera"
-  },
-  {
    "id": "z33d49a17",
    "sez": "economia",
    "titolo": "Logistica marittima: Samawat e la genovese H.T. siglano una partnership tra Italia e Libia",
@@ -4279,7 +4440,7 @@ window.EDIZIONI["2026-12-15-sera"] = {
   },
   {
    "id": "z5ef4e871",
-   "sez": "mondo",
+   "sez": "prima",
    "titolo": "Alla Corte penale internazionale il Premio Sakharov dell'Ue",
    "orig": "International Criminal Court receives EU's Sakharov Prize",
    "lead": "Il Parlamento europeo ha consegnato il Premio Sakharov per la libertà di pensiero alla Corte penale internazionale, vincitrice dell'edizione 2026. Il riconoscimento arriva mentre l'istituzione è sotto attacco da parte dell'amministrazione Trump. La premiazione è stata presentata come il momento in cui l'Eurocamera ha assegnato formalmente il premio. Dalle fonti disponibili non emergono altri dettagli sulla cerimonia. Lo riferisce Deutsche Welle.",
@@ -4335,7 +4496,9 @@ window.EDIZIONI["2026-12-15-sera"] = {
    ],
    "data": "15 dic",
    "ora": "17:03",
-   "uscita": "17"
+   "uscita": "17",
+   "sez_prima": "mondo",
+   "riempimento": true
   },
   {
    "id": "z23c7e4fb",
@@ -7695,6 +7858,15 @@ window.EDIZIONI["2026-12-15-sera"] = {
      "angolo": "",
      "atlas": "Morocco",
      "t": "2026-12-15T10:47+00:00"
+    },
+    {
+     "n": "MIA (inglese)",
+     "p": "XX",
+     "c": "Skopje",
+     "u": "https://mia.mk/story/%D1%84%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%98%D0%B0-%D1%98%D0%B0-%D0%BA%D0%B0%D0%B7%D0%BD%D0%B8-%D0%BC%D0%B5%D1%82%D0%B0-%D1%81%D0%BE-275-%D0%BC%D0%B8%D0%BB%D0%B8%D0%BE%D0%BD%D0%B8-%D0%B5%D0%B2%D1%80%D0%B0-%D0%BF%D0%BE%D1%80%D0%B0%D0%B4%D0%B8-%D0%B7%D0%BB%D0%BE%D1%83%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%B0-%D0%BD%D0%B0-%D0%B4%D0%BE%D0%BC%D0%B8%D0%BD%D0%B0%D0%BD%D1%82%D0%BD%D0%B0%D1%82%D0%B0-%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D0%B8%D1%98%D0%B0-%D0%BD%D0%B0-%D0%BF%D0%B0%D0%B7%D0%B0%D1%80%D0%BE%D1%82-%D0%B7%D0%B0-%D0%BE%D0%BD%D0%BB%D0%B0%D1%98%D0%BD-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B8%D1%80%D0%B0%D1%9A%D0%B5",
+     "angolo": "",
+     "atlas": "Macedonia",
+     "t": "2026-12-15T19:46+01:00"
     }
    ],
    "data": "15 dic",
@@ -8838,6 +9010,14 @@ window.EDIZIONI["2026-12-15-sera"] = {
      "u": "http://www.baltictimes.com/estonia_s_defence_tech_sector_expected_to_reach__700_million_in_annual_revenue/",
      "angolo": "",
      "atlas": "Lithuania"
+    },
+    {
+     "n": "The Punch",
+     "p": "XX",
+     "c": "Lagos",
+     "u": "https://punchng.com/neiti-audit-senate-threatens-16-oil-firms-over-hearing-snub/?utm_source=rss.punchng.com&utm_medium=web",
+     "angolo": "",
+     "atlas": "Nigeria"
     }
    ],
    "data": "15 dic",
@@ -9687,70 +9867,6 @@ window.EDIZIONI["2026-12-15-sera"] = {
    "uscita": "13"
   },
   {
-   "id": "z7f972de9",
-   "sez": "mondo",
-   "titolo": "Trump: la Turchia cede gli S-400 russi, via libera agli F-35 americani",
-   "orig": "Trump says Turkey agreed to give up Russian S-400s in exchange for delivery of American F-35 fighter jets",
-   "lead": "Il presidente Donald Trump, al vertice del G20, ha affermato che la Turchia si è già sbarazzata dei sistemi missilistici russi S-400, aprendo la strada all'acquisto dei caccia F-35 americani. Secondo Trump, Ankara vuole gli F-35 e ha accettato di fare quanto necessario. La vendita, ha detto, ora è possibile.",
-   "more": [
-    "Nel 2019 Washington ha escluso Ankara dal programma di produzione degli F-35 dopo l'acquisto dei sistemi russi S-400, ritenuti incompatibili con la sicurezza dei caccia americani. Il nodo resta quindi quello della rinuncia ai missili russi."
-   ],
-   "fonti": [
-    {
-     "n": "Meduza",
-     "p": "XX",
-     "c": "Riga (in esilio)",
-     "u": "https://meduza.io/en/news/2026/12/15/trump-says-turkey-agreed-to-give-up-russian-s-400s-in-exchange-for-delivery-of-american-f-35-fighter-jets",
-     "angolo": "",
-     "atlas": "Russia",
-     "t": "2026-12-15T12:00+03:00"
-    },
-    {
-     "n": "Turkish Minute",
-     "p": "XX",
-     "c": "Istanbul",
-     "u": "https://www.turkishminute.com/2026/12/14/trump-says-us-can-now-sell-f-35-fighter-jets-to-turkey/",
-     "angolo": "",
-     "atlas": "Turkey",
-     "t": "2026-12-14T22:05+00:00"
-    }
-   ],
-   "data": "15 dic",
-   "ora": "12:34",
-   "uscita": "13"
-  },
-  {
-   "id": "z92e1e333",
-   "sez": "mondo",
-   "titolo": "Russia, americano condannato a sette anni e mezzo per traffico di droga",
-   "orig": "American Man Jailed 7.5 Years in Russia for Drug Smuggling",
-   "lead": "Un tribunale di Mosca ha condannato a sette anni e mezzo di carcere il cittadino statunitense Jonathan Ditmer, riconosciuto colpevole di tentato contrabbando di droga. Ditmer era stato arrestato ad aprile all'aeroporto moscovita di Vnukovo, dopo che la dogana aveva trovato compresse di metanfetamina.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "Moscow Times",
-     "p": "XX",
-     "c": "Amsterdam (in esilio)",
-     "u": "https://www.themoscowtimes.com/2026/12/15/american-man-jailed-7-5-years-in-russia-for-drug-smuggling-a812527",
-     "angolo": "",
-     "atlas": "Russia",
-     "t": "2026-12-15T11:18+00:00"
-    },
-    {
-     "n": "The Straits Times",
-     "p": "XX",
-     "c": "Singapore",
-     "u": "https://www.straitstimes.com/world/europe/russian-court-jails-us-citizen-for-7-5-years-in-drug-smuggling-case",
-     "angolo": "",
-     "atlas": "Singapore",
-     "t": "2026-12-15T18:28+08:00"
-    }
-   ],
-   "data": "15 dic",
-   "ora": "12:34",
-   "uscita": "13"
-  },
-  {
    "id": "z73d8f306",
    "sez": "mondo",
    "titolo": "Shettima e Fintiri sostengono Tinubu per la rielezione in Adamawa",
@@ -10136,8 +10252,6 @@ window.EDIZIONI["2026-12-15-sera"] = {
   "z81e8f740": "LSM presenta l'espansione di «top!» come un fattore che, per gli esperti, rafforza la concorrenza.",
   "z06359775": "Le testate riportano due distinti provvedimenti Ue contro persone ritenute legate a conflitti e occupazioni.",
   "z009c5a63": "Keep Talking Greece collega la sospensione degli scambi al calo dei titoli e all'incertezza politica.",
-  "z7f972de9": "Meduza riprende la dichiarazione di Trump senza verifiche indipendenti, mentre Turkish Minute ne sottolinea l'effetto sulla vendita degli F-35.",
-  "z92e1e333": "Moscow Times, testata con redazione in esilio, segue il caso, mentre The Straits Times lo riprende in formato d'agenzia.",
   "z73d8f306": "Premium Times inquadra l'appoggio locale a Tinubu come tappa della sua campagna di rielezione.",
   "z56039bc5": "Daily Maverick colloca il lancio nella competizione tecnologica con USA e Cina, mentre VnExpress ne evidenzia l'assenza di guidatore.",
   "z9ba5efd0": "Hong Kong Free Press riporta l'annuncio di Tokyo e l'identificazione dei media giapponesi, senza ulteriori dettagli sul caso.",
@@ -10298,7 +10412,6 @@ window.EDIZIONI["2026-12-15-sera"] = {
   "z487cb2a5": "Medical Xpress riporta le evidenze scientifiche sugli effetti fisici e psicologici causati dai comportamenti discriminatori legati all'età.",
   "z390fc4eb": "Le Soleil descrive la partecipazione e il successo delle varietà di caffè del Rwanda al salone fieristico di Dakar.",
   "zf1123ea9": "Il Sole 24 Ore illustra il nuovo stanziamento della Regione Lazio per sostenere l'accesso al credito delle imprese locali.",
-  "z10796579": "The Punch riporta l'avvertimento del Senato nigeriano alle imprese petrolifere che non si sono presentate all'indagine parlamentare.",
   "z33d49a17": "Libya Herald segnala l'accordo operativo tra l'azienda libica Samawat e la compagnia marittima genovese per rafforzare le tratte merci.",
   "zbc4628dc": "The Hindu riporta le accuse mosse dal leader dell'opposizione Palaniswami contro la gestione economica del governo regionale.",
   "zc9bd9670": "The Kathmandu Post illustra le caratteristiche tecniche del nuovo indice di Borsa basato sui titoli a maggior liquidità.",
@@ -10369,10 +10482,15 @@ window.EDIZIONI["2026-12-15-sera"] = {
   "zaf3ac35b": "RNZ sottolinea la posizione fermamente anticoloniale della Papua Nuova Guinea nell'arena diplomatica delle Nazioni Unite.",
   "zad81169e": "ERT News mette in luce la strategia fiscale del governo ateniese volta ad alleviare la pressione sulle piccole attività economiche.",
   "z034b433c": "ERT News evidenzia il passaggio parlamentare della legge di bilancio greca e il forte sostegno trasversale alle spese militari.",
-  "za9f16d73": "MIA mette in evidenza la decisione dell'autorità regolatoria francese contro le pratiche anticoncorrenziali del colosso statunitense Meta.",
   "z83e6d567": "L'emittente fijiana sottolinea l'importanza del coinvolgimento delle comunità locali per migliorare le politiche sanitarie.",
   "zb83f29da": "L'emittente fijiana mette in luce l'attività di contrasto al riciclaggio legata ai controversi programmi di vendita della cittadinanza.",
-  "zbd9236fe": "La testata fijiana segue i piani di sviluppo industriale e infrastrutturale dell'industria del legname nell'arcipelago."
+  "zbd9236fe": "La testata fijiana segue i piani di sviluppo industriale e infrastrutturale dell'industria del legname nell'arcipelago.",
+  "z24854043": "Meduza evidenzia la condanna di Ditmer e il fatto che sia la seconda di un cittadino americano a Mosca in due giorni.",
+  "z0a77d64e": "Rai News mette in evidenza i colloqui cordiali con Trump; ANSA riporta l'appello a Mosca a fermare i bombardamenti sui civili e la battuta sul tango.",
+  "z7540ef01": "RNZ racconta la rinuncia al viaggio come conseguenza di difficoltà pratiche giudicate insormontabili dal paziente.",
+  "z64add387": "The Hindu evidenzia che il film, pur sembrando equilibrato, attribuisce più forza alle ragioni conservatrici.",
+  "zcb740e1f": "Il Fatto Quotidiano mette in primo piano l'episodio del disegno della figlia di Meloni, accanto alla nota ufficiale di Palazzo Chigi.",
+  "z433d6995": "ANSA collega la sparatoria alla richiesta dell'uomo di sapere dove si trovassero moglie e figli."
  },
  "contesti": {
   "z39543b56": "Abelardo de la Espriella, oggi presidente della Colombia, aveva promesso in campagna elettorale di rompere con Cuba e Nicaragua. Lunedì ha trasformato l'impegno in decisione ufficiale, con un annuncio dalla sede della presidenza e un termine di 24 ore per il personale diplomatico dei due Paesi.",
@@ -10395,7 +10513,10 @@ window.EDIZIONI["2026-12-15-sera"] = {
   "z893d25c9": "Negli ultimi anni Dionne Warwick aveva diradato le sue apparizioni dal vivo, mantenendo un contatto diretto con i propri fan attraverso le piattaforme digitali. La cantante si era esibita in diversi concerti celebrativi prima di giungere alla decisione del ritiro.",
   "zbeb35887": "Per anni la questione degli F-35 ha rappresentato il punto di massima tensione diplomatica e militare tra Washington e Ankara. Gli Stati Uniti avevano sospeso la consegna degli aerei già costruiti, condizionando la ripresa delle forniture alla rimozione dei sistemi d'arma russi.",
   "zb1e96d88": "La vertenza legale nasce dalla maxi-causa per diffamazione da 10 miliardi di dollari intentata da Donald Trump contro l'emittente britannica BBC, accusata dal presidente statunitense di aver trasmesso contenuti lesivi della sua reputazione. Negli ultimi mesi, le parti hanno affrontato un complesso iter procedurale dinanzi alla corte federale di Washington. L'accordo per la deposizione sotto giuramento segna una svolta decisiva nel confronto giudiziario tra il capo di Stato e il network.",
-  "z7e87ea35": "In vista delle elezioni generali del Sud Sudan, posticipate al 2027, la Commissione elettorale nazionale ha stabilito nuove quote d'iscrizione per la registrazione dei candidati e dei partiti. La decisione ha immediatamente scatenato la reazione dell'opposizione e delle rappresentanze locali dell'Equatoria Orientale, che denunciano tariffe proibitive e ostacoli burocratici volti a limitare la partecipazione democratica, chiedendo una revisione urgente delle procedure bancarie e una drastica riduzione dei costi."
+  "z7e87ea35": "In vista delle elezioni generali del Sud Sudan, posticipate al 2027, la Commissione elettorale nazionale ha stabilito nuove quote d'iscrizione per la registrazione dei candidati e dei partiti. La decisione ha immediatamente scatenato la reazione dell'opposizione e delle rappresentanze locali dell'Equatoria Orientale, che denunciano tariffe proibitive e ostacoli burocratici volti a limitare la partecipazione democratica, chiedendo una revisione urgente delle procedure bancarie e una drastica riduzione dei costi.",
+  "z24854043": "Il tribunale del distretto Solncevskij di Mosca ha condannato il cittadino statunitense Jonathan Ditmer a sette anni e mezzo di carcere per traffico di droga. Secondo il titolo, è il secondo americano condannato nella capitale russa per reati di droga nel giro di due giorni. La detenzione di cittadini statunitensi in Russia pesa da anni sulle relazioni bilaterali, già segnate dalla guerra in Ucraina.",
+  "z0a77d64e": "La presidente del Consiglio Giorgia Meloni ha chiesto alla Russia di dimostrare con i fatti la volontà di pace, smettendo di bombardare i civili. Le sue parole arrivano dopo colloqui che definisce cordiali con Donald Trump, in un quadro diplomatico sull'Ucraina ancora in stallo dall'invasione russa del febbraio 2022 e dai tentativi di mediazione avviati da Washington.",
+  "z5ef4e871": "Il Parlamento europeo ha assegnato il Premio Sakharov 2026 alla Corte penale internazionale, istituzione sotto pressione da parte dell'amministrazione Trump. Dal 2025 Washington ha adottato sanzioni contro funzionari e giudici del tribunale dell'Aia, dopo i mandati d'arresto emessi nel novembre 2024 contro il premier israeliano Netanyahu e l'ex ministro della Difesa Gallant. Il premio è un segnale di sostegno politico alla Corte."
  },
  "cronologie": {
   "z39543b56": [
@@ -10648,6 +10769,48 @@ window.EDIZIONI["2026-12-15-sera"] = {
    [
     "Oggi",
     "Proteste formali del Partito del Cambiamento Democratico e dei rappresentanti dell'Equatoria Orientale"
+   ]
+  ],
+  "z24854043": [
+   [
+    "Due giorni fa",
+    "Un primo cittadino statunitense viene condannato a Mosca per reati di droga"
+   ],
+   [
+    "Oggi",
+    "Il tribunale Solncevskij condanna Jonathan Ditmer a sette anni e mezzo per traffico di droga"
+   ]
+  ],
+  "z0a77d64e": [
+   [
+    "24 febbraio 2022",
+    "La Russia invade l'Ucraina su vasta scala"
+   ],
+   [
+    "Agosto 2025",
+    "Trump e Putin si incontrano in Alaska, senza una svolta verso la pace"
+   ],
+   [
+    "Oggi",
+    "Meloni, dopo i colloqui con Trump, afferma che è Putin a non voler «ballare il tango»"
+   ]
+  ],
+  "z5ef4e871": [
+   [
+    "Novembre 2024",
+    "La Cpi emette mandati d'arresto per Netanyahu e Gallant"
+   ],
+   [
+    "Febbraio 2025",
+    "Trump firma un ordine esecutivo con sanzioni contro la Corte"
+   ],
+   [
+    "Giugno 2025",
+    "Gli Stati Uniti sanzionano quattro giudici della Cpi"
+   ],
+   [
+    "Oggi",
+    "L'Eurocamera consegna il Premio Sakharov alla Corte"
    ]
   ]
  },
@@ -11016,6 +11179,79 @@ window.EDIZIONI["2026-12-15-sera"] = {
     }
    ],
    "divergono": "Le due testate sud-sudanesi differiscono nel livello di analisi: Radio Tamazuj adotta una prospettiva locale incentrata sulle criticità dell'Equatoria Orientale, come la chiusura delle filiali bancarie e le testimonianze dei singoli aspiranti. Sudans Post offre invece una copertura politica nazionale da Juba, specificando l'intera griglia dei costi stabilita dalla NEC e dando spazio alle reazioni e minacce di astensione di molteplici partiti oppositori. Le due edizioni di la Repubblica contengono invece contenuti del tutto estranei alla notizia, riferiti a un evento legato a Trump e al G20."
+  },
+  "z24854043": {
+   "voci": [
+    {
+     "n": "Meduza",
+     "c": "Riga (in esilio)",
+     "p": "XX",
+     "t": "Racconta le condanne a Mosca di due statunitensi, Jonathan Ditmer (7 anni e mezzo) e Henry Ramos (10 anni e sei mesi), per droga a Vnukovo. Cita il servizio stampa dei tribunali e Mediazona, e aggiunge il contesto degli scambi di prigionieri del 2022 e 2024.",
+     "b": "a"
+    },
+    {
+     "n": "South China Morning Post",
+     "c": "Hong Kong",
+     "p": "XX",
+     "t": "L'articolo fornito non riguarda la notizia: parla di un ex missionario statunitense, Jeriah Mast, condannato a 33 anni a Cleveland per abusi su ragazzi ad Haiti, definiti dal procuratore un crimine «orribile». Non tratta le condanne a Mosca.",
+     "b": "a"
+    },
+    {
+     "n": "Civil.ge",
+     "c": "Tbilisi",
+     "p": "XX",
+     "t": "Non tratta le condanne a Mosca ma la condanna a dieci anni di Giorgi Udzilauri a Tbilisi per spionaggio. Cita Interpressnews, il suo avvocato e Intelligence Online, che parla di due agenti francesi richiamati. Tono informativo, con la difesa che valuta ricorso.",
+     "b": "a"
+    },
+    {
+     "n": "OC Media",
+     "c": "Baku",
+     "p": "XX",
+     "t": "Anch'esso fuori tema rispetto a Mosca: narra la condanna a dieci anni di Udzilauri. Dà spazio ai messaggi tramite la difesa, in cui si definisce «prigioniero politico», e ricorda altri arrestati per spionaggio, tra cui Tamaz Galoev, condannato a 11 anni.",
+     "b": "a"
+    }
+   ],
+   "divergono": "Solo Meduza tratta la notizia indicata, cioè le condanne di due statunitensi a Mosca. South China Morning Post, Civil.ge e OC Media riportano altre vicende (un ex missionario condannato in Ohio, un ex collaboratore di Ivanishvili condannato a Tbilisi). Tra Civil.ge e OC Media, sullo stesso caso Udzilauri, cambia l'enfasi: Civil.ge sull'ipotesi del coinvolgimento francese e sulla segretezza del processo, OC Media sulla sua autodefinizione di prigioniero politico. Le date sono presentate in modo diverso (verdetto del 14 dicembre secondo Civil.ge, «lunedì» per OC Media) e OC Media indica Mdinaradze come ex capo del SSG, Civil.ge come ex ministro di Stato."
+  },
+  "z5ef4e871": {
+   "voci": [
+    {
+     "n": "Deutsche Welle",
+     "c": "Bonn",
+     "p": "DE",
+     "t": "Riporta la consegna del Premio Sakharov alla Corte penale internazionale a Strasburgo, nel contesto delle sanzioni statunitensi. Cita il vicepresidente Rosario Aitala e Navi Pillay, ricorda le critiche di Trump a Pillay. Tono prevalentemente informativo, con contesto sui mandati contro Putin e Netanyahu.",
+     "b": "a"
+    },
+    {
+     "n": "RTP",
+     "c": "Lisbona",
+     "p": "XX",
+     "t": "Riferisce un'intervista al giudice Aitala, che definisce il premio un «gesto simbolico» e l'inizio di un processo politico. Chiede a Consiglio e Commissione europei misure concrete e spiega che le sanzioni inducono le aziende a un eccesso di cautela. Aitala nega pressioni. Testata pubblica: la voce del Portogallo.",
+     "b": "a"
+    },
+    {
+     "n": "Clarín",
+     "c": "Buenos Aires",
+     "p": "XX",
+     "t": "L'articolo fornito non riguarda la Corte penale internazionale: analizza l'accordo commerciale tra Stati Uniti e Vietnam e i rischi per l'export argentino di soia e mais. Cita dati della dogana vietnamita, come il 54% delle importazioni di mais, e del USDA.",
+     "b": "a"
+    },
+    {
+     "n": "El Tiempo",
+     "c": "Bogotá",
+     "p": "XX",
+     "t": "Il testo disponibile contiene solo inviti a iscriversi e seguire il giornale, senza contenuto sulla notizia. Dal titolo si tratta di un caso di violenza della polizia su una donna di 70 anni negli Stati Uniti; il giudizio è parziale.",
+     "b": "a"
+    },
+    {
+     "n": "14ymedio",
+     "c": "Madrid (in esilio)",
+     "p": "XX",
+     "t": "Fuori tema rispetto alla Corte: racconta l'accordo commerciale Usa-Vietnam firmato da Trump e To Lam a margine del G20 a Doral. Segnala l'approvazione di una Torre Trump a Hanoi, acquisti di difesa per 1.000 milioni di dollari e la cena Trump-Xi.",
+     "b": "a"
+    }
+   ],
+   "divergono": "Solo Deutsche Welle e RTP trattano il Premio Sakharov alla Corte penale internazionale. Deutsche Welle inquadra il premio nello scontro con l'amministrazione Trump, ricordando gli attacchi a Pillay, mentre RTP si concentra sull'intervista ad Aitala e sulle conseguenze pratiche delle sanzioni per pagamenti e stipendi. Clarín e 14ymedio trattano invece l'accordo Usa-Vietnam: Clarín sull'impatto per l'export argentino, 14ymedio sugli affari della famiglia Trump e sulla difesa. El Tiempo non è leggibile."
   }
  },
  "luoghi": {
@@ -11522,20 +11758,6 @@ window.EDIZIONI["2026-12-15-sera"] = {
    "n": "Atene",
    "p": [
     "Greece"
-   ],
-   "pt": []
-  },
-  "z7f972de9": {
-   "n": "Turchia",
-   "p": [
-    "Turkey"
-   ],
-   "pt": []
-  },
-  "z92e1e333": {
-   "n": "Russia",
-   "p": [
-    "Russia"
    ],
    "pt": []
   },
@@ -12650,13 +12872,6 @@ window.EDIZIONI["2026-12-15-sera"] = {
    ],
    "pt": []
   },
-  "z10796579": {
-   "n": "Abuja",
-   "p": [
-    "Nigeria"
-   ],
-   "pt": []
-  },
   "z33d49a17": {
    "n": "Tripoli",
    "p": [
@@ -13153,13 +13368,6 @@ window.EDIZIONI["2026-12-15-sera"] = {
    ],
    "pt": []
   },
-  "za9f16d73": {
-   "n": "Parigi",
-   "p": [
-    "France"
-   ],
-   "pt": []
-  },
   "z83e6d567": {
    "n": "Suva",
    "p": [
@@ -13178,6 +13386,48 @@ window.EDIZIONI["2026-12-15-sera"] = {
    "n": "Macuata",
    "p": [
     "Fiji"
+   ],
+   "pt": []
+  },
+  "z24854043": {
+   "n": "Mosca",
+   "p": [
+    "Russia"
+   ],
+   "pt": []
+  },
+  "z0a77d64e": {
+   "n": "Italia",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z7540ef01": {
+   "n": "Nuova Zelanda",
+   "p": [
+    "New Zealand"
+   ],
+   "pt": []
+  },
+  "z64add387": {
+   "n": "Thiruvananthapuram",
+   "p": [
+    "India"
+   ],
+   "pt": []
+  },
+  "zcb740e1f": {
+   "n": "Miami",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z433d6995": {
+   "n": "Italia",
+   "p": [
+    "Italy"
    ],
    "pt": []
   }
@@ -13231,7 +13481,7 @@ window.EDIZIONI["2026-12-15-sera"] = {
   "z8a8b394b": 1,
   "z0c4ce33a": 1,
   "z16e698bb": 1,
-  "z871de39a": 1,
+  "z871de39a": 2,
   "z40c0d5bc": 1,
   "z3f9c2c8a": 1,
   "z6fb81b42": 1,
@@ -13257,8 +13507,6 @@ window.EDIZIONI["2026-12-15-sera"] = {
   "z81e8f740": 1,
   "z06359775": 1,
   "z009c5a63": 1,
-  "z7f972de9": 1,
-  "z92e1e333": 1,
   "z73d8f306": 1,
   "z56039bc5": 1,
   "z9ba5efd0": 1,
@@ -13419,7 +13667,6 @@ window.EDIZIONI["2026-12-15-sera"] = {
   "z487cb2a5": 1,
   "z390fc4eb": 1,
   "zf1123ea9": 1,
-  "z10796579": 1,
   "z33d49a17": 1,
   "zbc4628dc": 1,
   "zc9bd9670": 1,
@@ -13490,10 +13737,15 @@ window.EDIZIONI["2026-12-15-sera"] = {
   "zaf3ac35b": 1,
   "zad81169e": 1,
   "z034b433c": 2,
-  "za9f16d73": 2,
   "z83e6d567": 1,
   "zb83f29da": 1,
-  "zbd9236fe": 1
+  "zbd9236fe": 1,
+  "z24854043": 2,
+  "z0a77d64e": 2,
+  "z7540ef01": 1,
+  "z64add387": 1,
+  "zcb740e1f": 1,
+  "z433d6995": 2
  },
  "video": {},
  "pillole": []
