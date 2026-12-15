@@ -464,7 +464,7 @@ window.EDIZIONI["2026-12-15-sera"] = {
   },
   {
    "id": "z89559b26",
-   "sez": "cultura",
+   "sez": "mondo",
    "titolo": "Nigeria, calano del 18,65% gli iscritti all'esame WASSCE su computer",
    "orig": "WAEC records 18.65% decline in computer-based WASSCE entries",
    "lead": "Il Consiglio degli esami dell'Africa occidentale (WAEC) ha registrato un calo del 18,65% nelle iscrizioni alla versione al computer dell'esame WASSCE. In totale hanno sostenuto la prova 53.446 candidati, in 365 centri sparsi nel Paese. L'esame si è svolto tra il 4 settembre e il 28 ottobre 2026. Dalla presentazione non emergono le ragioni del calo né il confronto con l'anno precedente in termini assoluti. Lo riferisce Premium Times.",
@@ -1343,6 +1343,15 @@ window.EDIZIONI["2026-12-15-sera"] = {
      "angolo": "",
      "atlas": "Italy",
      "t": "2026-12-15T16:12+01:00"
+    },
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/sito/notizie/speciali/photoansa_2026/2026/12/14/photoansa-2026-dodici-mesi-negli-scatti-dei-fotoreporter-dellagenzia-la-presentazione_b76c4c7f-1729-416d-93c8-09d4c8234c5e.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-15T11:37+01:00"
     }
    ],
    "data": "15 dic",
@@ -4401,30 +4410,6 @@ window.EDIZIONI["2026-12-15-sera"] = {
    "uscita": "13"
   },
   {
-   "id": "z61878e6d",
-   "sez": "cultura",
-   "titolo": "PHOTOANSA 2026, l'anno negli scatti dei fotoreporter dell'agenzia",
-   "orig": "PHOTOANSA 2026, dodici mesi negli scatti dei fotoreporter dell'agenzia: la presentazione del volume oggi a Milano",
-   "lead": "Oggi, 15 dicembre, viene presentato a Milano il volume PHOTOANSA 2026, che raccoglie dodici mesi di immagini firmate dai fotoreporter dell'agenzia ANSA. La presentazione comincia alle 17 ed è seguibile in streaming su ANSA.it e sui social. Il libro ripercorre l'anno attraverso gli scatti dei professionisti dell'agenzia, che documentano i fatti del periodo. L'appuntamento è aperto a chi vuole seguirlo online, senza bisogno di essere presente nel capoluogo lombardo. Lo riferisce ANSA.",
-   "more": [
-    "ANSA è la principale agenzia di stampa italiana, fondata nel 1945 in forma cooperativa. Le agenzie di stampa forniscono ai giornali, alle televisioni e ai siti notizie e fotografie, e i loro archivi fotografici raccontano per immagini gli eventi dell'anno."
-   ],
-   "fonti": [
-    {
-     "n": "ANSA",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.ansa.it/sito/notizie/speciali/photoansa_2026/2026/12/14/photoansa-2026-dodici-mesi-negli-scatti-dei-fotoreporter-dellagenzia-la-presentazione_b76c4c7f-1729-416d-93c8-09d4c8234c5e.html",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-15T11:37+01:00"
-    }
-   ],
-   "data": "15 dic",
-   "ora": "12:34",
-   "uscita": "13"
-  },
-  {
    "id": "z5daa7f70",
    "sez": "salute",
    "titolo": "Un nuovo composto potrebbe combattere l'ameba mangia-cervello",
@@ -5902,7 +5887,6 @@ window.EDIZIONI["2026-12-15-sera"] = {
   "zcbba22bd": "La testata descrive il progetto come la conversione di un sanatorio del 1914 in un grande albergo di oltre ventimila metri quadrati.",
   "zbaaf8fb6": "La testata evidenzia la richiesta di trasparenza sui criteri di registrazione per chi studia medicina fuori dal Paese.",
   "z3fa34313": "La testata mette in luce il contrasto tra l'attore che interpreta il Natale sullo schermo e il suo rapporto più distaccato con le feste nella vita privata.",
-  "z61878e6d": "L'agenzia presenta il volume come una raccolta degli scatti dei propri fotoreporter nell'arco di dodici mesi.",
   "z5daa7f70": "La testata sottolinea che il composto ha rallentato la crescita dell'ameba in laboratorio, aprendo la speranza di un nuovo trattamento.",
   "zbd07d055": "Le testate centroasiatiche evidenziano le priorità economiche kazake: manifattura, trasporti, investimenti e ruolo logistico.",
   "za67d03c3": "La testata evidenzia la formazione del personale e la predisposizione di un'area di trattamento al centro sanitario di Mwakidila.",
@@ -6707,13 +6691,6 @@ window.EDIZIONI["2026-12-15-sera"] = {
    "n": "Svezia",
    "p": [
     "Sweden"
-   ],
-   "pt": []
-  },
-  "z61878e6d": {
-   "n": "Milano",
-   "p": [
-    "Italy"
    ],
    "pt": []
   },
@@ -7611,7 +7588,6 @@ window.EDIZIONI["2026-12-15-sera"] = {
   "zcbba22bd": 1,
   "zbaaf8fb6": 1,
   "z3fa34313": 1,
-  "z61878e6d": 1,
   "z5daa7f70": 1,
   "zbd07d055": 2,
   "za67d03c3": 1,
