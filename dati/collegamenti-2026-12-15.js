@@ -1,1 +1,1 @@
-window.COLLEGAMENTI = Object.assign(window.COLLEGAMENTI||{}, {});
+window.COLLEGAMENTI = Object.assign(window.COLLEGAMENTI||{}, {"zbef7501b":[["2026-12-08-sera","z5978d926","8 dic","La sonda IMAP individua nuove strutture ai confini del sistema solare"]],"z38243036":[["2026-12-14-sera","z92b65485","14 dic","Commercio regionale: primo carico di cemento via treno dalla Turchia all'Armenia"]],"z8995babf":[["2026-12-11-sera","z06b6a34b","11 dic","Kenya, l'ex presidente Kenyatta esorta a sostenere Matiang'i contro Ruto"]]});
