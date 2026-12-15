@@ -3,6 +3,1940 @@ window.EDIZIONI["2026-12-15-sera"] = {
  "tipo": "sera",
  "news": [
   {
+   "id": "zb6dc294d",
+   "sez": "economia",
+   "titolo": "Verston Group raccoglie 14,3 milioni di euro per l'espansione internazionale",
+   "orig": "Verston Group raises EUR 14.3 million for international expansion and broadens its shareholder base - The Baltic Times",
+   "lead": "Verston Group OÜ, la società madre di Verston Eesti, l'azienda leader nelle costruzioni infrastrutturali in Estonia, ha avviato un'importante operazione finanziaria raccogliendo 14,3 milioni di euro destinati a sostenere i propri piani di espansione a livello internazionale. Contestualmente, il gruppo ha ampliato la propria base azionaria per rafforzare la struttura societaria in vista delle nuove sfide sui mercati esteri. Questa iniezione di capitali consentirà all'azienda estone di sviluppare nuovi progetti infrastrutturali fuori dai confini nazionali e consolidare la sua posizione strategica nel settore delle grandi opere. Lo riferisce The Baltic Times.",
+   "more": [
+    "Le aziende di infrastrutture del Nord e dell'Est Europa puntano sempre più frequentemente all'internazionalizzazione per intercettare fondi europei e appalti transfrontalieri. L'ingresso di nuovi soci finanziari rappresenta uno strumento fondamentale per diversificare il rischio e reperire la liquidità necessaria ad affrontare cantieri complessi e di grandi dimensioni."
+   ],
+   "fonti": [
+    {
+     "n": "The Baltic Times",
+     "p": "XX",
+     "c": "Vilnius",
+     "u": "http://www.baltictimes.com/verston_group_raises_eur_14_3_million_for_international_expansion_and_broadens_its_shareholder_base/",
+     "angolo": "",
+     "atlas": "Lithuania"
+    }
+   ],
+   "data": "",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z38e7ae53",
+   "sez": "economia",
+   "titolo": "Il disavanzo di bilancio del Marocco scende a 53,9 miliardi di dirham a novembre",
+   "orig": "Morocco's budget deficit narrows to MAD 53.9 billion at end-November",
+   "lead": "Il deficit di bilancio del Marocco ha registrato una sensibile contrazione alla fine di novembre 2026, attestandosi a 53,9 miliardi di dirham rispetto ai 68,8 miliardi rilevati nello stesso periodo dell'anno precedente. I dati diffusi dalla Tesoreria Generale del Regno mostrano un netto miglioramento dei conti pubblici nazionali, influenzato positivamente anche dal saldo favorevole di 24,6 miliardi di dirham contabilizzato all'interno dei conti speciali della Tesoreria. L'evoluzione della spesa e delle entrate statali riflette gli sforzi di stabilizzazione macroeconomica intrapresi dal governo marocchino nel corso dell'ultimo anno finanziario. Lo riferisce Hespress English.",
+   "more": [
+    "Il contenimento del deficit di bilancio è un indicatore chiave per le economie emergenti del Nordafrica che cercano di mantenere la stabilità fiscale e attrarre investimenti esteri. L'equilibrio tra entrate fiscali e spesa pubblica permette ai governi di finanziare infrastrutture strategiche senza compromettere la sostenibilità del debito sovrano."
+   ],
+   "fonti": [
+    {
+     "n": "Hespress English",
+     "p": "XX",
+     "c": "Rabat",
+     "u": "https://en.hespress.com/151211-moroccos-budget-deficit-narrows-to-mad-53-9-billion-at-end-november.html",
+     "angolo": "",
+     "atlas": "Morocco",
+     "t": "2026-12-15T17:37+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "zd0ad8181",
+   "sez": "economia",
+   "titolo": "Zambia, avviata nel distretto di Chisamba la distribuzione di aiuti agricoli",
+   "orig": "Chisamba launches rain fed farming inputs distribution",
+   "lead": "Nel distretto di Chisamba, situato nella Provincia Centrale dello Zambia, è partita la distribuzione di input agricoli destinati all'agricoltura pluviale nell'ambito del programma Food Security Pack. L'iniziativa coinvolgerà 1.225 beneficiari locali con l'obiettivo di rafforzare la sicurezza alimentare delle famiglie e sostenere la produzione agricola del paese. Il commissario distrettuale Joel Mboyoma ha sollecitato i piccoli agricoltori a impiegare in modo efficiente le risorse ricevute per contribuire al traguardo nazionale di produrre dieci milioni di tonnellate metriche di beni agricoli. Lo riferisce Lusaka Times.",
+   "more": [
+    "I programmi di sostegno all'agricoltura di sussistenza e pluviale sono cruciali nei paesi dell'Africa sub-sahariana per contrastare le carestie e l'inflazione alimentare. Garantire sementi e fertilizzanti alle comunità rurali consente di incrementare i rendimenti dei raccolti e ridurre la dipendenza dalle importazioni di generi alimentari primari."
+   ],
+   "fonti": [
+    {
+     "n": "Lusaka Times",
+     "p": "XX",
+     "c": "Lusaka",
+     "u": "https://www.lusakatimes.com/2026/12/15/chisamba-launches-rain-fed-farming-inputs-distribution/",
+     "angolo": "",
+     "atlas": "Zambia",
+     "t": "2026-12-15T18:34+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "zecc09dca",
+   "sez": "mondo",
+   "titolo": "Scontro in Lussemburgo, l'opposizione attacca la proposta di bilancio per il 2027",
+   "orig": "MP calls ‘bullshit’ on budget during parliamentary debate",
+   "lead": "Un duro scontro politico si è consumato nell'aula parlamentare del Lussemburgo durante il dibattito sulla proposta di spesa pubblica per il 2027 presentata dal ministro Gilles Roth. I banchi dell'opposizione hanno formulato critiche estremamente severe nei confronti delle previsioni finanziarie dell'esecutivo, definendo le stime economiche del governo del tutto inattendibili. La discussione ha evidenziato le profonde divisioni tra maggioranza e minoranze sulla gestione delle risorse statali e sulle priorità di investimento a lungo termine per il Paese. Lo riferisce Luxembourg Times.",
+   "more": [
+    "La definizione del bilancio statale poliennale rappresenta uno dei momenti di maggiore tensione politica nei parlamenti europei. La verifica delle coperture finanziarie e la sostenibilità del debito futuro sono argomenti centrali attorno ai quali le forze di opposizione incalzano l'esecutivo per sollecitare modifiche alla manovra di bilancio."
+   ],
+   "fonti": [
+    {
+     "n": "Luxembourg Times",
+     "p": "XX",
+     "c": "Lussemburgo",
+     "u": "https://www.luxtimes.lu/luxembourg/mp-calls-bullshit-on-budget-during-parliamentary-debate/166200907.html",
+     "angolo": "",
+     "atlas": "Luxembourg",
+     "t": "2026-12-15T16:33+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "zf4d447d2",
+   "sez": "economia",
+   "titolo": "L'Iraq sconta il greggio per riavviare i flussi di esportazione nello Stretto di Hormuz",
+   "orig": "Iraq’s hefty oil discounts revive export flows via Hormuz",
+   "lead": "Le consistenti riduzioni di prezzo applicate dall'Iraq sul proprio petrolio greggio hanno permesso agli acquirenti internazionali di compensare i crescenti costi delle assicurazioni per i rischi di guerra e le elevate tariffe del trasporto marittimo. Questa strategia commerciale ha favorito la ripresa dei flussi di esportazione attraverso lo Stretto di Hormuz, punto di snodo fondamentale per il commercio energetico globale. Gli sconti decisi da Baghdad hanno consentito ai mercati di assorbire le tensioni geopolitiche nell'area e garantire continuità alle forniture. Lo riferisce Iraqi News.",
+   "more": [
+    "Lo Stretto di Hormuz è uno dei passaggi marittimi più strategici al mondo per il transito dei prodotti petroliferi. In periodi di forte instabilità o conflitto nell'area mediorientale, le compagnie assicurative aumentano i premi sui bastimenti, spingendo i paesi produttori a ritoccare i listini per mantenere competitive le proprie esportazioni."
+   ],
+   "fonti": [
+    {
+     "n": "Iraqi News",
+     "p": "XX",
+     "c": "Baghdad",
+     "u": "https://www.iraqinews.com/iraq/iraqs-hefty-oil-discounts-revive-export-flows-via-hormuz/",
+     "angolo": "",
+     "atlas": "Iraq",
+     "t": "2026-12-15T18:18+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "zd340b5e9",
+   "sez": "economia",
+   "titolo": "Uzbekistan, proposta una compensazione mensile fissa per il benzina",
+   "orig": "Uzbekistan proposes fixed monthly petrol compensation payments",
+   "lead": "Il Ministero dell'Energia dell'Uzbekistan ha presentato una proposta formale per riformare il sistema di sussidi alla benzina destinate ai cittadini aventi diritto. L'iniziativa mira a sostituire il meccanismo attuale, basato sulle oscillazioni dei prezzi del carburante, con l'erogazione di un contributo mensile fisso pari a 252.000 soum per ciascun beneficiario. La misura intende semplificare la gestione della spesa pubblica, stabilizzare la pianificazione del bilancio statale e offrire un sostegno economico costante ai gruppi sociali più vulnerabili. Lo riferisce UzDaily.",
+   "more": [
+    "La riforma dei sussidi energetici è una priorità per molti paesi in via di sviluppo. Sostituire le agevolazioni sui prezzi al consumo con trasferimenti diretti in denaro consente di ridurre le distorsioni di mercato, contenere gli sprechi e indirizzare il sostegno finanziario statale in modo più efficiente verso le fasce indigenti."
+   ],
+   "fonti": [
+    {
+     "n": "UzDaily",
+     "p": "XX",
+     "c": "Tashkent",
+     "u": "https://www.uzdaily.uz/en/uzbekistan-proposes-fixed-monthly-petrol-compensation-payments/",
+     "angolo": "",
+     "atlas": "Uzbekistan",
+     "t": "2026-12-15T22:40+05:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "zdf962c47",
+   "sez": "mondo",
+   "titolo": "Iraq, la Commissione diritti umani avverte sul bilancio 2027 senza l'accordo del Kurdistan",
+   "orig": "Kurdistan Human Rights Commission Warns Against Passing Iraq’s 2027 Budget Without KRG Consent",
+   "lead": "La Commissione per i diritti umani del Kurdistan ha espresso un formale avvertimento contro l'approvazione del bilancio federale dell'Iraq per il 2027 in assenza del preventivo consenso del Governo Regionale del Kurdistan. L'organismo ha ribadito che la legge di bilancio nazionale riguarda direttamente i diritti finanziari e i trasferimenti dovuti a tutti i cittadini iracheni, indipendentemente dalla loro appartenenza etnica, religiosa o linguistica. L'assenza di un intesa condivisa tra Baghdad ed Erbil rischia di compromettere la stabilità istituzionale. Lo riferisce Kurdistan24.",
+   "more": [
+    "La ripartizione delle risorse di bilancio tra il governo centrale di Baghdad e la regione autonoma del Kurdistan iracheno è da anni nodo di contesa politica ed economica. La mancata intesa sulle quote dei proventi petroliferi e sui trasferimenti salariali mina spesso i rapporti istituzionali e la tenuta dei servizi pubblici regionali."
+   ],
+   "fonti": [
+    {
+     "n": "Kurdistan24",
+     "p": "XX",
+     "c": "Baghdad",
+     "u": "https://www.kurdistan24.net/en/story/960408/kurdistan-human-rights-commission-warns-against-passing-iraqs-2027-budget-without-krg-consent",
+     "angolo": "",
+     "atlas": "Iraq",
+     "t": "2026-12-15T19:04+03:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z39f47f06",
+   "sez": "salute",
+   "titolo": "Ghana, le strutture sanitarie private chiedono la revisione delle tariffe NHIS",
+   "orig": "Inadequate NHIS tariffs undermining quality healthcare delivery at private hospitals – PHFAOG Chairman laments",
+   "lead": "L'Associazione delle strutture sanitarie private del Ghana ha rivolto un urgente appello al governo di Accra e all'Autorità Nazionale per l'Assicurazione Sanitaria affinché vengano riviste le tariffe di rimborso erogate alle cliniche private. Il presidente dell'organizzazione ha avvertito che gli attuali rimborsi sono del tutto insufficienti a coprire i costi operativi e rischiano di compromettere la qualità delle cure fornite ai pazienti. Senza un adeguamento economico immediato, la sostenibilità del sistema sanitario privato appare fortemente a rischio. Lo riferisce MyJoyOnline.",
+   "more": [
+    "Nei paesi in cui il sistema sanitario pubblico collabora con la sanità privata accreditata, il ritardo nell'aggiornamento dei rimborsi assicurativi crea forti tensioni operative. Se le tariffe ufficiali non coprono l'inflazione e i costi dei medicinali, le cliniche rischiano il dissesto finanziario o devono ridurre le prestazioni erogate ai cittadini."
+   ],
+   "fonti": [
+    {
+     "n": "MyJoyOnline",
+     "p": "XX",
+     "c": "Accra",
+     "u": "https://www.myjoyonline.com/inadequate-nhis-tariffs-undermining-quality-healthcare-delivery-at-private-hospitals-phfaog-chairman-laments/",
+     "angolo": "",
+     "atlas": "Ghana",
+     "t": "2026-12-15T18:23+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "za4be5b0e",
+   "sez": "mondo",
+   "titolo": "L'Unione Europea studia tutele per il sostegno a lungo termine all'Ucraina",
+   "orig": "Comment les Européens cherchent à protéger le soutien à long terme à l’Ukraine en cas de victoire de Marine Le Pen",
+   "lead": "Le istituzioni europee stanno valutando nuovi meccanismi giuridici e finanziari per garantire la continuità dell'assistenza all'Ucraina nei prossimi anni. Un nuovo prestito da 45 miliardi di euro a favore di Kiev risulta strettamente vincolato all'accordo sul futuro bilancio pluriennale dell'Unione Europea, le cui trattative sono state rinviate a metà gennaio in seguito all'avvicendamento politico in Spagna. A Bruxelles si cerca di blindare la cooperazione internazionale per evitare blocchi decisionali futuri dovuti ai possibili cambi di governo nei paesi membri. Lo riferisce Le Figaro.",
+   "more": [
+    "I finanziamenti dell'Unione Europea a sostegno di paesi terzi richiedono l'approvazione del bilancio pluriennale, un processo decisionale complesso che si basa sul consenso degli Stati membri. Cambiamenti nei quadri politici nazionali possono rallentare l'adozione delle manovre comunitarie, spingendo le istituzioni comunitarie a ricercare formule di garanzia a lungo termine."
+   ],
+   "fonti": [
+    {
+     "n": "Le Figaro",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lefigaro.fr/international/comment-les-europeens-cherchent-a-proteger-le-soutien-a-long-terme-a-l-ukraine-en-cas-de-victoire-de-marine-le-pen-20261215",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-15T18:30+01:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "zc6bcef5f",
+   "sez": "mondo",
+   "titolo": "Svizzera, stallo politico nel Cantone Friburgo per il nuovo governo",
+   "orig": "Die neugewählte Freiburger Regierung kann nicht regieren",
+   "lead": "Nel Cantone svizzero di Friburgo si registra una situazione di forte paralisi istituzionale che impedisce alla compagine di governo di nuova elezione di assumere la piena operatività amministrativa. Dopo un anno segnato dalla mancanza di un bilancio di previsione approvato, il Cantone si avvia ad affrontare l'anno venturo senza un esecutivo in grado di esercitare pienamente le proprie funzioni di mandato. La crisi politica blocca le decisioni strategiche del territorio e crea incertezza sull'azione pubblica. Lo riferisce NZZ.",
+   "more": [
+    "Nei cantoni svizzeri la governabilità e la gestione del bilancio sono regolate da rigidi meccanismi istituzionali. In assenza di un accordo di maggioranza sulle risorse o sul governo cantonale, l'amministrazione è tenuta a operare in regime provvisorio, limitando l'azione agli affari correnti e ritardando l'avvio di nuovi progetti d'investimento."
+   ],
+   "fonti": [
+    {
+     "n": "NZZ",
+     "p": "XX",
+     "c": "Zurigo",
+     "u": "https://www.nzz.ch/schweiz/die-neugewaehlte-freiburger-regierung-kann-nicht-regieren-ld.10092996",
+     "angolo": "",
+     "atlas": "Switzerland",
+     "t": "2026-12-15T16:44+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "ze1ff18a9",
+   "sez": "economia",
+   "titolo": "Argentina, l'economia della conoscenza registra export record ma cala l'occupazione",
+   "orig": "Economía del conocimiento: crecen las exportaciones, pero cae el empleo",
+   "lead": "Il settore dell'economia della conoscenza in Argentina ha chiuso l'ultimo esercizio con un risultato record delle vendite all'estero, raggiungendo la cifra di 10.493 milioni di dollari e segnando un incremento del 10,2% su base annua. Tuttavia, i dati sul mercato del lavoro evidenziano una dinamica di contrazione, con i posti di lavoro registrati nel comparto che hanno subito una flessione dello 0,4% rispetto allo stesso periodo precedente. La crescita dei ricavi esteri non si è tradotta in un incremento dell'occupazione locale. Lo riferisce La Nación.",
+   "more": [
+    "L'economia della conoscenza, che comprende i servizi informatici, l'ingegneria e la ricerca, costituisce una risorsa fondamentale per le esportazioni argentine. L'aumento dei ricavi in valuta estera affiancato da un calo degli occupati segnala tuttavia guadagni di produttività o processi di ristrutturazione aziendale legati al contesto economico generale."
+   ],
+   "fonti": [
+    {
+     "n": "La Nación",
+     "p": "XX",
+     "c": "Buenos Aires",
+     "u": "https://www.lanacion.com.ar/economia/economia-del-conocimiento-crecen-las-exportaciones-pero-cae-el-empleo-nid15122026/",
+     "angolo": "",
+     "atlas": "Argentina",
+     "t": "2026-12-15T18:49+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z02ed92c2",
+   "sez": "economia",
+   "titolo": "Cile, il piano della ministra Rincón per data center ed energia elettrica",
+   "orig": "Generar mayor demanda y trabajo con data centers: la hoja de ruta de la ministra de Energía, Ximena Rincón",
+   "lead": "La ministra dell'Energia del Cile, Ximena Rincón, ha tracciato le linee guida del proprio piano strategico per stimolare la domanda energetica e favorire la creazione di posti di lavoro attraverso l'insediamento di nuovi data center. Nel presentare la tabella di marcia del dicastero, la componente dell'esecutivo ha ribadito l'importanza dei lavori in corso per introdurre una riforma organica al sistema di distribuzione elettrica nazionale. L'iniziativa punta a modernizzare l'infrastruttura di rete e attuare la transizione industriale sostenibile del Paese. Lo riferisce La Tercera.",
+   "more": [
+    "Lo sviluppo dei data center richiede un'enorme disponibilità di energia elettrica costante e infrastrutture di rete efficienti. Per i paesi ricchi di risorse rinnovabili come il Cile, attrarre gli investimenti dei colossi tecnologici rappresenta un'opportunità di crescita economica, purché il quadro normativo e la distribuzione dell'energia siano adeguatamente ammodernati."
+   ],
+   "fonti": [
+    {
+     "n": "La Tercera",
+     "p": "XX",
+     "c": "Santiago",
+     "u": "https://www.latercera.com/pulso/noticia/generar-mayor-demanda-y-trabajo-con-data-centers-la-hoja-de-ruta-de-la-ministra-de-energia-ximena-rincon/",
+     "angolo": "",
+     "atlas": "Chile",
+     "t": "2026-12-15T18:47+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z7cf38589",
+   "sez": "economia",
+   "titolo": "Ciad, il decimo arrondissement di N'Djamena avvia la consultazione sul bilancio 2027",
+   "orig": "N’Djamena : le 10ᵉ arrondissement consulte ses citoyens pour le budget 2027",
+   "lead": "La municipalità del decimo arrondissement di N'Djamena ha organizzato una giornata di consultazione cittadina dedicata alla preparazione del bilancio di previsione per l'esercizio 2027. L'evento ha consentito di coinvolgere gli abitanti del quartiere nella pianificazione economica municipale, raccogliendo le istanze primarie della popolazione per definire le priorità dello sviluppo locale. L'amministrazione comunale intende valorizzare la partecipazione diretta per orientare le risorse disponibili verso i servizi pubblici e i progetti infrastrutturali più urgenti. Lo riferisce Tchadinfos.",
+   "more": [
+    "Il bilancio partecipativo è uno strumento di democrazia diretta che permette alle comunità locali di decidere sulla destinazione di una quota delle risorse pubbliche. Nei contesti urbani africani, queste iniziative migliorano la trasparenza amministrativa e garantiscono che le opere pubbliche rispondano alle reali necessità dei quartieri perifirici."
+   ],
+   "fonti": [
+    {
+     "n": "Tchadinfos",
+     "p": "XX",
+     "c": "N'Djamena",
+     "u": "https://tchadinfos.com/2026/12/15/ndjamena-le-10%e1%b5%89-arrondissement-consulte-ses-citoyens-pour-le-budget-2027/",
+     "angolo": "",
+     "atlas": "Chad",
+     "t": "2026-12-15T18:00+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z897314fe",
+   "sez": "mondo",
+   "titolo": "Stati Uniti, fuga di notizie su un dispaccio britannico che definisce Trump 'Angry Bird'",
+   "orig": "Mai degrabă „Angry Bird” decât „lame duck”. Caracterizare făcută lui Trump, într-o notă diplomatică scursă în presă",
+   "lead": "Un documento diplomatico inviato dall'ambasciatore britannico a Washington al primo ministro Andy Burnham prima del vertice del G20 a Miami è trapelato sulla stampa. Nel rapporto, la figura del presidente statunitense Donald Trump viene descritta come quella di un aggressivo \"Angry Bird\" piuttosto che di un debole \"lame duck\". Le rivelazioni hanno suscitato forte imbarazzo nei rapporti tra Londra e Washington, accendendo il dibattito politico nel Regno Unito per le valutazioni sull'amministrazione americana.",
+   "more": [
+    "I dispacci inviati dagli ambasciatori ai propri governi contengono analisi riservate sul contesto politico locale. Quando questi documenti filtrano ai media, provocano regolarmente tensioni diplomatiche tra le nazioni coinvolte, costringendo i governi a riaffermare pubblicamente la solidità delle relazioni bilaterali e della cooperazione strategica."
+   ],
+   "fonti": [
+    {
+     "n": "HotNews",
+     "p": "XX",
+     "c": "Bucarest",
+     "u": "https://hotnews.ro/mai-degraba-angry-bird-decat-lame-duck-caracterizare-facuta-lui-trump-intr-o-nota-diplomatica-scursa-in-presa-2433261",
+     "angolo": "",
+     "atlas": "Romania",
+     "t": "2026-12-15T18:05+00:00"
+    },
+    {
+     "n": "The Straits Times",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.straitstimes.com/world/united-states/uk-described-trump-as-more-angry-bird-than-lame-duck-in-memo-the-times-reports",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-16T01:05+08:00"
+    },
+    {
+     "n": "Cyprus Mail",
+     "p": "XX",
+     "c": "Nicosia",
+     "u": "https://cyprus-mail.com/2026/12/15/british-ambassador-to-us-trump-more-angry-bird-than-lame-duck",
+     "angolo": "",
+     "atlas": "Cyprus",
+     "t": "2026-12-15T19:29+02:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z6c1de9e8",
+   "sez": "mondo",
+   "titolo": "L'Europa travolta da uno 'tsunami' di cocaina nonostante i sequestri record",
+   "orig": "Europe faces cocaine ‘tsunami’ even as seizures hit record levels, report says",
+   "lead": "Un nuovo rapporto pubblicato dal Centro di analisi e operazioni marittime contro gli stupefacenti rivela che l'Europa è diventata il principale mercato mondiale per il traffico di cocaina. Nonostante le forze dell'ordine abbiano registrato volumi record di sequestri, il continente affronta una vera e propria ondata di droga. Le organizzazioni criminali utilizzano metodologie logistiche sempre più sofisticate, impiegando motoscafi veloci e imbarcazioni semi-sommergibili estremamente difficili da individuare durante le traversate oceaniche e gli sbarchi lungo le coste.",
+   "more": [
+    "Il contrasto al narcotraffico marittimo richiede il coordinamento internazionale tra le guardie costiere e le agenze d'intelligence di diversi continenti. L'uso di mezzi semi-sommergibili rappresenta una sfida per le tecnologie di sorveglianza, consentendo ai cartelli di trasportare tonnellate di stupefacenti direttamente verso le rotte d'ingresso europee."
+   ],
+   "fonti": [
+    {
+     "n": "The Straits Times",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.straitstimes.com/world/europe/europe-faces-cocaine-tsunami-even-as-seizures-hit-record-levels-report-says",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-16T01:42+08:00"
+    },
+    {
+     "n": "Le Figaro",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lefigaro.fr/international/trafic-de-drogue-l-europe-est-submergee-par-un-tsunami-de-cocaine-selon-un-rapport-20261215",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-15T19:54+01:00"
+    },
+    {
+     "n": "Seneweb",
+     "p": "XX",
+     "c": "Dakar",
+     "u": "https://www.seneweb.com/fr/news/International/leurope-est-submergee-par-un-tsunami-de-cocaine_n_999006546.html",
+     "angolo": "",
+     "atlas": "Senegal",
+     "t": "2026-12-15T17:41+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z4298ffd2",
+   "sez": "mondo",
+   "titolo": "Malawi, le associazioni dei consumatori lanciano l'allarme per la crisi di carburante e valuta",
+   "orig": "Malawi: Watchdogs Warn Malawians Face Hell Before Christmas As Fuel and Forex Crisis Bites",
+   "lead": "Le organizzazioni per la tutela dei consumatori e la trasparenza governativa in Malawi hanno lanciato un grave avvertimento alle istituzioni nazionali. A poche settimane dalle festività natalizie, la popolazione deve fare i conti con un peggioramento delle condizioni di vita a causa della perdurante carenza di carburante e di riserve di valuta estera. La paralisi delle forniture sta provocando una spinta inflazionistica generale che mette a rischio i bilanci delle famiglie e l'accesso ai beni fondamentali.",
+   "more": [
+    "Le difficoltà di approvvigionamento di valuta pregiata impediscono alle banche centrali di garantire la liquidità necessaria al commercio estero. Nei paesi dipendenti dall'importazione di merci e carburanti, questa spirale genera scorte insufficienti, lunghe code alle stazioni di servizio e l'aumento dei costi dei prodotti di prima necessità."
+   ],
+   "fonti": [
+    {
+     "n": "allAfrica",
+     "p": "XX",
+     "c": "Washington",
+     "u": "https://allafrica.com/stories/202612150358.html",
+     "angolo": "",
+     "atlas": "",
+     "t": "2026-12-15T10:47+00:00"
+    },
+    {
+     "n": "Nyasa Times",
+     "p": "XX",
+     "c": "Lilongwe",
+     "u": "https://www.nyasatimes.com/watchdogs-warn-malawians-face-hell-before-christmas-as-fuel-and-forex-crisis-bites/?utm_source=rss&utm_medium=rss&utm_campaign=watchdogs-warn-malawians-face-hell-before-christmas-as-fuel-and-forex-crisis-bites",
+     "angolo": "",
+     "atlas": "Malawi",
+     "t": "2026-12-15T05:55+00:00"
+    },
+    {
+     "n": "Iraqi News",
+     "p": "XX",
+     "c": "Baghdad",
+     "u": "https://www.iraqinews.com/iraq/us-dollar-edges-higher-baghdad-erbil-markets-tuesday-morning-december-15-2026/",
+     "angolo": "",
+     "atlas": "Iraq",
+     "t": "2026-12-15T08:09+00:00"
+    },
+    {
+     "n": "Kurdistan24",
+     "p": "XX",
+     "c": "Baghdad",
+     "u": "https://www.kurdistan24.net/en/story/960434/pm-barzani-us-congressman-discuss-kurdistan-region-us-relations-and-baghdad-erbil-ties",
+     "angolo": "",
+     "atlas": "Iraq",
+     "t": "2026-12-15T20:36+03:00"
+    },
+    {
+     "n": "Kurdistan24",
+     "p": "XX",
+     "c": "Baghdad",
+     "u": "https://www.kurdistan24.net/en/story/960417/president-barzani-al-khanjar-discuss-erbil-baghdad-relations-and-iraqs-political-situation",
+     "angolo": "",
+     "atlas": "Iraq",
+     "t": "2026-12-15T19:30+03:00"
+    },
+    {
+     "n": "Kurdistan24",
+     "p": "XX",
+     "c": "Baghdad",
+     "u": "https://www.kurdistan24.net/en/story/960406/kurdish-mp-warn-2027-iraq-budget-could-deepen-erbil-baghdad-crisis",
+     "angolo": "",
+     "atlas": "Iraq",
+     "t": "2026-12-15T18:58+03:00"
+    },
+    {
+     "n": "Nyasa Times",
+     "p": "XX",
+     "c": "Lilongwe",
+     "u": "https://www.nyasatimes.com/mathanga-lays-out-fuel-fix-rationing-now-reserves-and-pipelines-later/?utm_source=rss&utm_medium=rss&utm_campaign=mathanga-lays-out-fuel-fix-rationing-now-reserves-and-pipelines-later",
+     "angolo": "",
+     "atlas": "Malawi",
+     "t": "2026-12-15T18:51+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z893d25c9",
+   "sez": "musica",
+   "titolo": "La cantante americana Dionne Warwick annuncia il ritiro dalle scene all'età di 86 anni",
+   "orig": "US star Dionne Warwick, 86, announces retirement from performing",
+   "lead": "La celebre cantante statunitense Dionne Warwick ha annunciato sui propri canali social il ritiro definitivo dall'attività concertistica al termine di una straordinaria carriera durata quasi sessantasei anni. L'artista ottantaseienne, voce di iconici brani della musica pop e soul come \"Walk On By\" e \"I Say a Little Prayer\", ha spiegato ai propri sostenitori di voler abbandonare i palcoscenici a causa della stanchezza fisica acumulata negli anni di tournée internazionali. L'annuncio segna il congedo dal vivo di una leggenda della musica mondiale.",
+   "more": [
+    "Dionne Warwick è considerata una delle interpreti più influenti della musica popolare del Novecento. La sua storica collaborazione con i compositori Burt Bacharach e Hal David ha prodotto decine di successi internazionali che hanno scalato le classifiche mondiali e ottenuto prestigiosi riconoscimenti musicali nel corso di oltre sei decenni."
+   ],
+   "fonti": [
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-15T11:08+00:00"
+    },
+    {
+     "n": "The Guardian",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.theguardian.com/music/2026/dec/15/dionne-warwick-announces-retirement-from-performing",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-15T08:40+00:00"
+    },
+    {
+     "n": "OndaRock",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ondarock.it/news/dionne-warwick-addio-scene-ritiro-piedi-stanchi-burt-bacharach-soul/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-15T16:27+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "zbeb35887",
+   "sez": "prima",
+   "titolo": "Trump dichiara che la Turchia riceverà rapidamente i caccia F-35",
+   "orig": "Trump says Turkey will receive F-35 warplanes ‘quickly’",
+   "lead": "Il presidente degli Stati Uniti Donald Trump ha dichiarato che la Turchia riceverà in tempi brevi i caccia da combattimento F-35 a lungo richiesti da Ankara. L'annuncio è giunto a seguito della dismissione da parte della Turchia del sistema di difesa aerea di fabbricazione russa S-400, l'acquisto del quale aveva in precedenza spinto Washington a bloccare la vendita dei velivoli statunitensi. Trump ha confermato che il paese alleato possiede tutti i requisiti necessari per sbloccare la consegna dei jet commerciali in custodia negli Stati Uniti.",
+   "more": [
+    "L'acquisto del sistema antimissile russo S-400 da parte della Turchia aveva provocato nel 2019 l'esclusione di Ankara dal programma di produzione e acquisto degli F-35 per timori legati alla sicurezza della tecnologia NATO. Il superamento di questo contenzioso riapre la cooperazione della difesa tra Washington e il governo turco."
+   ],
+   "fonti": [
+    {
+     "n": "Turkish Minute",
+     "p": "XX",
+     "c": "Istanbul",
+     "u": "https://www.turkishminute.com/2026/12/15/trump-says-turkey-will-receive-f-35-warplanes-quickly/",
+     "angolo": "",
+     "atlas": "Turkey",
+     "t": "2026-12-15T15:59+00:00"
+    },
+    {
+     "n": "Dawn",
+     "p": "XX",
+     "c": "Karachi",
+     "u": "https://www.dawn.com/news/2051438/trump-says-turkiye-will-receive-f-35-warplanes-quickly",
+     "angolo": "",
+     "atlas": "Pakistan",
+     "t": "2026-12-15T21:22+05:00"
+    },
+    {
+     "n": "Middle East Eye",
+     "p": "XX",
+     "c": "Londra",
+     "u": "https://www.middleeasteye.net/news/turkey-will-quickly-receive-f-35-warplanes-trump-says",
+     "angolo": "",
+     "atlas": "",
+     "t": "2026-12-15T18:41+00:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-15T18:28+00:00"
+    },
+    {
+     "n": "Azatutyun (inglese)",
+     "p": "XX",
+     "c": "Erevan",
+     "u": "https://www.azatutyun.am/a/f35-ev-f16-kortsanichnery-shoutov-karakven-trampy-erdoghanin/33920432.html",
+     "angolo": "",
+     "atlas": "Armenia",
+     "t": "2026-12-15T20:03+04:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera",
+   "sez_prima": "mondo",
+   "riempimento": true
+  },
+  {
+   "id": "zb1e96d88",
+   "sez": "prima",
+   "titolo": "Stati Uniti, Trump accetta di deporre sotto giuramento nella causa per diffamazione contro la BBC",
+   "orig": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+   "lead": "Il presidente degli Stati Uniti Donald Trump ha raggiunto un accordo legale per deporre sotto giuramento a partire dal 19 gennaio nell'ambito della causa per diffamazione da 10 miliardi di dollari intentata contro la BBC. Un giudice federale statunitense ha convalidato il calendario dell'audizione al termine di una breve udienza procedurale a Washington. La deposizione sotto giuramento vedrà il capo di Stato rispondere direttamente ai quesiti formulati dai legali del network televisivo britannico sul caso giudiziario in corso.",
+   "more": [
+    "Le azioni legali per diffamazione intraprese negli Stati Uniti richiedono che le parti rilascino deposizioni ufficiali prima dello svolgimento del processo vero e proprio. Rispondere a domande sotto giuramento espone i testimoni a sanzioni penali per falsa testimonianza nel caso in cui rilascino dichiarazioni difformi dai fatti accertati."
+   ],
+   "fonti": [
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-15T18:22+00:00"
+    },
+    {
+     "n": "South China Morning Post",
+     "p": "XX",
+     "c": "Hong Kong",
+     "u": "https://www.scmp.com/news/world/united-states-canada/article/3378223/trump-sit-deposition-his-us10-billion-defamation-suit-against-bbc",
+     "angolo": "",
+     "atlas": "China",
+     "t": "2026-12-15T18:28+00:00"
+    },
+    {
+     "n": "MIA (inglese)",
+     "p": "XX",
+     "c": "Skopje",
+     "u": "https://mia.mk/story/%D1%82%D1%80%D0%B0%D0%BC%D0%BF-%D1%81%D0%B5-%D1%81%D0%BE%D0%B3%D0%BB%D0%B0%D1%81%D0%B8-%D0%B4%D0%B0-%D0%B4%D0%B0%D0%B4%D0%B5-%D0%B8%D1%81%D0%BA%D0%B0%D0%B7-%D0%B2%D0%BE-%D1%82%D1%83%D0%B6%D0%B1%D0%B0%D1%82%D0%B0-%D0%BE%D0%B4-10-%D0%BC%D0%B8%D0%BB%D0%B8%D1%98%D0%B0%D1%80%D0%B4%D0%B8-%D0%B4%D0%BE%D0%BB%D0%B0%D1%80%D0%B8-%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2-%D0%B1%D0%B8%D0%B1%D0%B8%D1%81%D0%B8",
+     "angolo": "",
+     "atlas": "Macedonia",
+     "t": "2026-12-15T19:30+01:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera",
+   "sez_prima": "mondo",
+   "riempimento": true
+  },
+  {
+   "id": "zce1d4822",
+   "sez": "mondo",
+   "titolo": "Germania, la polizia di Berlino sgombra parzialmente lo squat anarchico di Rigaer Strasse 94",
+   "orig": "Police partially clear Berlin anarchist squat, Rigaer Strasse 94",
+   "lead": "La polizia di Berlino ha eseguito lo sgombero parziale dello storico edificio occupato di Rigaer Strasse 94, considerato dalle autorità tedesche un punto di riferimento per l'ambiente anarchico ed di estrema sinistra della capitale. L'operazione delle forze dell'ordine ha portato al fermo di oltre cinquanta attivisti ed è giunta al termine di una lunga battaglia legale durata diversi anni tra la proprietà dell'immobile e gli occupanti. Durante le fasi di sgombero si sono verificati momenti di tensione e scontri nel quartiere.",
+   "more": [
+    "Lo stabile di Rigaer Strasse 94 a Berlino è da decenni al centro dello scontro tra i movimenti squatters e le società di sviluppo immobiliare. Lo spazio è divenuto un simbolo di resistenza contro la gentrificazione e la speculazione edilizia, ma è anche spesso bersaglio dell'attenzione giudiziaria e investigativa."
+   ],
+   "fonti": [
+    {
+     "n": "Deutsche Welle",
+     "p": "DE",
+     "c": "Bonn",
+     "u": "https://www.dw.com/en/police-partially-clear-berlin-anarchist-squat-rigaer-strasse-94/a-80229621",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-15T17:59+00:00"
+    },
+    {
+     "n": "Financial Times",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.ft.com/content/d0378c81-d13d-4bcb-ba99-caa34ac629cc?syn-25a6b1a6=1",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-15T17:25+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z24c9f1af",
+   "sez": "mondo",
+   "titolo": "Corea del Nord, gli hacker di Pyongyang responsabili dell'83% dei furti di criptovalute nel 2026",
+   "orig": "N. Korea accounts for 83 pct of global crypto theft by value in 2026: report",
+   "lead": "Un rapporto elaborato da una società statunitense di analisi blockchain indica che i gruppi di hacker legati alla Corea del Nord sono stati responsabili dell'83% dei furti mondiali di criptovalute compiuti nel corso del 2026. Secondo la ricerca, i pirati informatici di Pyongyang hanno sottratto la cifra record di 7,41 miliardi di dollari in valute digitali, quadruplicando il totale sottratto nell'anno precedente. Le risorse finanziarie così accumulate servirebbero a finanziare le casse del regime e i programmi militari sottratti ai controlli.",
+   "more": [
+    "Le operazioni informatiche della Corea del Nord sono considerate una fonte primaria di valuta estera per il regime di Pyongyang, colpito da severe sanzioni internazionali. Gli attacchi si concentrano sulle piattaforme di scambio e sui portafogli digitali, sfruttando vulnerabilità software e tecniche di ingegneria sociale su vasta scala."
+   ],
+   "fonti": [
+    {
+     "n": "Yonhap",
+     "p": "XX",
+     "c": "Seul",
+     "u": "https://en.yna.co.kr/view/AEN20261216000200315",
+     "angolo": "",
+     "atlas": "South Korea",
+     "t": "2026-12-16T02:25+09:00"
+    },
+    {
+     "n": "NK News",
+     "p": "XX",
+     "c": "Seul",
+     "u": "https://www.nknews.org/2026/12/north-korean-crypto-theft-hits-record-7-4b-dominating-global-losses-in-2026/",
+     "angolo": "",
+     "atlas": "North Korea",
+     "t": "2026-12-15T09:14+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "zeb1f5f6a",
+   "sez": "mondo",
+   "titolo": "Mozambico, i vescovi chiedono la fine delle violenze nella provincia di Cabo Delgado",
+   "orig": "Mozambican Bishops demand end to conflict in Cabo Delgado",
+   "lead": "I vescovi cattolici della Provincia Ecclesiastica di Nampula in Mozambico hanno espresso una ferma condanna per i recenti massacri di civili compiuti nella regione settentrionale di Cabo Delgado, chiedendo un'immediata cessazione del conflitto armato in corso dal 2017. Contestualmente, il governo di Maputo ha annunciato l'istituzione di una commissione d'inchiesta speciale per fare luce sugli scontri tra l'esercito regolare e le milizie tradizionali Naparama, i quali hanno provocato la morte di almeno venticinque persone e nuovi sfollati nel territorio.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Vatican News (inglese)",
+     "p": "XX",
+     "c": "Città del Vaticano",
+     "u": "https://www.vaticannews.va/en/church/news/2026-12/mozambique-bishops-appeal-cabo-delgado-violence.html",
+     "angolo": "",
+     "atlas": "Vatican",
+     "t": "2026-12-15T11:45+01:00"
+    },
+    {
+     "n": "Club of Mozambique",
+     "p": "XX",
+     "c": "Maputo",
+     "u": "https://clubofmozambique.com/news/mozambique-government-sets-up-commission-to-investigate-clashes-between-troops-and-naparamas-in-cabo-delgado-cabinet-spokesperson/",
+     "angolo": "",
+     "atlas": "Mozambique",
+     "t": "2026-12-15T17:24+00:00"
+    },
+    {
+     "n": "Club of Mozambique",
+     "p": "XX",
+     "c": "Maputo",
+     "u": "https://clubofmozambique.com/news/mozambican-bishops-demand-end-to-conflict-in-cabo-delgado-watch/",
+     "angolo": "",
+     "atlas": "Mozambique",
+     "t": "2026-12-15T17:13+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "zc2acf9a9",
+   "sez": "mondo",
+   "titolo": "Ucraina, la nuova condizione di Putin per la pace riguarda la Corte Costituzionale",
+   "orig": "Journalist Kostiantyn Skorkin explains why Putin’s new peace condition runs through Ukraine’s Constitutional Court and back to Zelensky’s 2020 feud with the oligarchs",
+   "lead": "Durante il suo intervento al vertice del G20, il presidente russo Vladimir Putin ha posto una nuova condizione per la firma di un eventuale trattato di pace con l'Ucraina, mettendo in dubbio la legittimità della Corte Costituzionale di Kiev. Il giornalista Kostiantyn Skorkin ha spiegato che la posizione del Cremlino mira a contestare le istituzioni giudiziarie ucraine facendole risalire alle dispute legislative del 2020 tra il presidente Volodymyr Zelensky e i poteri oligarchici locali. La richiesta russa introduce un ulteriore ostacolo nei possibili negoziati di pace.",
+   "more": [
+    "La composizione della Corte Costituzionale ucraina è stata in passato al centro di accese controversie politiche interne sulla lotta alla corruzione e sui poteri presidenziali. Riaprire la questione della sua legittimità in sede internazionale costituisce una mossa strategica per delegittimare il quadro istituzionale ucraino prima di qualunque intesa."
+   ],
+   "fonti": [
+    {
+     "n": "Meduza",
+     "p": "XX",
+     "c": "Riga (in esilio)",
+     "u": "https://meduza.io/en/feature/2026/12/15/journalist-kostiantyn-skorkin-explains-why-putin-s-new-peace-condition-runs-through-ukraine-s-constitutional-court-and-back-to-zelensky-s-2020-feud-with-the-oligarchs",
+     "angolo": "",
+     "atlas": "Russia",
+     "t": "2026-12-15T21:44+03:00"
+    },
+    {
+     "n": "RÚV",
+     "p": "XX",
+     "c": "Reykjavík",
+     "u": "https://www.ruv.is/frettir/erlent/2026-12-15-trump-segir-thad-geta-tekid-10-minutur-fyrir-putin-og-zelensky-ad-semja-um-frid-496067/",
+     "angolo": "",
+     "atlas": "Iceland",
+     "t": "2026-12-15T17:24+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z7ecc73ed",
+   "sez": "mondo",
+   "titolo": "Regno Unito, Burnham difende le sue posizioni sulla Russia espresse al G20",
+   "orig": "Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row",
+   "lead": "Il primo ministro britannico Andy Burnham ha respinto le critiche espresse dall'ex premier Boris Johnson in merito alle sue dichiarazioni rese al vertice del G20 di Miami, dove ha affermato che il Regno Unito non mira alla \"sconfitta strategica\" della Russia. Downing Street e lo stesso premier hanno difeso la fermezza della posizione sostenuta nei confronti dell'invasione dell'Ucraina, smentendo che la formulazione verbale impiegata rappresenti un ridimensionamento dell'impegno di Londra a fianco di Kiev. Le polemiche hanno riacceso lo scontro politico interno.",
+   "more": [
+    "La definizione della linea strategica nei confronti di Mosca costituisce un tema altamente sensibile nella politica estera britannica. Le divergenze sulle formule diplomatiche utilizzate durante i summit internazionali alimentano spesso accesi dibattiti parlamentari tra gli esecutivi in carica e le opposizioni sulle garanzie di sostegno a lungo termine dell'Ucraina."
+   ],
+   "fonti": [
+    {
+     "n": "The Guardian",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-15T17:42+00:00"
+    },
+    {
+     "n": "la Repubblica – Esteri",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/esteri/2026/12/15/news/burnham_johnson_parole_russia_polemica-425797515/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-15T17:52+01:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z587586f8",
+   "sez": "salute",
+   "titolo": "Gli Stati Uniti approvano il test del sangue Galleri per la diagnosi precoce dei tumori",
+   "orig": "US approves blood test that spots early signs of cancers",
+   "lead": "La Food and Drug Administration degli Stati Uniti ha approvato per la prima volta il test ematico Galleri, sviluppato dalla società Grail per lo screening di molteplici forme tumorali con un singolo prelievo. Il test è destinato agli adulti di età pari o superiore a cinquant'anni.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "The Punch",
+     "p": "XX",
+     "c": "Lagos",
+     "u": "https://punchng.com/us-approves-blood-test-that-spots-early-signs-of-cancers/?utm_source=rss.punchng.com&utm_medium=web",
+     "angolo": "",
+     "atlas": "Nigeria"
+    },
+    {
+     "n": "STAT",
+     "p": "US",
+     "c": "Boston",
+     "u": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/?utm_campaign=rss",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-15T16:45+00:00"
+    },
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/15/fda-usa-approva-primo-esame-del-sangue-che-individua-diversi_d77a81d2-a015-4d4f-9805-36aabb38b09b.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-15T19:42+01:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z958521eb",
+   "sez": "mondo",
+   "titolo": "Uganda, arrestato per sovversione l'ex capo dell'esercito diventato leader dell'opposizione",
+   "orig": "Uganda arrests former military chief turned opposition leader for subversion",
+   "lead": "Le forze armate dell'Uganda hanno arrestato martedì un ex capo dell'esercito e ora leader dell'opposizione con l'accusa di presunto coinvolgimento in attività sovversive. L'operazione è stata ordinata dall'attuale vertice militare dell'Uganda, mentre le organizzazioni per i diritti umani denunciano una stretta sul dissenso politico nel Paese.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Citizen Digital",
+     "p": "XX",
+     "c": "Nairobi",
+     "u": "https://citizen.digital/article/uganda-arrests-former-military-chief-turned-opposition-leader-for-subversion-n395693",
+     "angolo": "",
+     "atlas": "Kenya",
+     "t": "2026-12-15T18:28+00:00"
+    },
+    {
+     "n": "The Straits Times",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.straitstimes.com/world/uganda-arrests-former-military-chief-turned-opposition-leader-for-subversion",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-16T01:53+08:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "zb57432e2",
+   "sez": "mondo",
+   "titolo": "Africa occidentale, la carta d'identità biometrica CDEAO diventa documento di viaggio",
+   "orig": "ECOWAS Biometric ID to Become Travel Document January 1; Seven Countries Ready, Liberia Left Behind",
+   "lead": "I vertici della Comunità economica degli Stati dell'Africa occidentale hanno approvato l'adozione della carta d'identità biometrica nazionale come documento valido per gli spostamenti aerei e terrestri nella regione a partire dal primo gennaio. Sette Paesi si sono già dichiarati pronti al cambiamento, mentre la Liberia risulta momentaneamente esclusa.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "FrontPage Africa",
+     "p": "XX",
+     "c": "Monrovia",
+     "u": "https://frontpageafricaonline.com/ecowas-biometric-id-to-become-travel-document-january-1-seven-countries-ready-liberia-left-behind/",
+     "angolo": "",
+     "atlas": "Liberia",
+     "t": "2026-12-15T06:11+00:00"
+    },
+    {
+     "n": "Sierraloaded",
+     "p": "XX",
+     "c": "Freetown",
+     "u": "https://sierraloaded.sl/news/ecowas-passport-travel-national-id-card-2027/",
+     "angolo": "",
+     "atlas": "Sierra Leone",
+     "t": "2026-12-15T18:42+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z145fed7e",
+   "sez": "mondo",
+   "titolo": "Kurdistan iracheno, vertice sulla prevenzione di violenze e molestie sul luogo di lavoro",
+   "orig": "'Safe to Work': Kurdistan Region Discusses Stronger Protection from Violence and Harassment at Work",
+   "lead": "La Regione del Kurdistan iracheno ha tenuto la quinta sessione della Piattaforma per l'occupazione inclusiva, incentrata sull'applicazione delle direttive per la sicurezza e la salute sul lavoro del 2023. L'incontro ha discusso il rafforzamento delle tutele dei lavoratori contro le molestie e la violenza aziendale.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Kurdistan24",
+     "p": "XX",
+     "c": "Baghdad",
+     "u": "https://www.kurdistan24.net/en/story/960446/safe-to-work-kurdistan-region-discusses-stronger-protection-from-violence-and-harassment-at-work",
+     "angolo": "",
+     "atlas": "Iraq",
+     "t": "2026-12-15T21:40+03:00"
+    },
+    {
+     "n": "MyJoyOnline",
+     "p": "XX",
+     "c": "Accra",
+     "u": "https://www.myjoyonline.com/akosua-manu-calls-for-stronger-safeguards-to-protect-schoolgirls-over-alleged-sexual-harassment-in-shss/",
+     "angolo": "",
+     "atlas": "Ghana",
+     "t": "2026-12-15T18:23+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z854c4178",
+   "sez": "mondo",
+   "titolo": "Grenada e Dominica ribadiscono l'impegno per trasparenza e corretta amministrazione",
+   "orig": "Grenada reaffirms commitment to integrity, transparency, and accountability",
+   "lead": "Il governo di Grenada e la Commissione per l'integrità hanno rivolto un appello a cittadini e funzionari pubblici per promuovere la trasparenza e la responsabilità nelle istituzioni. Contemporaneamente, in Dominica, il primo ministro Roosevelt Skerrit ha incontrato le missioni internazionali di osservazione prima delle elezioni generali.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "NOW Grenada",
+     "p": "XX",
+     "c": "St. George's",
+     "u": "https://nowgrenada.com/2026/12/grenada-reaffirms-commitment-to-integrity-transparency-and-accountability/?utm_source=rss&utm_medium=rss&utm_campaign=grenada-reaffirms-commitment-to-integrity-transparency-and-accountability",
+     "angolo": "",
+     "atlas": "Grenada",
+     "t": "2026-12-14T21:33+00:00"
+    },
+    {
+     "n": "Dominica News Online",
+     "p": "XX",
+     "c": "Roseau",
+     "u": "https://dominicanewsonline.com/news/homepage/news/pm-skerrit-reaffirms-commitment-to-free-fair-and-peaceful-elections/",
+     "angolo": "",
+     "atlas": "Dominica",
+     "t": "2026-12-15T18:25+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z8eae5a03",
+   "sez": "economia",
+   "titolo": "Portogallo, la ministra del Lavoro subordina la riforma delle pensioni all'accordo in parlamento",
+   "orig": "Ministra condiciona “mudança radical” do sistema de pensões a acordo parlamentar",
+   "lead": "La ministra portoghese del Lavoro, Rosário Palma Ramalho, ha condizionato qualsiasi riforma radicale del sistema pensionistico e dei regimi complementari all'esistenza di un ampio consenso parlamentare. La rappresentante dell'esecutivo ha così escluso l'introduzione di modifiche strutturali o conti virtuali in assenza di un'intesa politica multilaterale.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Público",
+     "p": "XX",
+     "c": "Lisbona",
+     "u": "https://www.publico.pt/2026/12/15/economia/noticia/ministra-condiciona-mudanca-radical-sistema-pensoes-acordo-parlamentar-2198403",
+     "angolo": "",
+     "atlas": "Portugal",
+     "t": "2026-12-15T16:53+00:00"
+    },
+    {
+     "n": "La Tercera",
+     "p": "XX",
+     "c": "Santiago",
+     "u": "https://www.latercera.com/nacional/noticia/especialistas-abordan-sobre-que-tan-preparado-esta-el-sistema-electrico-chileno-para-un-clima-cada-vez-mas-extremo/",
+     "angolo": "",
+     "atlas": "Chile",
+     "t": "2026-12-15T17:42+00:00"
+    },
+    {
+     "n": "RTP",
+     "p": "XX",
+     "c": "Lisbona",
+     "u": "https://www.rtp.pt/noticias/politica/ministra-da-saude-estranha-criticas-de-antecessora-a-reforma-do-setor_v1785694",
+     "angolo": "",
+     "atlas": "Portugal",
+     "t": "2026-12-15T18:58+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "zf1aee646",
+   "sez": "economia",
+   "titolo": "Argentina, i margini dei produttori di soia restano sotto pressione a causa dei costi",
+   "orig": "Los márgenes agrícolas de la soja siguen bajo presión: pese a una mejora en los precios, el ingreso de los productores se ubica 14% por debajo de los últimos 7 años",
+   "lead": "Secondo un rapporto dell'istituto Ieral-Fundación Mediterránea, i redditi dei coltivatori di soia in Argentina rimangono del 14% inferiori alla media degli ultimi sette anni. Nonostante il parziale recupero dei prezzi di vendita, l'aumento dei costi operativi continua a ridurre i margini dei produttori agricoli.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Clarín",
+     "p": "XX",
+     "c": "Buenos Aires",
+     "u": "https://www.clarin.com/rural/margenes-agricolas-soja-siguen-presion-pese-mejora-precios-ingreso-productores-ubica-14-debajo-ultimos-7-anos_0_nBtTvLkkZe.html",
+     "angolo": "",
+     "atlas": "Argentina",
+     "t": "2026-12-15T18:11+00:00"
+    },
+    {
+     "n": "Novo Jornal",
+     "p": "XX",
+     "c": "Luanda",
+     "u": "http://novojornal.co.ao/sociedade/detalhe/mais-de-20-mil-jovens-concorrem-a-bolsa-de-estudo-do-inagbe-mas-ha-menos-inscritos-que-nos-ultimos-dois-anos-76678.html",
+     "angolo": "",
+     "atlas": "Angola",
+     "t": "2026-12-15T11:05+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z0ec5e699",
+   "sez": "economia",
+   "titolo": "Senegal, la BNDE lancia la piattaforma digitale \"Sama BNDE\" per l'inclusione finanziaria",
+   "orig": "Inclusion financière et diaspora : la BNDE lance « Sama BNDE », sa nouvelle plateforme bancaire et wallet tout-en-un",
+   "lead": "La Banca nazionale per lo sviluppo economico del Senegal ha presentato \"Sama BNDE\", una nuova piattaforma bancaria digitale con portafoglio elettronico integrato. L'iniziativa mira a favorire l'inclusione finanziaria nel Paese e a semplificare la gestione delle operazioni bancarie per i cittadini residenti all'estero.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Seneweb",
+     "p": "XX",
+     "c": "Dakar",
+     "u": "https://www.seneweb.com/fr/news/Video/inclusion-financiere-et-diaspora-la-bnde-lance-sama-bnde-sa-nouvelle-plateforme-bancaire-et-wallet-tout-en-un_n_999006549.html",
+     "angolo": "",
+     "atlas": "Senegal",
+     "t": "2026-12-15T18:20+00:00"
+    },
+    {
+     "n": "L'Express de Madagascar",
+     "p": "XX",
+     "c": "Antananarivo",
+     "u": "https://www.lexpress.mg/feeds/5616477981407384534/comments/default",
+     "angolo": "",
+     "atlas": "Madagascar",
+     "t": "2026-12-15T05:50+03:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z4921cd14",
+   "sez": "mondo",
+   "titolo": "Portogallo, il Ministero Pubblico incrimina 22 persone per la fuga dal carcere di Vale de Judeus",
+   "orig": "18h Ministério Público acusa 22 pessoas no caso da fuga de Vale de Judeus",
+   "lead": "Il Ministero Pubblico del Portogallo ha formalizzato l'incriminazione nei confronti di ventidue persone nell'ambito dell'inchiesta sull'evasione dal carcere di massima sicurezza di Vale de Judeus. Il provvedimento giunge al termine delle indagini sulle complicità e sulle responsabilità legate alla clamorosa fuga dalla struttura detentiva.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "RTP",
+     "p": "XX",
+     "c": "Lisbona",
+     "u": "https://www.rtp.pt/noticias/noticiario-antena1/18h-ministerio-publico-acusa-22-pessoas-no-caso-da-fuga-de-vale-de-judeus_a1_1785692",
+     "angolo": "",
+     "atlas": "Portugal",
+     "t": "2026-12-15T18:48+00:00"
+    },
+    {
+     "n": "Folha de S.Paulo",
+     "p": "XX",
+     "c": "San Paolo",
+     "u": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/ministerio-publico-decide-retomar-acao-afirmativa-para-promocao-de-mulheres-em-sp.shtml",
+     "angolo": "",
+     "atlas": "Brazil",
+     "t": "2026-12-15T15:38-03:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z56e6c93d",
+   "sez": "mondo",
+   "titolo": "L'Irlanda lancia un appello globale per l'accesso universale all'energia elettrica",
+   "orig": "Ireland calls for universal access to electricity",
+   "lead": "L'Irlanda ha ribadito la necessità di garantire un accesso universale e sostenibile all'energia elettrica a livello globale, evidenziando il divario nelle infrastrutture energetiche nei Paesi in via di sviluppo. Nel frattempo, in Uganda è stato avviato un progetto solare da dieci miliardi di scellini per l'isola di Koome.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Trend",
+     "p": "XX",
+     "c": "Baku",
+     "u": "https://www.trend.az/world/4258244.html",
+     "angolo": "",
+     "atlas": "Azerbaijan",
+     "t": "2026-12-15T21:44+04:00"
+    },
+    {
+     "n": "Nile Post",
+     "p": "XX",
+     "c": "Kampala",
+     "u": "https://nilepost.co.ug/news/395037/shs10bn-solar-project-to-extend-electricity-access-to-koome-islands",
+     "angolo": "",
+     "atlas": "Uganda",
+     "t": "2026-12-15T18:25+03:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z009cd6b4",
+   "sez": "mondo",
+   "titolo": "G20 negli Stati Uniti, Merz affronta i temi di intelligenza artificiale e Ucraina",
+   "orig": "Merz auf G20-Gipfel: KI, Ukraine - und ein Lob von Trump",
+   "lead": "Nel secondo giorno del vertice del G20 in Florida, il cancelliere tedesco Friedrich Merz ha ribadito la posizione della Germania sul conflitto in Ucraina e sui dossier di energia e intelligenza artificiale. L'intervento del leader tedesco ha raccolto l'apprezzamento del presidente statunitense Donald Trump.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Tagesschau",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.tagesschau.de/ausland/g20-gipfel-170.html",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-15T17:55+01:00"
+    },
+    {
+     "n": "Der Spiegel",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.spiegel.de/politik/g20-gipfel-friedrich-merz-findet-klare-worte-zu-russlands-angriffskrieg-a-0be0e8af-125b-4feb-bb73-740f2978a657#ref=rss",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-15T18:31+01:00"
+    },
+    {
+     "n": "Süddeutsche Zeitung",
+     "p": "DE",
+     "c": "Monaco",
+     "u": "https://www.sueddeutsche.de/meinung/merz-trump-putin-g20-li.3596502",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-15T14:14+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "za81efd40",
+   "sez": "mondo",
+   "titolo": "Corea del Sud, i giudici esprimono rammarico per l'impeachment del presidente della Corte Suprema",
+   "orig": "(LEAD) Judges at rehabilitation, patent, Jeju courts express regret over chief justice's impeachment",
+   "lead": "I magistrati del tribunale fallimentare di Seul, della corte dei brevetti e del tribunale distrettuale di Jeju hanno espresso forte rammarico per la decisione dell'Assemblea Nazionale di avviare l'impeachment del presidente della Corte Suprema Jo Hee-de. I giudici hanno espresso preoccupazione per le conseguenze sull'autonomia giudiziaria.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Yonhap",
+     "p": "XX",
+     "c": "Seul",
+     "u": "https://en.yna.co.kr/view/AEN20261215010751315",
+     "angolo": "",
+     "atlas": "South Korea",
+     "t": "2026-12-15T20:01+09:00"
+    },
+    {
+     "n": "The Korea Herald",
+     "p": "XX",
+     "c": "Seul",
+     "u": "https://www.koreaherald.com/article/10970443",
+     "angolo": "",
+     "atlas": "South Korea",
+     "t": "2026-12-15T19:10+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z08554174",
+   "sez": "mondo",
+   "titolo": "G20, Xi Jinping difende il libero commercio mentre Hong Kong affronta nuovi attacchi informatici",
+   "orig": "Evening News on TV32 - Dec 15",
+   "lead": "Durante i lavori del G20, il presidente cinese Xi Jinping ha chiesto l'eliminazione dei freni al commercio internazionale. Contestualmente, la regione ad amministrazione speciale di Hong Kong ha registrato il massimo storico di imprese con case madri estere, pur dovendo gestire due nuove violazioni dei propri sistemi informatici.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "RTHK",
+     "p": "XX",
+     "c": "Hong Kong",
+     "u": "https://news.rthk.hk/rthk/en/component/k2/1881656-20261215.htm",
+     "angolo": "",
+     "atlas": "China",
+     "t": "2026-12-15T21:13+08:00"
+    },
+    {
+     "n": "Euronews",
+     "p": "XX",
+     "c": "Lione",
+     "u": "https://www.euronews.com/video/2026/12/15/latest-news-bulletin-december-15th-2026-evening",
+     "angolo": "",
+     "atlas": "",
+     "t": "2026-12-15T18:00+01:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "zc5e21771",
+   "sez": "mondo",
+   "titolo": "Russia, Putin sostiene di aver scritto di suo pugno un verso dell'inno nazionale",
+   "orig": "Vladimir Putin says he personally wrote a line of Russia’s national anthem (days after he botched another line from the same verse on his annual call-in show)",
+   "lead": "Durante una cerimonia di premiazione degli atleti al Cremlino, il presidente russo Vladimir Putin ha dichiarato di aver suggerito personalmente la frase \"Così è stato, così è e così sarà sempre!\" agli autori dell'inno nazionale russo. L'affermazione segue di pochi giorni un'incertezza dello stesso presidente nel recitare l'inno.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Meduza",
+     "p": "XX",
+     "c": "Riga (in esilio)",
+     "u": "https://meduza.io/en/feature/2026/12/15/vladimir-putin-says-he-personally-wrote-a-line-of-russia-s-national-anthem-days-after-he-botched-another-line-from-the-same-verse-on-his-annual-call-in-show",
+     "angolo": "",
+     "atlas": "Russia",
+     "t": "2026-12-15T20:56+03:00"
+    },
+    {
+     "n": "Moscow Times",
+     "p": "XX",
+     "c": "Amsterdam (in esilio)",
+     "u": "https://www.themoscowtimes.com/2026/12/15/putin-says-he-wrote-a-line-of-russias-national-anthem-a812534",
+     "angolo": "",
+     "atlas": "Russia",
+     "t": "2026-12-15T17:03+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z914205f8",
+   "sez": "mondo",
+   "titolo": "Russia, la Duma chiede a Putin di commemorare il fondatore della polizia segreta sovietica",
+   "orig": "Russian lawmakers unanimously ask Putin to honor Felix Dzerzhinsky, the Soviet secret police chief whose Red Terror executed people without trial",
+   "lead": "I deputati della Duma di Stato russa hanno approvato all'unanimità un appello al presidente Vladimir Putin per istituire un comitato organizzatore dedicato alla memoria di Felix Dzerzhinsky, fondatore della Cheka. La figura del capo dei servizi segreti sovietici viene difesa dai parlamentari per il suo contributo allo Stato.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Meduza",
+     "p": "XX",
+     "c": "Riga (in esilio)",
+     "u": "https://meduza.io/en/news/2026/12/15/russian-lawmakers-unanimously-ask-putin-to-honor-felix-dzerzhinsky-the-soviet-secret-police-chief-whose-red-terror-executed-people-without-trial",
+     "angolo": "",
+     "atlas": "Russia",
+     "t": "2026-12-15T20:29+03:00"
+    },
+    {
+     "n": "Moscow Times",
+     "p": "XX",
+     "c": "Amsterdam (in esilio)",
+     "u": "https://www.themoscowtimes.com/2026/12/15/state-duma-lawmakers-ask-putin-to-commemorate-founder-of-soviet-secret-police-a812529",
+     "angolo": "",
+     "atlas": "Russia",
+     "t": "2026-12-15T13:30+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "zd1a553bd",
+   "sez": "mondo",
+   "titolo": "Sud Sudan, milizie armate conquistano la città di Gumuruk: oltre 35 mila sfollati",
+   "orig": "Armed youth overrun Gumuruk town following fighting",
+   "lead": "Gruppi armati provenienti dalla contea di Ayod hanno conquistato la città di Gumuruk, nella regione amministrativa del Grande Pibor in Sud Sudan, a seguito di violenti scontri. Le autorità locali riferiscono che gli intensi combattimenti hanno costretto alla fuga più di trentasimila civili.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Radio Tamazuj",
+     "p": "XX",
+     "c": "Juba",
+     "u": "https://www.radiotamazuj.org/en/news/article/armed-youth-overrun-gumuruk-town-following-fighting",
+     "angolo": "",
+     "atlas": "S. Sudan",
+     "t": "2026-12-15T16:44+00:00"
+    },
+    {
+     "n": "Eye Radio",
+     "p": "XX",
+     "c": "Juba",
+     "u": "https://eyeradio.org/more-than-35000-displaced-as-armed-groups-overrun-gumuruk-county-official/?utm_source=rss&utm_medium=rss&utm_campaign=more-than-35000-displaced-as-armed-groups-overrun-gumuruk-county-official",
+     "angolo": "",
+     "atlas": "S. Sudan",
+     "t": "2026-12-15T15:32+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z7e87ea35",
+   "sez": "prima",
+   "titolo": "Sud Sudan, polemiche sui costi di iscrizione alle elezioni politiche del 2027",
+   "orig": "High nomination fees, banking hurdles raise concerns among E. Equatoria election hopefuls",
+   "lead": "I candidati dello Stato dell'Equatoria Orientale e i rappresentanti del Partito del Cambiamento Democratico hanno sollevato forti proteste contro le elevate quote d'iscrizione fissate dalla Commissione elettorale nazionale per le elezioni del 2027. Le formazioni politiche chiedono una drastica riduzione delle tariffe e la semplificazione delle procedure bancarie.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Radio Tamazuj",
+     "p": "XX",
+     "c": "Juba",
+     "u": "https://www.radiotamazuj.org/en/news/article/high-nomination-fees-banking-hurdles-raise-concerns-among-e-equatoria-election-hopefuls",
+     "angolo": "",
+     "atlas": "S. Sudan",
+     "t": "2026-12-15T12:54+00:00"
+    },
+    {
+     "n": "Sudans Post",
+     "p": "XX",
+     "c": "Juba",
+     "u": "https://www.sudanspost.com/onyotis-democratic-change-party-urges-nec-to-lower-election-nomination-fees/?utm_source=rss&utm_medium=rss&utm_campaign=onyotis-democratic-change-party-urges-nec-to-lower-election-nomination-fees",
+     "angolo": "",
+     "atlas": "S. Sudan",
+     "t": "2026-12-15T17:38+00:00"
+    },
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/esteri/2026/12/15/news/g20_resort_trump_costi_dubbi-425797428/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-15T15:23+00:00"
+    },
+    {
+     "n": "la Repubblica – Esteri",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/esteri/2026/12/15/news/g20_resort_trump_costi_dubbi-425797428/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-15T17:31+01:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera",
+   "sez_prima": "mondo",
+   "riempimento": true
+  },
+  {
+   "id": "zb4a414cb",
+   "sez": "economia",
+   "titolo": "Austria, intesa sul contratto del commercio: stipendi in aumento del 2,9 per cento",
+   "orig": "Gehälter im Handel steigen um 2,9 Prozent",
+   "lead": "Dopo cinque turni di trattative, le parti sociali in Austria hanno raggiunto un accordo sul nuovo contratto collettivo per il settore del commercio. A partire dal primo gennaio 2027, le retribuzioni di circa 420 mila dipendenti e 19 mila apprendisti aumenteranno mediamente del 2,9 per cento.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "ORF",
+     "p": "XX",
+     "c": "Vienna",
+     "u": "https://orf.at/stories/3451128/",
+     "angolo": "",
+     "atlas": "Austria",
+     "t": "2026-12-15T19:00+01:00"
+    },
+    {
+     "n": "Der Standard",
+     "p": "XX",
+     "c": "Vienna",
+     "u": "https://www.derstandard.at/story/3000000354202/handels-kvgehaelter-steigen-um-29-prozent?ref=rss",
+     "angolo": "",
+     "atlas": "Austria",
+     "t": "2026-12-15T14:19+00:00"
+    },
+    {
+     "n": "ORF",
+     "p": "XX",
+     "c": "Vienna",
+     "u": "https://orf.at/stories/3451146/",
+     "angolo": "",
+     "atlas": "Austria",
+     "t": "2026-12-15T18:25+01:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z3ff0d149",
+   "sez": "mondo",
+   "titolo": "Brasile, pubblicati i risultati della Prova Nazionale per la selezione dei docenti",
+   "orig": "Resultado individual de exame para docentes será publicado nesta terça",
+   "lead": "L'Istituto Nazionale di Studi e Ricerche Educative del Brasile pubblica i risultati individuali dell'esame nazionale per insegnanti del 2026. La prova annuale punta a supportare gli Stati e i comuni brasiliani nella selezione e nell'assunzione a tempo indeterminato del personale docente della scuola pubblica.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Agência Brasil",
+     "p": "XX",
+     "c": "Brasília",
+     "u": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/resultado-individual-de-exame-para-docentes-sera-publicado-nesta-terca",
+     "angolo": "",
+     "atlas": "Brazil",
+     "t": "2026-12-15T11:04-03:00"
+    },
+    {
+     "n": "Folha de S.Paulo",
+     "p": "XX",
+     "c": "San Paolo",
+     "u": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/confira-a-partir-das-21h-desta-terca-15-o-resultado-do-concurso-3099-da-mega-sena.shtml",
+     "angolo": "",
+     "atlas": "Brazil",
+     "t": "2026-12-15T15:29-03:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z07cfd2f8",
+   "sez": "italia",
+   "titolo": "Delitto di Garlasco, indagato il perito De Stefano per gli accertamenti sul Dna",
+   "orig": "Garlasco, indagato l’esperto De Stefano: sua la perizia del Dna sulle unghie di Chiara Poggi",
+   "lead": "Il perito Francesco De Stefano, che eseguì l'analisi del Dna sulle unghie di Chiara Poggi durante il processo d'appello bis ad Alberto Stasi, è stato iscritto nel registro degli indagati. L'inchiesta nasce dall'esposto presentato dai legali di Stasi in merito alla perizia svolta sul delitto.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://milano.repubblica.it/cronaca/2026/12/15/news/garlasco_indagato_perito_de_stefano_dna_unghie_chiara_poggi-425797729/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-15T16:52+00:00"
+    },
+    {
+     "n": "Il Messaggero",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ilmessaggero.it/italia/garlasco_francesco_de_stefano_indagato_perito_dna_unghie_chiara_poggi_cosa_ha_fatto-9953287.html",
+     "angolo": "",
+     "atlas": "Italy"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z82a44ea6",
+   "sez": "mondo",
+   "titolo": "Germania, il leader dell'AfD Siegmund annuncia l'avvio di un ufficio per la \"remigrazione\"",
+   "orig": "Afd, Siegmund istituirà un'unità per la \"remigrazione\"",
+   "lead": "Nel suo primo intervento dinanzi al parlamento regionale, il leader del partito di estrema destra AfD, Ulrich Siegmund, ha annunciato l'intenzione di istituire presso la cancelleria un \"Ufficio di coordinamento per la remigrazione\". La proposta punta a centralizzare e accelerare le procedure di rimpatrio degli immigrati. Lo riferisce la Repubblica.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/esteri/2026/12/15/news/afd_siegmund_remigrazione-425797261/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-15T14:28+00:00"
+    },
+    {
+     "n": "la Repubblica – Esteri",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/esteri/2026/12/15/news/afd_siegmund_remigrazione-425797261/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-15T19:31+01:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "zb4cf3bd6",
+   "sez": "mondo",
+   "titolo": "Ghana, il presidente Mahama vieta ai dipendenti pubblici di chiedere mazzette ai cittadini",
+   "orig": "Prez Mahama tells public servants to stop asking for &#39;something small for lunch&#39;",
+   "lead": "Il presidente del Ghana John Mahama ha denunciato apertamente la diffusa prassi della corruzione e della sollecitazione di denaro nel settore pubblico, chiedendo ai dipendenti statali di smettere di pretendere mance o pagamenti informali. Il capo dello Stato ha sollecitato maggiore trasparenza ed etica a tutti i livelli amministrativi.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "3News",
+     "p": "XX",
+     "c": "Accra",
+     "u": "https://3news.com/news/politics/mahama-something-small-for-lunch-solicitation",
+     "angolo": "",
+     "atlas": "Ghana",
+     "t": "2026-12-15T18:47+00:00"
+    },
+    {
+     "n": "MyJoyOnline",
+     "p": "XX",
+     "c": "Accra",
+     "u": "https://www.myjoyonline.com/something-small-for-lunch-president-mahama-condemns-public-sector-solicitation-and-bribery/",
+     "angolo": "",
+     "atlas": "Ghana",
+     "t": "2026-12-15T18:37+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z4e4e6aea",
+   "sez": "economia",
+   "titolo": "Somalia, chiesta una proroga di cinque mesi del programma di aiuti del Fondo Monetario",
+   "orig": "Somalia seeks five-month extension of IMF programme amid revenue shortfalls",
+   "lead": "Il governo della Somalia ha richiesto al Fondo Monetario Internazionale una proroga di cinque mesi del programma di credito, slittando la scadenza al 17 maggio 2027. La decisione si è resa necessaria a causa delle minori entrate fiscali interne e delle perturbazioni provocate dai conflitti nel Medio Oriente.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Hiiraan Online",
+     "p": "XX",
+     "c": "Mogadiscio",
+     "u": "https://www.hiiraan.com/news4/2026/Dec/207000/somalia_seeks_fivemonth_extension_of_imf_programme_amid_revenue_shortfalls.aspx",
+     "angolo": "",
+     "atlas": "Somalia",
+     "t": "2026-12-15T07:13+00:00"
+    },
+    {
+     "n": "Somali Guardian",
+     "p": "XX",
+     "c": "Mogadiscio",
+     "u": "https://www.somaliguardian.com/news/somalia-news/somalia-requests-five-month-imf-extension-40-million-budget-support/",
+     "angolo": "",
+     "atlas": "Somalia",
+     "t": "2026-12-15T16:18+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z45ed7667",
+   "sez": "mondo",
+   "titolo": "Trump al centro del vertice del G20 a Miami",
+   "orig": "Trump puts himself at the center of G20 in Miami",
+   "lead": "Il presidente statunitense Donald Trump si pone al centro del vertice del G20 a Miami, in Florida, da lui ospitato. Durante il summit è prevista una conferenza stampa di Trump e un incontro bilaterale a quattr'occhi con il leader cinese Xi Jinping. Lo riferisce NPR.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "NPR",
+     "p": "US",
+     "c": "Washington",
+     "u": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-15T12:01-05:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "zf03e5d50",
+   "sez": "mondo",
+   "titolo": "Polemica negli USA sulle dichiarazioni di un senatore sull'ICE",
+   "orig": "A politician said Jesus' family would be arrested by ICE. A fierce debate ensued",
+   "lead": "Un'intensa polemica si è scatenata negli Stati Uniti dopo che il senatore eletto del Texas, James Talarico, ha affermato che la Sacra Famiglia verrebbe arrestata dall'ICE se arrivasse oggi in America. La dichiarazione ha provocato la ferma reazione dell'agenzia e di pastori conservatori. Lo riferisce NPR.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "NPR",
+     "p": "US",
+     "c": "Washington",
+     "u": "https://www.npr.org/2026/12/15/nx-s1-6079848/a-politician-said-jesus-family-would-be-arrested-by-ice-a-fierce-debate-ensued",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-15T11:53-05:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z3f34a6d2",
+   "sez": "mondo",
+   "titolo": "G20: Merz afferma che l'UE aumenta la pressione su Mosca",
+   "orig": "G20: Germany's Merz says EU is raising pressure on Moscow",
+   "lead": "Al vertice del G20 di Miami, il cancelliere tedesco Friedrich Merz ha dichiarato che l'Unione Europea sta aumentando la pressione su Mosca. Merz ha aggiunto che Ucraina, Europa e Stati Uniti sono pronti a inviare delegati in Svizzera per colloqui di pace. Lo riferisce Deutsche Welle.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Deutsche Welle",
+     "p": "DE",
+     "c": "Bonn",
+     "u": "https://www.dw.com/en/g20-germany-s-merz-says-eu-is-raising-pressure-on-moscow/live-80214236",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-15T17:16+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z2ec18928",
+   "sez": "mondo",
+   "titolo": "La Francia propone il divieto dei social media per gli under 15",
+   "orig": "France proposes social media ban for children",
+   "lead": "La Francia ha proposto un divieto d'uso dei social media per i minori di quindici anni. Il presidente Emmanuel Macron ha accolto favorevolmente la decisione della Commissione Europea che consente a Parigi di procedere con le restrizioni a tutela dei giovanissimi. Lo riferisce Al Jazeera.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2026/12/15/france-proposes-social-media-ban-for-children",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-15T17:25+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z045325cd",
+   "sez": "economia",
+   "titolo": "Stellantis taglia la produzione in Nord America per troppi invenduti",
+   "orig": "Stellantis cuts North American production amid vehicle backlog",
+   "lead": "Il gruppo automobilistico Stellantis ha deciso di ridurre la produzione in Nord America a causa dell'aumento delle scorte di veicoli invenduti. I tagli alle attività produttive interesseranno diversi stabilimenti in Michigan, Ohio, Messico e Canada per riequilibrare l'inventario. Lo riferisce Al Jazeera.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/economy/2026/12/15/stellantis-cuts-north-american-production-amid-vehicle-backlog",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-15T16:32+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z6ee5ab52",
+   "sez": "mondo",
+   "titolo": "Trump: \"Dopo la Casa Bianca farò il mediatore\"",
+   "orig": "Trump: \"Dopo Casa Bianca farò mediatore\"",
+   "lead": "Donald Trump ha dichiarato che, terminato il suo mandato alla Casa Bianca, intende svolgere il ruolo di mediatore internazionale. Nel corso del suo intervento, l'ex presidente ha inoltre espresso grande stima per il generale israeliano Eisenkot, definendolo un uomo molto rispettato. Lo riferisce Rai News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Rai News",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.rainews.it/articoli/ultimora/trump-dopo-casa-bianca-faro-mediatore-6b6c2915-2f1b-46c7-84ac-389c0262e5e0.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-15T17:27+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "zbb0a97ec",
+   "sez": "mondo",
+   "titolo": "Nessuna data certa per la fine dei lavori al nuovo ospedale pediatrico irlandese",
+   "orig": "No completion date set for NCH as 376 rooms unfinished",
+   "lead": "La ministra della Salute irlandese Jennifer Carroll MacNeill ha dichiarato che non è ancora stata fissata una data di completamento per il National Children's Hospital. Attualmente risultano ancora da completare 376 stanze della struttura sanitaria, prolungando così i ritardi. Lo riferisce RTÉ News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "RTÉ News",
+     "p": "XX",
+     "c": "Dublino",
+     "u": "https://www.rte.ie/news/ireland/2026/1215/1603039-national-childrens-hospital-latest/",
+     "angolo": "",
+     "atlas": "Ireland",
+     "t": "2026-12-15T18:34+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "zd2adf467",
+   "sez": "mondo",
+   "titolo": "Discorso di addio dello Speaker Mike Johnson alla Camera USA",
+   "orig": "WATCH: Speaker Mike Johnson gives farewell speech on the House floor",
+   "lead": "Lo Speaker della Camera degli Stati Uniti, Mike Johnson, ha tenuto il suo discorso di addio in aula, dichiarando di essere senza rimpianti al termine del proprio mandato. Johnson si appresta a lasciare la leadership parlamentare dopo le sconfitte elettorali. Lo riferisce PBS NewsHour.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "PBS NewsHour",
+     "p": "US",
+     "c": "Arlington",
+     "u": "https://www.pbs.org/newshour/politics/watch-live-speaker-mike-johnson-gives-farewell-speech-on-the-house-floor",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-15T11:59-05:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z2d794425",
+   "sez": "mondo",
+   "titolo": "Il presidente sudcoreano Lee partecipa all'incontro del MIKTA",
+   "orig": "Lee attends MIKTA gathering; leaders adopt joint statement on key global challenges",
+   "lead": "A Miami, il presidente sudcoreano Lee Jae Myung ha partecipato al vertice del gruppo MIKTA insieme ai leader delle altre nazioni membre. Durante l'incontro, i capi di Stato e di Governo hanno adottato una dichiarazione congiunta sulle sfide globali. Lo riferisce Yonhap.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Yonhap",
+     "p": "XX",
+     "c": "Seul",
+     "u": "https://en.yna.co.kr/view/AEN20261216000300315",
+     "angolo": "",
+     "atlas": "South Korea",
+     "t": "2026-12-16T02:36+09:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "zc053ded4",
+   "sez": "mondo",
+   "titolo": "Il Dipartimento di Giustizia USA difende il progetto dell'arco di Trump",
+   "orig": "Trump arch needed to protect US capital from attack: Justice Dept",
+   "lead": "Il Dipartimento della Giustizia degli Stati Uniti ha sostenuto in sede legale che il discusso arco voluto da Trump serve a proteggere la capitale da possibili attacchi. Il controverso progetto monumentale rimane al momento sospeso dopo i due blocchi giudiziari. Lo riferisce CNA.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "CNA",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.channelnewsasia.com/world/trump-arch-needed-protect-us-capital-attack-justice-dept-6718506",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-16T02:53+08:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "zaf3ac35b",
+   "sez": "mondo",
+   "titolo": "La Papua Nuova Guinea critica i Paesi contrari alla decolonizzazione all'ONU",
+   "orig": "PNG criticises countries who oppose decolonisation at the UN",
+   "lead": "La Papua Nuova Guinea ha espresso dure critiche alle Nazioni Unite contro i Paesi che si oppongono ai processi di decolonizzazione. Il governo del Paese pacifico ha ribadito l'importanza di sostenere gli sforzi dell'ONU a tutela dell'autodeterminazione. Lo riferisce RNZ.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "RNZ",
+     "p": "XX",
+     "c": "Wellington",
+     "u": "https://www.rnz.co.nz/news/pacific/3227110/png-criticises-countries-who-oppose-decolonisation-at-the-un",
+     "angolo": "",
+     "atlas": "New Zealand",
+     "t": "2026-12-16T07:37+13:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "zad81169e",
+   "sez": "economia",
+   "titolo": "Grecia: il governo illustra il piano di abolizione dell'anticipo d'imposta",
+   "orig": "Μαρινάκης για προκαταβολή φόρου: Έτσι χτίζεται η σχέση εμπιστοσύνης με τους πολίτες – Η κοινωνική πολιτική δεν είναι οι ανέξοδες υποσχέσεις",
+   "lead": "Il portavoce del governo greco, Pavlos Marinakis, ha illustrato la progressiva abolizione dell'anticipo d'imposta per autonomi e imprese annunciata dal primo ministro. Il provvedimento mira a consolidare un rapporto di fiducia con i contribuenti e a sostenere le imprese. Lo riferisce ERT News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "ERT News",
+     "p": "XX",
+     "c": "Atene",
+     "u": "https://www.ertnews.gr/eidiseis/ellada/politiki/marinakis-gia-prokatavoli-forou-etsi-xtizetai-i-sxesi-empistosynis-me-tous-polites-i-koinoniki-politiki-den-einai-oi-aneksodes-yposxeseis/",
+     "angolo": "",
+     "atlas": "Greece",
+     "t": "2026-12-15T18:40+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z034b433c",
+   "sez": "economia",
+   "titolo": "Il Parlamento greco approva il bilancio statale per il 2027",
+   "orig": "Υπερψηφίστηκε με 158 «ναι» ο προϋπολογισμός για το 2027 – Με αιχμές για εκλογές και υποκλοπές η πενθήμερη συζήτηση",
+   "lead": "Il Parlamento greco ha approvato a maggioranza il bilancio statale per il 2027 con 158 voti favorevoli e 137 contrari. Il via libera è giunto al termine di cinque giorni di dibattito parlamentare, mentre le spese difensive hanno ottenuto 219 consensi. Lo riferisce ERT News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "ERT News",
+     "p": "XX",
+     "c": "Atene",
+     "u": "https://www.ertnews.gr/eidiseis/ellada/politiki/yperpsifistike-me-158-nai-o-proypologismos-gia-to-2027-me-aixmes-gia-ekloges-kai-ypoklopes-i-penthimeri-syzitisi/",
+     "angolo": "",
+     "atlas": "Greece",
+     "t": "2026-12-15T18:25+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "za9f16d73",
+   "sez": "tech",
+   "titolo": "Francia: sanzione da 275 milioni di euro a Meta dall'Antitrust",
+   "orig": "Франција ја казни Мета со 275 милиони евра поради злоупотреба на доминантната позиција на пазарот за онлајн рекламирање",
+   "lead": "L'Autorità per la concorrenza della Francia ha inflitto una sanzione di 275 milioni di euro a Meta. Il garante antitrust francese ha motivato la maximulta sanzionando la società tecnologica per abuso di posizione dominante nel mercato pubblicitario online. Lo riferisce MIA.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "MIA (inglese)",
+     "p": "XX",
+     "c": "Skopje",
+     "u": "https://mia.mk/story/%D1%84%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%98%D0%B0-%D1%98%D0%B0-%D0%BA%D0%B0%D0%B7%D0%BD%D0%B8-%D0%BC%D0%B5%D1%82%D0%B0-%D1%81%D0%BE-275-%D0%BC%D0%B8%D0%BB%D0%B8%D0%BE%D0%BD%D0%B8-%D0%B5%D0%B2%D1%80%D0%B0-%D0%BF%D0%BE%D1%80%D0%B0%D0%B4%D0%B8-%D0%B7%D0%BB%D0%BE%D1%83%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%B0-%D0%BD%D0%B0-%D0%B4%D0%BE%D0%BC%D0%B8%D0%BD%D0%B0%D0%BD%D1%82%D0%BD%D0%B0%D1%82%D0%B0-%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D0%B8%D1%98%D0%B0-%D0%BD%D0%B0-%D0%BF%D0%B0%D0%B7%D0%B0%D1%80%D0%BE%D1%82-%D0%B7%D0%B0-%D0%BE%D0%BD%D0%BB%D0%B0%D1%98%D0%BD-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B8%D1%80%D0%B0%D1%9A%D0%B5",
+     "angolo": "",
+     "atlas": "Macedonia",
+     "t": "2026-12-15T19:46+01:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "z83e6d567",
+   "sez": "salute",
+   "titolo": "Fiji, un sondaggio guiderà la strategia contro l'Hiv",
+   "orig": "Survey to guide Fiji’s HIV response",
+   "lead": "Nelle Fiji un'indagine comunitaria condotta nell'ambito della campagna \"For them\" punta a raccogliere le testimonianze dirette della popolazione sulle difficoltà di accesso ai servizi di prevenzione, diagnosi e cura dell'Hiv. I risultati serviranno a colmare le lacune sanitarie e rafforzare la risposta nazionale. Lo riferisce FBC News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "FBC News",
+     "p": "XX",
+     "c": "Suva",
+     "u": "https://www.fbcnews.com.fj/news/survey-to-guide-fijis-hiv-response/",
+     "angolo": "",
+     "atlas": "Fiji",
+     "t": "2026-12-15T19:00+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "zb83f29da",
+   "sez": "economia",
+   "titolo": "Frodi finanziarie e visti d'oro, i rischi segnalati dall'intelligence delle Fiji",
+   "orig": "FIU flags scam and citizenship risks",
+   "lead": "L'Unità di informazione finanziaria delle Fiji ha condiviso con banche e forze dell'ordine i risultati delle analisi sui rischi legati a truffe e programmi di cittadinanza per investimento. Il direttore dell'agenzia ha presentato al parlamento i dati sulle nuove dinamiche di riciclaggio di denaro. Lo riferisce FBC News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "FBC News",
+     "p": "XX",
+     "c": "Suva",
+     "u": "https://www.fbcnews.com.fj/news/fiu-flags-scam-and-citizenship-risks/",
+     "angolo": "",
+     "atlas": "Fiji",
+     "t": "2026-12-15T18:05+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
+   "id": "zbd9236fe",
+   "sez": "economia",
+   "titolo": "Fiji Pine espande le attività nel settore del mogano a Macuata",
+   "orig": "Mahogany set to drive pine’s growth",
+   "lead": "L'azienda Fiji Pine Limited ha intensificato la produzione di mogano nel distretto di Macuata, avviando la costruzione di un vivaio dedicato e trasportando carichi di legname verso la città di Ba. L'iniziativa punta a diversificare e sostenere la crescita economica del gruppo forestale. Lo riferisce FBC News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "FBC News",
+     "p": "XX",
+     "c": "Suva",
+     "u": "https://www.fbcnews.com.fj/news/mahogany-set-to-drive-pines-growth/",
+     "angolo": "",
+     "atlas": "Fiji",
+     "t": "2026-12-15T18:03+00:00"
+    }
+   ],
+   "data": "15 dic",
+   "ora": "20:19",
+   "uscita": "sera"
+  },
+  {
    "id": "z5e935f73",
    "sez": "prima",
    "titolo": "India: almeno cinquanta minatori intrappolati per un'esplosione e gas tossici",
@@ -172,6 +2106,15 @@ window.EDIZIONI["2026-12-15-sera"] = {
      "angolo": "",
      "atlas": "Uzbekistan",
      "t": "2026-12-15T22:30+05:00"
+    },
+    {
+     "n": "Azatutyun (inglese)",
+     "p": "XX",
+     "c": "Erevan",
+     "u": "https://www.azatutyun.am/a/33920449.html",
+     "angolo": "",
+     "atlas": "Armenia",
+     "t": "2026-12-15T20:28+04:00"
     }
    ],
    "data": "15 dic",
@@ -697,30 +2640,6 @@ window.EDIZIONI["2026-12-15-sera"] = {
    "uscita": "sera"
   },
   {
-   "id": "z6c641201",
-   "sez": "salute",
-   "titolo": "Portogallo, critiche dell'ex ministra sui piani di riforma sanitaria",
-   "orig": "Ministra da Saúde estranha críticas de antecessora a reforma do setor",
-   "lead": "La ministra della Salute portoghese Ana Paula Martins ha espresso stupore per le riserve manifestate dalla sua predecessora Marta Temido in merito al progetto di riforma del settore sanitario nazionale. La titolare del dicastero ha osservato che i rilievi sollevati dall'ex ministra giungono prima ancora che i contenuti dettagliati e definitivi del piano governativo siano stati resi pubblici ufficialmente, respingendo le contestazioni preventive sul riordino dei servizi di assistenza medica nel Paese. Lo riferisce RTP.",
-   "more": [
-    "I sistemi sanitari pubblici europei affrontano complesse riforme strutturali per gestire la carenza di medici, l'invecchiamento demografico e i tempi di attesa per le cure specialistiche. In Portogallo, il Servizio Sanitario Nazionale è al centro di frequenti dispute politiche riguardanti l'allocazione delle risorse economiche, l'organizzazione dei presidi ospedalieri d'emergenza e la collaborazione con le strutture sanitarie private."
-   ],
-   "fonti": [
-    {
-     "n": "RTP",
-     "p": "XX",
-     "c": "Lisbona",
-     "u": "https://www.rtp.pt/noticias/politica/ministra-da-saude-estranha-criticas-de-antecessora-a-reforma-do-setor_v1785694",
-     "angolo": "",
-     "atlas": "Portugal",
-     "t": "2026-12-15T18:58+00:00"
-    }
-   ],
-   "data": "15 dic",
-   "ora": "20:12",
-   "uscita": "sera"
-  },
-  {
    "id": "ze2d3d6a0",
    "sez": "ambiente",
    "titolo": "Interruzioni della fornitura d'acqua potabile nel quartiere del Bardo",
@@ -1005,30 +2924,6 @@ window.EDIZIONI["2026-12-15-sera"] = {
      "angolo": "",
      "atlas": "United Kingdom",
      "t": "2026-12-15T17:31+00:00"
-    }
-   ],
-   "data": "15 dic",
-   "ora": "20:12",
-   "uscita": "sera"
-  },
-  {
-   "id": "za0ddde75",
-   "sez": "salute",
-   "titolo": "Gli Stati Uniti approvano un test del sangue per molteplici tumori",
-   "orig": "Fda Usa approva primo esame del sangue che individua diversi tipi di tumore",
-   "lead": "La Food and Drug Administration degli Stati Uniti ha autorizzato per la prima volta un esame del sangue sviluppato per individuare la presenza di oltre cento diverse tipologie di tumore. L'esame diagnostico, che viene proposto a un costo commerciale di circa 900 dollari, si basa sulla ricerca di tracce biologiche rilasciate dai tessuti neoplastici nel flusso sanguigno. Nonostante l'approvazione regolatoria, parte della comunità oncologica ha sollevato dubbi e riserve sull'effettiva accuratezza clinica e sull'utilità pratica dello screening di massa. Lo riferisce l'ANSA.",
-   "more": [
-    "La cosiddetta biopsia liquida consente di cercare nel sangue frammenti di Dna tumorale circolante rilasciati dalle cellule neoplastiche. Gli oncologi valutano con prudenza questi esami per il rischio di falsi positivi, che generano ansia e accertamenti invasivi non necessari, o di falsi negativi, che potrebbero dare al paziente una falsa rassicurazione ritardando diagnosi convenzionali comprovate."
-   ],
-   "fonti": [
-    {
-     "n": "ANSA",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/15/fda-usa-approva-primo-esame-del-sangue-che-individua-diversi_d77a81d2-a015-4d4f-9805-36aabb38b09b.html",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-15T19:42+01:00"
     }
    ],
    "data": "15 dic",
@@ -2396,7 +4291,6 @@ window.EDIZIONI["2026-12-15-sera"] = {
   "zcc37bd59": "The Guardian sottolinea il profondo riassetto ecologico in corso nell'oceano californiano a causa dell'innalzamento termico.",
   "z5bb81c89": "I ministri europei hanno approvato l'avvio di un piano decennale per garantire all'Europa l'accesso autonomo allo spazio con equipaggio.",
   "z3e696a03": "L'emittente irlandese evidenzia il passaggio in mano pubblica di due edifici storici situati nel centro della città.",
-  "z6c641201": "L'emittente pubblica sottolinea la replica del governo alle osservazioni critiche avanzate dall'opposizione prima della presentazione della riforma.",
   "ze2d3d6a0": "Il quotidiano tunisino segnala i disagi provocati ai cittadini dalle continue interruzioni nell'erogazione dell'acqua potabile.",
   "z96f5b775": "La rivista segnala la richiesta di tutele legislative presentata dalle associazioni creative alla governatrice dello Stato di New York.",
   "z942e1e38": "Il quotidiano analizza la diffusione commerciale dell'etichetta di locale di vicinato usata dai ristoratori fin dall'apertura.",
@@ -2408,7 +4302,6 @@ window.EDIZIONI["2026-12-15-sera"] = {
   "z3b9eba42": "Il canale pubblico rilancia l'annuncio governativo sulla scelta della sede lucana per il grande appuntamento aerospaziale europeo.",
   "z07df664c": "Il portale musicale evidenzia l'annuncio della serie di concerti nei palazzetti dello sport previsti per la primavera del 2027.",
   "z52290582": "La testata britannica riporta la conclusione ufficiale delle autorità canadesi sulla perdita definitiva della specie volatile.",
-  "za0ddde75": "L'agenzia evidenzia sia il via libera regolatorio al nuovo metodo diagnostico sia le cautele espresse dai medici specialisti.",
   "z5f0fe2db": "La testata evidenzia l'apprezzamento per il recupero delle ore ma le persistenti preoccupazioni del sindacato su risorse e cattedre.",
   "zdb77286e": "La pubblicazione evidenzia la nascita della piattaforma digitale per l'accesso ai dati sui compensi del personale e le pensioni statali.",
   "zb70a44a0": "L'emittente statunitense mostra i video della terza evacuazione aerea di un ferito effettuata tramite velivoli senza pilota.",
@@ -2462,13 +4355,83 @@ window.EDIZIONI["2026-12-15-sera"] = {
   "z5b94e028": "Il Messaggero – Economia evidenzia le perplessità degli amministratori comunali sulle novità fiscali legate all'Imu.",
   "z666947fd": "Il Messaggero – Economia documenta l'aumento dei volumi produttivi registrati da Sogesid nel corso dell'esercizio.",
   "z196b1392": "Il Messaggero – Economia approfondisce le sfide manageriali legate alla diversità e al ricambio dei vertici nelle imprese.",
-  "za5587487": "la Repubblica – Economia riassume le percentuali e i passaggi dell'accordo per l'assetto azionario del gruppo Armani."
+  "za5587487": "la Repubblica – Economia riassume le percentuali e i passaggi dell'accordo per l'assetto azionario del gruppo Armani.",
+  "zb6dc294d": "La testata sottolinea l'importanza del capitale raccolto per l'apertura del gruppo verso i mercati esteri.",
+  "z38e7ae53": "La testata evidenzia il significativo calo del disavanzo fiscale rispetto ai dati dell'anno precedente.",
+  "zd0ad8181": "La testata pone l'accento sul contributo dei piccoli produttori al raggiungimento degli obiettivi agricoli nazionali.",
+  "zecc09dca": "La testata evidenzia l'asprezza dei toni utilizzati dai deputati dell'opposizione contro la manovra economica.",
+  "zf4d447d2": "La testata mette in luce l'efficacia degli sconti petroliferi nel contrastare i rincari del trasporto marittimo.",
+  "zd340b5e9": "La testata evidenzia il passaggio da un sussidio variabile a una somma mensile definita per gli aventi diritto.",
+  "zdf962c47": "La testata sottolinea la tutela dei diritti economici di tutti i cittadini indipendentemente dall'appartenenza etnica.",
+  "z39f47f06": "La testata mette in risalto il rischio di un peggioramento delle prestazioni sanitarie per i cittadini ghanesi.",
+  "za4be5b0e": "La testata analizza i tentativi di Bruxelles di prevenire veti politici sulle erogazioni a Kiev.",
+  "zc6bcef5f": "La testata sottolinea l'inoperatività del nuovo governo cantonale dopo i problemi di bilancio.",
+  "ze1ff18a9": "La testata mette a confronto il valore record delle esportazioni con la flessione dei posti di lavoro legali.",
+  "z02ed92c2": "La testata evidenzia l'impegno ministeriale per la riforma della rete e lo sviluppo dei data center.",
+  "z7cf38589": "La testata sottolinea l'apertura delle autorità comunali al contributo diretto della cittadinanza.",
+  "z897314fe": "La testata romena metta in luce la metafora informale usata dalla diplomazia britannica per descrivere il presidente americano.",
+  "z6c1de9e8": "La testata sottolinea l'evoluzione delle tecniche di trasporto dei cartelli criminali.",
+  "z4298ffd2": "La testata evidenzia le preoccupazioni dei gruppi civici sulle conseguenze sociali dell'inflazione prima delle feste.",
+  "z893d25c9": "La testata sottolinea l'eccezionale durata di oltre sessant'anni di carriera sul palco dell'artista.",
+  "zbeb35887": "La testata evidenzia l'imminente consegna dei caccia dopo il superamento delle sanzioni militari americane.",
+  "zb1e96d88": "La testata sottolinea l'intesa raggiunta sui tempi della deposizione del presidente statunitense.",
+  "zce1d4822": "La testata evidenzia l'epilogo giudiziario di uno scontro legale prolungato nel tempo.",
+  "z24c9f1af": "La testata evidenzia il balzo record delle risorse sottratte rispetto all'anno precedente.",
+  "zeb1f5f6a": "La testata sottolinea la convergenza tra la denuncia dei vescovi e l'avvio delle indagini governative.",
+  "zc2acf9a9": "La testata approfondisce le radici politiche interne ucraine sollevate dalle recenti dichiarazioni del Cremlino.",
+  "z7ecc73ed": "La testata sottolinea le tensioni politiche a Londra scaturite dalle sfumature del linguaggio diplomatico al summit.",
+  "z587586f8": "The Punch riprende le decisioni regolatorie statunitensi in materia di salute pubblica e innovazione medica.",
+  "z958521eb": "Citizen Digital evidenzia le critiche delle organizzazioni per i diritti umani contro la repressione del dissenso politico ugandese.",
+  "zb57432e2": "FrontPage Africa pone l'accento sul ritardo dell'adeguamento tecnologico della Liberia rispetto agli altri Paesi dell'area.",
+  "z145fed7e": "Kurdistan24 riporta le iniziative istituzionali locali per migliorare le condizioni di sicurezza nei luoghi di lavoro.",
+  "z854c4178": "NOW Grenada sottolinea i richiami governativi ai valori di trasparenza per lo sviluppo della comunità locale.",
+  "z8eae5a03": "Público analizza la cautela del governo portoghese di fronte alla complessa trattativa sulle pensioni nel dibattito parlamentare.",
+  "zf1aee646": "Clarín evidenzia l'impatto del rincaro delle spese operative sulla redditività del settore agricolo argentino.",
+  "z0ec5e699": "Seneweb sottolinea la spinta verso la digitalizzazione dei servizi bancari intrapresa dall'istituto statale senegalese.",
+  "z4921cd14": "RTP riporta le decisioni dell'autorità giudiziaria portoghese in merito alle falle di sicurezza e alle complicità nell'evasione.",
+  "z56e6c93d": "Trend mette in risalto le posizioni espresse dalle diplomazie europee a favore dell'elettrificazione delle aree rurali e isolate.",
+  "z009cd6b4": "Tagesschau pone l'attenzione sulla leadership diplomatica tedesca durante la seconda giornata dei lavori del vertice internazionale.",
+  "za81efd40": "Yonhap riporta le crescenti tensioni tra il potere giudiziario e il parlamento sudcoreano a seguito della procedura di messa in stato d'accusa.",
+  "z08554174": "RTHK fornisce una sintesi dei principali temi economici, commerciali e di sicurezza informatica della giornata.",
+  "zc5e21771": "Meduza evidenzia il contrasto tra le dichiarazioni di paternità del testo e la recente amnesia del presidente russo durante una diretta televisiva.",
+  "z914205f8": "Meduza sottolinea la decisione unanime dei legislatori russi nel riabilitare e celebrare l'eredità storica dell'ideatore del Terrore Rosso.",
+  "zd1a553bd": "Radio Tamazuj segue con estrema attenzione il peggioramento delle condizioni di sicurezza e l'emergenza umanitaria delle popolazioni sfollate.",
+  "z7e87ea35": "Radio Tamazuj dà voce alle crescenti preoccupazioni dei partiti minori circa le barriere finanziarie che ostacolano la partecipazione democratica.",
+  "zb4a414cb": "ORF riassume i punti salienti dell'intesa contrattuale raggiunta tra sindacati e datori di lavoro del settore commerciale austriaco.",
+  "z3ff0d149": "Agência Brasil rileva l'importanza del test nazionale come strumento di reclutamento di insegnanti di ruolo nel sistema scolastico pubblico.",
+  "z07cfd2f8": "la Repubblica ripercorre i nuovi sviluppi giudiziari nati dai ricorsi della difesa sulla validità delle prove scientifiche dell'omicidio.",
+  "z82a44ea6": "la Repubblica sottolinea la natura controversa delle politiche migratorie promosse dall'AfD nelle istituzioni locali tedesche.",
+  "zb4cf3bd6": "3News riprende le prese di posizione del presidente ghanese contro le pratiche corruttive nella pubblica amministrazione.",
+  "z4e4e6aea": "Hiiraan Online esamina le difficoltà economiche somale nel centrare gli obiettivi stabiliti con gli istituti finanziari internazionali.",
+  "z45ed7667": "NPR evidenzia la centralità del ruolo di Donald Trump nell'organizzazione e nello svolgimento del vertice del G20 a Miami.",
+  "zf03e5d50": "NPR focalizza l'attenzione sullo scontro ideologico e religioso emerso attorno alle politiche migratorie americane.",
+  "z3f34a6d2": "Deutsche Welle sottolinea l'iniziativa diplomatica tedesca ed europea per favorire un tavolo negoziale sul conflitto in Ucraina.",
+  "z2ec18928": "Al Jazeera sottolinea il via libera di Bruxelles alle misure francesi per limitare l'accesso ai social network ai minori.",
+  "z045325cd": "Al Jazeera evidenzia le difficoltà commerciali di Stellantis nel mercato nordamericano dovute all'accumulo di scorte.",
+  "z6ee5ab52": "Rai News mette a fuoco le prospettive post-presidenziali di Donald Trump e i suoi apprezzamenti verso figure militari estere.",
+  "zbb0a97ec": "RTÉ News evidenzia l'incertezza sui tempi di ultimazione del nuovo ospedale pediatrico nazionale irlandese.",
+  "zd2adf467": "PBS NewsHour risalta il bilancio personale tracciato da Johnson al termine della sua esperienza al vertice del Congresso americano.",
+  "z2d794425": "Yonhap evidenzia l'impegno multilaterale della Corea del Sud nel quadro del raggruppamento consultivo MIKTA a margine del G20.",
+  "zc053ded4": "CNA pone l'accento sulle motivazioni di sicurezza nazionale avanzate dall'amministrazione statunitense per sbloccare l'opera.",
+  "zaf3ac35b": "RNZ sottolinea la posizione fermamente anticoloniale della Papua Nuova Guinea nell'arena diplomatica delle Nazioni Unite.",
+  "zad81169e": "ERT News mette in luce la strategia fiscale del governo ateniese volta ad alleviare la pressione sulle piccole attività economiche.",
+  "z034b433c": "ERT News evidenzia il passaggio parlamentare della legge di bilancio greca e il forte sostegno trasversale alle spese militari.",
+  "za9f16d73": "MIA mette in evidenza la decisione dell'autorità regolatoria francese contro le pratiche anticoncorrenziali del colosso statunitense Meta.",
+  "z83e6d567": "L'emittente fijiana sottolinea l'importanza del coinvolgimento delle comunità locali per migliorare le politiche sanitarie.",
+  "zb83f29da": "L'emittente fijiana mette in luce l'attività di contrasto al riciclaggio legata ai controversi programmi di vendita della cittadinanza.",
+  "zbd9236fe": "La testata fijiana segue i piani di sviluppo industriale e infrastrutturale dell'industria del legname nell'arcipelago."
  },
  "contesti": {
   "z6353fe2d": "La gestione delle comunicazioni transfrontaliere nel Caucaso meridionale è stata oggetto di complessi negoziati internazionali a seguito dei conflitti regionali. Washington ha promosso l'integrazione tra le repubbliche centrasiatiche e i Paesi caucasici, intensificando i colloqui multilaterali per definire investimenti condivisi sulle arterie di transito e garantire una piattaforma di stabilità economica e commerciale nell'area.",
   "z1c2fb1e5": "L'intrusione informatica nei sistemi di Mondo Convenienza è avvenuta il ventinove novembre scorso, ma la violazione dei server aziendali è stata scoperta dalla società il cinque dicembre successivo. Nei giorni seguenti l'azienda ha avviato le indagini interne e ha predisposto le comunicazioni di allerta indirizzate alla clientela interessata.",
   "z5e935f73": "Negli ultimi anni il settore minerario indiano, in particolare nel bacino carbonifero del Bengala Occidentale, ha registrato ricorrenti incidenti legati a infiltrazioni d'acqua, crolli ed esplosioni di gas metano. Le attività estrattive nella zona di Asansol proseguivano a pieno ritmo nonostante le periodiche denunce sindacali sulle carenze nei sistemi di ventilazione e monitoraggio dei gas tossici. L'esplosione sotterranea di domenica ha immediatamente intrappolato decine di lavoratori, facendo scattare complessi piani di emergenza.",
-  "zc3f32598": "Le tensioni tra Washington e la Corte penale internazionale sono aumentate dopo le recenti indagini e i mandati d'arresto emessi dalla corte dell'Aia, a cui gli Stati Uniti hanno risposto minacciando sanzioni e restrizioni contro funzionari e magistrati. I vertici dell'Aia hanno cercato la sponda diplomatica dei Paesi partner, sollecitando l'Unione europea a fare scudo a tutela della propria indipendenza e dell'ordinamento giudiziario internazionale contro le interferenze politiche esterne."
+  "zc3f32598": "Le tensioni tra Washington e la Corte penale internazionale sono aumentate dopo le recenti indagini e i mandati d'arresto emessi dalla corte dell'Aia, a cui gli Stati Uniti hanno risposto minacciando sanzioni e restrizioni contro funzionari e magistrati. I vertici dell'Aia hanno cercato la sponda diplomatica dei Paesi partner, sollecitando l'Unione europea a fare scudo a tutela della propria indipendenza e dell'ordinamento giudiziario internazionale contro le interferenze politiche esterne.",
+  "z897314fe": "Negli ultimi mesi i diplomatici britannici hanno monitorato da vicino i mutamenti nell'amministrazione statunitense alla luce dei vertici internazionali in programma. Le relazioni tra Londra e Washington sono state al centro di attenzioni per le ripercussioni sulle politiche commerciali e di sicurezza.",
+  "z6c1de9e8": "Negli ultimi anni il consumo e il traffico di sostanze stupefacenti in Europa sono cresciuti in modo costante. Le autorità europee hanno intensificato i controlli nei principali porti commerciali e lungo i corridoi marittimi per arginare le rotte provenienti dal Sud America.",
+  "z893d25c9": "Negli ultimi anni Dionne Warwick aveva diradato le sue apparizioni dal vivo, mantenendo un contatto diretto con i propri fan attraverso le piattaforme digitali. La cantante si era esibita in diversi concerti celebrativi prima di giungere alla decisione del ritiro.",
+  "zbeb35887": "Per anni la questione degli F-35 ha rappresentato il punto di massima tensione diplomatica e militare tra Washington e Ankara. Gli Stati Uniti avevano sospeso la consegna degli aerei già costruiti, condizionando la ripresa delle forniture alla rimozione dei sistemi d'arma russi.",
+  "zb1e96d88": "La vertenza legale nasce dalla maxi-causa per diffamazione da 10 miliardi di dollari intentata da Donald Trump contro l'emittente britannica BBC, accusata dal presidente statunitense di aver trasmesso contenuti lesivi della sua reputazione. Negli ultimi mesi, le parti hanno affrontato un complesso iter procedurale dinanzi alla corte federale di Washington. L'accordo per la deposizione sotto giuramento segna una svolta decisiva nel confronto giudiziario tra il capo di Stato e il network.",
+  "z7e87ea35": "In vista delle elezioni generali del Sud Sudan, posticipate al 2027, la Commissione elettorale nazionale ha stabilito nuove quote d'iscrizione per la registrazione dei candidati e dei partiti. La decisione ha immediatamente scatenato la reazione dell'opposizione e delle rappresentanze locali dell'Equatoria Orientale, che denunciano tariffe proibitive e ostacoli burocratici volti a limitare la partecipazione democratica, chiedendo una revisione urgente delle procedure bancarie e una drastica riduzione dei costi."
  },
  "cronologie": {
   "z6353fe2d": [
@@ -2521,6 +4484,64 @@ window.EDIZIONI["2026-12-15-sera"] = {
    [
     "Nelle ultime ore",
     "Appello formale all'Unione europea a margine del Premio Sakharov a Strasburgo"
+   ]
+  ],
+  "z897314fe": [
+   [
+    "14 dicembre 2026",
+    "La nota diplomatica dell'ambasciatore britannico trapela sui giornali."
+   ],
+   [
+    "15 dicembre 2026",
+    "Scoppiano le polemiche politiche in Regno Unito e Stati Uniti alla vigilia del summit del G20."
+   ]
+  ],
+  "z6c1de9e8": [
+   [
+    "15 dicembre 2026",
+    "Il Centro d'analisi marittimo rende pubblico il rapporto sulla presenza di cocaina in Europa."
+   ],
+   [
+    "15 dicembre 2026",
+    "Le agenzie internazionali sollecitano nuove strategie di contrasto ai natanti veloci dei trafficanti."
+   ]
+  ],
+  "zbeb35887": [
+   [
+    "15 dicembre 2026",
+    "Donald Trump dichiara il rapido sblocco della vendita degli F-35 alla Turchia."
+   ],
+   [
+    "15 dicembre 2026",
+    "Fonti diplomatiche confermano la risoluzione del contenzioso legato al sistema russo S-400."
+   ]
+  ],
+  "zb1e96d88": [
+   [
+    "Mesi scorsi",
+    "Donald Trump avvia una causa per diffamazione da 10 miliardi di dollari contro la BBC"
+   ],
+   [
+    "Giorni scorsi",
+    "Udienza procedurale dinanzi al giudice federale di Washington per definire i tempi del processo"
+   ],
+   [
+    "19 gennaio",
+    "Data concordata per l'inizio della deposizione sotto giuramento di Donald Trump"
+   ]
+  ],
+  "z7e87ea35": [
+   [
+    "Mesi scorsi",
+    "Rinvio ufficiale delle elezioni politiche generali in Sud Sudan al 2027"
+   ],
+   [
+    "Giorni scorsi",
+    "La Commissione elettorale nazionale fissa le tariffe e i requisiti bancari per i candidati"
+   ],
+   [
+    "Oggi",
+    "Proteste formali del Partito del Cambiamento Democratico e dei rappresentanti dell'Equatoria Orientale"
    ]
   ]
  },
@@ -2604,6 +4625,105 @@ window.EDIZIONI["2026-12-15-sera"] = {
     }
    ],
    "divergono": "Il confronto è limitato poiché Clarín, El Tiempo e 14ymedio trattano argomenti completamente differenti, non menzionando la Corte penale internazionale (con le ultime due testate valutabili solo parzialmente). Tra le due testate pertinenti, RTP e Deutsche Welle convergono sull'appello del vicepresidente Rosario Aitala a Bruxelles per ottenere strumenti tangibili contro le sanzioni statunitensi. Tuttavia, Deutsche Welle allarga il quadro citando anche la presa di posizione della giurista Navi Pillay, gli attacchi verbali rivolti a quest'ultima da Donald Trump e la scadenza di aprile per l'entrata in vigore delle sanzioni generali contro l'istituzione, dettagli omessi da RTP."
+  },
+  "zbeb35887": {
+   "voci": [
+    {
+     "n": "Turkish Minute",
+     "c": "Istanbul",
+     "p": "XX",
+     "t": "Mette al centro l'annuncio di Trump al G20 sulla rapida consegna degli F-35 dopo la rinuncia turca agli S-400. Riferisce le smentite dell'Indonesia sul presunto acquisto del sistema russo e cita la presidenza turca. Usa espressioni come \"tutti amano\" e \"qualificata completamente\".",
+     "b": "a"
+    },
+    {
+     "n": "Dawn",
+     "c": "Karachi",
+     "p": "XX",
+     "t": "Focalizza l'attenzione sugli ostacoli legislativi negli Stati Uniti, evidenziando che serve l'approvazione del Congresso e la revoca delle sanzioni CAATSA. Riporta la dura opposizione d'Israele, citando Netanyahu sul rischio di \"distruggere l'equilibrio\", e la vendita di F-35 all'Arabia Saudita.",
+     "b": "a"
+    },
+    {
+     "n": "Middle East Eye",
+     "c": "Londra",
+     "p": "XX",
+     "t": "Evidenzia la promessa di inviare \"molti\" caccia già fabbricati e il ruolo di Marco Rubio. Rivendica la propria anticipazione sulla cessione degli S-400 all'Indonesia e fornisce cifre dettagliate, tra cui i 1,4 miliardi di dollari già spesi da Ankara per sei F-35.",
+     "b": "a"
+    },
+    {
+     "n": "Al Jazeera",
+     "c": "Doha",
+     "p": "QA",
+     "t": "Come voce del Qatar, si limita a riportare nel titolo e nell'occhiello che l'accordo per F-35 e F-16 è \"pronto a partire\". Non essendo leggibile il testo dell'articolo, il giudizio resta parziale.",
+     "b": "t"
+    },
+    {
+     "n": "Azatutyun (inglese)",
+     "c": "Erevan",
+     "p": "XX",
+     "t": "Come voce dell'Armenia, riporta le parole di Trump a Erdoğan sui caccia F-35 e F-16 pronti all'invio. Richiama l'accordo di Ankara per rinunciare agli S-400 russi e i divieti previsti dalla legge del Congresso americano.",
+     "b": "a"
+    }
+   ],
+   "divergono": "Le testate evidenziano aspetti diversi della vicenda. Turkish Minute ed Azatutyun (inglese) mettono in primo piano le rassicurazioni di Trump al G20. Dawn si concentra sugli ostacoli normativi americani, sull'opposizione di Israele e sulle sanzioni CAATSA. Middle East Eye mette in rilievo i dettagli logistico-finanziari e rivendica l'esclusiva sul tentativo di vendita degli S-400 all'Indonesia (smentito da Giacarta, fatto citato anche da Turkish Minute). Azatutyun (inglese) e Al Jazeera menzionano esplicitamente anche la fornitura di caccia F-16, elemento omesso nelle altre ricostruzioni."
+  },
+  "zb1e96d88": {
+   "voci": [
+    {
+     "n": "BBC News",
+     "c": "Londra",
+     "p": "UK",
+     "t": "Come voce del Regno Unito, il network riporta l'accordo per la deposizione sotto giuramento di sette ore nella causa da dieci miliardi di dollari. Riferisce le scuse dell'emittente per l'errore su Panorama e ricorda l'udienza saltata per far \"campagna elettorale\".",
+     "b": "a"
+    },
+    {
+     "n": "South China Morning Post",
+     "c": "Hong Kong",
+     "p": "XX",
+     "t": "Basandosi solo su titolo e occhiello poiché l'articolo non è visibile, la testata riferisce la decisione del giudice federale emessa dopo un'udienza di quindici minuti. Il giudizio sull'articolo è quindi parziale.",
+     "b": "t"
+    },
+    {
+     "n": "MIA (inglese)",
+     "c": "Skopje",
+     "p": "XX",
+     "t": "Come voce della Macedonia del Nord, riporta solo il titolo sulla disponibilità di Trump a testimoniare nella causa contro la BBC, poiché il testo è riservato agli abbonati. Per questo motivo il giudizio è parziale.",
+     "b": "a"
+    }
+   ],
+   "divergono": "BBC News offre una ricostruzione dettagliata del contenzioso, ricordando le proprie scuse ufficiali, la durata stabilita della deposizione e l'episodio della testimonianza rinviata per impegni elettorali. South China Morning Post ed MIA (inglese) offrono un resoconto parziale per la mancanza del testo completo: la prima aggiunge l'indicazione dell'udienza di quindici minuti, mentre la seconda riporta soltanto il titolo della notizia."
+  },
+  "z7e87ea35": {
+   "voci": [
+    {
+     "n": "Radio Tamazuj",
+     "c": "Juba",
+     "p": "XX",
+     "t": "Informa sulle difficoltà dei candidati dell'Equatoria Orientale, citando l'aspirante Abila Ruben che parla di \"sacrificio\" economico e il funzionario Oryema Emmanuel. Evidenzia la chiusura della banca incaricata e la quota di 15 milioni di sterline per l'assemblea statale. Il testo ha un tono neutro e informativo.",
+     "b": "a"
+    },
+    {
+     "n": "Sudans Post",
+     "c": "Juba",
+     "p": "XX",
+     "t": "Riporta l'appello del partito DCP alla NEC per ridurre i costi elettorali e le minacce di \"boicottaggio\" di alcune opposizioni. Dettaglia le cifre ufficiali per categoria (da 10 a 50 milioni di sterline) e le dichiarazioni dei leader a Juba. Il resoconto è strettamente informativo.",
+     "b": "a"
+    },
+    {
+     "n": "la Repubblica",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Presenti solo titolo e occhiello riguardanti le polemiche sui costi del G20 nel resort di Trump; l'articolo non è leggibile, pertanto il giudizio è parziale.",
+     "b": "t"
+    },
+    {
+     "n": "la Repubblica – Esteri",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Presenti solo titolo e occhiello focalizzati sui costi delle stanze al G20 nel resort di Trump; l'articolo non è accessibile, pertanto il giudizio è parziale.",
+     "b": "t"
+    }
+   ],
+   "divergono": "Le due testate sud-sudanesi differiscono nel livello di analisi: Radio Tamazuj adotta una prospettiva locale incentrata sulle criticità dell'Equatoria Orientale, come la chiusura delle filiali bancarie e le testimonianze dei singoli aspiranti. Sudans Post offre invece una copertura politica nazionale da Juba, specificando l'intera griglia dei costi stabilita dalla NEC e dando spazio alle reazioni e minacce di astensione di molteplici partiti oppositori. Le due edizioni di la Repubblica contengono invece contenuti del tutto estranei alla notizia, riferiti a un evento legato a Trump e al G20."
   }
  },
  "luoghi": {
@@ -2743,13 +4863,6 @@ window.EDIZIONI["2026-12-15-sera"] = {
    ],
    "pt": []
   },
-  "z6c641201": {
-   "n": "Lisbona",
-   "p": [
-    "Portugal"
-   ],
-   "pt": []
-  },
   "ze2d3d6a0": {
    "n": "Tunisi",
    "p": [
@@ -2824,13 +4937,6 @@ window.EDIZIONI["2026-12-15-sera"] = {
    "n": "Ottawa",
    "p": [
     "Canada"
-   ],
-   "pt": []
-  },
-  "za0ddde75": {
-   "n": "Washington",
-   "p": [
-    "United States of America"
    ],
    "pt": []
   },
@@ -3213,6 +5319,457 @@ window.EDIZIONI["2026-12-15-sera"] = {
     "Italy"
    ],
    "pt": []
+  },
+  "zb6dc294d": {
+   "n": "Tallinn",
+   "p": [
+    "Estonia"
+   ],
+   "pt": []
+  },
+  "z38e7ae53": {
+   "n": "Rabat",
+   "p": [
+    "Morocco"
+   ],
+   "pt": []
+  },
+  "zd0ad8181": {
+   "n": "Chisamba",
+   "p": [
+    "Zambia"
+   ],
+   "pt": []
+  },
+  "zecc09dca": {
+   "n": "Lussemburgo",
+   "p": [
+    "Luxembourg"
+   ],
+   "pt": []
+  },
+  "zf4d447d2": {
+   "n": "Stretto di Hormuz",
+   "p": [
+    "Iraq"
+   ],
+   "pt": []
+  },
+  "zd340b5e9": {
+   "n": "Tashkent",
+   "p": [
+    "Uzbekistan"
+   ],
+   "pt": []
+  },
+  "zdf962c47": {
+   "n": "Baghdad",
+   "p": [
+    "Iraq"
+   ],
+   "pt": []
+  },
+  "z39f47f06": {
+   "n": "Accra",
+   "p": [
+    "Ghana"
+   ],
+   "pt": []
+  },
+  "za4be5b0e": {
+   "n": "Bruxelles",
+   "p": [
+    "Belgium"
+   ],
+   "pt": []
+  },
+  "zc6bcef5f": {
+   "n": "Friburgo",
+   "p": [
+    "Switzerland"
+   ],
+   "pt": []
+  },
+  "ze1ff18a9": {
+   "n": "Buenos Aires",
+   "p": [
+    "Argentina"
+   ],
+   "pt": []
+  },
+  "z02ed92c2": {
+   "n": "Santiago",
+   "p": [
+    "Chile"
+   ],
+   "pt": []
+  },
+  "z7cf38589": {
+   "n": "N'Djamena",
+   "p": [
+    "Chad"
+   ],
+   "pt": []
+  },
+  "z897314fe": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z6c1de9e8": {
+   "n": "Europa",
+   "p": [
+    "France"
+   ],
+   "pt": []
+  },
+  "z4298ffd2": {
+   "n": "Lilongwe",
+   "p": [
+    "Malawi"
+   ],
+   "pt": []
+  },
+  "z893d25c9": {
+   "n": "Los Angeles",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "zbeb35887": {
+   "n": "Washington",
+   "p": [
+    "United States of America",
+    "Turkey"
+   ],
+   "pt": []
+  },
+  "zb1e96d88": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "zce1d4822": {
+   "n": "Berlino",
+   "p": [
+    "Germany"
+   ],
+   "pt": []
+  },
+  "z24c9f1af": {
+   "n": "Pyongyang",
+   "p": [
+    "North Korea"
+   ],
+   "pt": []
+  },
+  "zeb1f5f6a": {
+   "n": "Cabo Delgado",
+   "p": [
+    "Mozambique"
+   ],
+   "pt": []
+  },
+  "zc2acf9a9": {
+   "n": "Mosca",
+   "p": [
+    "Russia",
+    "Ukraine"
+   ],
+   "pt": []
+  },
+  "z7ecc73ed": {
+   "n": "Londra",
+   "p": [
+    "United Kingdom",
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z587586f8": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z958521eb": {
+   "n": "Kampala",
+   "p": [
+    "Uganda"
+   ],
+   "pt": []
+  },
+  "zb57432e2": {
+   "n": "Abuja",
+   "p": [
+    "Nigeria"
+   ],
+   "pt": []
+  },
+  "z145fed7e": {
+   "n": "Erbil",
+   "p": [
+    "Iraq"
+   ],
+   "pt": []
+  },
+  "z854c4178": {
+   "n": "St. George's",
+   "p": [
+    "Grenada"
+   ],
+   "pt": []
+  },
+  "z8eae5a03": {
+   "n": "Lisbona",
+   "p": [
+    "Portugal"
+   ],
+   "pt": []
+  },
+  "zf1aee646": {
+   "n": "Buenos Aires",
+   "p": [
+    "Argentina"
+   ],
+   "pt": []
+  },
+  "z0ec5e699": {
+   "n": "Dakar",
+   "p": [
+    "Senegal"
+   ],
+   "pt": []
+  },
+  "z4921cd14": {
+   "n": "Lisbona",
+   "p": [
+    "Portugal"
+   ],
+   "pt": []
+  },
+  "z56e6c93d": {
+   "n": "Dublino",
+   "p": [
+    "Ireland"
+   ],
+   "pt": []
+  },
+  "z009cd6b4": {
+   "n": "Palm Beach",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "za81efd40": {
+   "n": "Seul",
+   "p": [
+    "South Korea"
+   ],
+   "pt": []
+  },
+  "z08554174": {
+   "n": "Hong Kong",
+   "p": [
+    "Hong Kong"
+   ],
+   "pt": []
+  },
+  "zc5e21771": {
+   "n": "Mosca",
+   "p": [
+    "Russia"
+   ],
+   "pt": []
+  },
+  "z914205f8": {
+   "n": "Mosca",
+   "p": [
+    "Russia"
+   ],
+   "pt": []
+  },
+  "zd1a553bd": {
+   "n": "Gumuruk",
+   "p": [
+    "S. Sudan"
+   ],
+   "pt": []
+  },
+  "z7e87ea35": {
+   "n": "Juba",
+   "p": [
+    "S. Sudan"
+   ],
+   "pt": []
+  },
+  "zb4a414cb": {
+   "n": "Vienna",
+   "p": [
+    "Austria"
+   ],
+   "pt": []
+  },
+  "z3ff0d149": {
+   "n": "Brasilia",
+   "p": [
+    "Brazil"
+   ],
+   "pt": []
+  },
+  "z07cfd2f8": {
+   "n": "Garlasco",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z82a44ea6": {
+   "n": "Magdeburgo",
+   "p": [
+    "Germany"
+   ],
+   "pt": []
+  },
+  "zb4cf3bd6": {
+   "n": "Accra",
+   "p": [
+    "Ghana"
+   ],
+   "pt": []
+  },
+  "z4e4e6aea": {
+   "n": "Mogadiscio",
+   "p": [
+    "Somalia"
+   ],
+   "pt": []
+  },
+  "z45ed7667": {
+   "n": "Miami",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "zf03e5d50": {
+   "n": "Texas",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z3f34a6d2": {
+   "n": "Miami",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z2ec18928": {
+   "n": "Parigi",
+   "p": [
+    "France"
+   ],
+   "pt": []
+  },
+  "z045325cd": {
+   "n": "Michigan",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z6ee5ab52": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "zbb0a97ec": {
+   "n": "Dublino",
+   "p": [
+    "Ireland"
+   ],
+   "pt": []
+  },
+  "zd2adf467": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z2d794425": {
+   "n": "Miami",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "zc053ded4": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "zaf3ac35b": {
+   "n": "New York",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "zad81169e": {
+   "n": "Atene",
+   "p": [
+    "Greece"
+   ],
+   "pt": []
+  },
+  "z034b433c": {
+   "n": "Atene",
+   "p": [
+    "Greece"
+   ],
+   "pt": []
+  },
+  "za9f16d73": {
+   "n": "Parigi",
+   "p": [
+    "France"
+   ],
+   "pt": []
+  },
+  "z83e6d567": {
+   "n": "Suva",
+   "p": [
+    "Fiji"
+   ],
+   "pt": []
+  },
+  "zb83f29da": {
+   "n": "Suva",
+   "p": [
+    "Fiji"
+   ],
+   "pt": []
+  },
+  "zbd9236fe": {
+   "n": "Macuata",
+   "p": [
+    "Fiji"
+   ],
+   "pt": []
   }
  },
  "rilievo": {
@@ -3235,7 +5792,6 @@ window.EDIZIONI["2026-12-15-sera"] = {
   "zcc37bd59": 2,
   "z5bb81c89": 2,
   "z3e696a03": 1,
-  "z6c641201": 1,
   "ze2d3d6a0": 1,
   "z96f5b775": 1,
   "z942e1e38": 1,
@@ -3247,7 +5803,6 @@ window.EDIZIONI["2026-12-15-sera"] = {
   "z3b9eba42": 1,
   "z07df664c": 1,
   "z52290582": 1,
-  "za0ddde75": 1,
   "z5f0fe2db": 1,
   "zdb77286e": 1,
   "zb70a44a0": 1,
@@ -3301,7 +5856,71 @@ window.EDIZIONI["2026-12-15-sera"] = {
   "z5b94e028": 1,
   "z666947fd": 1,
   "z196b1392": 1,
-  "za5587487": 1
+  "za5587487": 1,
+  "zb6dc294d": 1,
+  "z38e7ae53": 1,
+  "zd0ad8181": 1,
+  "zecc09dca": 1,
+  "zf4d447d2": 1,
+  "zd340b5e9": 1,
+  "zdf962c47": 1,
+  "z39f47f06": 1,
+  "za4be5b0e": 1,
+  "zc6bcef5f": 1,
+  "ze1ff18a9": 1,
+  "z02ed92c2": 1,
+  "z7cf38589": 1,
+  "z897314fe": 1,
+  "z6c1de9e8": 1,
+  "z4298ffd2": 2,
+  "z893d25c9": 1,
+  "zbeb35887": 2,
+  "zb1e96d88": 2,
+  "zce1d4822": 2,
+  "z24c9f1af": 2,
+  "zeb1f5f6a": 2,
+  "zc2acf9a9": 2,
+  "z7ecc73ed": 2,
+  "z587586f8": 2,
+  "z958521eb": 1,
+  "zb57432e2": 1,
+  "z145fed7e": 1,
+  "z854c4178": 1,
+  "z8eae5a03": 2,
+  "zf1aee646": 1,
+  "z0ec5e699": 1,
+  "z4921cd14": 1,
+  "z56e6c93d": 1,
+  "z009cd6b4": 1,
+  "za81efd40": 1,
+  "z08554174": 1,
+  "zc5e21771": 1,
+  "z914205f8": 1,
+  "zd1a553bd": 1,
+  "z7e87ea35": 2,
+  "zb4a414cb": 1,
+  "z3ff0d149": 1,
+  "z07cfd2f8": 1,
+  "z82a44ea6": 1,
+  "zb4cf3bd6": 1,
+  "z4e4e6aea": 1,
+  "z45ed7667": 2,
+  "zf03e5d50": 1,
+  "z3f34a6d2": 2,
+  "z2ec18928": 2,
+  "z045325cd": 2,
+  "z6ee5ab52": 1,
+  "zbb0a97ec": 1,
+  "zd2adf467": 2,
+  "z2d794425": 1,
+  "zc053ded4": 1,
+  "zaf3ac35b": 1,
+  "zad81169e": 1,
+  "z034b433c": 2,
+  "za9f16d73": 2,
+  "z83e6d567": 1,
+  "zb83f29da": 1,
+  "zbd9236fe": 1
  },
  "video": {},
  "pillole": []
