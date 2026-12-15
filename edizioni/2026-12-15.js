@@ -1352,7 +1352,7 @@ window.EDIZIONI["2026-12-15"] = {
   },
   {
    "id": "ze5a6c7b9",
-   "sez": "cultura",
+   "sez": "musica",
    "titolo": "Aït Menguellet alla Coupole d'Alger, un concerto per aprire l'anno",
    "orig": "À la Coupole d’Alger, Aït Menguellet ouvre grand les portes de l’année",
    "lead": "Il cantautore cabilo Lounis Aït Menguellet è protagonista di un concerto alla Coupole d'Alger, ad Algeri, che secondo Le Matin d'Algérie apre l'anno. Il quotidiano ripercorre la sua carriera: nel 1967, a 17 anni, varcò con il cugino Wahab la porta della radio cabila di Algeri, dove i suoi maestri Kamel Hamadi e Chérif Kheddam non potevano immaginare la portata e la durata del suo successo. Oggi, a 77 anni, quel percorso prosegue dopo circa sessant'anni. Lo riferisce Le Matin Algérie.",
