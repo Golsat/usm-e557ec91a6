@@ -1737,7 +1737,7 @@ window.EDIZIONI["2026-12-15-sera"] = {
   },
   {
    "id": "z16e698bb",
-   "sez": "cultura",
+   "sez": "ambiente",
    "titolo": "Come i cani guida in addestramento di Hong Kong danno il meglio",
    "orig": "How Hong Kong guide dogs in training live up to their best paw-tential",
    "lead": "A Hong Kong la Guide Dogs Academy, la prima del suo genere in città, ospita circa 50 cani, tra cui circa 22 cani guida attivi e più di 20 cani da terapia. Gestita dalla Hong Kong Guide Dogs Association, ha aperto ufficialmente a maggio 2025 e, oltre all'addestramento, collabora con i veterinari di Ocean Park a programmi di allevamento e accoglie cuccioli donati da scuole partner in Australia e Francia. Lo riferisce South China Morning Post.",
@@ -2137,72 +2137,6 @@ window.EDIZIONI["2026-12-15-sera"] = {
    "uscita": "13"
   },
   {
-   "id": "z2b5848de",
-   "sez": "mondo",
-   "titolo": "G20 a Mar-a-Lago, Trump ai leader: «Alcuni mi piacciono, altri non li rispetto»",
-   "orig": "IAEA Partnership with First Lady Melania Trump Initiative to Advance Nuclear Technology Education for Peaceful Purposes",
-   "lead": "Alla cena dei leader del G20 nel resort di Mar-a-Lago, a Palm Beach in Florida, il presidente americano Donald Trump ha detto, nel brindisi, che alcuni dei presenti gli piacciono e altri non li rispetta affatto, ma che aiuta tutti. Secondo la Repubblica ha parlato anche di «assassini palesi» e di persone che sembrano perbene ma sono peggiori, poi ha scherzato con il cancelliere tedesco sul suo attacco al presidente russo. Tra gli ospiti c'erano Giorgia Meloni ed Elon Musk. Accanto a Trump era presente la first lady Melania Trump, protagonista di un'iniziativa con l'Aiea sull'istruzione nucleare per scopi pacifici.",
-   "more": [
-    "Il G20 riunisce le maggiori economie del mondo, tra Stati e Unione europea, e discute di economia, commercio e crisi internazionali. Ogni anno è ospitato da un Paese diverso, che organizza i lavori. Quest'anno la presidenza è degli Stati Uniti. Le cene e gli incontri informali sono occasioni di colloqui diretti tra i leader."
-   ],
-   "fonti": [
-    {
-     "n": "Agenzia internazionale per l'energia atomica (Aiea)",
-     "p": "XX",
-     "c": "Vienna",
-     "u": "http://www.iaea.org/newscenter/pressreleases/iaea-partnership-with-first-lady-melania-trump-initiative-to-advance-nuclear-technology-education-for-peaceful-purposes",
-     "angolo": "",
-     "atlas": ""
-    },
-    {
-     "n": "la Repubblica",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.repubblica.it/esteri/2026/12/15/news/g20_trump_cena_mar-a-lago_bocelli_meloni-425795956/",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-15T05:27+00:00"
-    },
-    {
-     "n": "Rai News",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.rainews.it/articoli/ultimora/trump-dei-leader-mi-piaccionoaltri-no-5ac7d2ba-cbe2-41da-b1c5-07816f485a30.html",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-15T08:40+00:00"
-    },
-    {
-     "n": "Il Messaggero",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.ilmessaggero.it/schede/meloni_g20_mar_a_lago_look_melania_trump-9952729.html",
-     "angolo": "",
-     "atlas": "Italy"
-    },
-    {
-     "n": "la Repubblica – Esteri",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.repubblica.it/esteri/2026/12/15/news/g20_trump_cena_mar-a-lago_bocelli_meloni-425795956/?rss",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-15T10:37+01:00"
-    },
-    {
-     "n": "Sky TG24",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://tg24.sky.it/mondo/video/2026/12/15/trump-alla-cena-dei-leader-alcuni-di-voi-mi-piacciono-altri-no-ma-aiuto-tutti-1147636",
-     "angolo": "",
-     "atlas": "Italy"
-    }
-   ],
-   "data": "15 dic",
-   "ora": "12:34",
-   "uscita": "13"
-  },
-  {
    "id": "z9ec8517d",
    "sez": "mondo",
    "titolo": "Il nuovo governo israeliano vuole migliorare i rapporti con l'Ue",
@@ -2368,7 +2302,7 @@ window.EDIZIONI["2026-12-15-sera"] = {
   },
   {
    "id": "z2fd4ea09",
-   "sez": "tech",
+   "sez": "organizzazioni",
    "titolo": "Ue, via libera al sistema di guida semiautonoma di Tesla",
    "orig": "EU gibt grünes Licht für Teslas teilautonomes Fahren",
    "lead": "L'Unione europea ha dato il via libera al sistema di assistenza alla guida di Tesla, chiamato TAD, che consente una guida parzialmente autonoma. Lo riportano ORF, Der Spiegel e NZZ. Lo Spiegel scrive che il sistema, secondo alcune indicazioni, non rispetterebbe sempre alla lettera le regole del traffico, ma sarebbe ora comunque autorizzato. La decisione è definita di importanza centrale per Tesla e per i proprietari delle sue auto. Le fonti disponibili non precisano le condizioni dell'autorizzazione né da quando il sistema potrà essere usato.",
@@ -3150,7 +3084,6 @@ window.EDIZIONI["2026-12-15-sera"] = {
   "z84c23d64": "NPR evidenzia lo scetticismo di Wall Street e del settore nucleare verso un accordo giudicato poco comprensibile.",
   "z36646731": "Al Jazeera si concentra sul percorso negoziale e sull'impegno di acquisto indiano da 500 miliardi.",
   "z244886f6": "LSM sottolinea che la Lettonia è tra i quattro Paesi Ue più dipendenti da questi flussi.",
-  "z2b5848de": "Le testate italiane si concentrano sulle frasi di Trump ai leader e sugli ospiti della cena, compresa Meloni.",
   "z9ec8517d": "Le testate mettono in evidenza il tentativo di riavvicinamento e i punti su cui restano critiche e distanze.",
   "ze1540a1e": "Le testate collegano i divieti di Russia e Uzbekistan all'obiettivo di stabilizzare i mercati interni dei carburanti.",
   "z4f1714a0": "Asia-Plus mette in evidenza il totale di 34 medaglie e i 14 ori della squadra nazionale.",
@@ -3184,7 +3117,6 @@ window.EDIZIONI["2026-12-15-sera"] = {
   "z9a6f5e34": "La Sassonia-Anhalt è guidata da pochi giorni da Ulrich Siegmund, primo presidente di Land dell'AfD. Nei giorni scorsi il suo partito ha presentato una mozione per ritirarsi dall'emittente pubblica MDR. La dichiarazione di governo di oggi è il primo passaggio in cui indica le priorità dell'esecutivo.",
   "z30b648fd": "La vicenda nasce da una denuncia della piccola società francese Adloox, presentata nel 2022. Adloox accusava Meta di non permettere agli inserzionisti di verificare la destinazione del proprio budget pubblicitario. Dopo l'esame del caso, martedì l'autorità francese ha deciso la sanzione di 275 milioni di euro.",
   "z0a093f41": "Quello archiviato è il terzo procedimento aperto contro Comey dall'amministrazione Trump, che ha già tentato tre volte di perseguirlo. Il caso riguarda un presunto via libera a una fuga di informazioni riservate verso un giornalista. Trump sostiene che sarà riproposto.",
-  "z2b5848de": "Il vertice dei leader del G20 si svolge negli Stati Uniti, con la cena ospitata da Trump nella sua residenza di Mar-a-Lago, in Florida. Nelle stesse ore il presidente russo Vladimir Putin è intervenuto al summit, sostenendo che la guerra contro l'Ucraina non è un'invasione. Alla cena erano presenti, oltre a Meloni, anche il cancelliere tedesco e Elon Musk.",
   "z577dab63": "La legge di bilancio deve essere approvata entro fine anno e in Parlamento si accavallano anche quattro decreti. Per evitare di tornare a Roma tra Natale e Capodanno, i deputati vorrebbero chiudere cinque provvedimenti in dieci giorni, anche con sedute notturne e nel fine settimana. Il governo ha intanto presentato l'emendamento su «Quota 64», mentre i relatori hanno depositato quello sul condono edilizio."
  },
  "cronologie": {
@@ -3256,16 +3188,6 @@ window.EDIZIONI["2026-12-15-sera"] = {
    [
     "2026-12-15",
     "L'Autorità annuncia la multa di 275 milioni a Meta"
-   ]
-  ],
-  "z2b5848de": [
-   [
-    "2026-12-15",
-    "Al summit G20 Putin afferma che la guerra in Ucraina non è un'invasione."
-   ],
-   [
-    "2026-12-15",
-    "Alla cena dei leader a Mar-a-Lago Trump dice che alcuni leader gli piacciono e altri non li rispetta."
    ]
   ],
   "z577dab63": [
@@ -3827,13 +3749,6 @@ window.EDIZIONI["2026-12-15-sera"] = {
    ],
    "pt": []
   },
-  "z2b5848de": {
-   "n": "Palm Beach",
-   "p": [
-    "United States of America"
-   ],
-   "pt": []
-  },
   "z9ec8517d": {
    "n": "Gerusalemme",
    "p": [
@@ -4074,7 +3989,6 @@ window.EDIZIONI["2026-12-15-sera"] = {
   "z84c23d64": 1,
   "z36646731": 2,
   "z244886f6": 1,
-  "z2b5848de": 1,
   "z9ec8517d": 2,
   "ze1540a1e": 1,
   "z4f1714a0": 1,
