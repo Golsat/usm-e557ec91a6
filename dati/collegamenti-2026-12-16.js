@@ -1,1 +1,1 @@
-window.COLLEGAMENTI = Object.assign(window.COLLEGAMENTI||{}, {"z4a342fb4":[["2026-12-15-sera","z90fc2bf3","15 dic","Imane Khelif torna sul ring a Parigi contro Elsa Hemat per il debutto da professionista"]]});
+window.COLLEGAMENTI = Object.assign(window.COLLEGAMENTI||{}, {"z21581033":[["2026-12-09","z1ca9e5de","9 dic","Wembanyama e Tatum si contenderanno la finale NBA Cup tra Spurs e Celtics"]],"z4a342fb4":[["2026-12-15-sera","z90fc2bf3","15 dic","Imane Khelif torna sul ring a Parigi contro Elsa Hemat per il debutto da professionista"]]});
