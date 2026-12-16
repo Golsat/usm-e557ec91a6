@@ -97,30 +97,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
    "uscita": "13"
   },
   {
-   "id": "z866006a2",
-   "sez": "italia",
-   "titolo": "Pensioni, più rivalutazione per le fasce medie ma resta il taglio",
-   "orig": "Pensioni, migliora la rivalutazione per le fasce medie. Ma la stangata rimane",
-   "lead": "Migliora la rivalutazione delle pensioni per le fasce medie, ma per la Repubblica il taglio rimane. Il recupero dell'inflazione sale dall'85 al 90% per gli assegni tra quattro e cinque volte il minimo, e dal 53 al 60% per quelli tra cinque e sei volte il minimo. Le somme restituite ai pensionati sono 153 milioni di euro nel 2027 e circa 1,5 miliardi in dieci anni. Le modifiche riguardano il sistema con cui le pensioni vengono adeguate al costo della vita. Lo riferisce la Repubblica.",
-   "more": [
-    "La rivalutazione è l'adeguamento annuale delle pensioni all'aumento dei prezzi, per non farle perdere potere d'acquisto. In Italia la percentuale di recupero dell'inflazione varia a seconda dell'importo dell'assegno: più la pensione è alta, minore è la quota di inflazione recuperata. Il minimo è il riferimento per stabilire le fasce."
-   ],
-   "fonti": [
-    {
-     "n": "la Repubblica",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.repubblica.it/economia/dossier/manovra-finanziaria-legge-di-bilancio/2026/12/16/news/pensioni_rivalutazione_inflazione_stangata_assegni-425798956/",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-16T07:00+00:00"
-    }
-   ],
-   "data": "16 dic",
-   "ora": "12:34",
-   "uscita": "13"
-  },
-  {
    "id": "z6c749db2",
    "sez": "prima",
    "titolo": "L'Istat rivede al ribasso le stime sull'inflazione",
@@ -340,7 +316,7 @@ window.EDIZIONI["2026-12-16-sera"] = {
   },
   {
    "id": "z1655e4c6",
-   "sez": "mondo",
+   "sez": "viaggi",
    "titolo": "Turismo, Tunisia e Libia firmano un accordo di cooperazione",
    "orig": "Tourisme : la Tunisie et la Libye signent un accord pour renforcer leur coopération",
    "lead": "La Federazione tunisina delle agenzie di viaggio e di turismo (FTAV) e l'Unione generale delle camere del turismo libiche hanno firmato un accordo di cooperazione e partenariato. L'intesa punta a rafforzare i rapporti turistici fra i due Paesi, a sviluppare partenariati professionali e a dare nuovo slancio agli scambi turistici bilaterali. Le informazioni disponibili non indicano le misure concrete previste né la durata dell'accordo, che è stato firmato da rappresentanti delle due organizzazioni di categoria. Lo riferisce La Presse de Tunisie.",
@@ -2476,37 +2452,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
    "uscita": "13"
   },
   {
-   "id": "z7dd8a16c",
-   "sez": "mondo",
-   "titolo": "Si chiude il G20: divisioni su Russia, Ucraina e intelligenza artificiale",
-   "orig": "G20 ends with divisions over Russia and Ukraine war on full display",
-   "lead": "Si è concluso in Florida il vertice dei leader del G20, con una dichiarazione congiunta sulle aree di accordo ma senza menzione di temi gravi come la regolamentazione dell'intelligenza artificiale o la guerra russa in Ucraina, che ha pesato ancora una volta sui lavori. CBC News scrive che i leader hanno mostrato apertamente le differenze con Trump, che ospitava il vertice in un suo campo da golf e poi li ha accolti nel resort di Mar-a-Lago. Dopo il summit è previsto un incontro a cena tra Trump e Xi Jinping.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "PBS NewsHour",
-     "p": "US",
-     "c": "Arlington",
-     "u": "https://www.pbs.org/newshour/show/g20-ends-with-divisions-over-russia-and-ukraine-war-on-full-display",
-     "angolo": "",
-     "atlas": "United States of America",
-     "t": "2026-12-15T18:55-05:00"
-    },
-    {
-     "n": "CBC News",
-     "p": "XX",
-     "c": "Toronto",
-     "u": "https://www.cbc.ca/news/world/trump-g20-summit-9.7462239?cmp=rss",
-     "angolo": "",
-     "atlas": "Canada",
-     "t": "2026-12-16T04:00-05:00"
-    }
-   ],
-   "data": "16 dic",
-   "ora": "12:34",
-   "uscita": "13"
-  },
-  {
    "id": "z57381871",
    "sez": "mondo",
    "titolo": "Indonesia ed Egitto discutono l'indipendenza della Palestina",
@@ -2760,7 +2705,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
   "z075d46ec": "La Repubblica sottolinea il rischio di una frattura nella coalizione; l'ANSA aggiunge l'allarme di Crosetto sui sabotaggi russi.",
   "z4247ba87": "L'ANSA insiste sul contenuto del decreto, sicurezza pubblica e criminalità minorile; Rai News sulla conversione in legge e sul dettaglio dei voti.",
   "z35578f27": "Al Jazeera presenta l'adattamento di Iran e Russia come prova dei limiti della pressione economica americana.",
-  "z866006a2": "La Repubblica parla di miglioramento per le fasce medie, ma sottolinea che la «stangata» resta.",
   "z6c749db2": "Rai News mette in primo piano il rallentamento del carrello della spesa.",
   "z2a1249f0": "Rai News riporta l'accento di Crosetto sulle minacce ibride e cyber e la sua critica ai ritardi sulla difesa comune Ue.",
   "z72b0fb70": "Deutsche Welle sottolinea che le violenze mettono alla prova il nuovo governo, nato con l'appoggio di deputati arabi.",
@@ -2823,7 +2767,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
   "z79a24b30": "ERR News riporta l'analisi di Leht, che legge nel rifiuto di Isamaa e Centro un ritorno alla contrapposizione tra blocchi.",
   "zeac2aadc": "ERR News presenta la proposta come strumento per ammodernare entro il 2050 gli edifici residenziali.",
   "z77a519a1": "LSM collega la preferenza per i prezzi fissi alla paura di nuove oscillazioni, dopo la crisi del 2022.",
-  "z7dd8a16c": "PBS NewsHour e CBC News sottolineano le divisioni emerse al G20 e l'assenza di Russia e IA dalla dichiarazione finale.",
   "z57381871": "Antara News presenta l'incontro tra i vertici parlamentari dei due Paesi come un colloquio sull'indipendenza palestinese.",
   "z1531c68a": "RNZ Pacific mette al centro gli scontri tra polizia antisommossa e studenti della Papua occidentale a Giacarta.",
   "zb4665dba": "Antara News sottolinea la crescita di quasi il 56 per cento degli attivi dell'unità di investimento del gruppo.",
@@ -3075,13 +3018,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
    "p": [
     "Iran",
     "Russia"
-   ],
-   "pt": []
-  },
-  "z866006a2": {
-   "n": "Italia",
-   "p": [
-    "Italy"
    ],
    "pt": []
   },
@@ -3525,13 +3461,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
    ],
    "pt": []
   },
-  "z7dd8a16c": {
-   "n": "Florida",
-   "p": [
-    "United States of America"
-   ],
-   "pt": []
-  },
   "z57381871": {
    "n": "Indonesia ed Egitto",
    "p": [
@@ -3594,7 +3523,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
   "z075d46ec": 2,
   "z4247ba87": 2,
   "z35578f27": 1,
-  "z866006a2": 1,
   "z6c749db2": 2,
   "z2a1249f0": 1,
   "z72b0fb70": 2,
@@ -3657,7 +3585,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
   "z79a24b30": 1,
   "zeac2aadc": 1,
   "z77a519a1": 1,
-  "z7dd8a16c": 2,
   "z57381871": 1,
   "z1531c68a": 1,
   "zb4665dba": 1,
