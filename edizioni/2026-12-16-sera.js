@@ -3,8 +3,64 @@ window.EDIZIONI["2026-12-16-sera"] = {
  "tipo": "sera",
  "news": [
   {
+   "id": "z97918d02",
+   "sez": "cultura",
+   "titolo": "Medaglioni per celebrare la nuova serie di Harry Potter",
+   "orig": "Medallions released to celebrate new Harry Potter series",
+   "lead": "In vista dell'arrivo della nuova serie televisiva di Harry Potter, attesa per il periodo natalizio, sono stati messi in commercio dei medaglioni celebrativi pensati per i fan. La notizia arriva da Londra, dove la produzione HBO presenta il progetto. Secondo la testata rumena HotNews, la première mondiale si terrà mercoledì sera nella capitale britannica, ma i fan e i critici non potranno accogliere i nuovi protagonisti della scuola di magia di Hogwarts all'evento.",
+   "more": [
+    "Harry Potter è la saga fantasy scritta da J.K. Rowling, diventata celebre con i libri e con otto film usciti tra il 2001 e il 2011. La nuova serie televisiva, prodotta da HBO, è pensata come una nuova trasposizione dei romanzi con un cast rinnovato di giovani interpreti."
+   ],
+   "fonti": [
+    {
+     "n": "BBC Newsround",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/newsround/articles/c64gn1wkgg5ko",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-16T06:29+00:00"
+    },
+    {
+     "n": "HotNews",
+     "p": "XX",
+     "c": "Bucarest",
+     "u": "https://hotnews.ro/hbo-le-cere-fanilor-harry-potter-sa-nu-vina-la-premiera-serialului-de-la-londra-2434664",
+     "angolo": "",
+     "atlas": "Romania",
+     "t": "2026-12-16T18:38+00:00"
+    }
+   ],
+   "data": "16 dic",
+   "ora": "20:33",
+   "uscita": "sera"
+  },
+  {
+   "id": "zfcfb397d",
+   "sez": "mondo",
+   "titolo": "Nevada, soccorritori salvano gli automobilisti intrappolati in un tunnel prima dell'incendio",
+   "orig": "First Responders Execute Daring Road Tunnel Rescue Moments Before Massive Fireball",
+   "lead": "In Nevada, negli Stati Uniti, i soccorritori hanno portato in salvo gli automobilisti rimasti bloccati in un tunnel dopo un tamponamento a catena che ha coinvolto 15 auto. Le persone sono state fatte uscire pochi istanti prima che il tunnel fosse avvolto da una palla di fuoco da un'estremità all'altra. In nove sono stati curati per ferite lievi. Lo riferisce Good News Network, citando un servizio di CBS News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Good News Network",
+     "p": "US",
+     "c": "Stati Uniti",
+     "u": "https://www.goodnewsnetwork.org/first-responders-execute-daring-road-tunnel-rescue-moments-before-massive-fireball/",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-16T16:44+00:00"
+    }
+   ],
+   "data": "16 dic",
+   "good": true,
+   "ora": "20:33",
+   "uscita": "sera"
+  },
+  {
    "id": "z7322d0bf",
-   "sez": "prima",
+   "sez": "economia",
    "titolo": "Calano del 9% le azioni Stellantis dopo il rinvio dei pagamenti ai fornitori",
    "orig": "Stellantis shares down 9% as payments to suppliers postponed after production stops",
    "lead": "Le azioni di Stellantis hanno registrato un calo del 9% alla Borsa di Milano in seguito a un'indiscrezione di Bloomberg secondo cui l'azienda avrebbe posposto al 2027 i pagamenti dovuti ai propri fornitori. La decisione giunge a margine delle interruzioni della produzione verificatesi negli stabilimenti italiani di Melfi e Mirafiori. Di fronte a questo scenario di forte incertezza industriale e finanziaria, i sindacati e le forze di opposizione si sono mobilitati chiedendo garanzie immediate al governo italiano per tutelare i posti di lavoro e assicurare il futuro produttivo del gruppo automobilistico. Lo riferisce Euronews.",
@@ -33,9 +89,7 @@ window.EDIZIONI["2026-12-16-sera"] = {
    ],
    "data": "16 dic",
    "ora": "20:20",
-   "uscita": "sera",
-   "sez_prima": "economia",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "z1e0ee1fa",
@@ -396,7 +450,7 @@ window.EDIZIONI["2026-12-16-sera"] = {
   },
   {
    "id": "z51f604d6",
-   "sez": "prima",
+   "sez": "mondo",
    "titolo": "Colloquio telefonico tra il Papa e il presidente israeliano Herzog",
    "orig": "\"Cordiale\" telefonata tra il Papa e Herzog",
    "lead": "Il Papa e il presidente israeliano Isaac Herzog hanno avuto un cordiale colloquio telefonico durante il quale sono state affrontate le principali criticità operative e umane della regione. Al centro della conversazione ci sono state le crescenti preoccupazioni per l'emergenza umanitaria nella Striscia di Gaza e gli episodi di violenza subiti dalle comunità cristiane in Terra Santa. Entrambe le parti hanno sottolineato la rilevanza della presenza cristiana nel territorio e la necessità di preservare la pace.",
@@ -434,9 +488,7 @@ window.EDIZIONI["2026-12-16-sera"] = {
    ],
    "data": "16 dic",
    "ora": "20:20",
-   "uscita": "sera",
-   "sez_prima": "mondo",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "zc822f434",
@@ -648,6 +700,15 @@ window.EDIZIONI["2026-12-16-sera"] = {
      "angolo": "",
      "atlas": "Morocco",
      "t": "2026-12-16T16:23+00:00"
+    },
+    {
+     "n": "Orizzonte Scuola",
+     "p": "IT",
+     "c": "Italia",
+     "u": "https://www.orizzontescuola.it/bambini-zittiti-con-il-nastro-adesivo-sulla-bocca-dallassoluzione-alla-condanna-la-maestra-dovra-risarcire-6-alunni/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-16T18:09+00:00"
     }
    ],
    "data": "16 dic",
@@ -779,6 +840,15 @@ window.EDIZIONI["2026-12-16-sera"] = {
      "angolo": "",
      "atlas": "Russia",
      "t": "2026-12-16T11:54+00:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-16T14:58+00:00"
     }
    ],
    "data": "16 dic",
@@ -1438,28 +1508,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
    "uscita": "sera"
   },
   {
-   "id": "zad09754c",
-   "sez": "mondo",
-   "titolo": "Zelensky dichiara da Parigi che è impossibile per lui visitare Mosca",
-   "orig": "Γαλλία: Ο Ζελένσκι δηλώνει ότι είναι αδύνατο να επισκεφτεί τη Μόσχα",
-   "lead": "Il presidente ucraino Volodymyr Zelensky ha dichiarato in Francia che è impossibile accettare l'invito del presidente russo Vladimir Putin a recarsi a Mosca per negoziare la fine del conflitto. Zelensky ha aggiunto che parimenti sarebbe impossibile per Putin visitare l'Ucraina, dopo aver causato la morte di molti cittadini. Lo riferisce ERT News.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "ERT News",
-     "p": "XX",
-     "c": "Atene",
-     "u": "https://www.ertnews.gr/roi-idiseon/gallia-o-zelenski-dilonei-oti-einai-adynato-na-episkeftei-ti-mosxa/",
-     "angolo": "",
-     "atlas": "Greece",
-     "t": "2026-12-16T18:52+00:00"
-    }
-   ],
-   "data": "16 dic",
-   "ora": "20:20",
-   "uscita": "sera"
-  },
-  {
    "id": "zec146ba2",
    "sez": "economia",
    "titolo": "Mickoski: il gasdotto con la Grecia in funzione nel 2027, quello con la Serbia entro il 2028",
@@ -1745,28 +1793,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
    "uscita": "sera"
   },
   {
-   "id": "zacb4a15f",
-   "sez": "mondo",
-   "titolo": "La Turchia valuta la vendita all'Indonesia dei sistemi di difesa russi S-400",
-   "orig": "„Ecuație complexă”. Țara cu care discută a doua cea mai mare armată din NATO ca să-i vândă sistemele antirachetă rusești S-400",
-   "lead": "Il presidente Recep Tayyip Erdogan ha dichiarato che la Turchia ha avviato colloqui con l'Indonesia e la Russia per vendere i sistemi di difesa missilistica S-400 acquistati da Mosca. L'iniziativa mira a risolvere la vertenza di lunga data con Washington che blocca i rapporti con l'alleato NATO. Lo riferisce HotNews.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "HotNews",
-     "p": "XX",
-     "c": "Bucarest",
-     "u": "https://hotnews.ro/erdogan-anunta-ca-turcia-poarta-discutii-cu-indonezia-privind-vanzarea-sistemelor-antiracheta-rusesti-s-400-2434674",
-     "angolo": "",
-     "atlas": "Romania",
-     "t": "2026-12-16T19:00+00:00"
-    }
-   ],
-   "data": "16 dic",
-   "ora": "20:20",
-   "uscita": "sera"
-  },
-  {
    "id": "z4b14e2ed",
    "sez": "mondo",
    "titolo": "Romania, il ministro della Giustizia propone un dialogo sugli arretrati salariali dei magistrati",
@@ -1936,7 +1962,7 @@ window.EDIZIONI["2026-12-16-sera"] = {
   },
   {
    "id": "z4e8d1b94",
-   "sez": "mondo",
+   "sez": "prima",
    "titolo": "Israele, condanne ufficiali dopo le aggressioni a cittadini arabi durante una manifestazione",
    "orig": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
    "lead": "Il governo israeliano ha condannato con fermezza gli episodi di violenza di matrice razzista avvenuti a Gerusalemme a margine di una manifestazione contro l'esecutivo. Durante le proteste, alcuni partecipanti hanno preso di mira automobilisti e passanti arabi. Gadi Eisenkot ha dichiarato che i dimostranti hanno oltrepassato una linea rossa attaccando cittadini innocenti sulla pubblica via, tra cui un autista di autobus che ha necessitato di cure mediche. Le autorità hanno annunciato un'azione decisa per contrastare le violenze e perseguire i responsabili.",
@@ -1952,11 +1978,22 @@ window.EDIZIONI["2026-12-16-sera"] = {
      "angolo": "",
      "atlas": "United Kingdom",
      "t": "2026-12-16T16:02+00:00"
+    },
+    {
+     "n": "Deutsche Welle",
+     "p": "DE",
+     "c": "Bonn",
+     "u": "https://www.dw.com/en/israel-s-eisenkot-vows-crackdown-after-attacks-on-arab-motorists/a-80236407",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-16T09:44+00:00"
     }
    ],
    "data": "16 dic",
    "ora": "20:16",
-   "uscita": "sera"
+   "uscita": "sera",
+   "sez_prima": "mondo",
+   "riempimento": true
   },
   {
    "id": "z3fe0430c",
@@ -2069,13 +2106,83 @@ window.EDIZIONI["2026-12-16-sera"] = {
      "angolo": "",
      "atlas": "Dominica",
      "t": "2026-12-16T14:18+00:00"
+    },
+    {
+     "n": "Tagesschau",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-medienstaatsvertraege-kuendigung-100.html",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-16T16:52+01:00"
+    },
+    {
+     "n": "Tagesschau",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-medienrechtliche-staatsvertraege-kuendigung-landtag-faq-100.html",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-16T05:05+01:00"
+    },
+    {
+     "n": "Tagesschau",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/rundfunkstaatsvertrag-kuendigung-kulturfoerderung-mittwoch,live-ticker-landtagssitzung-100.html",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-16T16:55+01:00"
+    },
+    {
+     "n": "Tagesschau",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.tagesschau.de/video/video-1702404.html",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-16T16:25+01:00"
+    },
+    {
+     "n": "Süddeutsche Zeitung",
+     "p": "DE",
+     "c": "Monaco",
+     "u": "https://www.sueddeutsche.de/meinung/afd-sachsen-anhalt-mdr-rundfunkstaatsvertrag-kommentar-li.3596815",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-16T14:24+00:00"
+    },
+    {
+     "n": "ORF",
+     "p": "XX",
+     "c": "Vienna",
+     "u": "https://orf.at/stories/3451235/",
+     "angolo": "",
+     "atlas": "Austria",
+     "t": "2026-12-16T16:02+01:00"
+    },
+    {
+     "n": "Deutsche Welle",
+     "p": "DE",
+     "c": "Bonn",
+     "u": "https://www.dw.com/en/germany-news-parties-criticize-afd-s-saxony-anhalt-remigration-plan/live-80235752",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-16T07:45+00:00"
+    },
+    {
+     "n": "Le Matin Algérie",
+     "p": "XX",
+     "c": "Algeri",
+     "u": "https://lematindalgerie.com/allemagne-lextreme-droite-cree-un-service-charge-de-la-remigration-en-saxe-anhalt/",
+     "angolo": "",
+     "atlas": "Algeria",
+     "t": "2026-12-15T16:14+00:00"
     }
    ],
    "data": "16 dic",
    "ora": "20:16",
-   "uscita": "sera",
-   "sez_prima": "mondo",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "z91fe3adf",
@@ -2999,13 +3106,29 @@ window.EDIZIONI["2026-12-16-sera"] = {
      "angolo": "",
      "atlas": "Czechia",
      "t": "2026-12-16T19:07+01:00"
+    },
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/sito/notizie/politica/2026/12/16/laula-del-senato-conferma-la-fiducia-sul-dl-sicurezza-con-106-si-ora_afff3acb-fa5b-4f91-801d-acf6b0c0e9f0.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-16T12:19+01:00"
+    },
+    {
+     "n": "Rai News",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.rainews.it/articoli/ultimora/ok-al-senato-il-dl-cortei-convertito-in-legge--659efb9c-7172-4a83-9ebd-7e2d1d6036e0.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-16T11:23+00:00"
     }
    ],
    "data": "16 dic",
    "ora": "20:16",
-   "uscita": "sera",
-   "sez_prima": "italia",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "z41f06ebb",
@@ -3336,30 +3459,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
    "uscita": "sera"
   },
   {
-   "id": "z5ea79805",
-   "sez": "musica",
-   "titolo": "La classifica dei 50 migliori dischi del 2026 secondo Far Out Magazine",
-   "orig": "La classifica dei 50 migliori dischi del 2026 secondo Far Out Magazine",
-   "lead": "La testata britannica Far Out Magazine ha pubblicato la propria classifica dei cinquanta migliori album musicali del 2026. La redazione del magazine ha sottolineato l'indipendenza dei criteri di selezione adottati, spiegando che la graduatoria è stata stilata basandosi esclusivamente sui gusti e sulle scelte dei propri redattori, senza lasciarsi influenzare dai dati sulle vendite, dalle campagne promozionali delle case discografiche o dai numeri sui social network. Lo riferisce OndaRock.",
-   "more": [
-    "Le classifiche di fine anno redatte dai giornali musicali rappresentano una consuetudine consolidata nella critica discografica. Esse offrono una panoramica delle pubblicazioni più rilevanti secondo le diverse linee editoriali, stimolando il dibattito tra appassionati ed esperti del settore musicale."
-   ],
-   "fonti": [
-    {
-     "n": "OndaRock",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.ondarock.it/news/classifica-50-migliori-dischi-2026-far-out-magazine/",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-16T18:07+00:00"
-    }
-   ],
-   "data": "16 dic",
-   "ora": "20:16",
-   "uscita": "sera"
-  },
-  {
    "id": "zf0b1545e",
    "sez": "dibattito",
    "titolo": "Sciopero dei trasporti in Fiandre contro la gestione politica di De Lijn",
@@ -3578,30 +3677,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
    "uscita": "sera"
   },
   {
-   "id": "zd6d97da2",
-   "sez": "sport",
-   "titolo": "Il Panathinaikos vince la prima finale di League Cup di pallavolo contro l'Olympiacos",
-   "orig": "League Cup «Νίκος Σαμαράς»: Κυρίαρχος Παναθηναϊκός, πήρε τον πρώτο τελικό με 3-1 επί του Ολυμπιακού",
-   "lead": "Nel primo atto della finale della League Cup di pallavolo maschile \"Nikos Samaras\", il Panathinaikos si è imposto sui rivali storici dell'Olympiacos con il punteggio di 3-1. Dopo aver ceduto il primo set, la formazione del Panathinaikos è riuscita a ribaltare l'andamento del match a partire da metà del secondo parziale, dominando il resto dell'incontro disputato a Mets e compiendo il primo passo verso la conquista del trofeo. Lo riferisce ERT News.",
-   "more": [
-    "La League Cup greca di pallavolo intitolata a Nikos Samaras è una delle manifestazioni storiche del volley ellenico. Le sfide tra Panathinaikos e Olympiacos rappresentano un classico del collezionismo sportivo locale, caratterizzato da un'intensa rivalità agonistica tra i due club ateniesi."
-   ],
-   "fonti": [
-    {
-     "n": "ERT News",
-     "p": "XX",
-     "c": "Atene",
-     "u": "https://www.ertnews.gr/athlitismos/league-cup-nikos-samaras-kyriarxos-panathinaikos-pire-ton-proto-teliko-me-3-1-epi-tou-olympiakou/",
-     "angolo": "",
-     "atlas": "Greece",
-     "t": "2026-12-16T18:58+00:00"
-    }
-   ],
-   "data": "16 dic",
-   "ora": "20:16",
-   "uscita": "sera"
-  },
-  {
    "id": "zcde4e9cc",
    "sez": "ingegneria",
    "titolo": "Premiati i vincitori della IEEE Future Tech Explorers Challenge",
@@ -3765,13 +3840,47 @@ window.EDIZIONI["2026-12-16-sera"] = {
      "angolo": "",
      "atlas": "Romania",
      "t": "2026-12-16T18:28+00:00"
+    },
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-16T14:46+00:00"
+    },
+    {
+     "n": "NPR",
+     "p": "US",
+     "c": "Washington",
+     "u": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-16T08:00-05:00"
+    },
+    {
+     "n": "PBS NewsHour",
+     "p": "US",
+     "c": "Arlington",
+     "u": "https://www.pbs.org/newshour/nation/4-states-sue-ai-companies-for-more-safety-measures-before-high-risk-technology-is-released",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-16T09:49-05:00"
+    },
+    {
+     "n": "CBC News",
+     "p": "XX",
+     "c": "Toronto",
+     "u": "https://www.cbc.ca/news/world/us-states-sue-ai-9.7463647?cmp=rss",
+     "angolo": "",
+     "atlas": "Canada",
+     "t": "2026-12-16T09:32-05:00"
     }
    ],
    "data": "16 dic",
    "ora": "20:16",
-   "uscita": "sera",
-   "sez_prima": "economia",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "z939e7524",
@@ -4595,30 +4704,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
    "uscita": "17"
   },
   {
-   "id": "z2bef66ba",
-   "sez": "mondo",
-   "titolo": "Tommy Robinson condannato a 12 mesi con pena sospesa",
-   "orig": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
-   "lead": "Un tribunale britannico ha condannato Tommy Robinson, attivista dell'estrema destra del Regno Unito il cui vero nome è Stephen Yaxley-Lennon, a una pena detentiva di dodici mesi con sospensione. La sentenza riguarda le molestie a due giornalisti, reato per cui l'uomo era stato giudicato colpevole. Poiché la pena è sospesa, la condanna non comporta il carcere immediato. Lo riferisce Al Jazeera.",
-   "more": [
-    "Una pena sospesa significa che la condanna non viene scontata subito in carcere, ma resta in vigore per un periodo stabilito dal tribunale. Se in quel periodo il condannato commette nuovi reati o viola le condizioni imposte, può essere chiamato a scontare la detenzione."
-   ],
-   "fonti": [
-    {
-     "n": "Al Jazeera",
-     "p": "QA",
-     "c": "Doha",
-     "u": "https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term",
-     "angolo": "",
-     "atlas": "Qatar",
-     "t": "2026-12-16T14:58+00:00"
-    }
-   ],
-   "data": "16 dic",
-   "ora": "17:03",
-   "uscita": "17"
-  },
-  {
    "id": "zae5bc0fb",
    "sez": "mondo",
    "titolo": "Erdogan: la Turchia tratta con l'Indonesia sulla vendita dei sistemi S-400",
@@ -4636,6 +4721,15 @@ window.EDIZIONI["2026-12-16-sera"] = {
      "angolo": "",
      "atlas": "Qatar",
      "t": "2026-12-16T14:16+00:00"
+    },
+    {
+     "n": "HotNews",
+     "p": "XX",
+     "c": "Bucarest",
+     "u": "https://hotnews.ro/erdogan-anunta-ca-turcia-poarta-discutii-cu-indonezia-privind-vanzarea-sistemelor-antiracheta-rusesti-s-400-2434674",
+     "angolo": "",
+     "atlas": "Romania",
+     "t": "2026-12-16T19:00+00:00"
     }
    ],
    "data": "16 dic",
@@ -4770,7 +4864,7 @@ window.EDIZIONI["2026-12-16-sera"] = {
   },
   {
    "id": "ze5607e7e",
-   "sez": "mondo",
+   "sez": "prima",
    "titolo": "PSG contro Mamelodi Sundowns nella finale della Coppa Intercontinentale",
    "orig": "PSG vs Mamelodi Sundown LIVE: FIFA Intercontinental Cup Final",
    "lead": "Il Paris Saint-Germain, campione d'Europa, affronta i sudafricani del Mamelodi Sundowns nella finale della Coppa Intercontinentale FIFA, in programma mercoledì allo stadio Ahmad bin Ali di Al Rayyan, in Qatar. Ousmane Dembélé guida l'attacco dei parigini. Per El Deber è la terza volta che un club africano raggiunge la finale e la prima nell'attuale formato del torneo. Le testate latinoamericane seguono la partita con cronache in diretta, anche perché nel Mamelodi gioca il cileno Marcelo Allende.",
@@ -4826,7 +4920,9 @@ window.EDIZIONI["2026-12-16-sera"] = {
    ],
    "data": "16 dic",
    "ora": "17:03",
-   "uscita": "17"
+   "uscita": "17",
+   "sez_prima": "mondo",
+   "riempimento": true
   },
   {
    "id": "z88ba9a4f",
@@ -5041,57 +5137,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
      "angolo": "",
      "atlas": "United Kingdom",
      "t": "2026-12-16T08:48+00:00"
-    }
-   ],
-   "data": "16 dic",
-   "ora": "17:03",
-   "uscita": "17"
-  },
-  {
-   "id": "z8721788c",
-   "sez": "tech",
-   "titolo": "Stati Usa fanno causa alle aziende di IA per imporre misure di sicurezza",
-   "orig": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-   "lead": "Un gruppo bipartisan di procuratori generali di vari Stati americani ha citato in giudizio davanti a un tribunale federale alcune aziende di intelligenza artificiale, tra cui OpenAI e Anthropic. La BBC cita anche Google; per NPR, tra le imputate ci sono Meta e grandi società cinesi. Gli Stati chiedono di rendere obbligatorie misure di sicurezza, come la responsabilità delle aziende per i danni causati dai loro modelli, e parlano di tecnologie «ultrapericolose» e di rischi «catastrofici» per la sicurezza e le infrastrutture critiche.",
-   "more": [
-    "I procuratori generali sono i massimi funzionari legali dei singoli Stati americani e possono avviare cause nell'interesse dei cittadini. Negli Stati Uniti non esiste ancora una legge federale organica sull'intelligenza artificiale, perciò le richieste passano da iniziative giudiziarie e dalle leggi dei singoli Stati."
-   ],
-   "fonti": [
-    {
-     "n": "BBC News",
-     "p": "UK",
-     "c": "Londra",
-     "u": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
-     "angolo": "",
-     "atlas": "United Kingdom",
-     "t": "2026-12-16T14:46+00:00"
-    },
-    {
-     "n": "NPR",
-     "p": "US",
-     "c": "Washington",
-     "u": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
-     "angolo": "",
-     "atlas": "United States of America",
-     "t": "2026-12-16T08:00-05:00"
-    },
-    {
-     "n": "PBS NewsHour",
-     "p": "US",
-     "c": "Arlington",
-     "u": "https://www.pbs.org/newshour/nation/4-states-sue-ai-companies-for-more-safety-measures-before-high-risk-technology-is-released",
-     "angolo": "",
-     "atlas": "United States of America",
-     "t": "2026-12-16T09:49-05:00"
-    },
-    {
-     "n": "CBC News",
-     "p": "XX",
-     "c": "Toronto",
-     "u": "https://www.cbc.ca/news/world/us-states-sue-ai-9.7463647?cmp=rss",
-     "angolo": "",
-     "atlas": "Canada",
-     "t": "2026-12-16T09:32-05:00"
     }
    ],
    "data": "16 dic",
@@ -5832,6 +5877,15 @@ window.EDIZIONI["2026-12-16-sera"] = {
      "angolo": "",
      "atlas": "Italy",
      "t": "2026-12-16T14:22+00:00"
+    },
+    {
+     "n": "OndaRock",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ondarock.it/news/classifica-50-migliori-dischi-2026-far-out-magazine/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-16T18:07+00:00"
     }
    ],
    "data": "16 dic",
@@ -5889,6 +5943,15 @@ window.EDIZIONI["2026-12-16-sera"] = {
      "angolo": "",
      "atlas": "Greece",
      "t": "2026-12-16T15:45+00:00"
+    },
+    {
+     "n": "ERT News",
+     "p": "XX",
+     "c": "Atene",
+     "u": "https://www.ertnews.gr/athlitismos/league-cup-nikos-samaras-kyriarxos-panathinaikos-pire-ton-proto-teliko-me-3-1-epi-tou-olympiakou/",
+     "angolo": "",
+     "atlas": "Greece",
+     "t": "2026-12-16T18:58+00:00"
     }
    ],
    "data": "16 dic",
@@ -6608,75 +6671,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
    "uscita": "17"
   },
   {
-   "id": "z1baf4b90",
-   "sez": "dibattito",
-   "titolo": "Sassonia-Anhalt: il Parlamento regionale vota per disdire i trattati sui media",
-   "orig": "Sachsen-Anhalt: Landtag stimmt für Antrag zur Kündigung von Medienstaatsverträgen",
-   "lead": "Il Parlamento della Sassonia-Anhalt, in Germania, ha approvato una prima mozione per disdire i trattati statali sui media. A favore ha votato la maggioranza, sulla proposta del gruppo AfD, che governa nel Land. La mozione chiede al presidente regionale Siegmund di disdire sette trattati di diritto dei media. Secondo la Süddeutsche Zeitung la disdetta avrebbe effetto solo tra un anno, e il voto riguarda anche il futuro dell'emittente pubblica MDR. Il Parlamento ha discusso anche di finanziamenti alla cultura e di blocco di spesa.",
-   "more": [
-    "I trattati statali sui media sono accordi tra i Länder tedeschi che regolano il sistema radiotelevisivo pubblico, compreso il finanziamento. L'MDR è l'emittente pubblica regionale per Sassonia-Anhalt, Sassonia e Turingia. Disdire un trattato è un passo formale con scadenze previste, quindi gli effetti pratici non sono immediati."
-   ],
-   "fonti": [
-    {
-     "n": "Tagesschau",
-     "p": "DE",
-     "c": "Amburgo",
-     "u": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-medienstaatsvertraege-kuendigung-100.html",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-16T16:52+01:00"
-    },
-    {
-     "n": "Tagesschau",
-     "p": "DE",
-     "c": "Amburgo",
-     "u": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-medienrechtliche-staatsvertraege-kuendigung-landtag-faq-100.html",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-16T05:05+01:00"
-    },
-    {
-     "n": "Tagesschau",
-     "p": "DE",
-     "c": "Amburgo",
-     "u": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/rundfunkstaatsvertrag-kuendigung-kulturfoerderung-mittwoch,live-ticker-landtagssitzung-100.html",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-16T16:55+01:00"
-    },
-    {
-     "n": "Tagesschau",
-     "p": "DE",
-     "c": "Amburgo",
-     "u": "https://www.tagesschau.de/video/video-1702404.html",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-16T16:25+01:00"
-    },
-    {
-     "n": "Süddeutsche Zeitung",
-     "p": "DE",
-     "c": "Monaco",
-     "u": "https://www.sueddeutsche.de/meinung/afd-sachsen-anhalt-mdr-rundfunkstaatsvertrag-kommentar-li.3596815",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-16T14:24+00:00"
-    },
-    {
-     "n": "ORF",
-     "p": "XX",
-     "c": "Vienna",
-     "u": "https://orf.at/stories/3451235/",
-     "angolo": "",
-     "atlas": "Austria",
-     "t": "2026-12-16T16:02+01:00"
-    }
-   ],
-   "data": "16 dic",
-   "ora": "17:03",
-   "uscita": "17"
-  },
-  {
    "id": "z1be96562",
    "sez": "mondo",
    "titolo": "Baghdad blinda la Zona Verde prima delle manifestazioni di Kataib Hezbollah",
@@ -7281,41 +7275,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
    "riempimento": true
   },
   {
-   "id": "z4247ba87",
-   "sez": "prima",
-   "titolo": "Dl sicurezza, il Senato conferma la fiducia: il decreto diventa legge",
-   "orig": "L'Aula del Senato conferma la fiducia sul dl sicurezza con 106 sì, ora è legge",
-   "lead": "Il Senato ha confermato la fiducia sul decreto sicurezza con 106 voti favorevoli, e il provvedimento è così convertito in legge. Secondo i dati riportati da Rai News i voti contrari sono stati 62, con un astenuto. Il testo, che Rai News chiama anche «Dl Cortei», introduce misure urgenti in materia di sicurezza pubblica e di lotta alla criminalità minorile, come ricorda l'ANSA. Con il voto dell'Aula di Palazzo Madama, a Roma, si chiude l'iter parlamentare del decreto.",
-   "more": [
-    "Un decreto-legge è un atto del governo con forza di legge che il Parlamento deve convertire entro 60 giorni, altrimenti decade. Il voto di fiducia lega l'approvazione del testo alla tenuta del governo e fa cadere gli emendamenti, accelerando l'esame. È uno strumento usato spesso per chiudere in tempo la conversione dei decreti."
-   ],
-   "fonti": [
-    {
-     "n": "ANSA",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.ansa.it/sito/notizie/politica/2026/12/16/laula-del-senato-conferma-la-fiducia-sul-dl-sicurezza-con-106-si-ora_afff3acb-fa5b-4f91-801d-acf6b0c0e9f0.html",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-16T12:19+01:00"
-    },
-    {
-     "n": "Rai News",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.rainews.it/articoli/ultimora/ok-al-senato-il-dl-cortei-convertito-in-legge--659efb9c-7172-4a83-9ebd-7e2d1d6036e0.html",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-16T11:23+00:00"
-    }
-   ],
-   "data": "16 dic",
-   "ora": "12:34",
-   "uscita": "13",
-   "sez_prima": "italia",
-   "riempimento": true
-  },
-  {
    "id": "z35578f27",
    "sez": "mondo",
    "titolo": "Perché le sanzioni non hanno fatto arretrare Iran e Russia?",
@@ -7392,28 +7351,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
      "angolo": "",
      "atlas": "Italy",
      "t": "2026-12-16T09:48+00:00"
-    }
-   ],
-   "data": "16 dic",
-   "ora": "12:34",
-   "uscita": "13"
-  },
-  {
-   "id": "z72b0fb70",
-   "sez": "mondo",
-   "titolo": "Israele, Eisenkot promette il pugno duro dopo le aggressioni ad automobilisti arabi",
-   "orig": "Israel's Eisenkot vows crackdown after attacks on Arab motorists",
-   "lead": "Eisenkot ha promesso un giro di vite dopo le aggressioni contro automobilisti arabi in Israele. Durante una protesta a Gerusalemme un autista di autobus ha avuto bisogno di cure mediche dopo essere stato attaccato. Secondo Deutsche Welle, la violenza rappresenta una prima prova per la sicurezza pubblica davanti al nuovo governo israeliano, che si è insediato con il sostegno dei parlamentari arabi. Le fonti non precisano altro sulle misure che Eisenkot intende adottare né sul numero delle persone coinvolte. Lo riferisce Deutsche Welle.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "Deutsche Welle",
-     "p": "DE",
-     "c": "Bonn",
-     "u": "https://www.dw.com/en/israel-s-eisenkot-vows-crackdown-after-attacks-on-arab-motorists/a-80236407",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-16T09:44+00:00"
     }
    ],
    "data": "16 dic",
@@ -8998,7 +8935,7 @@ window.EDIZIONI["2026-12-16-sera"] = {
   },
   {
    "id": "z396805ae",
-   "sez": "mondo",
+   "sez": "prima",
    "titolo": "Zelensky a Parigi da Macron, sul tavolo la difesa antimissile",
    "orig": "Zelensky arrives in Paris to meet Macron after G20 summit",
    "lead": "Il presidente ucraino Volodymyr Zelensky è arrivato a Parigi, dopo il vertice G20, per incontrare Emmanuel Macron all'Eliseo. Mercoledì mattina, alle 10, la Francia ospita anche la riunione della coalizione antibalistica, un gruppo di circa dodici Paesi che lavora per rafforzare le difese aeree ucraine ed europee. Al centro delle discussioni c'è il progetto di sistema antimissile ucraino «Freyja», avviato da Kiev e sviluppato con partner europei. La presidenza francese avverte che l'intensificarsi dei raid russi sulle infrastrutture civili minaccia la capacità dell'Ucraina di resistere all'inverno.",
@@ -9048,6 +8985,15 @@ window.EDIZIONI["2026-12-16-sera"] = {
      "angolo": "",
      "atlas": "Luxembourg",
      "t": "2026-12-16T08:30+00:00"
+    },
+    {
+     "n": "ERT News",
+     "p": "XX",
+     "c": "Atene",
+     "u": "https://www.ertnews.gr/roi-idiseon/gallia-o-zelenski-dilonei-oti-einai-adynato-na-episkeftei-ti-mosxa/",
+     "angolo": "",
+     "atlas": "Greece",
+     "t": "2026-12-16T18:52+00:00"
     }
    ],
    "data": "16 dic",
@@ -9633,39 +9579,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
    "uscita": "13"
   },
   {
-   "id": "zc9dcbbb9",
-   "sez": "dibattito",
-   "titolo": "Germania, polemica sull'ufficio per la «remigrazione» voluto dall'AfD in Sassonia-Anhalt",
-   "orig": "Germany news: Parties criticize AfD's Saxony-Anhalt 'remigration' plan",
-   "lead": "In Germania i partiti della coalizione di governo criticano il piano di Alternative für Deutschland (AfD) di creare un ufficio per la «remigrazione» in Sassonia-Anhalt. Secondo Le Matin Algérie, l'8 dicembre un esponente dell'estrema destra è stato eletto per la prima volta dal dopoguerra alla guida di una regione: Ulrich Siegmund, nuovo ministro-presidente. Martedì 15 dicembre è stato annunciato il servizio. Deutsche Welle riferisce anche che un uomo sospettato di aver pianificato un attacco a un treno ad alta velocità sta per essere condannato.",
-   "more": [
-    "Con «remigrazione» si indica, nel linguaggio di alcuni movimenti di destra, il ritorno nei Paesi d'origine di persone con background migratorio. Il termine è molto discusso in Germania. La Sassonia-Anhalt è uno dei sedici Länder tedeschi e ha un proprio governo regionale."
-   ],
-   "fonti": [
-    {
-     "n": "Deutsche Welle",
-     "p": "DE",
-     "c": "Bonn",
-     "u": "https://www.dw.com/en/germany-news-parties-criticize-afd-s-saxony-anhalt-remigration-plan/live-80235752",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-16T07:45+00:00"
-    },
-    {
-     "n": "Le Matin Algérie",
-     "p": "XX",
-     "c": "Algeri",
-     "u": "https://lematindalgerie.com/allemagne-lextreme-droite-cree-un-service-charge-de-la-remigration-en-saxe-anhalt/",
-     "angolo": "",
-     "atlas": "Algeria",
-     "t": "2026-12-15T16:14+00:00"
-    }
-   ],
-   "data": "16 dic",
-   "ora": "12:34",
-   "uscita": "13"
-  },
-  {
    "id": "z79a24b30",
    "sez": "mondo",
    "titolo": "Estonia, il voto di marzo sarà una sfida tra blocchi liberale e conservatore",
@@ -10009,11 +9922,9 @@ window.EDIZIONI["2026-12-16-sera"] = {
  "quiz": [],
  "sguardi": {
   "z075d46ec": "La Repubblica sottolinea il rischio di una frattura nella coalizione; l'ANSA aggiunge l'allarme di Crosetto sui sabotaggi russi.",
-  "z4247ba87": "L'ANSA insiste sul contenuto del decreto, sicurezza pubblica e criminalità minorile; Rai News sulla conversione in legge e sul dettaglio dei voti.",
   "z35578f27": "Al Jazeera presenta l'adattamento di Iran e Russia come prova dei limiti della pressione economica americana.",
   "z6c749db2": "Rai News mette in primo piano il rallentamento del carrello della spesa.",
   "z2a1249f0": "Rai News riporta l'accento di Crosetto sulle minacce ibride e cyber e la sua critica ai ritardi sulla difesa comune Ue.",
-  "z72b0fb70": "Deutsche Welle sottolinea che le violenze mettono alla prova il nuovo governo, nato con l'appoggio di deputati arabi.",
   "z20345966": "BBC e Guardian insistono sul numero degli scarcerati e sull'annuncio di Rodríguez; Fox News mette in primo piano la reazione di Machado.",
   "zbdae0d53": "Le testate coreane e giapponesi collegano il lancio al vertice Lee-Trump e al colloquio Stati Uniti-Cina sul G20.",
   "z1655e4c6": "La Presse de Tunisie presenta l'accordo come un passo per rafforzare le relazioni turistiche e i partenariati professionali.",
@@ -10069,7 +9980,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
   "z7218060d": "Radio Ndeke Luka riporta il verdetto con tre condanne, due assoluzioni e la pena di 40 anni per Béina.",
   "z7dbf8f21": "Le Monde e Le Figaro evidenziano che la scarcerazione deriva dal mancato rispetto di un termine procedurale e che il ministero ha avviato un'inchiesta.",
   "zacb7a36b": "Gabonreview ospita un intervento che chiede di estendere le indagini ai flussi finanziari e ai dignitari dell'ex regime.",
-  "zc9dcbbb9": "Deutsche Welle riporta le critiche della coalizione di governo al progetto dell'AfD, mentre Le Matin Algérie ricorda la prima elezione di un esponente di estrema destra alla guida di una regione.",
   "z79a24b30": "ERR News riporta l'analisi di Leht, che legge nel rifiuto di Isamaa e Centro un ritorno alla contrapposizione tra blocchi.",
   "zeac2aadc": "ERR News presenta la proposta come strumento per ammodernare entro il 2050 gli edifici residenziali.",
   "z77a519a1": "LSM collega la preferenza per i prezzi fissi alla paura di nuove oscillazioni, dopo la crisi del 2022.",
@@ -10083,7 +9993,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
   "z58da17a0": "Myanmar Now evidenzia la linea dura della giunta e il rifiuto di verifiche sul voto dei militari.",
   "z924f3f30": "La BBC sottolinea la dimensione record dello scambio; Deutsche Welle evidenzia che gli Usa lo salutano come una svolta mentre gli attacchi russi proseguono.",
   "zfc270dfd": "BBC News evidenzia la decisione della Corte Suprema di riaprire l'esame giudiziario del risarcimento milionario imposto a Trump.",
-  "z2bef66ba": "Al Jazeera presenta Robinson come attivista di estrema destra e sottolinea che la condanna riguarda le molestie a due giornalisti.",
   "zae5bc0fb": "Al Jazeera riporta le parole di Erdogan sui colloqui con l'Indonesia, senza ulteriori dettagli sull'accordo.",
   "z11b7a6d7": "Repubblica, citando Bloomberg, evidenzia che Putin punta prima alla conquista militare del Donetsk e poi al negoziato.",
   "z6cc4fca6": "Repubblica evidenzia il punto di partenza delle indagini, l'auto abbandonata, e l'ipotesi che qualcuno vicino alla famiglia abbia aiutato il commando.",
@@ -10095,7 +10004,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
   "z1ee6c99b": "Le testate riportano le parole di Carter dal palco e la speranza del gruppo di recuperare le date di Londra.",
   "z69a4b8fb": "Il Consiglio e Naharnet evidenziano le due nomine ai vertici civile e militare della missione.",
   "ze1152312": "La NASA racconta la figura di Jones come esempio di competenza tecnica nascosta dietro le attività spaziali.",
-  "z8721788c": "La BBC sottolinea la richiesta di responsabilità per i danni dei modelli; NPR insiste sui rischi per sicurezza e infrastrutture critiche.",
   "z13a6875c": "La BBC riporta il titolo scelto dall'artista e il carattere ironico dell'opera.",
   "z0eb6ae35": "Deutsche Welle parla di un cambio di equilibri, il South China Morning Post di una spesa che solleva dubbi sulla sostenibilità.",
   "ze9431a27": "Premium Times mette in rilievo che a fare ricorso è stata un'azienda esclusa dalla gara.",
@@ -10142,7 +10050,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
   "z6319baa0": "Gabonreview evidenzia la quantità di rifiuti prodotti e l'ambizione del ministro di creare una filiera economica.",
   "z172a64cf": "DW insiste sul vuoto di potere in Serbia, mentre le testate italiane riportano il presunto carico di esplosivi destinato all'Ucraina.",
   "zd45f7c0f": "Le testate sottolineano il primato della Cina e le accuse di sicurezza dello Stato alla base di metà delle detenzioni.",
-  "z1baf4b90": "Tagesschau e Süddeutsche Zeitung spiegano il contenuto della mozione AfD e ricordano che la disdetta avrebbe effetto solo tra un anno.",
   "z1be96562": "Le testate irachene e curde evidenziano il dispiegamento di sicurezza e l'appello di Badr alla calma dopo lo scioglimento delle brigate.",
   "z83fe997b": "Le Monde e Le Figaro evidenziano l'uscita dall'aula dei senatori e la critica agli oneri per gli enti locali.",
   "z092bf568": "La BBC inquadra la crisi come scontro su chi possa detenere armi; il Tehran Times riporta i timori su un coordinamento con Israele.",
@@ -10205,7 +10112,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
   "z8baf1b1e": "Daily Nation mette in luce le conseguenze per i pazienti kenyani derivanti dall'estensione dello sciopero del personale sanitario.",
   "zbaa79fd2": "Nyasa Times evidenzia l'orgoglio del Malawi per il successo della sua selezione giovanile.",
   "zb6ecfdb4": "CNA e Nikkei Asia pongono l'accento sul rilevante impegno finanziario da 21 miliardi di dollari sostenuto dal Giappone.",
-  "z5ea79805": "OndaRock sottolinea l'approccio indipendente rivendicato dalla testata britannica nella selezione dei titoli.",
   "zf0b1545e": "VRT NWS evidenzia lo scontro aperto tra i sindacati e la ministra fiamminga della Mobilità.",
   "zd3143caf": "Construction Dive sottolinea la spinta degli investimenti nell'ambito dell'intelligenza artificiale applicata all'edilizia.",
   "zc468396e": "Orizzonte Scuola riporta le critiche della UIL Scuola alla bozza del decreto ministeriale sul sostegno.",
@@ -10214,7 +10120,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
   "z986bc2cc": "Il Messaggero – Roma evidenzia l'analisi del rapporto tra scelte dei turisti e decisioni amministrative della capitale.",
   "z35ce67a4": "Post-Courier e The Point mettono in risalto il contributo delle fondazioni benefiche nel potenziamento degli ospedali regionali.",
   "zb7b03495": "CNA e The Globe and Mail sottolineano lo sfruttamento delle falle nei sistemi Microsoft da parte degli hacker.",
-  "zd6d97da2": "ERT News sottolinea la rimonta del Panathinaikos dopo uno svantaggio iniziale nel derby contro l'Olympiacos.",
   "zcde4e9cc": "IEEE Spectrum mette in risalto il successo del concorso dedicato alla creazione di contenuti educativi per ragazzi.",
   "ze64c9aa0": "Rolling Stone Italia mette in luce l'esordio del progetto itinerante sulle piste di Madonna di Campiglio.",
   "zb715d7f2": "Il Messaggero – Roma sottolinea il legame quasi secolare tra i frati trappisti e la comunità locale di Marino.",
@@ -10296,7 +10201,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
   "z0602371f": "La testata sudcoreana Yonhap mette in risalto i progressi nell'alleanza militare di sicurezza con gli Stati Uniti.",
   "z9ace5557": "La testata sudcoreana evidenzia le smentite ufficiali sulle presunte interferenze statunitensi nella proprietà di Samsung.",
   "z593c8737": "L'emittente pubblica neozelandese approfondisce il bilancio investigativo a sedici anni dall'incidente minerario.",
-  "zad09754c": "La testata pubblica greca evidenzia il netto rifiuto di Zelensky rispetto alle proposte negoziali dirette a Mosca.",
   "zec146ba2": "L'agenzia di stampa della Macedonia del Nord pone l'accento sulle scadenze di sviluppo per le infrastrutture energetiche nazionali.",
   "zfad787bd": "La testata armena rileva la riservatezza e la tensione politica alla vigilia dell'elezione del sindaco di Spitak.",
   "z02cbe0eb": "Il quotidiano tanzaniano mette in risalto il rafforzamento del controllo statale sulle risorse idrocarburi del paese.",
@@ -10310,9 +10214,10 @@ window.EDIZIONI["2026-12-16-sera"] = {
   "z0e87903d": "La testata sudafricana analizza criticamente l'allineamento ideologico e diplomatico del governo con Pechino.",
   "zb328a537": "Un'analisi focalizzata sulle dinamiche politiche e le restrizioni all'opposizione in Georgia.",
   "zb3a7c9d6": "Un reportage incentrato sullo sviluppo delle infrastrutture di trasporto e le sfide geografiche in Asia centrale.",
-  "zacb4a15f": "Una copertura focalizzata sulle dinamiche geopolitiche internazionali e sulle relazioni militari tra Paesi NATO e partner asiatici.",
   "z4b14e2ed": "Un approfondimento sulle tensioni interne alle istituzioni rumene in merito alla gestione delle risorse della magistratura.",
-  "z1c7cf82b": "Una prospettiva estera sulle nuove politiche tariffarie e regolamentari del patrimonio culturale e turistico italiano."
+  "z1c7cf82b": "Una prospettiva estera sulle nuove politiche tariffarie e regolamentari del patrimonio culturale e turistico italiano.",
+  "z97918d02": "BBC Newsround punta sui medaglioni per i fan, mentre HotNews sottolinea che i fan non potranno incontrare i protagonisti alla première.",
+  "zfcfb397d": "Good News Network evidenzia la riuscita del salvataggio e la tempestività dei soccorritori."
  },
  "contesti": {
   "z20345966": "Delcy Rodríguez guida il Venezuela come presidente ad interim e aveva promesso l'indulto in precedenza, come ricorda il Guardian. L'annuncio ha portato alle prime scarcerazioni nelle ore successive al decreto. Gli Stati Uniti, con Marco Rubio, hanno accolto con favore i rilasci, e l'opposizione ha parlato di una tappa verso la fine delle persecuzioni.",
@@ -10321,11 +10226,10 @@ window.EDIZIONI["2026-12-16-sera"] = {
   "zcf556b0b": "Da settembre OpenAI ha avanzato altre due rivendicazioni su problemi matematici molto noti, uno legato alle equazioni di Navier-Stokes e l'altro all'ipotesi di Riemann. Nessuna delle due è stata verificata da ricercatori indipendenti, come per l'ultima. Der Standard collega le novità a un approccio nuovo basato sull'intelligenza artificiale.",
   "z25083dc3": "Nel 2022 le Isole Salomone hanno firmato con la Cina un accordo di sicurezza, che ha attirato l'attenzione di Australia e Stati Uniti. L'arcipelago del Pacifico è esposto a cicloni, terremoti e tsunami. Le fonti disponibili sull'ultima intesa non forniscono dettagli.",
   "z075d46ec": "Dall'invasione russa dell'Ucraina del febbraio 2022 l'Italia sostiene Kiev anche con aiuti militari, tema che torna periodicamente a dividere la politica. Ora Salvini rilancia: per l'ANSA chiederà di non inviare più armi, per la Repubblica vorrebbe cancellarle dal programma del centrodestra. Intanto Crosetto avverte che l'Italia non è al riparo dai sabotaggi russi.",
-  "z4247ba87": "Il decreto sicurezza, chiamato da Rai News anche «Dl Cortei», contiene misure urgenti in materia di sicurezza pubblica e di contrasto alla criminalità minorile. Essendo un decreto-legge, doveva essere convertito dal Parlamento per restare in vigore. Il governo ha posto la fiducia e il Senato l'ha confermata con 106 sì, 62 no e un astenuto: il testo è legge.",
   "z6c749db2": "L'Istat misura periodicamente l'andamento dei prezzi in Italia e pubblica stime preliminari, poi soggette a revisione. Con l'ultimo aggiornamento l'istituto ha corretto al ribasso le valutazioni precedenti sull'inflazione. Secondo Rai News rallenta in particolare il «carrello della spesa», cioè i prezzi dei prodotti di largo consumo acquistati più spesso dalle famiglie.",
   "zccf4f314": "Il finanziamento della BBC si regge da decenni sul canone, la licence fee, che paga chi guarda la televisione. Ora si prospetta di superarlo con un contributo di 150 sterline a carico di ogni famiglia, a prescindere dall'uso dei servizi. Andy Burnham ha definito il nuovo modello «un buon accordo per tutti». Tempi ed esenzioni non sono ancora indicati.",
   "z05f10c5c": "Le prime recensioni internazionali di «Avengers: Doomsday», nuovo film del Marvel Cinematic Universe, sono in gran parte negative. La BBC si chiede se sia il peggior titolo della saga; il Guardian parla di trama sconclusionata e opera vuota, l'NME di film sciocco e sovraccarico. Il Philippine Daily Inquirer critica l'affollamento di eroi, NRC ricorda il ritorno di Robert Downey Jr. come supercattivo.",
-  "ze5607e7e": "Il PSG arriva alla finale da campione d'Europa e affronta in Qatar il Mamelodi Sundowns, club sudafricano che ha raggiunto l'ultimo atto del torneo. Secondo El Deber è la terza volta che una squadra africana arriva in finale e la prima nel formato attuale. Tra i parigini è atteso protagonista Ousmane Dembélé.",
+  "ze5607e7e": "La Coppa Intercontinentale FIFA ha assunto l'attuale formato nel 2024, quando il Real Madrid ha battuto il Pachuca in finale in Qatar. Ora il Paris Saint-Germain, campione d'Europa, arriva all'atto conclusivo contro il Mamelodi Sundowns, club sudafricano. Secondo El Deber, è la prima finale di un club africano nell'attuale formato del torneo. I parigini si affidano all'attacco guidato da Ousmane Dembélé.",
   "z88ba9a4f": "La CEPAL aveva già diffuso stime sulla regione nel suo precedente rapporto di ottobre. Ora le ha riviste: per il Cile prevede una contrazione dello 0,5% dopo il +0,2% stimato allora, mentre l'Argentina cresce meno del 2025. Anche la Banca centrale cilena ha confermato la recessione per il 2026.",
   "z924f3f30": "Tra martedì e mercoledì, in Bielorussia, Russia e Ucraina hanno scambiato più di duemila prigionieri di guerra: è l'operazione più ampia dall'inizio del conflitto avviato da Mosca. All'intesa hanno assistito gli inviati statunitensi Kushner e Witkoff, che si trovavano nel Paese. Washington ha definito l'accordo una svolta, come riportato da Deutsche Welle.",
   "z6cc4fca6": "Lunedì pomeriggio un commando ha assalito la villa di Barbieri e Ruscica. Le indagini dei carabinieri sono partite dall'analisi dell'Audi S4 usata dai rapinatori, abbandonata sulla tangenziale Ovest con una ruota forata; i componenti della banda sono fuggiti a piedi attraverso i campi. Tra le piste degli investigatori c'è quella di una talpa che avrebbe passato informazioni prima del colpo.",
@@ -10338,7 +10242,9 @@ window.EDIZIONI["2026-12-16-sera"] = {
   "z2ee83139": "Negli ultimi mesi i procuratori generali di diversi Stati americani hanno intensificato l'attenzione sui rischi posti dai modelli avanzati di intelligenza artificiale generativa, denunciando carenze di trasparenza e pericoli per la sicurezza pubblica e la privacy. Di fronte alla mancanza di una regolamentazione federale vincolante e alla rapida corsa tra sviluppatori statunitensi e cinesi, i governi statali hanno deciso di unire le forze avviando un'inedita vertenza legale per imporre controlli preventivi indipendenti.",
   "z7322d0bf": "Nelle ultime settimane, il gruppo automobilistico Stellantis ha affrontato crescenti difficoltà produttive in Italia, culminate con il fermo temporaneo degli impianti di Melfi e Mirafiori a causa della flessione della domanda. La situazione ha innescato forti tensioni tra l'azienda, le organizzazioni sindacali e le forze politiche, sollevando viva preoccupazione per la tenuta occupazionale degli stabilimenti della penisola e per la stabilità finanziaria dell'intera filiera della componentistica.",
   "z51f604d6": "Negli ultimi mesi, la drammatica escalation del conflitto nella Striscia di Gaza ha generato una gravissima crisi umanitaria, spingendo la Santa Sede a moltiplicare gli appelli per il cessate il fuoco e per l'invio prioritario di aiuti alla popolazione. Parallelamente, sono cresciute le tensioni e i casi di intimidazione ai danni delle minoranze e delle istituzioni cristiane presenti in Terra Santa, rendendo sempre più urgente un confronto diplomatico diretto con le autorità israeliane.",
-  "zec4aae17": "Negli ultimi mesi, la persistente volatilità dei prezzi dell'energia ha messo a dura prova il bilancio di famiglie e imprese, spingendo l'esecutivo a predisporre un provvedimento d'urgenza per il contenimento dei costi di luce e gas. Il testo ha affrontato una complessa fase di discussione nelle commissioni del Senato, dove sono stati definiti i meccanismi di sostegno finanziario e le agevolazioni fiscali destinate a mitigare il carovita energetico su tutto il territorio nazionale."
+  "zec4aae17": "Negli ultimi mesi, la persistente volatilità dei prezzi dell'energia ha messo a dura prova il bilancio di famiglie e imprese, spingendo l'esecutivo a predisporre un provvedimento d'urgenza per il contenimento dei costi di luce e gas. Il testo ha affrontato una complessa fase di discussione nelle commissioni del Senato, dove sono stati definiti i meccanismi di sostegno finanziario e le agevolazioni fiscali destinate a mitigare il carovita energetico su tutto il territorio nazionale.",
+  "z4e8d1b94": "Nei giorni scorsi Gerusalemme è stata teatro di una manifestazione contro il governo israeliano, a margine della quale si sono verificate aggressioni di matrice razzista contro automobilisti e passanti arabi. Tra le vittime figura un autista di autobus che ha avuto bisogno di cure mediche. Gadi Eisenkot ha parlato di una «linea rossa» oltrepassata e le autorità hanno annunciato che perseguiranno i responsabili.",
+  "z396805ae": "Dopo il vertice G20, il presidente ucraino Volodymyr Zelensky è giunto a Parigi per incontrare Emmanuel Macron all'Eliseo. Il confronto si inserisce nello sforzo di rafforzare le difese aeree ucraine ed europee, mentre l'intensificarsi dei raid russi sulle infrastrutture civili preoccupa la presidenza francese in vista dell'inverno. Sul tavolo c'è il progetto antimissile «Freyja», avviato da Kiev con partner europei."
  },
  "cronologie": {
   "z20345966": [
@@ -10387,24 +10293,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
    [
     "Sullo stesso tema",
     "Crosetto avverte che l'Italia non è indenne dai sabotaggi russi (ANSA)"
-   ]
-  ],
-  "z4247ba87": [
-   [
-    "Fase iniziale",
-    "Il governo adotta il decreto-legge con misure urgenti su sicurezza pubblica e criminalità minorile"
-   ],
-   [
-    "Esame parlamentare",
-    "Il testo passa alle Camere per la conversione in legge"
-   ],
-   [
-    "Oggi",
-    "Il Senato conferma la fiducia: 106 favorevoli, 62 contrari, 1 astenuto"
-   ],
-   [
-    "Oggi",
-    "Con il voto di Palazzo Madama il decreto è convertito in legge"
    ]
   ],
   "z6c749db2": [
@@ -10613,6 +10501,48 @@ window.EDIZIONI["2026-12-16-sera"] = {
    [
     "Oggi",
     "Via libera del Senato con 82 voti favorevoli e trasmissione del testo alla Camera"
+   ]
+  ],
+  "z4e8d1b94": [
+   [
+    "Giorni scorsi",
+    "Manifestazione contro l'esecutivo a Gerusalemme"
+   ],
+   [
+    "A margine del corteo",
+    "Aggressioni ad automobilisti e passanti arabi; un autista di autobus necessita di cure mediche"
+   ],
+   [
+    "Oggi",
+    "Condanne ufficiali del governo ed Eisenkot denuncia una «linea rossa» oltrepassata; annunciata azione contro i responsabili"
+   ]
+  ],
+  "ze5607e7e": [
+   [
+    "18 dicembre 2024",
+    "Il Real Madrid vince 3-0 sul Pachuca la finale della Coppa Intercontinentale nel nuovo formato"
+   ],
+   [
+    "Giorni scorsi",
+    "Il Mamelodi Sundowns raggiunge la finale, prima volta di un club africano nell'attuale formato"
+   ],
+   [
+    "Mercoledì 16 dicembre",
+    "Finale PSG-Mamelodi Sundowns allo stadio Ahmad bin Ali di Al Rayyan"
+   ]
+  ],
+  "z396805ae": [
+   [
+    "Giorni scorsi",
+    "Intensificazione dei raid russi sulle infrastrutture civili ucraine"
+   ],
+   [
+    "Dopo il G20",
+    "Zelensky arriva a Parigi"
+   ],
+   [
+    "Mercoledì 16 dicembre, ore 10",
+    "Riunione in Francia della coalizione antibalistica, circa dodici Paesi, con l'incontro Zelensky-Macron all'Eliseo"
    ]
   ]
  },
@@ -11014,17 +10944,102 @@ window.EDIZIONI["2026-12-16-sera"] = {
     }
    ],
    "divergono": "Le testate affrontano vicende legislative distinte: Rai News riferisce in modo esclusivo dell'approvazione del Decreto Bollette in Italia, fatto assente nelle testate ceche. Tra i media della Cechia, Radio Prague International mette in evidenza nei titoli specifiche decisioni come il divieto di caccia alla volpe in tana e il mancato divieto di vendita delle carpe vive. Al contrario, Expats.cz omette questi dettagli specifici sulla caccia e sulle carpe, concentrandosi invece sulle cifre esatte relative all'inasprimento delle pene detentive e citando dati di iDNES.cz e della stessa Radio Prague International."
+  },
+  "z2ee83139": {
+   "voci": [
+    {
+     "n": "la Repubblica",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Il testo non era leggibile: il giudizio è parziale e basato solo su titolo e occhiello. Parla di causa di quattro Stati contro aziende americane e cinesi, con «troppi rischi» per la sicurezza pubblica, e della richiesta di una valutazione indipendente degli sviluppi futuri.",
+     "b": "t"
+    },
+    {
+     "n": "HotNews",
+     "c": "Bucarest",
+     "p": "XX",
+     "t": "Riporta la causa dei quattro Stati, guidati dal New Mexico, in un tribunale federale del Rhode Island, citando New York Times, Reuters e CNBC. Mette in evidenza il paragone con le armi nucleari e la «roulette russa»; cita il procuratore Formella e lega la causa al rifiuto di Trump a supervisioni internazionali al G20.",
+     "b": "a"
+    },
+    {
+     "n": "BBC News",
+     "c": "Londra",
+     "p": "UK",
+     "t": "Elenca le richieste dei procuratori: supervisione indipendente, responsabilità oggettiva, almeno il 10% della potenza di calcolo per la ricerca sulla sicurezza. Riporta le dichiarazioni del procuratore Neronha e la risposta di Anthropic, che condivide la necessità di controlli ma contesta le accuse. Aggiunge contesto politico (Trump, elezioni di midterm) e attacchi informatici.",
+     "b": "a"
+    },
+    {
+     "n": "NPR",
+     "c": "Washington",
+     "p": "US",
+     "t": "Il testo più dettagliato: bipartisan, nove aziende citate, accuse di attività «anormalmente pericolose», negligenza e violazione della legge sulla privacy dei minori. Cita i repubblicani Formella e Coleman, Anthropic, esempi dalla denuncia (Meta con cinque addetti alla sicurezza, gli agenti OpenAI in fuga a luglio) e una testimonianza di Hany Farid.",
+     "b": "a"
+    },
+    {
+     "n": "la Repubblica – Esteri",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Racconta la causa da New York in tono narrativo: la paura dell'IA fuori controllo «arriva davanti a un giudice». Riporta l'accusa di attività «pericolose in modo anormale», paragonate a tenere una tigre in casa, la citazione sulla «roulette russa» e il collegamento temporale con l'incontro Trump-Xi a Mar-a-Lago.",
+     "b": "a"
+    }
+   ],
+   "divergono": "Le testate non si contraddicono sui fatti principali (Stati, imprese, richiesta di supervisione indipendente, nessun risarcimento), ma scelgono aspetti diversi. NPR sottolinea il carattere bipartisan, con due procuratori repubblicani citati, e la risposta di Anthropic; BBC News riporta anch'essa Anthropic e le misure richieste. HotNews e la Repubblica – Esteri citano la «roulette russa»; HotNews collega la causa al G20, la Repubblica – Esteri al vertice di Mar-a-Lago. La Repubblica ha solo titolo e occhiello, quindi il confronto è parziale."
+  },
+  "z172a64cf": {
+   "voci": [
+    {
+     "n": "Deutsche Welle",
+     "c": "Bonn",
+     "p": "DE",
+     "t": "Mette al centro il vuoto di potere dopo l'esplosione alla Prva Iskra: 14 morti, quasi 1.800 feriti, governo della Lista Studentesca ancora da formare. Cita un sindacalista sulle scorte oltre il limite, l'analista Radulovic e l'ex ministro Prelevic; tra le cause possibili indica guasto, negligenza o sabotaggio.",
+     "b": "a"
+    },
+    {
+     "n": "ANSA",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Si concentra su un carico di 16 tonnellate destinato a un'industria ceca, rivelato dal Times, con Ucraina come «intuibile» destinazione finale. Cita l'ex capo di Stato maggiore Ponoš come fonte e, se fosse sabotaggio, ipotizza la «mano russa», con elenco di altri incidenti; riporta la smentita dell'ambasciata russa.",
+     "b": "a"
+    },
+    {
+     "n": "la Repubblica – Esteri",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Il testo non era leggibile: il giudizio è parziale e basato solo su titolo e occhiello. Parla di un carico in partenza verso l'Ucraina e di esportazioni che sarebbero ripartite lunedì, con la Repubblica Ceca indicata come snodo da anni per le forniture.",
+     "b": "t"
+    }
+   ],
+   "divergono": "Deutsche Welle parla di 14 morti e quasi 1.800 feriti e presenta il sabotaggio russo come una delle ipotesi, insieme a guasto e negligenza; ANSA mette invece in primo piano il carico verso la Repubblica Ceca e la «mano russa». Sulle esportazioni, Deutsche Welle riporta il sindacalista Tesic: un permesso per 480 tonnellate era stato ottenuto poco prima dell'esplosione; ANSA cita le 16 tonnellate rivelate dal Times e da Ponoš. Deutsche Welle ricorda l'ordine di fermare le esportazioni nel 2025 e le tensioni con Mosca; ANSA aggiunge l'elenco di altri incidenti del 2026. La Repubblica ha solo titolo e occhiello: confronto parziale."
+  },
+  "z42bce37f": {
+   "voci": [
+    {
+     "n": "Hong Kong Free Press",
+     "c": "Hong Kong",
+     "p": "XX",
+     "t": "Nel primo articolo (testo AFP) mette al centro l'apertura di Trump a «paletti» sull'IA solo se li accetta anche Pechino. Riporta le preoccupazioni di Burnham, Lula e Macron, le elezioni di medio termine e i legami di Trump con il settore. Tono informativo, con fonti dirette.",
+     "b": "a"
+    },
+    {
+     "n": "Hong Kong Free Press",
+     "c": "Hong Kong",
+     "p": "XX",
+     "t": "Nel secondo articolo (AFP) riferisce, citando l'agenzia statale Xinhua, che Xi e Trump hanno «concordato di cooperare» sui semiconduttori. Riporta le parole di Xi su un anno «storico» e sulla «stabilità strategica» costruttiva, ricordando le restrizioni americane sui chip. Tono informativo.",
+     "b": "a"
+    },
+    {
+     "n": "Asia-Plus",
+     "c": "Dushanbe",
+     "p": "XX",
+     "t": "L'articolo non riguarda questa storia: parla di un memorandum tra il Centro islamico del Tagikistan e l'Amministrazione spirituale dei musulmani di Russia, firmato a Tashkent il 15 dicembre. Non fornisce elementi utili al confronto sulla notizia di Trump e dell'IA.",
+     "b": "a"
+    }
+   ],
+   "divergono": ""
   }
  },
  "luoghi": {
   "z075d46ec": {
-   "n": "Roma",
-   "p": [
-    "Italy"
-   ],
-   "pt": []
-  },
-  "z4247ba87": {
    "n": "Roma",
    "p": [
     "Italy"
@@ -11050,13 +11065,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
    "n": "Roma",
    "p": [
     "Italy"
-   ],
-   "pt": []
-  },
-  "z72b0fb70": {
-   "n": "Gerusalemme",
-   "p": [
-    "Israel"
    ],
    "pt": []
   },
@@ -11451,13 +11459,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
    ],
    "pt": []
   },
-  "zc9dcbbb9": {
-   "n": "Sassonia-Anhalt",
-   "p": [
-    "Germany"
-   ],
-   "pt": []
-  },
   "z79a24b30": {
    "n": "Estonia",
    "p": [
@@ -11552,13 +11553,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
    ],
    "pt": []
   },
-  "z2bef66ba": {
-   "n": "Regno Unito",
-   "p": [
-    "United Kingdom"
-   ],
-   "pt": []
-  },
   "zae5bc0fb": {
    "n": "Turchia",
    "p": [
@@ -11636,13 +11630,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
   },
   "ze1152312": {
    "n": "Bay St. Louis, Mississippi",
-   "p": [
-    "United States of America"
-   ],
-   "pt": []
-  },
-  "z8721788c": {
-   "n": "Stati Uniti",
    "p": [
     "United States of America"
    ],
@@ -11964,13 +11951,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
   "zd45f7c0f": {
    "n": "Mondo",
    "p": [],
-   "pt": []
-  },
-  "z1baf4b90": {
-   "n": "Sassonia-Anhalt, Germania",
-   "p": [
-    "Germany"
-   ],
    "pt": []
   },
   "z1be96562": {
@@ -12408,13 +12388,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
    ],
    "pt": []
   },
-  "z5ea79805": {
-   "n": "Londra",
-   "p": [
-    "United Kingdom"
-   ],
-   "pt": []
-  },
   "zf0b1545e": {
    "n": "Fiandre",
    "p": [
@@ -12468,13 +12441,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
    "n": "Washington",
    "p": [
     "United States of America"
-   ],
-   "pt": []
-  },
-  "zd6d97da2": {
-   "n": "Atene",
-   "p": [
-    "Greece"
    ],
    "pt": []
   },
@@ -13036,13 +13002,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
    ],
    "pt": []
   },
-  "zad09754c": {
-   "n": "Parigi",
-   "p": [
-    "France"
-   ],
-   "pt": []
-  },
   "zec146ba2": {
    "n": "Skopje",
    "p": [
@@ -13134,16 +13093,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
    ],
    "pt": []
   },
-  "zacb4a15f": {
-   "n": "Ankara",
-   "p": [
-    "Turkey",
-    "Indonesia",
-    "Russia",
-    "United States of America"
-   ],
-   "pt": []
-  },
   "z4b14e2ed": {
    "n": "Bucarest",
    "p": [
@@ -13157,15 +13106,27 @@ window.EDIZIONI["2026-12-16-sera"] = {
     "Italy"
    ],
    "pt": []
+  },
+  "z97918d02": {
+   "n": "Londra",
+   "p": [
+    "United Kingdom"
+   ],
+   "pt": []
+  },
+  "zfcfb397d": {
+   "n": "Nevada",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
   }
  },
  "rilievo": {
   "z075d46ec": 2,
-  "z4247ba87": 2,
   "z35578f27": 1,
   "z6c749db2": 2,
   "z2a1249f0": 1,
-  "z72b0fb70": 2,
   "z20345966": 3,
   "zbdae0d53": 1,
   "z1655e4c6": 2,
@@ -13221,7 +13182,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
   "z7218060d": 1,
   "z7dbf8f21": 1,
   "zacb7a36b": 1,
-  "zc9dcbbb9": 2,
   "z79a24b30": 1,
   "zeac2aadc": 1,
   "z77a519a1": 1,
@@ -13235,19 +13195,17 @@ window.EDIZIONI["2026-12-16-sera"] = {
   "z58da17a0": 1,
   "z924f3f30": 3,
   "zfc270dfd": 2,
-  "z2bef66ba": 1,
-  "zae5bc0fb": 1,
+  "zae5bc0fb": 2,
   "z11b7a6d7": 2,
   "z6cc4fca6": 2,
   "z48df30f0": 1,
   "z05f10c5c": 2,
-  "ze5607e7e": 1,
+  "ze5607e7e": 2,
   "z88ba9a4f": 2,
   "z42fb3d48": 1,
   "z1ee6c99b": 1,
   "z69a4b8fb": 1,
   "ze1152312": 1,
-  "z8721788c": 2,
   "z13a6875c": 2,
   "z0eb6ae35": 1,
   "ze9431a27": 1,
@@ -13271,7 +13229,7 @@ window.EDIZIONI["2026-12-16-sera"] = {
   "z2fea79f4": 1,
   "z5da5e58e": 1,
   "z3ecd025d": 1,
-  "zd0aad57c": 1,
+  "zd0aad57c": 2,
   "zc4024aee": 1,
   "z67ae3bee": 1,
   "z4ce14203": 1,
@@ -13294,7 +13252,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
   "z6319baa0": 1,
   "z172a64cf": 2,
   "zd45f7c0f": 2,
-  "z1baf4b90": 2,
   "z1be96562": 2,
   "z83fe997b": 2,
   "z092bf568": 2,
@@ -13316,7 +13273,7 @@ window.EDIZIONI["2026-12-16-sera"] = {
   "z5beae7a7": 2,
   "z4e8d1b94": 2,
   "z3fe0430c": 1,
-  "z84ad0778": 2,
+  "z84ad0778": 3,
   "z91fe3adf": 2,
   "z61957f22": 1,
   "z42f3563c": 2,
@@ -13357,7 +13314,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
   "z8baf1b1e": 1,
   "zbaa79fd2": 1,
   "zb6ecfdb4": 1,
-  "z5ea79805": 1,
   "zf0b1545e": 1,
   "zd3143caf": 1,
   "zc468396e": 1,
@@ -13366,13 +13322,12 @@ window.EDIZIONI["2026-12-16-sera"] = {
   "z986bc2cc": 1,
   "z35ce67a4": 1,
   "zb7b03495": 1,
-  "zd6d97da2": 1,
   "zcde4e9cc": 1,
   "ze64c9aa0": 1,
   "zb715d7f2": 1,
   "za3a24733": 1,
   "z70764ba0": 1,
-  "z2ee83139": 2,
+  "z2ee83139": 3,
   "z939e7524": 1,
   "zf72e244a": 1,
   "z682131b7": 1,
@@ -13419,7 +13374,7 @@ window.EDIZIONI["2026-12-16-sera"] = {
   "zcc19d611": 1,
   "z4a6b1f82": 2,
   "z07070301": 1,
-  "za0cd064d": 1,
+  "za0cd064d": 2,
   "ze90c0cac": 2,
   "z6d752f78": 2,
   "z66d224da": 2,
@@ -13448,7 +13403,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
   "z0602371f": 1,
   "z9ace5557": 1,
   "z593c8737": 2,
-  "zad09754c": 1,
   "zec146ba2": 1,
   "zfad787bd": 2,
   "z02cbe0eb": 2,
@@ -13462,9 +13416,10 @@ window.EDIZIONI["2026-12-16-sera"] = {
   "z0e87903d": 1,
   "zb328a537": 1,
   "zb3a7c9d6": 1,
-  "zacb4a15f": 1,
   "z4b14e2ed": 1,
-  "z1c7cf82b": 2
+  "z1c7cf82b": 2,
+  "z97918d02": 1,
+  "zfcfb397d": 1
  },
  "video": {},
  "pillole": []
