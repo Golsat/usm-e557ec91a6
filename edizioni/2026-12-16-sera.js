@@ -521,7 +521,7 @@ window.EDIZIONI["2026-12-16-sera"] = {
   },
   {
    "id": "ze1152312",
-   "sez": "ingegneria",
+   "sez": "spazio",
    "titolo": "Dalla ditta esterna alla NASA: Micah Jones diventa dipendente federale",
    "orig": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
    "lead": "La NASA presenta Micah Jones, un tecnico che lavora allo Stennis Space Center, vicino a Bay St. Louis, in Mississippi, e che passa da collaboratore di un'azienda esterna a dipendente pubblico dell'agenzia. Per quasi trent'anni ha contribuito a costruire e mantenere sistemi complessi, tubazioni e componenti in metallo. Lui stesso descrive il proprio lavoro con modestia, dicendo di montare tubi e componenti perché le cose funzionino: l'agenzia lo definisce una sorta di idraulico altamente specializzato per i razzi. Lo riferisce Nasa.",
@@ -1556,7 +1556,7 @@ window.EDIZIONI["2026-12-16-sera"] = {
   },
   {
    "id": "z19c223c9",
-   "sez": "economia",
+   "sez": "mondo",
    "titolo": "Liberia, gli Usa minacciano di bloccare gli aiuti Mcc per l'accordo energetico",
    "orig": "Liberia: U.S. Threatens to Withhold Liberia Compact Aid Over Controversial Energy Deal",
    "lead": "Gli Stati Uniti hanno dichiarato mercoledì che il secondo accordo della Liberia con la Millennium Challenge Corporation (MCC) non può procedere come previsto, a meno che il governo non apporti modifiche sostanziali all'intesa da 5,7 miliardi di dollari con la Bea Mountain Mining Corp. Subito dopo la dichiarazione, un senatore di primo piano ha affermato che il Senato non ratificherebbe l'accordo nella forma attuale. Il caso mette in discussione sia l'intesa infrastrutturale sia l'aiuto americano. Lo riferiscono allAfrica e FrontPage Africa.",
@@ -2088,6 +2088,24 @@ window.EDIZIONI["2026-12-16-sera"] = {
      "angolo": "",
      "atlas": "Iraq",
      "t": "2026-12-16T17:07+03:00"
+    },
+    {
+     "n": "Público",
+     "p": "XX",
+     "c": "Lisbona",
+     "u": "https://www.publico.pt/2026/12/16/mundo/noticia/ha-341-jornalistas-presos-mundo-china-israel-lideram-detencoes-2198481",
+     "angolo": "",
+     "atlas": "Portugal",
+     "t": "2026-12-16T14:35+00:00"
+    },
+    {
+     "n": "Expresso das Ilhas",
+     "p": "XX",
+     "c": "Praia",
+     "u": "https://expressodasilhas.cv/mundo/2026/12/16/mais-de-340-jornalistas-detidos-em-todo-o-mundo-em-2026/105978",
+     "angolo": "",
+     "atlas": "Cabo Verde",
+     "t": "2026-12-16T10:17+00:00"
     }
    ],
    "data": "16 dic",
@@ -2579,7 +2597,7 @@ window.EDIZIONI["2026-12-16-sera"] = {
   },
   {
    "id": "z6ef008eb",
-   "sez": "mondo",
+   "sez": "salute",
    "titolo": "Il dengue avanza in America Latina: che ruolo ha El Niño?",
    "orig": "El dengue avanza en América Latina: ¿Qué papel juega El Niño?",
    "lead": "Con il fenomeno climatico El Niño, che porta temperature anomale e piogge intense, Brasile, Perù ed Ecuador registrano un forte aumento dei casi di dengue. Il 13 dicembre 2026 il governo peruviano ha dichiarato l'emergenza sanitaria per far fronte ai focolai. Anche l'OMS riconosce la preoccupazione per l'impatto di El Niño sulla diffusione della malattia.",
@@ -2664,37 +2682,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
      "angolo": "",
      "atlas": "Dem. Rep. Congo",
      "t": "2026-12-16T15:11+00:00"
-    }
-   ],
-   "data": "16 dic",
-   "ora": "17:03",
-   "uscita": "17"
-  },
-  {
-   "id": "zed6bdddd",
-   "sez": "mondo",
-   "titolo": "Sono 341 i giornalisti detenuti nel mondo: Cina e Israele guidano le detenzioni",
-   "orig": "Há 341 jornalistas presos em todo o mundo. China e Israel lideram as detenções",
-   "lead": "Sono almeno 341 i giornalisti detenuti nel mondo per il loro lavoro nel 2026, secondo il rapporto annuale del Comitato per la protezione dei giornalisti (CPJ). In testa la Cina, con 45 casi, mentre Israele è tra i Paesi che guidano le detenzioni. La maggior parte dei giornalisti è accusata di crimini contro lo Stato.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "Público",
-     "p": "XX",
-     "c": "Lisbona",
-     "u": "https://www.publico.pt/2026/12/16/mundo/noticia/ha-341-jornalistas-presos-mundo-china-israel-lideram-detencoes-2198481",
-     "angolo": "",
-     "atlas": "Portugal",
-     "t": "2026-12-16T14:35+00:00"
-    },
-    {
-     "n": "Expresso das Ilhas",
-     "p": "XX",
-     "c": "Praia",
-     "u": "https://expressodasilhas.cv/mundo/2026/12/16/mais-de-340-jornalistas-detidos-em-todo-o-mundo-em-2026/105978",
-     "angolo": "",
-     "atlas": "Cabo Verde",
-     "t": "2026-12-16T10:17+00:00"
     }
    ],
    "data": "16 dic",
@@ -5676,7 +5663,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
   "z6ef008eb": "Confidencial collega l'aumento dei casi di dengue al fenomeno climatico El Niño, con un focus sull'America Latina.",
   "z112c82a5": "Iwacu segue l'annuncio dal punto di vista del settore scolastico privato e delle ricadute sugli alunni.",
   "z15771f63": "Radio Ndeke Luka segue la vicenda dei leader detenuti concentrandosi sulla loro decisione di separarsi dai legali.",
-  "zed6bdddd": "Público riprende il rapporto del CPJ e pone l'accento sulla libertà di stampa e sulle detenzioni di giornalisti.",
   "z7eb37137": "El Tiempo collega gli attacchi informatici all'allarme sull'intelligenza artificiale e alla risposta legislativa del governo.",
   "z6f082efd": "El Tiempo presenta la campagna evidenziando l'incentivo economico e il perdono delle sanzioni."
  },
@@ -7156,14 +7142,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
    ],
    "pt": []
   },
-  "zed6bdddd": {
-   "n": "Cina e Israele",
-   "p": [
-    "China",
-    "Israel"
-   ],
-   "pt": []
-  },
   "z7eb37137": {
    "n": "Australia",
    "p": [
@@ -7330,7 +7308,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
   "z6ef008eb": 1,
   "z112c82a5": 1,
   "z15771f63": 1,
-  "zed6bdddd": 1,
   "z7eb37137": 1,
   "z6f082efd": 1
  },
