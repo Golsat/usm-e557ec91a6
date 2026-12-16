@@ -4245,30 +4245,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
    "uscita": "sera"
   },
   {
-   "id": "z8491a431",
-   "sez": "economia",
-   "titolo": "Il governo britannico propone l'estensione del canone BBC a tutte le famiglie",
-   "orig": "New BBC licence fee plan for every household set out by Nandy",
-   "lead": "Il governo del Regno Unito, attraverso la ministra Lisa Nandy, ha illustrato un nuovo piano per la riforma del canone televisivo della BBC, proponendo di estendere l'obbligo di pagamento a tutte le famiglie britanniche. Il direttore generale della rete di stato, Matt Brittin, ha accolto favorevolmente l'annuncio sottolineando come la misura garantisca maggiore chiarezza sul finanziamento e permetta all'emittente di pianificare il proprio futuro con solide risorse. Lo riferisce BBC News.",
-   "more": [
-    "Il canone radiotelevisivo costituisce la principale fonte di finanziamento per il servizio pubblico britannico. L'evoluzione delle abitudini di consumo mediale, con il passaggio alla fruizione digitale e in streaming, ha aperto un ampio dibattito sulla sostenibilità del modello tradizionale e sulla necessità di rimodulare la platea dei contribuenti."
-   ],
-   "fonti": [
-    {
-     "n": "BBC News",
-     "p": "UK",
-     "c": "Londra",
-     "u": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko",
-     "angolo": "",
-     "atlas": "United Kingdom",
-     "t": "2026-12-16T18:20+00:00"
-    }
-   ],
-   "data": "16 dic",
-   "ora": "20:16",
-   "uscita": "sera"
-  },
-  {
    "id": "zfc4c771e",
    "sez": "sport",
    "titolo": "Il Cagliari passa a un fondo statunitense: salgono a 13 i club di Serie A a capitale estero",
@@ -8313,6 +8289,15 @@ window.EDIZIONI["2026-12-16-sera"] = {
      "angolo": "",
      "atlas": "Qatar",
      "t": "2026-12-16T09:48+00:00"
+    },
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-16T18:20+00:00"
     }
    ],
    "data": "16 dic",
@@ -10140,7 +10125,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
   "zfce29570": "The Straits Times e Middle East Eye mettono in evidenza le dichiarazioni dei Pasdaran sull'incendio delle petroliere e il nuovo controllo iraniano sullo stretto.",
   "z2bc870d6": "Al Jazeera mette in luce la drammatica mancanza di forniture mediche a Gaza e il mancato trasferimento delle gemelle prima del decesso.",
   "zfe309d75": "MyJoyOnline evidenzia l'analisi di John Dramani Mahama sullo sviluppo del cinema nigeriano e i suggerimenti per la crescita del settore in Ghana.",
-  "z8491a431": "BBC News rileva l'accoglienza favorevole del direttore generale di fronte al nuovo piano del governo sul canone televisivo universale.",
   "zfc4c771e": "Público sottolinea come l'acquisto del Cagliari da parte di investitori statunitensi porti a 13 i club di Serie A a capitale estero.",
   "zb48b86fc": "NPR mette in evidenza le sfide operative del Congresso a maggioranza democratica di fronte alla presidenza di Donald Trump.",
   "z28d15ab8": "la Repubblica evidenzia le parole di Vigna sul profilo del futuro team principal Ferrari e sulla gestione della coppia Leclerc-Hamilton.",
@@ -12577,13 +12561,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
    ],
    "pt": []
   },
-  "z8491a431": {
-   "n": "Londra",
-   "p": [
-    "United Kingdom"
-   ],
-   "pt": []
-  },
   "zfc4c771e": {
    "n": "Cagliari",
    "p": [
@@ -13342,7 +13319,6 @@ window.EDIZIONI["2026-12-16-sera"] = {
   "zfce29570": 2,
   "z2bc870d6": 1,
   "zfe309d75": 1,
-  "z8491a431": 1,
   "zfc4c771e": 1,
   "zb48b86fc": 1,
   "z28d15ab8": 1,
