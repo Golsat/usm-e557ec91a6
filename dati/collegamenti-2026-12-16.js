@@ -1,0 +1,1 @@
+window.COLLEGAMENTI = Object.assign(window.COLLEGAMENTI||{}, {"z4a342fb4":[["2026-12-15-sera","z90fc2bf3","15 dic","Imane Khelif torna sul ring a Parigi contro Elsa Hemat per il debutto da professionista"]]});
