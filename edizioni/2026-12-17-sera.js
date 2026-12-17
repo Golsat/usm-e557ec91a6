@@ -809,7 +809,7 @@ window.EDIZIONI["2026-12-17-sera"] = {
   },
   {
    "id": "z0f62d6a2",
-   "sez": "tech",
+   "sez": "organizzazioni",
    "titolo": "L'Ue multa TikTok per 1,91 miliardi: «design che crea dipendenza»",
    "orig": "TikTok fined €1.9bn and told to stop 'addictive features'",
    "lead": "L'Unione europea ha multato TikTok per 1,91 miliardi di euro, giovedì 17 dicembre, per quello che i regolatori definiscono l'impatto dannoso del suo design che crea dipendenza. La sanzione si inserisce in una spinta globale a proteggere i minori online e a frenare la dipendenza dai social. Secondo la BBC alla piattaforma viene anche chiesto di interrompere le funzioni che generano dipendenza. TikTok ha risposto di essere fortemente in disaccordo con la decisione e di volerla impugnare con un ricorso. NOS e VRT parlano della multa più alta mai inflitta dall'Ue per questo motivo.",
@@ -1153,7 +1153,7 @@ window.EDIZIONI["2026-12-17-sera"] = {
   },
   {
    "id": "z10ebe517",
-   "sez": "cultura",
+   "sez": "ingegneria",
    "titolo": "Il Padiglione di Barcellona diventa un labirinto di vetro",
    "orig": "Barcelona Pavilion transformed into ghostly glass labyrinth in installation by Ciro Najle and Josep Ferrando",
    "lead": "Gli architetti Ciro Najle e Josep Ferrando hanno installato 343 pannelli di vetro stratificato all'interno del Padiglione di Barcellona, l'edificio simbolo progettato da Ludwig Mies van der Rohe e Lilly Reich. L'intervento trasforma lo spazio in un labirinto iridescente e dall'aspetto fantasmatico, secondo la descrizione della rivista. Le informazioni disponibili non indicano per quanto tempo l'installazione resterà visibile. Lo riferisce Dezeen.",
