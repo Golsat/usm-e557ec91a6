@@ -80,30 +80,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
    "uscita": "17"
   },
   {
-   "id": "z50264723",
-   "sez": "mondo",
-   "titolo": "Regno Unito, Burnham propone un senato elettivo al posto della Camera dei Lord",
-   "orig": "UK’s Burnham announces plan to replace House of Lords with elected senate",
-   "lead": "Il primo ministro britannico Andy Burnham ha annunciato un piano per sostituire la Camera dei Lord con un senato eletto. L'iniziativa rientra in un progetto nazionale decennale che punta a spostare potere da Londra verso le regioni e le comunità locali. Secondo Al Jazeera, che riferisce la notizia, il premier ha presentato il programma come una riforma di lungo periodo dell'assetto istituzionale del Paese. Il testo disponibile non indica tempi precisi per l'abolizione dei Lord né i dettagli del nuovo senato. Lo riferisce Al Jazeera.",
-   "more": [
-    "La Camera dei Lord è la camera alta del Parlamento britannico: i suoi membri non sono eletti, ma in gran parte nominati o seggono per ruolo o per titolo ereditario. Può rivedere e ritardare le leggi, ma non bloccarle definitivamente."
-   ],
-   "fonti": [
-    {
-     "n": "Al Jazeera",
-     "p": "QA",
-     "c": "Doha",
-     "u": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate",
-     "angolo": "",
-     "atlas": "Qatar",
-     "t": "2026-12-17T14:26+00:00"
-    }
-   ],
-   "data": "17 dic",
-   "ora": "17:04",
-   "uscita": "17"
-  },
-  {
    "id": "zf8c3f593",
    "sez": "mondo",
    "titolo": "Libertadores e Sudamericana: i sorteggi delle fasi preliminari",
@@ -622,7 +598,7 @@ window.EDIZIONI["2026-12-17-sera"] = {
   },
   {
    "id": "z54ba9f07",
-   "sez": "ingegneria",
+   "sez": "economia",
    "titolo": "Thames Water, il piano del consorzio promette 1.600 posti di lavoro",
    "orig": "Thames Water plan promises 1,600 jobs and 200 apprenticeships a year",
    "lead": "Un consorzio che propone di ricapitalizzare Thames Water, società idrica britannica, ha dichiarato che il suo piano creerebbe almeno 1.600 posti di lavoro diretti e almeno 200 apprendistati ogni anno. Lo riferisce New Civil Engineer. Il testo disponibile non indica il nome del consorzio né l'ammontare dell'investimento proposto. L'annuncio mette in evidenza i possibili effetti occupazionali dell'operazione di ricapitalizzazione. Lo riferisce New Civil Engineer.",
@@ -1476,7 +1452,7 @@ window.EDIZIONI["2026-12-17-sera"] = {
   },
   {
    "id": "z5d781f7e",
-   "sez": "mondo",
+   "sez": "cultura",
    "titolo": "Riapre la «Cappella Sistina delle Ande» dopo anni di restauro",
    "orig": "‘Sistine Chapel of the Andes’ and its Sumptuous Murals Reopen Following Years of Restoration",
    "lead": "Una chiesa del XVII secolo decorata con spettacolari murales di scene bibliche, ricchi di immagini indigene andine, ha riaperto in Bolivia dopo un lungo restauro. La chiesa di Curahuara de Carangas, soprannominata «Cappella Sistina delle Ande», è considerata uno degli esempi più preziosi del Paese di arte religiosa coloniale. Il recupero è durato diversi anni e ha riguardato i dipinti elaborati che ne caratterizzano gli interni. La riapertura restituisce al pubblico un luogo importante del patrimonio boliviano. Lo riferisce Good News Network.",
@@ -1996,15 +1972,51 @@ window.EDIZIONI["2026-12-17-sera"] = {
    "uscita": "17"
   },
   {
-   "id": "za37c2450",
-   "sez": "mondo",
-   "titolo": "La Procura europea manda la polizia nella sede di Vox per il presunto uso irregolare di fondi Ue",
-   "orig": "La Fiscalía Europea envía a la Policía a la sede de Vox en busca de documentación sobre el supuesto fraude del Parlamento Europeo",
-   "lead": "La Procura europea ha mandato la polizia nella sede di Vox, a Madrid, alla ricerca di documentazione su un presunto illecito legato ai fondi del Parlamento europeo. L'indagine riguarda l'eurodeputato Jorge Buxadé, di cui si verifica un possibile uso irregolare di fondi comunitari. Secondo El Mundo, si ipotizzano frode al bilancio dell'Ue, appropriazione indebita e falso documentale. Vox attacca «la procura che Sánchez ha messo a Bruxelles», si dice sorpresa e assicura di collaborare. La perquisizione arriva mentre il partito tratta con il PP per formare un governo, riferisce El Tiempo.",
+   "id": "zaeeb5554",
+   "sez": "prima",
+   "titolo": "Perquisizioni negli uffici di Vox nell'ambito di un'inchiesta Ue per frode",
+   "orig": "Police search Spain’s Vox party offices as part of EU probe into fraud",
+   "lead": "Giovedì 17 dicembre i procuratori europei hanno perquisito la sede madrilena del partito di estrema destra spagnolo Vox, nell'ambito di un'indagine su sospetta frode al bilancio dell'Ue. Al Jazeera parla di presunta appropriazione di fondi pubblici e falso. Per la Straits Times è la seconda azione giudiziaria in una settimana contro i due gruppi politici che trattano per formare un governo dopo le elezioni del mese scorso. Il Guardian osserva che Vox cerca una coalizione dopo una campagna elettorale incentrata sulla corruzione dello Stato.",
    "more": [
-    "La Procura europea (EPPO) è l'organo indipendente dell'Unione europea che indaga e porta in giudizio i reati che danneggiano il bilancio comunitario, come frodi e appropriazione indebita di fondi. Opera insieme alle autorità nazionali, qui la polizia spagnola, che esegue materialmente perquisizioni e acquisizioni."
+    "La Procura europea (EPPO) è l'organo indipendente dell'Unione europea che indaga e porta in giudizio i reati che danneggiano il bilancio comunitario, come frodi e appropriazione indebita di fondi. Opera insieme alle autorità nazionali, che eseguono materialmente perquisizioni e acquisizioni di documenti."
    ],
    "fonti": [
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-17T10:58+00:00"
+    },
+    {
+     "n": "The Guardian",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.theguardian.com/world/2026/dec/17/eu-prosecutors-raid-vox-party-hq-inquiry-spain-madrid",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-17T11:23+00:00"
+    },
+    {
+     "n": "The Straits Times",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.straitstimes.com/world/europe/spains-far-right-vox-hq-raided-in-eu-probe-as-it-holds-talks-over-coalition",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-17T23:34+08:00"
+    },
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/esteri/2026/12/17/news/spagna_perquisizione_sede_vox_a_madrid_sospetta_frode_fondi_ue-425802364/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-17T08:54+00:00"
+    },
     {
      "n": "El País",
      "p": "XX",
@@ -2058,57 +2070,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
      "angolo": "",
      "atlas": "Bolivia",
      "t": "2026-12-17T15:40+00:00"
-    }
-   ],
-   "data": "17 dic",
-   "ora": "17:04",
-   "uscita": "17"
-  },
-  {
-   "id": "zaeeb5554",
-   "sez": "prima",
-   "titolo": "Perquisizioni negli uffici di Vox nell'ambito di un'inchiesta Ue per frode",
-   "orig": "Police search Spain’s Vox party offices as part of EU probe into fraud",
-   "lead": "Giovedì 17 dicembre i procuratori europei hanno perquisito la sede madrilena del partito di estrema destra spagnolo Vox, nell'ambito di un'indagine su sospetta frode al bilancio dell'Ue. Al Jazeera parla di presunta appropriazione di fondi pubblici e falso. Per la Straits Times è la seconda azione giudiziaria in una settimana contro i due gruppi politici che trattano per formare un governo dopo le elezioni del mese scorso. Il Guardian osserva che Vox cerca una coalizione dopo una campagna elettorale incentrata sulla corruzione dello Stato.",
-   "more": [
-    "La Procura europea (EPPO) è l'organo indipendente dell'Unione europea che indaga e porta in giudizio i reati che danneggiano il bilancio comunitario, come frodi e appropriazione indebita di fondi. Opera insieme alle autorità nazionali, che eseguono materialmente perquisizioni e acquisizioni di documenti."
-   ],
-   "fonti": [
-    {
-     "n": "Al Jazeera",
-     "p": "QA",
-     "c": "Doha",
-     "u": "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud",
-     "angolo": "",
-     "atlas": "Qatar",
-     "t": "2026-12-17T10:58+00:00"
-    },
-    {
-     "n": "The Guardian",
-     "p": "UK",
-     "c": "Londra",
-     "u": "https://www.theguardian.com/world/2026/dec/17/eu-prosecutors-raid-vox-party-hq-inquiry-spain-madrid",
-     "angolo": "",
-     "atlas": "United Kingdom",
-     "t": "2026-12-17T11:23+00:00"
-    },
-    {
-     "n": "The Straits Times",
-     "p": "XX",
-     "c": "Singapore",
-     "u": "https://www.straitstimes.com/world/europe/spains-far-right-vox-hq-raided-in-eu-probe-as-it-holds-talks-over-coalition",
-     "angolo": "",
-     "atlas": "Singapore",
-     "t": "2026-12-17T23:34+08:00"
-    },
-    {
-     "n": "la Repubblica",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.repubblica.it/esteri/2026/12/17/news/spagna_perquisizione_sede_vox_a_madrid_sospetta_frode_fondi_ue-425802364/",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-17T08:54+00:00"
     }
    ],
    "data": "17 dic",
@@ -2368,6 +2329,15 @@ window.EDIZIONI["2026-12-17-sera"] = {
      "angolo": "",
      "atlas": "Germany",
      "t": "2026-12-17T10:37+00:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-17T14:26+00:00"
     }
    ],
    "data": "17 dic",
@@ -5446,7 +5416,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
   "z221d5866": "La BBC riporta le critiche di palestinesi e gruppi pacifisti israeliani; Al Jazeera evidenzia il divario tra la promessa di frenare la violenza dei coloni e l'ampliamento degli insediamenti.",
   "zb30f9533": "The Guardian mette in evidenza il parere degli esperti di trasparenza, che parlano di una lacuna normativa sui contributi dei candidati alle proprie campagne.",
   "z3879a255": "Al Jazeera sottolinea che si tratta del primo caso noto di congedo con onore per opposizione alla guerra all'Iran.",
-  "z50264723": "Al Jazeera presenta il piano come parte di un progetto decennale per decentrare il potere da Londra alle regioni.",
   "zf8c3f593": "Le testate sudamericane si concentrano sugli accoppiamenti delle squadre nazionali, dal Santos di Neymar ai club di Cile, Uruguay ed Ecuador.",
   "zd4b22e8c": "Le testate caraibiche evidenziano la vittoria di Skerrit e il calo dei seggi del DLP; il numero di mandati consecutivi varia da fonte a fonte.",
   "zef4683ab": "The Slovak Spectator evidenzia la vittoria della parlamentare di opposizione davanti alla Corte.",
@@ -5501,7 +5470,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
   "zf69da197": "La testata sottolinea che il nuovo presidente proviene dalla guida della federazione dei sindacati di istruzione e scienza.",
   "z29c57615": "Le testate evidenziano l'appello di Macron contro l'antisemitismo e, per la NZZ, la polemica sulla presenza del Rassemblement national.",
   "z34507342": "Le testate guineane e beninesi sottolineano il carattere di amicizia e cooperazione della visita, che segue quella del presidente togolese.",
-  "za37c2450": "Le testate spagnole evidenziano le ipotesi di reato su Buxadé e la reazione di Vox contro la Procura europea.",
   "zaeeb5554": "Le testate internazionali collegano la perquisizione alle trattative di coalizione in corso dopo le elezioni.",
   "zc76128f8": "Le testate evidenziano il rigetto del tentativo marocchino di mettere in discussione l'imparzialità di un arbitro del collegio.",
   "z36987781": "La testata evidenzia che le celebrazioni sono dedicate ai lavoratori meno visibili, dai contadini agli insegnanti delle aree remote.",
@@ -6438,13 +6406,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
    ],
    "pt": []
   },
-  "z50264723": {
-   "n": "Regno Unito",
-   "p": [
-    "United Kingdom"
-   ],
-   "pt": []
-  },
   "zf8c3f593": {
    "n": "Paraguay",
    "p": [
@@ -6815,13 +6776,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
    ],
    "pt": []
   },
-  "za37c2450": {
-   "n": "Madrid",
-   "p": [
-    "Spain"
-   ],
-   "pt": []
-  },
   "zaeeb5554": {
    "n": "Madrid",
    "p": [
@@ -7062,7 +7016,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
   "z221d5866": 2,
   "zb30f9533": 1,
   "z3879a255": 1,
-  "z50264723": 2,
   "zf8c3f593": 1,
   "zd4b22e8c": 1,
   "zef4683ab": 1,
@@ -7117,7 +7070,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
   "zf69da197": 1,
   "z29c57615": 2,
   "z34507342": 1,
-  "za37c2450": 2,
   "zaeeb5554": 3,
   "zc76128f8": 1,
   "z36987781": 1,
