@@ -3,6 +3,30 @@ window.EDIZIONI["2026-12-17-sera"] = {
  "tipo": "sera",
  "news": [
   {
+   "id": "zd9aa2733",
+   "sez": "dibattito",
+   "titolo": "Manovra: raddoppia il bollo sui conti correnti di società, condomìni e fondazioni per finanziare la sanità",
+   "orig": "Il governo raddoppia il bollo sui conti correnti di società, condomìni e fondazioni: da lì i soldi in più per la sanità",
+   "lead": "Secondo Il Fatto Quotidiano, i fondi aggiuntivi per la sanità, circa mezzo miliardo, che il governo Meloni ha inserito all'ultimo nella legge di Bilancio 2027 deriverebbero dal raddoppio del bollo sui conti correnti di società, condomìni e fondazioni. La giornale ricava questa lettura dall'emendamento alla manovra depositato due giorni fa. Il testo riferisce che medici, infermieri e operatori socio-sanitari si aspettavano uno stanziamento maggiore e sarebbero pronti allo sciopero.",
+   "more": [
+    "La legge di Bilancio è il provvedimento con cui lo Stato italiano stabilisce ogni anno entrate e spese, e viene discussa e modificata dal Parlamento tramite emendamenti. Il bollo sui conti correnti è un'imposta che grava sui rapporti bancari. Finanziare la spesa sanitaria con nuove entrate è una delle scelte possibili per ampliare le risorse disponibili."
+   ],
+   "fonti": [
+    {
+     "n": "Il Fatto Quotidiano",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ilfattoquotidiano.it/2026/12/17/bollo-conto-corrente-imprese-condomini-notizie/8606094/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-17T17:47+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:36",
+   "uscita": "sera"
+  },
+  {
    "id": "z2e0a68a4",
    "sez": "economia",
    "titolo": "Pensioni anticipate nel 2027: le opzioni da 61 a 64 anni",
@@ -472,6 +496,60 @@ window.EDIZIONI["2026-12-17-sera"] = {
      "angolo": "",
      "atlas": "United Kingdom",
      "t": "2026-12-17T18:26+00:00"
+    },
+    {
+     "n": "PBS NewsHour",
+     "p": "US",
+     "c": "Arlington",
+     "u": "https://www.pbs.org/newshour/politics/read-trumps-full-statement-on-vetoing-the-2nd-epstein-files-release-bill",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-17T10:59-05:00"
+    },
+    {
+     "n": "CBC News",
+     "p": "XX",
+     "c": "Toronto",
+     "u": "https://www.cbc.ca/news/world/epstein-trump-files-veto-9.7465054?cmp=rss",
+     "angolo": "",
+     "atlas": "Canada",
+     "t": "2026-12-17T04:37-05:00"
+    },
+    {
+     "n": "NZ Herald",
+     "p": "XX",
+     "c": "Auckland",
+     "u": "https://www.nzherald.co.nz/world/trump-vetoes-new-epstein-files-measure-minutes-before-deadline-risking-override/2US6U4LSGJAMXCK42KQXBPJSLY/",
+     "angolo": "",
+     "atlas": "New Zealand",
+     "t": "2026-12-17T06:42+00:00"
+    },
+    {
+     "n": "Hiiraan Online",
+     "p": "XX",
+     "c": "Mogadiscio",
+     "u": "https://www.hiiraan.com/world4/2026/Dec/207022/trump_vetoes_epstein_bill_minutes_before_midnight_deadline.aspx",
+     "angolo": "",
+     "atlas": "Somalia",
+     "t": "2026-12-17T14:03+00:00"
+    },
+    {
+     "n": "Breaking Belize News",
+     "p": "XX",
+     "c": "Belmopan",
+     "u": "https://www.breakingbelizenews.com/2026/12/17/international-news-trump-vetoes-bill-requiring-release-of-additional-jeffrey-epstein-files/",
+     "angolo": "",
+     "atlas": "Belize",
+     "t": "2026-12-17T17:34+00:00"
+    },
+    {
+     "n": "NPR",
+     "p": "US",
+     "c": "Washington",
+     "u": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-17T07:13-05:00"
     }
    ],
    "data": "17 dic",
@@ -738,7 +816,7 @@ window.EDIZIONI["2026-12-17-sera"] = {
   },
   {
    "id": "z2146b497",
-   "sez": "prima",
+   "sez": "mondo",
    "titolo": "«Aura» è eletta parola giovanile dell'anno 2026",
    "orig": "Aura è la parola giovanile del 2026",
    "lead": "Il termine «aura», impiegato tra le nuove generazioni per indicare il fascino personale, il carisma o una presenza magnetica, è stato proclamato parola giovanile dell'anno 2026. Il verdetto è scaturito dalla seconda edizione dell'iniziativa linguistica ideata dal docente Massimo Arcangeli, promossa in stretta collaborazione con l'Accademia della Crusca e con la casa editrice Zanichelli. A decretare il successo del vocabolo, che succede a «chill» premiato nel 2025, è stata una doppia giuria, mentre al secondo e terzo posto si sono classificate rispettivamente le parole «flexare» e «malessere».",
@@ -776,9 +854,7 @@ window.EDIZIONI["2026-12-17-sera"] = {
    ],
    "data": "17 dic",
    "ora": "20:17",
-   "uscita": "sera",
-   "sez_prima": "mondo",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "z2f4307c5",
@@ -836,37 +912,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
      "angolo": "",
      "atlas": "S. Sudan",
      "t": "2026-12-17T14:01+00:00"
-    }
-   ],
-   "data": "17 dic",
-   "ora": "20:17",
-   "uscita": "sera"
-  },
-  {
-   "id": "z80d6c07b",
-   "sez": "mondo",
-   "titolo": "Francia, polemica sulla presenza del Rn all'omaggio per Ginette Kolinka",
-   "orig": "Hommage national à Ginette Kolinka : Le Rassemblement National rattrapé par son passé",
-   "lead": "A Parigi si è svolto l'omaggio nazionale a Ginette Kolinka, una delle ultime sopravvissute ad Auschwitz, tra l'emozione di centinaia di studenti. La cerimonia è stata però segnata dalle tensioni per la presenza del Rassemblement National, contestata duramente dai familiari della donna a causa dell'eredità storica e antisemita del partito.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "France 24",
-     "p": "XX",
-     "c": "Parigi",
-     "u": "https://www.france24.com/fr/%C3%A9missions/politique/20261217-hommage-national-%C3%A0-ginette-kolinka-le-rassemblement-national-rattrap%C3%A9-par-son-pass%C3%A9",
-     "angolo": "",
-     "atlas": "France",
-     "t": "2026-12-17T17:42+00:00"
-    },
-    {
-     "n": "Libération",
-     "p": "XX",
-     "c": "Parigi",
-     "u": "https://www.liberation.fr/societe/education/a-lhommage-a-ginette-kolinka-les-jeunes-ouvrent-la-voie-vers-la-memoire-quand-on-entend-des-temoins-on-devient-temoin-20261217_KY5JU4VYLFD4BLYLLKOFKAYN44/",
-     "angolo": "",
-     "atlas": "France",
-     "t": "2026-12-17T18:32+00:00"
     }
    ],
    "data": "17 dic",
@@ -1308,28 +1353,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
    "uscita": "sera"
   },
   {
-   "id": "zb589f0dd",
-   "sez": "mondo",
-   "titolo": "Cpi, mandati di arresto per due funzionari venezuelani",
-   "orig": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
-   "lead": "La Corte penale internazionale dell'Aia ha emesso mandati di arresto contro due funzionari venezuelani accusati di crimini contro l'umanità. Secondo i giudici internazionali, le autorità di Caracas sarebbero responsabili di atti di tortura e violenze sessuali perpetrati sistematicamente contro gli oppositori politici dell'ex presidente Nicolás Maduro. Lo riferisce Al Jazeera.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "Al Jazeera",
-     "p": "QA",
-     "c": "Doha",
-     "u": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes",
-     "angolo": "",
-     "atlas": "Qatar",
-     "t": "2026-12-17T16:51+00:00"
-    }
-   ],
-   "data": "17 dic",
-   "ora": "20:17",
-   "uscita": "sera"
-  },
-  {
    "id": "ze42926fb",
    "sez": "economia",
    "titolo": "Irlanda, la compagnia aerea Aer Lingus sotto pressione sui costi",
@@ -1559,28 +1582,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
    "uscita": "sera"
   },
   {
-   "id": "z5291f8d4",
-   "sez": "mondo",
-   "titolo": "Spagna, la procura europea perquisisce la sede centrale di Vox a Madrid",
-   "orig": "Ισπανία: Έφοδος εισαγγελέων της ΕΕ στα κεντρικά γραφεία του Vox στη Μαδρίτη",
-   "lead": "La Procura europea ha effettuato una perquisizione nella sede madrilena del partito spagnolo di estrema destra Vox il 17 dicembre, nell'ambito di un'indagine su presunte frodi ai danni del bilancio dell'Unione europea, malversazione e falso documentale. Lo riferisce ERT News.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "ERT News",
-     "p": "XX",
-     "c": "Atene",
-     "u": "https://www.ertnews.gr/eidiseis/diethni/ispania-efodos-eisaggeleon-tis-ee-sta-kentrika-grafeia-tou-vox-sti-madriti/",
-     "angolo": "",
-     "atlas": "Greece",
-     "t": "2026-12-17T18:33+00:00"
-    }
-   ],
-   "data": "17 dic",
-   "ora": "20:17",
-   "uscita": "sera"
-  },
-  {
    "id": "zfeea4b4a",
    "sez": "mondo",
    "titolo": "Giappone promette altri 3,5 miliardi di dollari di aiuti all'Ucraina",
@@ -1618,28 +1619,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
      "angolo": "",
      "atlas": "Macedonia",
      "t": "2026-12-17T19:29+01:00"
-    }
-   ],
-   "data": "17 dic",
-   "ora": "20:17",
-   "uscita": "sera"
-  },
-  {
-   "id": "z9ec723ab",
-   "sez": "mondo",
-   "titolo": "Francia, mobilitati 70mila agenti contro gli appelli social alla rivolta",
-   "orig": "Француските власти мобилизираат 70.000 полицајци и жандармери за в сабота поради повици на социјалните мрежи за бунт",
-   "lead": "Il governo francese schiererà sabato 70.000 tra poliziotti e gendarmi su tutto il territorio nazionale per prevenire incidenti, vietando cortei nei centri cittadini dopo il moltiplicarsi di appelli alla rivolta diffusi sulle piattaforme social online. Lo riferisce MIA.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "MIA (inglese)",
-     "p": "XX",
-     "c": "Skopje",
-     "u": "https://mia.mk/story/%D1%84%D1%80%D0%B0%D0%BD%D1%86%D1%83%D1%81%D0%BA%D0%B8%D1%82%D0%B5-%D0%B2%D0%BB%D0%B0%D1%81%D1%82%D0%B8-%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D0%B8%D0%B7%D0%B8%D1%80%D0%B0%D0%B0%D1%82-70.000-%D0%BF%D0%BE%D0%BB%D0%B8%D1%86%D0%B0%D1%98%D1%86%D0%B8-%D0%B8-%D0%B6%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D0%BC%D0%B5%D1%80%D0%B8-%D0%B2-%D1%81%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D0%BF%D0%BE%D1%80%D0%B0%D0%B4%D0%B8-%D0%BF%D0%BE%D0%B2%D0%B8%D1%86%D0%B8-%D0%BD%D0%B0-%D1%81%D0%BE%D1%86%D0%B8%D1%98%D0%B0%D0%BB%D0%BD%D0%B8-%D0%BC%D1%80%D0%B5%D0%B6%D0%B8-%D0%B7%D0%B0-%D0%B1%D1%83%D0%BD%D1%82",
-     "angolo": "",
-     "atlas": "Macedonia",
-     "t": "2026-12-17T18:28+01:00"
     }
    ],
    "data": "17 dic",
@@ -2036,6 +2015,15 @@ window.EDIZIONI["2026-12-17-sera"] = {
      "angolo": "",
      "atlas": "Italy",
      "t": "2026-12-17T17:17+00:00"
+    },
+    {
+     "n": "Orizzonte Scuola",
+     "p": "IT",
+     "c": "Italia",
+     "u": "https://www.orizzontescuola.it/arriva-in-sicilia-il-reddito-di-restanza-500-euro-al-mese-per-i-giovani-che-scelgono-di-non-partire-ma-i-fondi-bastano-solo-per-166-ragazzi-allanno/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-17T11:24+00:00"
     }
    ],
    "data": "17 dic",
@@ -2147,7 +2135,7 @@ window.EDIZIONI["2026-12-17-sera"] = {
   },
   {
    "id": "z74c4f133",
-   "sez": "prima",
+   "sez": "mondo",
    "titolo": "L'Unione Europea approva il ventiduesimo pacchetto di sanzioni contro la Russia",
    "orig": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
    "lead": "L'Unione Europea ha ufficializzato il ventiduesimo pacchetto di sanzioni contro la Russia in occasione della visita a Bruxelles del presidente ucraino Volodymyr Zelenskyy. Il nuovo quadro sanzionatorio include il divieto per gli atleti russi di prendere parte a manifestazioni sportive sul territorio dell'Unione e dispone misure restrittive nei confronti di ulteriori centoquindici tra individui ed entità giuridiche. Attraverso i propri canali telematici, il leader di Kiev ha espresso soddisfazione per l'esito dei colloqui mattutini con i vertici comunitari, accogliendo con favore la decisione di aprire i rimanenti gruppi negoziali per l'adesione ucraina. Lo riferisce The Guardian.",
@@ -2185,9 +2173,7 @@ window.EDIZIONI["2026-12-17-sera"] = {
    ],
    "data": "17 dic",
    "ora": "20:08",
-   "uscita": "sera",
-   "sez_prima": "mondo",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "zaf8a3385",
@@ -3367,30 +3353,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
      "angolo": "",
      "atlas": "United Kingdom",
      "t": "2026-12-17T18:31+00:00"
-    }
-   ],
-   "data": "17 dic",
-   "ora": "20:08",
-   "uscita": "sera"
-  },
-  {
-   "id": "z6e3f7060",
-   "sez": "cultura",
-   "titolo": "Ucraina: un raid russo distrugge tre navi da guerra del XVIII secolo nel museo di Zaporižžja",
-   "orig": "A Russian strike on a museum in Ukraine destroyed three unique 18th-century warships — among the country’s most valuable historical artifacts",
-   "lead": "Un attacco compiuto con droni dalle forze militari russe nella regione di Zaporižžja ha distrutto tre imbarcazioni militari risalenti all'inizio del XVIII secolo, custodite all'interno di un'area museale. I relitti, recuperati nel corso degli ultimi trent'anni dai fondali del fiume Dnepr, erano considerati dagli storici tra i reperti marittimi più preziosi del patrimonio archeologico ucraino. Lo riferisce Meduza.",
-   "more": [
-    "Durante le guerre del Settecento lungo il bacino del Dnepr vennero impiegate flottiglie di barche armate per il controllo fluviale e la difesa dei territori contesi tra imperi. Il recupero subacqueo e il restauro di questi manufatti in legno avevano permesso agli esperti di comprendere le antiche tecniche di cantieristica navale militare dell'Europa orientale."
-   ],
-   "fonti": [
-    {
-     "n": "Meduza",
-     "p": "XX",
-     "c": "Riga (in esilio)",
-     "u": "https://meduza.io/en/feature/2026/12/17/a-russian-strike-on-a-museum-in-ukraine-destroyed-three-unique-18th-century-warships-among-the-country-s-most-valuable-historical-artifacts",
-     "angolo": "",
-     "atlas": "Russia",
-     "t": "2026-12-17T19:37+03:00"
     }
    ],
    "data": "17 dic",
@@ -4880,7 +4842,7 @@ window.EDIZIONI["2026-12-17-sera"] = {
   },
   {
    "id": "z221d5866",
-   "sez": "mondo",
+   "sez": "prima",
    "titolo": "Israele, il nuovo governo avanza su 3.000 case nelle colonie",
    "orig": "Israel's new government condemned for advancing plans for 3,000 settler homes",
    "lead": "Il nuovo governo israeliano ha fatto avanzare i piani per circa 3.000 abitazioni destinate ai coloni, suscitando condanne. Palestinesi e gruppi pacifisti israeliani criticano in particolare il nuovo ministro della Difesa, che sostiene che l'esecutivo è impegnato a rafforzare gli insediamenti. Al Jazeera ricorda che il nuovo primo ministro, Eisenkot, aveva promesso di frenare la violenza dei coloni, ma il suo governo sta ampliando insediamenti che la testata definisce illegali. Le unità approvate si trovano in Cisgiordania. Secondo la testata del Qatar, cambiano i volti ma la politica resta la stessa.",
@@ -4909,7 +4871,9 @@ window.EDIZIONI["2026-12-17-sera"] = {
    ],
    "data": "17 dic",
    "ora": "17:04",
-   "uscita": "17"
+   "uscita": "17",
+   "sez_prima": "mondo",
+   "riempimento": true
   },
   {
    "id": "zb30f9533",
@@ -5180,6 +5144,15 @@ window.EDIZIONI["2026-12-17-sera"] = {
      "angolo": "",
      "atlas": "Bolivia",
      "t": "2026-12-17T10:36-04:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-17T16:51+00:00"
     }
    ],
    "data": "17 dic",
@@ -5984,6 +5957,15 @@ window.EDIZIONI["2026-12-17-sera"] = {
      "angolo": "",
      "atlas": "France",
      "t": "2026-12-17T15:28+00:00"
+    },
+    {
+     "n": "MIA (inglese)",
+     "p": "XX",
+     "c": "Skopje",
+     "u": "https://mia.mk/story/%D1%84%D1%80%D0%B0%D0%BD%D1%86%D1%83%D1%81%D0%BA%D0%B8%D1%82%D0%B5-%D0%B2%D0%BB%D0%B0%D1%81%D1%82%D0%B8-%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D0%B8%D0%B7%D0%B8%D1%80%D0%B0%D0%B0%D1%82-70.000-%D0%BF%D0%BE%D0%BB%D0%B8%D1%86%D0%B0%D1%98%D1%86%D0%B8-%D0%B8-%D0%B6%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D0%BC%D0%B5%D1%80%D0%B8-%D0%B2-%D1%81%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D0%BF%D0%BE%D1%80%D0%B0%D0%B4%D0%B8-%D0%BF%D0%BE%D0%B2%D0%B8%D1%86%D0%B8-%D0%BD%D0%B0-%D1%81%D0%BE%D1%86%D0%B8%D1%98%D0%B0%D0%BB%D0%BD%D0%B8-%D0%BC%D1%80%D0%B5%D0%B6%D0%B8-%D0%B7%D0%B0-%D0%B1%D1%83%D0%BD%D1%82",
+     "angolo": "",
+     "atlas": "Macedonia",
+     "t": "2026-12-17T18:28+01:00"
     }
    ],
    "data": "17 dic",
@@ -6406,7 +6388,7 @@ window.EDIZIONI["2026-12-17-sera"] = {
   },
   {
    "id": "z3e15aaa6",
-   "sez": "economia",
+   "sez": "prima",
    "titolo": "India e Ue firmano la «madre di tutti gli accordi» commerciali",
    "orig": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
    "lead": "India e Unione europea hanno firmato un accordo commerciale definito «la madre di tutti gli accordi», che apre i mercati e ridisegna i rapporti tra le due parti mentre le guerre di dazi di Trump cambiano il commercio globale. Secondo la BBC l'intesa è di portata storica. Al Jazeera riporta che alcuni analisti commerciali restano scettici sulla sua capacità di rafforzare in modo significativo i legami tra Ue e India e si chiede se risolverà tutte le tensioni. Le fonti consultate non indicano i dettagli dei contenuti dell'accordo.",
@@ -6435,7 +6417,9 @@ window.EDIZIONI["2026-12-17-sera"] = {
    ],
    "data": "17 dic",
    "ora": "17:04",
-   "uscita": "17"
+   "uscita": "17",
+   "sez_prima": "economia",
+   "riempimento": true
   },
   {
    "id": "ze9e050e0",
@@ -6792,6 +6776,24 @@ window.EDIZIONI["2026-12-17-sera"] = {
      "angolo": "",
      "atlas": "Germany",
      "t": "2026-12-17T12:04+00:00"
+    },
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/%C3%A9missions/politique/20261217-hommage-national-%C3%A0-ginette-kolinka-le-rassemblement-national-rattrap%C3%A9-par-son-pass%C3%A9",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-17T17:42+00:00"
+    },
+    {
+     "n": "Libération",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.liberation.fr/societe/education/a-lhommage-a-ginette-kolinka-les-jeunes-ouvrent-la-voie-vers-la-memoire-quand-on-entend-des-temoins-on-devient-temoin-20261217_KY5JU4VYLFD4BLYLLKOFKAYN44/",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-17T18:32+00:00"
     }
    ],
    "data": "17 dic",
@@ -6955,6 +6957,15 @@ window.EDIZIONI["2026-12-17-sera"] = {
      "angolo": "",
      "atlas": "Bolivia",
      "t": "2026-12-17T15:40+00:00"
+    },
+    {
+     "n": "ERT News",
+     "p": "XX",
+     "c": "Atene",
+     "u": "https://www.ertnews.gr/eidiseis/diethni/ispania-efodos-eisaggeleon-tis-ee-sta-kentrika-grafeia-tou-vox-sti-madriti/",
+     "angolo": "",
+     "atlas": "Greece",
+     "t": "2026-12-17T18:33+00:00"
     }
    ],
    "data": "17 dic",
@@ -7171,7 +7182,7 @@ window.EDIZIONI["2026-12-17-sera"] = {
   },
   {
    "id": "z53639f47",
-   "sez": "mondo",
+   "sez": "prima",
    "titolo": "Burnham presenta un piano decennale per rilanciare la Gran Bretagna",
    "orig": "Burnham unveils 10-year plan to reset Britain with AI and political reform",
    "lead": "Il primo ministro britannico Andy Burnham ha presentato un piano decennale per «rimettere in moto» il Paese con intelligenza artificiale e riforma politica. Secondo CNA, i servizi essenziali hanno bisogno di un «controllo pubblico più forte» per diventare più accessibili e responsabili. Euronews sottolinea che il piano respinge lo status quo post-Brexit e prevede di indicare, prima delle prossime elezioni generali, il modello preferito per legami più stretti con l'Ue, oltre a riforme dello Stato. Il Daily Tribune cita riforma dei servizi pubblici, case a prezzi accessibili e integrazione dell'intelligenza artificiale.",
@@ -7880,6 +7891,15 @@ window.EDIZIONI["2026-12-17-sera"] = {
      "angolo": "",
      "atlas": "United Kingdom",
      "t": "2026-12-17T07:00+00:00"
+    },
+    {
+     "n": "Meduza",
+     "p": "XX",
+     "c": "Riga (in esilio)",
+     "u": "https://meduza.io/en/feature/2026/12/17/a-russian-strike-on-a-museum-in-ukraine-destroyed-three-unique-18th-century-warships-among-the-country-s-most-valuable-historical-artifacts",
+     "angolo": "",
+     "atlas": "Russia",
+     "t": "2026-12-17T19:37+03:00"
     }
    ],
    "data": "17 dic",
@@ -9060,31 +9080,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
    "uscita": "13"
   },
   {
-   "id": "z7fb613ac",
-   "sez": "adolescenti",
-   "titolo": "In Sicilia arriva il «reddito di restanza»: 500 euro al mese per i giovani che restano",
-   "orig": "Arriva in Sicilia il “Reddito di restanza”: 500 euro al mese per i giovani che scelgono di non partire, ma i fondi bastano solo per 166 ragazzi all’anno",
-   "lead": "In Sicilia arriva il «reddito di restanza»: 500 euro al mese per dodici mesi, con l'obiettivo di provare a trattenere i molti giovani siciliani diretti verso il Nord Italia o l'estero. Secondo Orizzonte Scuola, i fondi stanziati bastano però soltanto per 166 ragazzi all'anno, un numero molto contenuto rispetto a chi lascia l'isola. Le informazioni disponibili non indicano i requisiti per accedere al contributo né le modalità di richiesta. Lo riferisce Orizzonte Scuola.",
-   "more": [
-    "Il termine «restanza» indica la scelta di restare nei territori d'origine, spesso aree interne o del Sud colpite dallo spopolamento. Il fenomeno dei giovani che emigrano per studio o lavoro è da anni un tema in Italia, soprattutto per le regioni meridionali."
-   ],
-   "fonti": [
-    {
-     "n": "Orizzonte Scuola",
-     "p": "IT",
-     "c": "Italia",
-     "u": "https://www.orizzontescuola.it/arriva-in-sicilia-il-reddito-di-restanza-500-euro-al-mese-per-i-giovani-che-scelgono-di-non-partire-ma-i-fondi-bastano-solo-per-166-ragazzi-allanno/",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-17T11:24+00:00"
-    }
-   ],
-   "data": "17 dic",
-   "ora": "12:35",
-   "uscita": "13",
-   "sub": "scuola"
-  },
-  {
    "id": "z0604c992",
    "sez": "economia",
    "titolo": "Come l'Iran usa miliardi in oro per aggirare le sanzioni americane",
@@ -10195,7 +10190,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
   "z0b79467e": "Dezeen riporta il giudizio di esperti secondo cui l'IA agentica potrebbe essere «completamente trasformativa» per il settore.",
   "zc2439660": "Science News Explores presenta il tema come un esperimento pratico da fare provando materiali diversi.",
   "z31bdbbb2": "La Repubblica riporta l'attribuzione di Crosetto dei ritardi alle burocrazie e la conferma del ritiro di 25mila militari statunitensi.",
-  "z7fb613ac": "Orizzonte Scuola evidenzia il divario tra l'obiettivo del contributo e i fondi, sufficienti solo per 166 giovani l'anno.",
   "z0604c992": "Il New York Times si concentra sul ruolo dell'oro nell'evasione delle sanzioni; Tehran Times riporta la tesi di Araghchi secondo cui le pressioni economiche falliranno.",
   "zd9d33899": "La Repubblica presenta la proposta di Avs come tentativo di mediazione e segnala i dubbi dei Cinque Stelle sui sistemi difensivi.",
   "z0ea8409b": "Il Messaggero riporta le parole del prefetto sulla domanda di droga a Roma e sulla richiesta di pene più severe per gli spacciatori.",
@@ -10352,7 +10346,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
   "zf9376a2c": "La testata evidenzia le denunce dell'opposizione parlamentare sui ritardi nell'esame della legge finanziaria.",
   "zd58ca143": "I media evidenziano lo scontro burocratico della federazione belga e le novità istituzionali per i tornei iridati.",
   "zee2bd2ad": "L'emittente britannica sottolinea la guarigione del comico e la vicinanza dimostrata all'interno della comunità artistica.",
-  "z6e3f7060": "La testata pone l'accento sulla grave perdita culturale provocata dal bombardamento contro i beni storici museali.",
   "zccaee637": "Il magazine di musica specializzato illustra il valore filologico ed estetico del recupero degli archivi storici musicali.",
   "za8cf1ae2": "La pubblicazione scientifica sottolinea la ridotta distanza tra i due mostri celesti risalenti alle prime epoche del cosmo.",
   "za0d880c5": "L'emittente francese evidenzia la concomitanza tra l'anniversario della rivolta e le proteste contro il presidente Saïed.",
@@ -10437,7 +10430,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
   "z2146b497": "Le fonti evidenziano la vittoria di «aura» e il podio completato da verbi e sostantivi iconici del linguaggio giovanile come «flexare» e «malessere».",
   "z2f4307c5": "L'attenzione dei media locali è focalizzata sull'inclusività e la sostenibilità economica delle prossime scadenze elettorali.",
   "z5ce4f2e8": "La stampa sud-sudanese documenta le continue contese interne alle forze di opposizione e le controversie istituzionali.",
-  "z80d6c07b": "I media transalpini mettono in risalto l'attrito politico tra la memoria dell'Olocausto e il passato del movimento lepenista.",
   "z27ef0360": "Le analisi tedesche si concentrano sull'impatto del nuovo duo di comando sulla stabilità del governo di coalizione.",
   "z2a8bab80": "Le testate portoghesi ricordano all'unisono l'eredità professionale e l'autorevolezza della decana del giornalismo televisivo.",
   "z0d1ca310": "La stampa pone l'accento sulla fermezza dell'Unione Europea nel perseguire le violazioni del diritto internazionale.",
@@ -10450,7 +10442,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
   "z80cf107a": "L'analisi evidenzia un mutamento sociologico e statistico inedito nella storia contemporanea degli Stati Uniti.",
   "z2655270d": "La testata tedesca esamina i vincoli costituzionali e amministrativi posti a tutela dell'assetto federale.",
   "ze95e4edb": "L'emittente tedesca ripercorre la vicenda giudiziaria legata al fallimentare e contestato pedaggio per gli automobilisti esteri.",
-  "zb589f0dd": "Il canale arabo evidenzia la determinazione della giustizia internazionale nel perseguire i reati attribuiti al regime venezuelano.",
   "ze42926fb": "L'emittente pubblica irlandese approfondisce il divario tra bilanci apparentemente positivi e le reali criticità strutturali del vettore.",
   "z216da5b4": "L'approfondimento statunitense si focalizza sull'impatto umanitario della stretta migratoria sui residenti di lungo corso.",
   "z56089ee4": "L'agenzia sudcoreana valorizza l'espansione economica strategica di Seul nei mercati chiave dell'America Latina.",
@@ -10461,10 +10452,8 @@ window.EDIZIONI["2026-12-17-sera"] = {
   "z9413219c": "La radio pubblica neozelandese punta sui timori dei contribuenti circa le spese del contenzioso.",
   "zf0160367": "La testata neozelandese analizza il disorientamento delle famiglie coinvolte dalla chiusura giudiziaria.",
   "zd6817569": "L'emittente pubblica ellenica riporta con neutralità le variazioni registrate dai principali partiti.",
-  "z5291f8d4": "L'organo greco riporta i risvolti giudiziari dell'indagine sui fondi europei legati a Vox.",
   "zfeea4b4a": "L'agenzia macedone sottolinea l'impegno finanziario nipponico canalizzato tramite istituzioni multilaterali.",
   "z1e55e1ad": "L'agenzia macedone descrive le tensioni di piazza scaturite dal fermo del politico kosovaro.",
-  "z9ec723ab": "La testata macedone pone l'accento sull'imponente dispositivo di sicurezza varato da Parigi.",
   "z34ab4b1e": "Il media armeno segue i lavori istituzionali incentrati sul confronto interno al clero.",
   "z96347508": "La testata armena evidenzia la sconfitta elettorale locale subita dal partito del premier.",
   "z3bf1b17b": "Il canale informativo vaticano si focalizza sul messaggio pastorale di riconciliazione del Pontefice.",
@@ -10482,7 +10471,8 @@ window.EDIZIONI["2026-12-17-sera"] = {
   "z1f77f812": "La testata evidenzia l'allarme dei difensori dei diritti civili contro l'uso delle norme informatiche per reprimere l'informazione.",
   "z2b952fb0": "La testata nigeriana mette a fuoco le criticità strutturali del Paese nel garantire i diritti civili e politici.",
   "z7348efcd": "Il giornale online si concentra sui retroscena e sulle tensioni interne al Partito Democratico nei colloqui con i Cinque Stelle.",
-  "z0512ed38": "La testata analizza la discrepanza tra gli obiettivi del provvedimento regionale e i fondi effettivamente messi a disposizione."
+  "z0512ed38": "La testata analizza la discrepanza tra gli obiettivi del provvedimento regionale e i fondi effettivamente messi a disposizione.",
+  "zd9aa2733": "Il Fatto Quotidiano evidenzia da dove provengono i fondi per la sanità e il malcontento di medici, infermieri e oss, che si aspettavano di più."
  },
  "contesti": {
   "z4e21d6b0": "Eisenkot, ex generale, è entrato in carica circa una settimana fa guidando una coalizione fragile, composta da forze di sinistra e di destra, che è riuscita a rimuovere dal potere Benjamin Netanyahu, al governo da lungo tempo. Dopo l'insediamento, il suo ufficio ha annunciato il primo incontro con Trump, fissato per martedì in Florida. In vista del vertice, a Gerusalemme si è svolto un colloquio con Huckabee.",
@@ -10503,7 +10493,10 @@ window.EDIZIONI["2026-12-17-sera"] = {
   "zc621875b": "Nelle settimane scorse la definizione del futuro assetto di vertice della Banca Centrale Europea ha aperto un vivace dibattito internazionale sulle nomine istituzionali e sull'equilibrio di genere. Con l'avvicinarsi della conclusione del mandato di Christine Lagarde e l'annuncio del suo passaggio a un nuovo ruolo collegato al forum di Davos, le analisi interne hanno evidenziato la progressiva riduzione della presenza femminile negli organi direttivi, sollevando perplessità sulla reale parità ai vertici comunitari.",
   "zdbdab73e": "Nelle ultime settimane i funzionari diplomatici hanno intensificato gli incontri negli Emirati Arabi Uniti per definire la governance provvisoria di Gaza. Il ministro degli Esteri israeliano Yair Lapid ha manifestato sostegno alle trattative, mentre a Tel Aviv il cambio di guida politica ha riaperto i canali di dialogo con i mediatori egiziani e statunitensi.",
   "z59d28666": "Pochi giorni prima della prevista pubblicazione dei nuovi atti su Jeffrey Epstein, Donald Trump aveva posto il veto formale sulla proposta di legge approvata a livello bipartisan. La mossa aveva suscitato forti proteste nell'opinione pubblica e l'immediata reazione parlamentare per forzare l'entrata in vigore del provvedimento.",
-  "z2146b497": "L'iniziativa sulla parola giovanile dell'anno, promossa dal linguista Massimo Arcangeli insieme all'Accademia della Crusca e alla casa editrice Zanichelli, è giunta alla sua seconda edizione dopo il successo di «chill». Nelle scorse settimane il comitato ha raccolto e monitorato i termini più diffusi tra i ragazzi, aprendo le selezioni a una doppia giuria che ha infine premiato «aura», vocabolo di tendenza sui social, preferendolo a «flexare» e «malessere»."
+  "z2146b497": "L'iniziativa sulla parola giovanile dell'anno, promossa dal linguista Massimo Arcangeli insieme all'Accademia della Crusca e alla casa editrice Zanichelli, è giunta alla sua seconda edizione dopo il successo di «chill». Nelle scorse settimane il comitato ha raccolto e monitorato i termini più diffusi tra i ragazzi, aprendo le selezioni a una doppia giuria che ha infine premiato «aura», vocabolo di tendenza sui social, preferendolo a «flexare» e «malessere».",
+  "z221d5866": "Il nuovo governo israeliano, guidato secondo le fonti dal primo ministro Eisenkot, ha fatto avanzare i piani per circa 3.000 abitazioni per coloni in Cisgiordania. Eisenkot aveva promesso di frenare la violenza dei coloni, ma il nuovo ministro della Difesa sostiene che l'esecutivo è impegnato a rafforzare gli insediamenti. Palestinesi e gruppi pacifisti israeliani criticano la decisione.",
+  "z3e15aaa6": "Dopo anni di trattative, avviate nel 2007 e rilanciate nel 2022, India e Unione europea hanno firmato l'accordo commerciale. L'intesa arriva mentre i dazi voluti da Trump cambiano il commercio globale. La BBC la definisce di portata storica, mentre alcuni analisti, secondo Al Jazeera, dubitano che rafforzi in modo significativo i legami tra le due parti.",
+  "z53639f47": "Il primo ministro britannico Andy Burnham ha presentato un piano decennale per «rimettere in moto» il Paese puntando su intelligenza artificiale e riforma politica. Secondo Euronews, il piano respinge lo status quo post-Brexit e prevede di indicare, prima delle prossime elezioni generali, il modello preferito per legami più stretti con l'Ue, oltre a riforme dello Stato."
  },
  "cronologie": {
   "z4e21d6b0": [
@@ -10730,6 +10723,52 @@ window.EDIZIONI["2026-12-17-sera"] = {
    [
     "Nei giorni scorsi",
     "Votazione della doppia giuria e proclamazione ufficiale di «aura»"
+   ]
+  ],
+  "z221d5866": [
+   [
+    "Nelle scorse settimane",
+    "Si insedia il nuovo governo israeliano guidato da Eisenkot"
+   ],
+   [
+    "In precedenza",
+    "Eisenkot promette di frenare la violenza dei coloni"
+   ],
+   [
+    "Ultimi giorni",
+    "Avanzano i piani per circa 3.000 case nelle colonie in Cisgiordania, tra le condanne di palestinesi e gruppi pacifisti"
+   ]
+  ],
+  "z3e15aaa6": [
+   [
+    "2007",
+    "Iniziano i negoziati per un accordo di libero scambio tra India e Ue"
+   ],
+   [
+    "2022",
+    "I negoziati vengono rilanciati dopo anni di stallo"
+   ],
+   [
+    "27 gennaio 2026",
+    "Ue e India annunciano la conclusione dei negoziati"
+   ],
+   [
+    "Ultimi giorni",
+    "Firma dell'accordo, definito «la madre di tutti gli accordi»"
+   ]
+  ],
+  "z53639f47": [
+   [
+    "Nei mesi scorsi",
+    "Burnham assume la guida del governo britannico"
+   ],
+   [
+    "Ultimi giorni",
+    "Presentato il piano decennale su servizi pubblici, case a prezzi accessibili e intelligenza artificiale"
+   ],
+   [
+    "Prima delle prossime elezioni generali",
+    "Previsto l'annuncio del modello preferito per i rapporti con l'Ue"
    ]
   ]
  },
@@ -11025,6 +11064,58 @@ window.EDIZIONI["2026-12-17-sera"] = {
     }
    ],
    "divergono": "Le testate concordano sulla classifica di vertice, ma differiscono nell'ampiezza e nei dettagli del resoconto. Orizzonte Scuola è l'unica a riportare l'intera graduatoria dei termini finalisti con i rispettivi voti e a citare la precedente candidatura con Paolo D'Achille. Il Sole 24 Ore è invece la sola a inserire un fatto di cronaca estera, il video del poliziotto francese, per esemplificare l'uso concreto dell'espressione. ANSA offre una trattazione essenziale dei significati senza menzionare l'episodio virale né i vocaboli oltre il podio."
+  },
+  "zaeeb5554": {
+   "voci": [
+    {
+     "n": "El País",
+     "c": "Madrid",
+     "p": "XX",
+     "t": "Giudizio parziale: solo titoli e occhielli. Racconta l'invio della Polizia nella sede di Vox su richiesta della Procura europea per il presunto uso irregolare di fondi Ue da parte di Jorge Buxadé. Riporta la reazione di Vox, che parla di «massima sorpresa» e accusa la procura «di Sánchez»; un terzo pezzo profila Buxadé.",
+     "b": "t"
+    },
+    {
+     "n": "El Mundo",
+     "c": "Madrid",
+     "p": "XX",
+     "t": "Articolo informativo e dettagliato: la Udef perquisisce la sede di Vox su mandato della Procura europea per presunto fraude al bilancio Ue, appropriazione indebita e falso. Cita fonti vicine all'indagine, l'autorizzazione del giudice Ismael Moreno e la richiesta di revoca dell'immunità. Dà ampio spazio alle repliche di Vox, che parla di «manovra» del governo.",
+     "b": "a"
+    },
+    {
+     "n": "ERT News",
+     "c": "Atene",
+     "p": "XX",
+     "t": "La voce della Grecia: riporta il comunicato della Procura europea (possibile frode, appropriazione indebita, falso) e la richiesta di revoca dell'immunità di Buxadé. Presenta Buxadé come figura di spicco di Vox. Cita Vox, che definisce l'inchiesta una «persecuzione» dell'ultimo momento del governo Sánchez.",
+     "b": "a"
+    }
+   ],
+   "divergono": "El Mundo attribuisce le informazioni sulle ipotesi di reato a fonti vicine all'indagine, mentre ERT News le riferisce a un comunicato della Procura europea. Solo El Mundo cita il giudice Ismael Moreno, l'accesso alle email e il possibile passaggio della competenza al Tribunale Supremo. ERT News aggiunge il profilo di Buxadé e la data del 17/12. El País (giudizio parziale) accosta al fatto un profilo di Buxadé e il titolo sulla «procura di Sánchez»."
+  },
+  "z0f62d6a2": {
+   "voci": [
+    {
+     "n": "BBC News",
+     "c": "Londra",
+     "p": "UK",
+     "t": "Racconta la multa da 1,91 miliardi a TikTok per «funzionalità che creano dipendenza», citando la commissaria Virkkunen («slot machine») e la replica di TikTok, che farà ricorso. Aggiunge i commenti dell'esperto Matt Navarra e della ong 5Rights Foundation e il termine di maggio 2027 per il piano.",
+     "b": "a"
+    },
+    {
+     "n": "Rai News",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Giudizio parziale: solo titolo e occhiello. Parla di «maximulta» da 1,9 miliardi a TikTok dall'Ue; sotto accusa lo scroll infinito, che secondo la Commissione porta a un uso compulsivo.",
+     "b": "t"
+    },
+    {
+     "n": "ANSA",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Articolo ricco di dati: multa «storica» da 1,91 miliardi, la più alta sotto il Dsa, con il paragone della slot machine. Cita Virkkunen, il portavoce Regnier, dati su uso dei minori (500 video al giorno, 15%, 29%) e la replica di TikTok. Allarga a Meta, ai prossimi atti Ue e alla sanzione fino al 12% del fatturato.",
+     "b": "a"
+    }
+   ],
+   "divergono": "Le testate concordano su cifra, motivi e ricorso di TikTok, ma scelgono quadri diversi. BBC News dà spazio a esperti e a una ong, e sottolinea che il design riguarda anche gli adulti. ANSA inserisce la multa in un contesto più ampio (monito ad altre piattaforme, Meta, nuove norme Ue) e fornisce dati sui minori assenti in BBC News. Solo ANSA indica il tetto del 12% del fatturato in caso di recidiva. Il testo di Rai News non è leggibile, quindi il confronto lo esclude."
   }
  },
  "luoghi": {
@@ -11289,13 +11380,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
   },
   "z31bdbbb2": {
    "n": "Roma",
-   "p": [
-    "Italy"
-   ],
-   "pt": []
-  },
-  "z7fb613ac": {
-   "n": "Sicilia",
    "p": [
     "Italy"
    ],
@@ -12403,13 +12487,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
    ],
    "pt": []
   },
-  "z6e3f7060": {
-   "n": "Zaporižžja",
-   "p": [
-    "Ukraine"
-   ],
-   "pt": []
-  },
   "zccaee637": {
    "n": "Londra",
    "p": [
@@ -13001,13 +13078,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
    ],
    "pt": []
   },
-  "z80d6c07b": {
-   "n": "Parigi",
-   "p": [
-    "France"
-   ],
-   "pt": []
-  },
   "z27ef0360": {
    "n": "Berlino",
    "p": [
@@ -13093,14 +13163,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
    ],
    "pt": []
   },
-  "zb589f0dd": {
-   "n": "L'Aia",
-   "p": [
-    "Netherlands",
-    "Venezuela"
-   ],
-   "pt": []
-  },
   "ze42926fb": {
    "n": "Dublino",
    "p": [
@@ -13175,13 +13237,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
    ],
    "pt": []
   },
-  "z5291f8d4": {
-   "n": "Madrid",
-   "p": [
-    "Spain"
-   ],
-   "pt": []
-  },
   "zfeea4b4a": {
    "n": "Tokyo",
    "p": [
@@ -13193,13 +13248,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
    "n": "Pristina",
    "p": [
     "Kosovo"
-   ],
-   "pt": []
-  },
-  "z9ec723ab": {
-   "n": "Parigi",
-   "p": [
-    "France"
    ],
    "pt": []
   },
@@ -13326,13 +13374,20 @@ window.EDIZIONI["2026-12-17-sera"] = {
     "Italy"
    ],
    "pt": []
+  },
+  "zd9aa2733": {
+   "n": "Roma",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
   }
  },
  "rilievo": {
   "z04337f83": 2,
   "z1c93dbae": 2,
   "z8c1f1918": 2,
-  "zca428dba": 1,
+  "zca428dba": 2,
   "z30af898d": 1,
   "zcafc6c14": 1,
   "z4e21d6b0": 2,
@@ -13368,7 +13423,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
   "z0b79467e": 1,
   "zc2439660": 1,
   "z31bdbbb2": 2,
-  "z7fb613ac": 1,
   "z0604c992": 2,
   "zd9d33899": 1,
   "z0ea8409b": 1,
@@ -13525,7 +13579,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
   "zf9376a2c": 1,
   "zd58ca143": 1,
   "zee2bd2ad": 1,
-  "z6e3f7060": 1,
   "zccaee637": 1,
   "za8cf1ae2": 1,
   "za0d880c5": 2,
@@ -13610,7 +13663,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
   "z2146b497": 2,
   "z2f4307c5": 1,
   "z5ce4f2e8": 1,
-  "z80d6c07b": 1,
   "z27ef0360": 1,
   "z2a8bab80": 1,
   "z0d1ca310": 1,
@@ -13623,7 +13675,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
   "z80cf107a": 1,
   "z2655270d": 1,
   "ze95e4edb": 1,
-  "zb589f0dd": 1,
   "ze42926fb": 1,
   "z216da5b4": 1,
   "z56089ee4": 1,
@@ -13634,10 +13685,8 @@ window.EDIZIONI["2026-12-17-sera"] = {
   "z9413219c": 1,
   "zf0160367": 1,
   "zd6817569": 1,
-  "z5291f8d4": 1,
   "zfeea4b4a": 1,
   "z1e55e1ad": 1,
-  "z9ec723ab": 1,
   "z34ab4b1e": 1,
   "z96347508": 1,
   "z3bf1b17b": 1,
@@ -13655,7 +13704,8 @@ window.EDIZIONI["2026-12-17-sera"] = {
   "z1f77f812": 1,
   "z2b952fb0": 1,
   "z7348efcd": 1,
-  "z0512ed38": 1
+  "z0512ed38": 2,
+  "zd9aa2733": 2
  },
  "video": {},
  "pillole": []
