@@ -1,1 +1,1 @@
-window.COLLEGAMENTI = Object.assign(window.COLLEGAMENTI||{}, {});
+window.COLLEGAMENTI = Object.assign(window.COLLEGAMENTI||{}, {"z22d78a38":[["2026-12-08-sera","z2e4bebd3","8 dic","Sindrome di Ehlers-Danlos: la federazione si oppone alla riclassificazione"]],"z62cd13cf":[["2026-12-16-sera","ze5607e7e","16 dic","PSG contro Mamelodi Sundowns nella finale della Coppa Intercontinentale"]]});
