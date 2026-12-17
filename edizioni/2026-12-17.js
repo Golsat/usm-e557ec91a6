@@ -70,7 +70,7 @@ window.EDIZIONI["2026-12-17"] = {
   },
   {
    "id": "z21c77f36",
-   "sez": "economia",
+   "sez": "tech",
    "titolo": "Microsoft e Amazon aderiscono al patto sull'IA di Trump",
    "orig": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
    "lead": "Microsoft e Amazon hanno aderito al patto sull'intelligenza artificiale promosso da Donald Trump. Il presidente di Microsoft, Brad Smith, ha dichiarato alla BBC che il settore tecnologico sta facendo fatica a fronteggiare gli attacchi informatici. Lo riferisce BBC News.",
