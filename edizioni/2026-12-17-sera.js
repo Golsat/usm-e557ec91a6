@@ -3,6 +3,2074 @@ window.EDIZIONI["2026-12-17-sera"] = {
  "tipo": "sera",
  "news": [
   {
+   "id": "z2e0a68a4",
+   "sez": "economia",
+   "titolo": "Pensioni anticipate nel 2027: le opzioni da 61 a 64 anni",
+   "orig": "Pensioni anticipate 2027, quale conviene? Da 61 fino a 64 anni, tutte le vie per lasciare il lavoro prima (e i requisiti)",
+   "lead": "In vista del 2027 si delineano i requisiti e i percorsi per accedere al pensionamento anticipato in Italia, con opzioni di uscita che spaziano tra i sessantuno e i sessantaquattro anni di età. Tra le misure allo studio e al centro del confronto previdenziale spicca la cosiddetta Quota 64, che prevede uno scivolo medio verso la pensione pari a due anni e mezzo, risultando potenzialmente più vantaggiosa rispetto al precedente meccanismo di Quota 103 per chi intende lasciare il lavoro in anticipo. Lo riferisce Il Messaggero – Economia.",
+   "more": [
+    "Il sistema previdenziale italiano prevede una soglia standard per la pensione di vecchiaia fissata a sessantasette anni, affiancata da varie deroghe di flessibilità. Strumenti come le quote puntano a modulare l'uscita anticipata combinando età anagrafica e contributi, per alleggerire i costi per le casse statali incentivando al contempo il ricambio generazionale nei luoghi di lavoro."
+   ],
+   "fonti": [
+    {
+     "n": "Il Messaggero – Economia",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ilmessaggero.it/economia/schede/pensioni_anticipate_quale_conviene_quota_64_requisiti-9955852.html",
+     "angolo": "",
+     "atlas": "Italy"
+    }
+   ],
+   "data": "",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "zc09fa7d5",
+   "sez": "economia",
+   "titolo": "Mercati azionari: verso il 2027 si ampliano le opportunità di investimento",
+   "orig": "Azioni per il 2027: si amplia il ventaglio delle opportunità",
+   "lead": "I mercati finanziari internazionali si stanno orientando verso il 2027 con prospettive di investimento in graduale allargamento, dopo una fase caratterizzata da performance fortemente sbilanciate. Fino a oggi i guadagni delle borse mondiali sono rimasti concentrati principalmente all'interno di una cerchia ristretta di grandi aziende del comparto tecnologico e di realtà direttamente legate allo sviluppo dell'intelligenza artificiale. Gli analisti rilevano tuttavia segnali di diversificazione settoriale che potrebbero estendere le occasioni di crescita ad altri comparti dell'economia globale. Lo riferisce la Repubblica – Economia.",
+   "more": [
+    "Negli ultimi anni i listini internazionali hanno visto la leadership dei colossi tecnologici statunitensi, trainati dal boom dell'intelligenza artificiale generativa. L'eventuale rotazione settoriale verso industria, sanità ed energie rinnovabili rappresenta per i gestori un passaggio chiave per mitigare la concentrazione del rischio e riequilibrare i portafogli complessivi."
+   ],
+   "fonti": [
+    {
+     "n": "la Repubblica – Economia",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/economia/rapporti/obiettivo-capitale/mercati/2026/12/17/news/azioni_per_il_2027_si_amplia_il_ventaglio_delle_opportunita-425804891/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-17T19:37+01:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z86fad5ae",
+   "sez": "ambiente",
+   "titolo": "Tracciabilità delle materie prime: l'Unione Europea chiede le coordinate delle piantagioni",
+   "orig": "Da quale piantagione arriva il caffè? Dal 30 dicembre l’Ue chiede le coordinate",
+   "lead": "A partire dal 30 dicembre l'Unione Europea imporrà alle aziende importatrici di comunicare l'esatta geolocalizzazione dei terreni di coltivazione per caffè, cacao e legname. La misura punta ad attestare in maniera inoppugnabile che i beni commercializzati nel mercato comune non provengano da terreni disboscati di recente. La novità tocca molto da vicino l'industria italiana della torrefazione e trasformazione alimentare, dato che nel 2025 l'Italia ha assorbito da sola circa un quinto dell'intero quantitativo di caffè importato dai Paesi extraeuropei. Lo riferisce la Repubblica – Economia.",
+   "more": [
+    "Il regolamento europeo contro la deforestazione impone alle imprese controlli stringenti lungo la filiera per impedire l'ingresso di materie prime legate al disboscamento illegale. Tale normativa risponde agli impegni per la biodiversità e la lotta al cambiamento climatico, sebbene richieda rilevanti adeguamenti tecnici per tracciare con precisione satellitare ogni singolo appezzamento agricolo."
+   ],
+   "fonti": [
+    {
+     "n": "la Repubblica – Economia",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/economia/rapporti/osserva-italia/le-storie/2026/12/17/news/da_quale_piantagione_arriva_il_caffe_dal_30_dicembre_l_ue_chiede_le_coordinate-425804856/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-17T19:27+01:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "zb1ffb650",
+   "sez": "economia",
+   "titolo": "Gas naturale: stangata sulle bollette familiari prevista per il 2027",
+   "orig": "Gas, nuova stangata sulle bollette nel 2027",
+   "lead": "Sui mercati energetici europei le quotazioni all'ingrosso del metano sono quasi raddoppiate tra giugno e novembre, alimentando forti timori per i costi a carico degli utenti finali nel 2027. Secondo le stime elaborate dall'istituto Ieefa, lo scenario centrale prevede un incremento medio pari a duecentoventuno euro all'anno per ciascun nucleo familiare. In Italia la nuova ondata di rincari rischia di pesare particolarmente sui bilanci domestici, andando a sommarsi a tariffe già sensibilmente elevate rispetto alla media continentale. Lo riferisce la Repubblica – Economia.",
+   "more": [
+    "L'andamento dei prezzi del gas in Europa riflette le tensioni geopolitiche internazionali, la gestione delle scorte invernali e la transizione verso contratti di fornitura di gas naturale liquefatto. Il costo della materia prima influisce direttamente sia sulle spese di riscaldamento sia sulla produzione di energia elettrica, ripercuotendosi sui consumatori."
+   ],
+   "fonti": [
+    {
+     "n": "la Repubblica – Economia",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/economia/rapporti/energitalia/trasformazione/2026/12/17/news/gas_nuova_stangata_sulle_bollette_nel_2027-425804764/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-17T18:59+01:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "zd99a5a70",
+   "sez": "economia",
+   "titolo": "Conad chiude l'anno con ricavi per 22,6 miliardi di euro",
+   "orig": "Conad, il fatturato sale del 4% a 22,6 miliardi",
+   "lead": "Il gruppo della grande distribuzione Conad ha registrato una crescita del fatturato pari al quattro per cento, raggiungendo una quota complessiva di 22,6 miliardi di euro. Il consorzio della distribuzione commerciale ha inoltre confermato per il 2027 un piano di investimenti strategici superiore a 870 milioni di euro. Tali risorse finanziarie saranno indirizzate all'ammodernamento della rete di vendita, al potenziamento dei servizi e allo sviluppo delle attività operative sul territorio nazionale. Lo riferisce la Repubblica – Economia.",
+   "more": [
+    "Il settore della grande distribuzione organizzata italiana vive una fase di forte concorrenza tra insegne tradizionali e discount, con margini compressi dall'inflazione sui generi di consumo. Gli investimenti in logistica, sostenibilità e digitalizzazione rappresentano i principali strumenti impiegati dai grandi marchi cooperativi per consolidare la propria quota di mercato."
+   ],
+   "fonti": [
+    {
+     "n": "la Repubblica – Economia",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/economia/2026/12/17/news/conad_il_fatturato_sale_del_4_a_226_miliardi-425804421/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-17T17:41+01:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "ze7f98086",
+   "sez": "mondo",
+   "titolo": "Tensioni sul Terzo Valico: il Mit sollecita Ferrovie dello Stato sui piani industriali",
+   "orig": "Il nodo Terzo Valico mette contro Mit e Ferrovie, Rixi alza la voce: “Fs condivida con il governo”",
+   "lead": "La presentazione del piano industriale 2027-2031 da parte di Ferrovie dello Stato ha scatenato un acceso scontro istituzionale con il Ministero delle Infrastrutture e dei Trasporti sul futuro del Terzo Valico dei Giovi. Il viceministro Edoardo Rixi ha chiesto con fermezza che la società ferroviaria condivida le scelte strategiche con l'esecutivo. Alle critiche sui ritardi dell'opera si sono unite le rimostranze della consigliera ligure Ilaria Salis, pronta a interpellare il ministro Salvini, mentre il presidente regionale Marco Bucci ha espresso pieno appoggio alla linea di Rixi. Lo riferisce la Repubblica – Economia.",
+   "more": [
+    "Il Terzo Valico dei Giovi è una linea ferroviaria ad alta capacità in costruzione per collegare Genova a Milano e Torino, inserita nel corridoio europeo Reno-Alpi. L'opera è considerata fondamentale per il traffico merci e passeggeri, ma ha affrontato complesse sfide geologiche e frequenti rimodulazioni delle scadenze."
+   ],
+   "fonti": [
+    {
+     "n": "la Repubblica – Economia",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://genova.repubblica.it/cronaca/2026/12/17/news/ritardi_terzo_valico_mit_e_ferrovie_rixi-425804269/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-17T18:58+01:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "zf75993c6",
+   "sez": "economia",
+   "titolo": "La piattaforma di investimenti XTB aprirà un polo operativo a Vilnius",
+   "orig": "European investment app XTB to open Vilnius hub to onboard EU investors and enter the Baltic market - The Baltic Times",
+   "lead": "La società di investimenti online XTB, quotata alla borsa di Varsavia, si prepara a sbarcare nei Paesi baltici attraverso l'apertura di un nuovo hub operativo nella capitale lituana. L'intermediario finanziario ha ottenuto dalla Banca di Lituania una licenza di categoria A, autorizzazione necessaria per avviare le proprie attività regolamentate. La nuova sede di Vilnius servirà ad accogliere investitori retail e istituzionali dell'intera Unione Europea e a consolidare la presenza del gruppo fintech nei mercati regionali dell'Europa nord-orientale. Lo riferisce The Baltic Times.",
+   "more": [
+    "Negli ultimi anni la Lituania si è affermata come uno dei poli tecnologici e finanziari più dinamici dell'Unione Europea, grazie a un ecosistema normativo favorevole alle imprese fintech e procedure di licenza snelle gestite dalla banca centrale, attirando piattaforme transfrontaliere di trading e pagamenti digitali."
+   ],
+   "fonti": [
+    {
+     "n": "The Baltic Times",
+     "p": "XX",
+     "c": "Vilnius",
+     "u": "http://www.baltictimes.com/european_investment_app_xtb_to_open_vilnius_hub_to_onboard_eu_investors_and_enter_the_baltic_market/",
+     "angolo": "",
+     "atlas": "Lithuania"
+    }
+   ],
+   "data": "",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z2732bf20",
+   "sez": "tech",
+   "titolo": "La Lituania investe 130 milioni per realizzare una fabbrica di intelligenza artificiale",
+   "orig": "Lithuania signs EUR 130 mln deal to build AI factory in Vilnius - The Baltic Times",
+   "lead": "Il Ministero dell'Economia e dell'Innovazione della Lituania, l'Agenzia per l'Innovazione e l'Università di Vilnius hanno sottoscritto un accordo del valore di centotrenta milioni di euro per la costruzione di una fabbrica di intelligenza artificiale nella capitale lituana. L'intesa mira a dotare il Paese baltico di infrastrutture di calcolo avanzate e centri di ricerca all'avanguardia, creando un polo capace di accelerare lo sviluppo tecnologico, attrarre competenze specializzate e favorire la cooperazione tra ambiente accademico e imprese innovative. Lo riferisce The Baltic Times.",
+   "more": [
+    "Le cosiddette 'AI factory' sono centri dotati di supercomputer ad alte prestazioni dedicati all'addestramento di modelli linguistici e computazionali complessi. L'Unione Europea ne incentiva la diffusione tra gli Stati membri per garantire sovranità tecnologica, autonomia nella gestione dei dati e competitività rispetto a Stati Uniti e Cina."
+   ],
+   "fonti": [
+    {
+     "n": "The Baltic Times",
+     "p": "XX",
+     "c": "Vilnius",
+     "u": "http://www.baltictimes.com/lithuania_signs_eur_130_mln_deal_to_build_ai_factory_in_vilnius/",
+     "angolo": "",
+     "atlas": "Lithuania"
+    }
+   ],
+   "data": "",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z9b855d52",
+   "sez": "economia",
+   "titolo": "L'Estonia rinuncia alle norme di accessibilità per evitare aumenti sulle case",
+   "orig": "Ministry to scrap requirement set to significantly hike apartment prices - The Baltic Times",
+   "lead": "Il Ministero del Clima dell'Estonia ha deciso di abbandonare l'introduzione di nuovi requisiti di accessibilità per gli edifici residenziali, che sarebbero dovuti entrare formalmente in vigore a partire dal primo gennaio. La decisione delle autorità di Tallinn è maturata in seguito alle stime tecniche che avevano evidenziato il pericolo di un marcato incremento dei prezzi finali di acquisto degli appartamenti per i cittadini nel caso di applicazione delle nuove regole costruttive. Lo riferisce The Baltic Times.",
+   "more": [
+    "L'adeguamento degli stabili a criteri rigorosi di accessibilità per persone con disabilità comporta spesso costi edili aggiuntivi, dall'installazione di ascensori ad ampi spazi di manovra. Nelle economie baltiche il dibattito si concentra sul delicato bilanciamento tra inclusione sociale e sostenibilità dei prezzi nel settore immobiliare."
+   ],
+   "fonti": [
+    {
+     "n": "The Baltic Times",
+     "p": "XX",
+     "c": "Vilnius",
+     "u": "http://www.baltictimes.com/ministry_to_scrap_requirement_set_to_significantly_hike_apartment_prices/",
+     "angolo": "",
+     "atlas": "Lithuania"
+    }
+   ],
+   "data": "",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z72603598",
+   "sez": "economia",
+   "titolo": "Banca Africana di Sviluppo: finanziamenti al Marocco vicini a un miliardo di euro nel 2026",
+   "orig": "African Development Bank financing for Morocco nears €1 billion in 2026",
+   "lead": "Gli interventi finanziari erogati dal Gruppo della Banca Africana di Sviluppo a favore del Marocco hanno raggiunto i novecentoquaranta milioni di euro nel 2026. Con questo importo i fondi complessivi stanziati dall'istituto multilaterale a Rabat nel corso degli ultimi cinque anni superano i cinque miliardi di euro, pari a quasi un terzo di tutti i finanziamenti accordati al Regno nell'arco di cinquant'anni. Lo ha confermato il rappresentante residente Achraf Tarsim, sottolineando la centralità dei progetti di sviluppo economico avviati nel Paese. Lo riferisce Hespress English.",
+   "more": [
+    "La Banca Africana di Sviluppo sostiene progetti infrastrutturali, idrici, energetici e di modernizzazione economica in tutto il continente. Il Marocco rappresenta uno dei suoi principali partner operativi, impegnato in ambiziosi programmi di diversificazione industriale, energie rinnovabili e gestione della scarsità idrica."
+   ],
+   "fonti": [
+    {
+     "n": "Hespress English",
+     "p": "XX",
+     "c": "Rabat",
+     "u": "https://en.hespress.com/151352-african-development-bank-financing-for-morocco-nears-e1-billion-in-2026.html",
+     "angolo": "",
+     "atlas": "Morocco",
+     "t": "2026-12-17T18:14+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "zcaf48ee3",
+   "sez": "economia",
+   "titolo": "Rapporto Fmi: le banche africane scaricano i rialzi dei tassi più sui prestiti che sui depositi",
+   "orig": "IMF paper says African banks pass more of a rate rise to loans than deposits",
+   "lead": "Uno studio pubblicato dal Fondo Monetario Internazionale ha messo in luce una marcata asimmetria nella trasmissione delle politiche monetarie in Africa tra il 2022 e il 2024. Secondo l'analisi dell'istituto, gli istituti di credito del continente hanno trasferito una quota mediana pari al novantacinque per cento dei rialzi dei tassi di riferimento sui tassi applicati ai prestiti a famiglie e imprese, mentre solo il venticinque per cento degli incrementi è stato riversato a vantaggio della remunerazione dei depositi dei risparmiatori. Lo riferisce 3News.",
+   "more": [
+    "Il meccanismo di trasmissione monetaria indica il modo in cui le decisioni delle banche centrali influenzano l'economia reale. Quando le banche commerciali trasferiscono prontamente i rialzi dei tassi sui finanziamenti ma non sui risparmi, aumentano i propri margini d'interesse penalizzando i correntisti e frenando la crescita degli investimenti locali."
+   ],
+   "fonti": [
+    {
+     "n": "3News",
+     "p": "XX",
+     "c": "Accra",
+     "u": "https://3news.com/business/banking/imf-african-banks-lending-deposit-rates",
+     "angolo": "",
+     "atlas": "Ghana",
+     "t": "2026-12-17T18:45+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "zdbdab73e",
+   "sez": "mondo",
+   "titolo": "Striscia di Gaza: accordo tra Board of Peace ed Egitto per addestrare la nuova polizia",
+   "orig": "Why Trump’s Board of Peace will fail in Gaza",
+   "lead": "Il Board of Peace promosso dalla presidenza Trump e l'Egitto hanno siglato un'intesa formale per addestrare una nuova forza di polizia destinata a operare nella Striscia di Gaza. Gli emissari dell'organismo statunitense hanno espresso ottimismo sulla futura cooperazione con il nuovo primo ministro israeliano Gadi Eisenkot, subentrato a Benjamin Netanyahu. I negoziati sul piano sono proseguiti ad Abu Dhabi alla presenza di rappresentanti del comitato tecnocratico palestinese e delle autorità israeliane, sebbene analisti ed editorialisti internazionali esprimano forti perplessità sulla reale efficacia della ricostruzione senza un quadro chiaro di responsabilità per Israele.",
+   "more": [
+    "La gestione della sicurezza e dell'amministrazione civile nella Striscia di Gaza dopo mesi di ostilità è al centro di complessi colloqui internazionali. La formazione di un corpo di polizia locale addestrato al Cairo punta a colmare il vuoto istituzionale ed evitare ritorni di milizie armate, ma richiede il consenso pratico di Israele e delle fazioni palestinesi."
+   ],
+   "fonti": [
+    {
+     "n": "Financial Times",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.ft.com/content/61c2b439-5694-4df3-bb3c-a8453cad800e",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-17T17:54+00:00"
+    },
+    {
+     "n": "The New York Times",
+     "p": "US",
+     "c": "New York",
+     "u": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-17T15:03+00:00"
+    },
+    {
+     "n": "Haaretz",
+     "p": "XX",
+     "c": "Tel Aviv",
+     "u": "https://www.haaretz.com/gaza/2026-12-17/ty-article/.premium/new-gaza-police-force-to-train-in-egypt-under-board-of-peace-source-says/000001a2-84ad-d04e-adbf-c5bf4dee0000",
+     "angolo": "",
+     "atlas": "Israel",
+     "t": "2026-12-17T20:04+02:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "zd16e62ae",
+   "sez": "mondo",
+   "titolo": "Transizione istituzionale: il Madagascar studia il modello politico del Gabon",
+   "orig": "Transition politique : Madagascar vient chercher la recette gabonaise",
+   "lead": "Una delegazione istituzionale del Madagascar guidata dalla ministra incaricata della Rifondazione, Razafimanantsoa Lobo Hanitriniaina, si è recata in visita ufficiale a Libreville per studiare da vicino il percorso di rinnovamento istituzionale intrapreso dal Gabon. La rappresentanza malgascia è stata ricevuta dal vicepresidente del governo gabonese, Hermann Immongault. L'obiettivo del confronto è trarre indicazioni utili e modelli applicabili al processo di transizione e riscrittura delle regole costituzionali attualmente in corso nello Stato insulare africano. Lo riferisce Gabonreview.",
+   "more": [
+    "I processi di rifondazione istituzionale in diversi Paesi africani mirano a ristabilire un solido assetto democratico dopo crisi politiche, colpi di Stato o prolungati periodi di instabilità. La condivisione di pratiche legislative e organizzative tra governi del continente punta a consolidare la legittimità delle nuove strutture statali."
+   ],
+   "fonti": [
+    {
+     "n": "Gabonreview",
+     "p": "XX",
+     "c": "Libreville",
+     "u": "https://www.gabonreview.com/transition-politique-madagascar-vient-chercher-la-recette-gabonaise/",
+     "angolo": "",
+     "atlas": "Gabon",
+     "t": "2026-12-17T14:53+00:00"
+    },
+    {
+     "n": "Tchadinfos",
+     "p": "XX",
+     "c": "N'Djamena",
+     "u": "https://tchadinfos.com/2026/12/17/tchad-le-prsa-td-remet-27-tracteurs-et-des-equipements-agricoles-pour-renforcer-la-securite-alimentaire/",
+     "angolo": "",
+     "atlas": "Chad",
+     "t": "2026-12-17T18:08+00:00"
+    },
+    {
+     "n": "2424.mg",
+     "p": "XX",
+     "c": "Antananarivo",
+     "u": "https://www.2424.mg/risques-professionnels-madagascar-se-dote-dune-politique-nationale-pour-renforcer-la-protection-de-la-sante-et-la-securite-des-travailleurs-face-a-plus-de-2-000-accidents-de-travail",
+     "angolo": "",
+     "atlas": "Madagascar",
+     "t": "2026-12-17T08:22+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z59d28666",
+   "sez": "prima",
+   "titolo": "Caso Epstein: il Congresso degli Stati Uniti annulla il veto di Donald Trump sui documenti",
+   "orig": "US-Abgeordnete gegen Trumps Epstein-Veto",
+   "lead": "Pesante battuta d'arresto al Congresso di Washington per il presidente Donald Trump sulla divulgazione degli atti relativi al reato sessuale Jeffrey Epstein. La Camera dei Rappresentanti ha bocciato a larghissima maggioranza il veto presidenziale contro la legge sulla trasparenza, con 415 voti a favore del provvedimento e appena cinque contrari. Anche il Senato ha confermato l'annullamento dell'opposizione della Casa Bianca, consentendo la definitiva entrata in vigore della normativa denominata Epstein Files Transparency Act II che impone la desecretazione di ulteriori faldoni giudiziari.",
+   "more": [
+    "Negli Stati Uniti il presidente può opporre il veto alle leggi approvate dal Parlamento, ma il Congresso ha il potere costituzionale di scavalcarlo se entrambe le Camere confermano il testo con una maggioranza qualificata di almeno due terzi dei voti. La desecretazione dei dossier Epstein riguarda nomi, contatti e retroscena della rete del finanziere scomparso."
+   ],
+   "fonti": [
+    {
+     "n": "ORF",
+     "p": "XX",
+     "c": "Vienna",
+     "u": "https://orf.at/stories/3451342/",
+     "angolo": "",
+     "atlas": "Austria",
+     "t": "2026-12-17T17:26+01:00"
+    },
+    {
+     "n": "Der Spiegel",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.spiegel.de/ausland/epstein-akten-auch-us-senat-ueberstimmt-trumps-epstein-veto-a-5020c62e-5eae-430f-a9e4-3da733ba7abd#ref=rss",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-17T19:49+01:00"
+    },
+    {
+     "n": "Süddeutsche Zeitung",
+     "p": "DE",
+     "c": "Monaco",
+     "u": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-epstein-gesetz-veto-repraesentatenhaus-ueberstimmt-li.3593852",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-17T15:58+00:00"
+    },
+    {
+     "n": "Der Standard",
+     "p": "XX",
+     "c": "Vienna",
+     "u": "https://www.derstandard.at/story/3000000354878/us-repraesentantenhaus-ueberstimmt-trumps-veto-zu-veroeffnetlichung-epstein-akten?ref=rss",
+     "angolo": "",
+     "atlas": "Austria",
+     "t": "2026-12-17T15:38+00:00"
+    },
+    {
+     "n": "ORF",
+     "p": "XX",
+     "c": "Vienna",
+     "u": "https://orf.at/stories/3451347/",
+     "angolo": "",
+     "atlas": "Austria",
+     "t": "2026-12-17T17:02+01:00"
+    },
+    {
+     "n": "Rai News",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.rainews.it/articoli/ultimora/epstein-camera-usa-annulla-veto-trump--4b6efea5-8583-4eb0-a0cd-d714a67cd62a.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-17T16:11+00:00"
+    },
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/trump-pone-il-veto-alla-legge-per-la-trasparenza-nel-caso-epstein._2878a64e-2c82-47b7-b238-f0e139e645ca.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-17T19:08+01:00"
+    },
+    {
+     "n": "Rai News",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.rainews.it/articoli/ultimora/epstein-voto-per-annullare-il-veto-di-trump-1ad0e9e2-6635-4543-913a-328d0b7186e0.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-17T08:30+00:00"
+    },
+    {
+     "n": "Rai News",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.rainews.it/articoli/ultimora/epstein-veto-trump-su-altri-documenti-22bf2f27-e44e-427c-95a2-deb818dfb6b7.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-17T06:30+00:00"
+    },
+    {
+     "n": "Il Post",
+     "p": "IT",
+     "c": "Milano",
+     "u": "https://www.ilpost.it/2026/12/17/stati-uniti-camera-supera-veto-trump-epstein-files/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-17T16:52+00:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-17T18:09+00:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-17T16:27+00:00"
+    },
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-17T18:26+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z03424c9a",
+   "sez": "mondo",
+   "titolo": "Putin espande le truppe vicino ai confini della Nato e replica sull'allargamento dell'Alleanza",
+   "orig": "‘We’re forced to deploy troops where we face threats’: Putin says Russia’s army has grown because of NATO expansion",
+   "lead": "Durante una riunione allargata del collegio del Ministero della Difesa a Mosca, il presidente russo Vladimir Putin ha annunciato il rafforzamento delle infrastrutture militari vicino ai confini con i Paesi della Nato. Il leader del Cremlino ha spiegato che l'incremento delle forze armate russe e il loro rischieramento strategico non costituiscono un atto di aggressività, bensì una reazione necessaria alle minacce derivanti dalla progressiva espansione verso est dell'Alleanza Atlantica lungo i confini della Federazione Russa.",
+   "more": [
+    "I rapporti tra Mosca e la Nato attraversano una fase di estrema frizione dopo l'invasione russa dell'Ucraina e il successivo ingresso nell'Alleanza Atlantica di Finlandia e Svezia, che hanno raddoppiato la linea di confine diretto. L'incremento dei contingenti russi sul fianco occidentale alimenta il timore di continue escalation nell'Europa orientale e baltica."
+   ],
+   "fonti": [
+    {
+     "n": "Meduza",
+     "p": "XX",
+     "c": "Riga (in esilio)",
+     "u": "https://meduza.io/en/news/2026/12/17/we-re-forced-to-deploy-troops-where-we-face-threats-putin-says-russia-s-army-has-grown-because-of-nato-expansion",
+     "angolo": "",
+     "atlas": "Russia",
+     "t": "2026-12-17T20:04+03:00"
+    },
+    {
+     "n": "Moscow Times",
+     "p": "XX",
+     "c": "Amsterdam (in esilio)",
+     "u": "https://www.themoscowtimes.com/2026/12/17/putin-orders-military-infrastructure-expansion-near-nato-borders-a812558",
+     "angolo": "",
+     "atlas": "Russia",
+     "t": "2026-12-17T16:57+00:00"
+    },
+    {
+     "n": "Somali Guardian",
+     "p": "XX",
+     "c": "Mogadiscio",
+     "u": "https://www.somaliguardian.com/news/somalia-news/uganda-withdraw-all-troops-somalia-august-army-chief/",
+     "angolo": "",
+     "atlas": "Somalia",
+     "t": "2026-12-16T15:51+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z0639e3ad",
+   "sez": "mondo",
+   "titolo": "Stati Uniti: la crescita demografica rallenta e diciassette Stati perdono abitanti",
+   "orig": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
+   "lead": "Un nuovo rapporto dell'Ufficio del Censimento federale ha rivelato un marcato rallentamento dell'incremento demografico complessivo negli Stati Uniti fino a metà 2026. Nonostante la popolazione nazionale abbia fatto segnare un lieve progresso complessivo, ben diciassette Stati e il distretto federale di Washington hanno registrato una perdita netta di residenti nell'arco dell'ultimo anno. Si tratta del numero più elevato di giurisdizioni in calo demografico contemporaneo registrato all'interno del Paese dai tempi della Seconda Guerra Mondiale. Lo riferisce NPR.",
+   "more": [
+    "L'andamento demografico statunitense è influenzato dal calo della natalità, dall'invecchiamento della popolazione e dalle migrazioni interne tra Stati causate da ragioni fiscali, costo della vita e opportunità occupazionali, con flussi in uscita dalle grandi metropoli a favore di aree meridionali e occidentali."
+   ],
+   "fonti": [
+    {
+     "n": "NPR",
+     "p": "US",
+     "c": "Washington",
+     "u": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-17T11:34-05:00"
+    },
+    {
+     "n": "CNA",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.channelnewsasia.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-reports-6723876",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-18T02:23+08:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "za0312aa0",
+   "sez": "organizzazioni",
+   "titolo": "La Corte di Giustizia Ue conferma le sanzioni contro gli oligarchi russi Fridman e Aven",
+   "orig": "EU court backs sanctions against Russian oligarchs, overturning earlier ruling",
+   "lead": "La Corte di Giustizia dell'Unione Europea ha ribaltato una precedente sentenza del 2024, confermando definitivamente le sanzioni economiche comunitarie adottate contro i miliardari russi Mikhail Fridman e Petr Aven. I giudici di Lussemburgo hanno stabilito che entrambi gli oligarchi hanno tratto diretto beneficio e sostenuto decisioni politiche dei vertici russi responsabili della destabilizzazione dell'Ucraina, respingendo così le argomentazioni della difesa e i ricorsi sostenuti anche da istanze legali lussemburghesi per la revoca delle misure restrittive.",
+   "more": [
+    "Le sanzioni individuali dell'Unione Europea comportano il congelamento dei beni detenuti nel territorio dell'Unione e il divieto di viaggio o transito. Esse colpiscono figure imprenditoriali considerate vicine al potere politico russo, allo scopo di isolare finanziariamente l'élite economica che sostiene l'apparato governativo."
+   ],
+   "fonti": [
+    {
+     "n": "The Kyiv Independent",
+     "p": "XX",
+     "c": "Kyiv",
+     "u": "https://kyivindependent.com/eu-court-backs-sanctions-against-russian-oligarchs-overturning-earlier-ruling/",
+     "angolo": "",
+     "atlas": "Ukraine",
+     "t": "2026-12-17T17:41+00:00"
+    },
+    {
+     "n": "Luxembourg Times",
+     "p": "XX",
+     "c": "Lussemburgo",
+     "u": "https://www.luxtimes.lu/businessandfinance/eus-top-court-backs-sanctions-on-russian-oligarch-which-luxembourg-fought-to-remove/166403977.html",
+     "angolo": "",
+     "atlas": "Luxembourg",
+     "t": "2026-12-17T17:40+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z7a247d33",
+   "sez": "mondo",
+   "titolo": "Polonia: inaugurato il primo rifugio del piano di protezione civile",
+   "orig": "Poland opens first shelter built under new government civilian protection programme",
+   "lead": "La Polonia ha aperto il suo primo rifugio realizzato nell'ambito del nuovo programma governativo dedicato alla protezione della popolazione civile. Nel corso della cerimonia di inaugurazione, il ministro dell'Interno polacco ha spiegato che il Paese si trova ad affrontare un periodo storico pericoloso ed è tenuto a prepararsi all'eventualità di gravi minacce esterne alle proprie porte. L'iniziativa rientra in una più ampia strategia di difesa e messa in sicurezza dei cittadini varata da Varsavia alla luce dell'instabilità geopolitica nell'Europa orientale.",
+   "more": [
+    "Dall'inizio dell'invasione russa dell'Ucraina, diversi Paesi confinanti come Polonia, Paesi baltici e Finlandia hanno avviato una profonda revisione delle proprie infrastrutture difensive passive, censendo i locali sotterranei, costruendo nuovi bunker e modernizzando i sistemi di allerta per garantire riparo ai civili."
+   ],
+   "fonti": [
+    {
+     "n": "Notes from Poland",
+     "p": "XX",
+     "c": "Varsavia",
+     "u": "https://notesfrompoland.com/2026/12/16/poland-opens-first-shelter-built-under-new-government-civilian-protection-programme/",
+     "angolo": "",
+     "atlas": "Poland",
+     "t": "2026-12-16T13:09+00:00"
+    },
+    {
+     "n": "Ukrinform",
+     "p": "XX",
+     "c": "Kyiv",
+     "u": "https://www.ukrinform.net/rubric-ato/4196477-kyiv-opens-first-mobile-shelter-provided-by-international-partners.html",
+     "angolo": "",
+     "atlas": "Ukraine",
+     "t": "2026-12-17T20:45+02:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z370119f2",
+   "sez": "mondo",
+   "titolo": "Von der Leyen a Belgrado: sostegno Ue e 60 milioni per i siti militari colpiti",
+   "orig": "Ursula von der Leyen in Belgrade: Europe stands by the people of Serbia, will mobilize 60 million euros",
+   "lead": "Durante una visita ufficiale a Belgrado per incontrare il presidente dell'Assemblea e capo dello Stato ad interim Aleksandar Cupic, la presidente della Commissione Europea Ursula von der Leyen ha ribadito la vicinanza dell'Unione alla Serbia, annunciando la mobilitazione di sessanta milioni di euro per bonificare l'area dopo le recenti esplosioni avvenute nella fabbrica di munizioni di Baric. L'incidente rappresenta il terzo rogo in pochi giorni all'interno di impianti della difesa serbi, su cui le autorità indagano seguendo la pista del sabotaggio.",
+   "more": [
+    "L'industria bellica serba esporta munizioni e componentistica verso diversi mercati internazionali. Gli incidenti a ripetizione nelle fabbriche statali avvengono in un quadro diplomatico delicato per Belgrado, divisa tra la prospettiva di integrazione nell'Unione Europea e gli storici legami energetici e politici mantenuti con la Federazione Russa."
+   ],
+   "fonti": [
+    {
+     "n": "N1 Serbia",
+     "p": "XX",
+     "c": "Belgrado",
+     "u": "https://n1info.rs/english/news/ursula-von-der-leyen-in-belgrade-europe-stands-by-the-people-of-serbia-will-mobilize-60-million-euros/",
+     "angolo": "",
+     "atlas": "Serbia",
+     "t": "2026-12-17T19:10+01:00"
+    },
+    {
+     "n": "la Repubblica – Esteri",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/esteri/2026/12/17/news/serbia_incendio_ifabbrica_difesa_von_der_leyen_a_belgrado_60_milioni_per_baric-425804672/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-17T18:35+01:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "zf793325b",
+   "sez": "mondo",
+   "titolo": "La Commissione Ue stanzia 285 milioni per la Serbia tra riforme e bonifiche",
+   "orig": "EU to release funds to support Serbia in blast cleanup and reforms",
+   "lead": "La Commissione Europea ha reso noto che a gennaio sbloccherà duecentoventicinque milioni di euro a favore della Serbia per sostenerne il percorso di riforme istituzionali ed economiche. A questi fondi comunitari si aggiungeranno altri sessanta milioni di euro mobilitati appositamente per finanziare le operazioni di bonifica e messa in sicurezza rese necessarie dalla serie di esplosioni che hanno devastato un impianto di munizioni militare. Il piano di aiuti mira a consolidare la cooperazione e la stabilità nell'area balcanica.",
+   "more": [
+    "I finanziamenti dell'Unione Europea per i Paesi candidati all'adesione sono vincolati al rispetto dello stato di diritto e all'attuazione di riforme nella pubblica amministrazione e nell'economia. Il sostegno finanziario straordinario serve inoltre ad attenuare impatti ambientali o industriali critici nei Paesi partner."
+   ],
+   "fonti": [
+    {
+     "n": "The Straits Times",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.straitstimes.com/world/europe/eu-to-release-funds-to-support-serbia-in-blast-cleanup-and-reforms",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-18T01:48+08:00"
+    },
+    {
+     "n": "Cyprus Mail",
+     "p": "XX",
+     "c": "Nicosia",
+     "u": "https://cyprus-mail.com/2026/12/17/eu-to-release-funds-to-support-serbia-in-blast-cleanup-and-reforms",
+     "angolo": "",
+     "atlas": "Cyprus",
+     "t": "2026-12-17T19:55+02:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "zcf5d9731",
+   "sez": "tech",
+   "titolo": "Progetto Freyja: lo scudo antimissile europeo e ucraino per sostituire il sistema Patriot",
+   "orig": "Freyja, un escudo antimisiles para una Europa que ya no cuenta con Donald Trump",
+   "lead": "Kyiv e Bruxelles collaborano allo sviluppo del progetto Freyja, un innovativo scudo antimissile concepito per consentire all'Europa e all'Ucraina di sostituire progressivamente il sistema statunitense Patriot. L'iniziativa nasce dalla volontà strategica di superare la dipendenza militare da Washington in una fase politica segnata dall'incertezza sulla futura cooperazione con Donald Trump. Secondo gli esperti militari, la vera prova del programma consisterà nel dimostrare la capacità dell'industria bellica del continente di produrre intercettori efficaci su larga scala per contrastare le minacce aeree della Russia.",
+   "more": [
+    "Il sistema terra-aria Patriot, fabbricato negli Stati Uniti, costituisce attualmente il pilastro principale per la difesa aerea contro missili balistici e da crociera in dotazione a diversi alleati della Nato e all'Ucraina. Lo sviluppo di alternative europee autonome richiede anni di ricerca e ingenti investimenti industriali congiunti."
+   ],
+   "fonti": [
+    {
+     "n": "El Mundo",
+     "p": "XX",
+     "c": "Madrid",
+     "u": "https://www.elmundo.es/internacional/2026/12/17/6b22cc10fdddffb2198b4593.html",
+     "angolo": "",
+     "atlas": "Spain",
+     "t": "2026-12-17T00:33+01:00"
+    },
+    {
+     "n": "El Comercio",
+     "p": "XX",
+     "c": "Lima",
+     "u": "https://elcomercio.pe/mundo/europa/guerra-rusia-ucrania-que-es-freyja-el-escudo-antimisiles-que-ucrania-y-europa-desarrollan-como-alternativa-al-patriot-noticia/",
+     "angolo": "",
+     "atlas": "Peru",
+     "t": "2026-12-17T18:49+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z4c2a59a9",
+   "sez": "mondo",
+   "titolo": "Francia: processo a Vincent Bolloré per corruzione nel porto di Lomé",
+   "orig": "Vincent Bolloré face à la justice : La Françafrique dans le box des accusés",
+   "lead": "Davanti al tribunale correzionale di Parigi si è aperto il processo contro il miliardario francese Vincent Bolloré, accusato di corruzione in relazione alle concessioni logistiche ottenute dal suo gruppo nel porto di Lomé, in Togo. Il Parquet national financier ha formalizzato nei confronti dell'imprenditore una richiesta di condanna a quattro anni di reclusione con sospensione della pena, accompagnata da una sanzione di 375.000 euro e da cinque anni di divieto di esercizio di funzioni dirigenziali all'interno di società commerciali.",
+   "more": [
+    "L'inchiesta giudiziaria ruota attorno al presunto utilizzo di servizi di comunicazione politica e consulenze elettorali offerti a prezzi di favore a esponenti di vertice del governo togolese, in cambio dell'assegnazione agevolata della redditizia gestione dei terminal portuali e container da parte del gruppo guidato da Bolloré."
+   ],
+   "fonti": [
+    {
+     "n": "Lefaso.net",
+     "p": "XX",
+     "c": "Ouagadougou",
+     "u": "https://lefaso.net/Vincent-Bollore-face-a-la-justice-La-Francafrique-dans-le-box-des-accuses",
+     "angolo": "",
+     "atlas": "Burkina Faso",
+     "t": "2026-12-17T17:56+00:00"
+    },
+    {
+     "n": "Actu Cameroun",
+     "p": "XX",
+     "c": "Yaoundé",
+     "u": "https://actucameroun.com/2026/12/17/corruption-au-port-de-lome-vincent-bollore-risque-quatre-ans-de-prison-avec-sursis/",
+     "angolo": "",
+     "atlas": "Cameroon",
+     "t": "2026-12-17T11:07+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z2146b497",
+   "sez": "prima",
+   "titolo": "«Aura» è eletta parola giovanile dell'anno 2026",
+   "orig": "Aura è la parola giovanile del 2026",
+   "lead": "Il termine «aura», impiegato tra le nuove generazioni per indicare il fascino personale, il carisma o una presenza magnetica, è stato proclamato parola giovanile dell'anno 2026. Il verdetto è scaturito dalla seconda edizione dell'iniziativa linguistica ideata dal docente Massimo Arcangeli, promossa in stretta collaborazione con l'Accademia della Crusca e con la casa editrice Zanichelli. A decretare il successo del vocabolo, che succede a «chill» premiato nel 2025, è stata una doppia giuria, mentre al secondo e terzo posto si sono classificate rispettivamente le parole «flexare» e «malessere».",
+   "more": [
+    "Il gergo giovanile contemporaneo recepisce rapidamente prestiti dall'inglese e mutamenti semantici diffusi attraverso social network come TikTok e Instagram. Il monitoraggio linguistico condotto da studiosi e lessicografi consente di analizzare l'evoluzione della lingua parlata e la vitalità delle nuove espressioni nell'uso quotidiano dei ragazzi."
+   ],
+   "fonti": [
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/aura-e-la-parola-giovanile-del-2026_6aa8f39a-676c-44fe-a036-24f5fc32d8c6.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-17T18:07+01:00"
+    },
+    {
+     "n": "Il Sole 24 Ore",
+     "p": "IT",
+     "c": "Milano",
+     "u": "https://www.ilsole24ore.com/art/e-aura-parola-giovanile-2026-seconde-classificate-flexare-e-malessere-AJ9EzLpC",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-17T17:36+00:00"
+    },
+    {
+     "n": "Orizzonte Scuola",
+     "p": "IT",
+     "c": "Italia",
+     "u": "https://www.orizzontescuola.it/aura-e-la-parola-giovanile-del-2026-significa-fascino-e-carisma-seguono-flexare-e-malessere/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-17T18:21+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera",
+   "sez_prima": "mondo",
+   "riempimento": true
+  },
+  {
+   "id": "z2f4307c5",
+   "sez": "mondo",
+   "titolo": "Sud Sudan, i partiti chiedono il taglio delle tasse sulle candidature",
+   "orig": "Parties defy NEC, insist on nomination fee cut",
+   "lead": "In Sud Sudan ventuno partiti e coalizioni politiche si sono opposti alla decisione della Commissione elettorale nazionale di mantenere invariate le tasse di registrazione delle candidature. I gruppi chiedono un taglio del settanta per cento sui costi fissati, per garantire una partecipazione più ampia alle elezioni generali previste nel febbraio 2027.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Radio Tamazuj",
+     "p": "XX",
+     "c": "Juba",
+     "u": "https://www.radiotamazuj.org/en/news/article/parties-defy-nec-insist-on-nomination-fee-cut",
+     "angolo": "",
+     "atlas": "S. Sudan",
+     "t": "2026-12-17T17:13+00:00"
+    },
+    {
+     "n": "Sudans Post",
+     "p": "XX",
+     "c": "Juba",
+     "u": "https://www.sudanspost.com/21-political-parties-push-back-against-necs-nomination-fees/?utm_source=rss&utm_medium=rss&utm_campaign=21-political-parties-push-back-against-necs-nomination-fees",
+     "angolo": "",
+     "atlas": "S. Sudan",
+     "t": "2026-12-17T18:04+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z5ce4f2e8",
+   "sez": "mondo",
+   "titolo": "Sud Sudan, Mahjoub respinge la reintegrazione di Lam Akol all'Ndm",
+   "orig": "Mahjoub rejects PPC decision to reinstate Lam as NDM leader",
+   "lead": "L'Alleanza delle opposizioni del Sud Sudan e l'ex viceministro Mahjoub Biel Turuk hanno respinto la decisione del Consiglio dei partiti politici di reintegrare Lam Akol alla presidenza del Movimento Democratico Nazionale. La coalizione ribadisce con fermezza che la guida legittima del partito appartiene ancora a Mahjoub Biel Turuk.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Radio Tamazuj",
+     "p": "XX",
+     "c": "Juba",
+     "u": "https://www.radiotamazuj.org/en/news/article/reverse-dr-lams-reinstatement-as-ndm-leader-or-face-court-mahjoub-warns-ppc",
+     "angolo": "",
+     "atlas": "S. Sudan",
+     "t": "2026-12-17T16:23+00:00"
+    },
+    {
+     "n": "Eye Radio",
+     "p": "XX",
+     "c": "Juba",
+     "u": "https://eyeradio.org/ssoa-insists-mahjoub-biel-remains-ndm-chairman-despite-ppc-decision-reinstating-lam-akol/?utm_source=rss&utm_medium=rss&utm_campaign=ssoa-insists-mahjoub-biel-remains-ndm-chairman-despite-ppc-decision-reinstating-lam-akol",
+     "angolo": "",
+     "atlas": "S. Sudan",
+     "t": "2026-12-17T14:01+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z80d6c07b",
+   "sez": "mondo",
+   "titolo": "Francia, polemica sulla presenza del Rn all'omaggio per Ginette Kolinka",
+   "orig": "Hommage national à Ginette Kolinka : Le Rassemblement National rattrapé par son passé",
+   "lead": "A Parigi si è svolto l'omaggio nazionale a Ginette Kolinka, una delle ultime sopravvissute ad Auschwitz, tra l'emozione di centinaia di studenti. La cerimonia è stata però segnata dalle tensioni per la presenza del Rassemblement National, contestata duramente dai familiari della donna a causa dell'eredità storica e antisemita del partito.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/%C3%A9missions/politique/20261217-hommage-national-%C3%A0-ginette-kolinka-le-rassemblement-national-rattrap%C3%A9-par-son-pass%C3%A9",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-17T17:42+00:00"
+    },
+    {
+     "n": "Libération",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.liberation.fr/societe/education/a-lhommage-a-ginette-kolinka-les-jeunes-ouvrent-la-voie-vers-la-memoire-quand-on-entend-des-temoins-on-devient-temoin-20261217_KY5JU4VYLFD4BLYLLKOFKAYN44/",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-17T18:32+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z27ef0360",
+   "sez": "mondo",
+   "titolo": "Germania, Schwesig e Heil si candidano alla presidenza della Spd",
+   "orig": "Was das Duo Schwesig-Heil für die Koalition bedeuten könnte",
+   "lead": "In Germania Manuela Schwesig e l'ex ministro del Lavoro Hubertus Heil hanno annunciato la candidatura congiunta per assumere la guida della Spd. La nuova leadership bicefala punta a rilanciare il partito e ridefinire gli equilibri interni alla coalizione di governo a Berlino, aprendo una nuova fase per i socialdemocratici tedeschi.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Tagesschau",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-schwesig-102.html",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-17T19:30+01:00"
+    },
+    {
+     "n": "Tagesschau",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.tagesschau.de/tagesthemen/video-1702666.html",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-16T22:30+01:00"
+    },
+    {
+     "n": "Tagesschau",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.tagesschau.de/video/video-1703076.html",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-17T17:14+01:00"
+    },
+    {
+     "n": "Süddeutsche Zeitung",
+     "p": "DE",
+     "c": "Monaco",
+     "u": "https://www.sueddeutsche.de/politik/sz-podcast-spd-manuela-schwesig-hubertus-heil-doppelspitze-li.3597719",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-17T15:39+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z2a8bab80",
+   "sez": "mondo",
+   "titolo": "Portogallo, addio alla giornalista e scrittrice Judite Sousa",
+   "orig": "\"Inteligente, sensível e exigente\". As reações à morte da jornalista Judite Sousa",
+   "lead": "Volto storico della televisione nazionale e per circa vent'anni vicedirettrice delle notizie di Rtp, sarà omaggiata con un voto di cordoglio da parte del Parlamento.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "RTP",
+     "p": "XX",
+     "c": "Lisbona",
+     "u": "https://www.rtp.pt/noticias/pais/inteligente-sensivel-e-exigente-as-reacoes-a-morte-da-jornalista-judite-sousa_e1786170",
+     "angolo": "",
+     "atlas": "Portugal",
+     "t": "2026-12-17T18:56+00:00"
+    },
+    {
+     "n": "Público",
+     "p": "XX",
+     "c": "Lisbona",
+     "u": "https://www.publico.pt/2026/12/17/video/judite-sousa-19602026-vida-dedicada-jornalismo-20261217-171644",
+     "angolo": "",
+     "atlas": "Portugal",
+     "t": "2026-12-17T18:01+00:00"
+    },
+    {
+     "n": "RTP",
+     "p": "XX",
+     "c": "Lisbona",
+     "u": "https://www.rtp.pt/noticias/politica/judite-sousa-aguiar-branco-vai-apresentar-voto-de-pesar-no-parlamento-esta-sexta-feira_v1786201",
+     "angolo": "",
+     "atlas": "Portugal",
+     "t": "2026-12-17T17:26+00:00"
+    },
+    {
+     "n": "RTP",
+     "p": "XX",
+     "c": "Lisbona",
+     "u": "https://www.rtp.pt/noticias/noticiario-antena1/17h-luis-montenegro-recorda-talento-e-coragem-de-judite-de-sousa_a1_1786198",
+     "angolo": "",
+     "atlas": "Portugal",
+     "t": "2026-12-17T17:20+00:00"
+    },
+    {
+     "n": "RTP",
+     "p": "XX",
+     "c": "Lisbona",
+     "u": "https://www.rtp.pt/noticias/politica/judite-de-sousa-jose-luis-carneiro-destaca-voz-firme-e-serena_v1786197",
+     "angolo": "",
+     "atlas": "Portugal",
+     "t": "2026-12-17T17:19+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z0d1ca310",
+   "sez": "mondo",
+   "titolo": "L'Eurocamera chiede sanzioni e boicottaggio per i coloni in Cisgiordania",
+   "orig": "Il Parlamento Ue chiede nuove sanzioni ai coloni israeliani in Cisgiordania e il boicottaggio dei prodotti provenienti dai Territori Occupati",
+   "lead": "A Strasburgo il Parlamento europeo ha approvato a larga maggioranza una risoluzione che condanna le continue violenze dei coloni israeliani in Cisgiordania, chiedendo sanzioni mirate e il boicottaggio dei prodotti degli insediamenti. Intanto le istituzioni comunitarie hanno formalizzato anche l'estensione per trentasei mesi delle sanzioni economiche contro la Russia.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Il Fatto Quotidiano",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ilfattoquotidiano.it/2026/12/17/coloni-israeliani-cisgiordania-sanzioni-parlamento-ue-notizie/8606248/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-17T18:24+00:00"
+    },
+    {
+     "n": "Sky TG24",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://tg24.sky.it/mondo/2026/12/17/guerra-ucraina-russia-ultime-notizie-diretta",
+     "angolo": "",
+     "atlas": "Italy"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "zc6219a4e",
+   "sez": "mondo",
+   "titolo": "Francia, la Consulta approva la presunzione di legittima difesa per la polizia",
+   "orig": "Le Conseil constitutionnel valide la loi pour une présomption de légitime défense pour les forces de l’ordre, avec des réserves minimes",
+   "lead": "Il Consiglio costituzionale francese ha dato il via libera alla legge che introduce la presunzione di legittima difesa per le forze dell'ordine nell'uso delle armi. I giudici hanno respinto il ricorso presentato dalle opposizioni di sinistra, confermando la conformità della norma alla Costituzione e formulando soltanto due minime riserve interpretative.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Le Monde",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lemonde.fr/societe/article/2026/12/17/le-conseil-constitutionnel-valide-la-loi-pour-une-presomption-de-legitime-defense-pour-les-forces-de-l-ordre-avec-des-reserves-minimes_6822611_3224.html",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-17T19:15+01:00"
+    },
+    {
+     "n": "Libération",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.liberation.fr/societe/police-justice/presomption-dusage-legal-des-armes-pour-les-forces-de-lordre-le-conseil-constitutionnel-valide-le-texte-avec-deux-petites-reserves-20261217_MACRAVEXZRELFCQJBTQBGJLFCU/",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-17T17:49+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z22b177db",
+   "sez": "mondo",
+   "titolo": "Francia, verso le presidenziali 2027 tra frattura generazionale e alleanze",
+   "orig": "Mélenchon chez les très jeunes, Le Pen et Lisnard chez les retraités : le spectre d’un choc des générations plane sur l’élection présidentielle",
+   "lead": "In Francia la corsa per le elezioni presidenziali del 2027 evidenzia una profonda spaccatura generazionale tra l'elettorato giovanile e i pensionati. Nel frattempo il movimento degli ex dissidenti de La France Insoumise ha ufficializzato il proprio appoggio a Jean-Luc Mélenchon, mentre il candidato di centrodestra Édouard Philippe difende i conti pubblici.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Le Figaro",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lefigaro.fr/elections/presidentielles/melenchon-chez-les-tres-jeunes-le-pen-et-lisnard-chez-les-retraites-le-spectre-d-un-choc-des-generations-plane-sur-l-election-presidentielle-20261217",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-17T19:15+01:00"
+    },
+    {
+     "n": "Le Figaro",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lefigaro.fr/elections/presidentielles/autain-corbiere-garrido-les-anciens-insoumis-purges-de-lfi-se-rangent-quand-meme-derriere-melenchon-20261217",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-17T16:39+01:00"
+    },
+    {
+     "n": "Le Figaro",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-sondage-marine-le-pen-cour-de-cassation-teddy-riner-20261217",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-17T19:48+01:00"
+    },
+    {
+     "n": "Libération",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.liberation.fr/politique/elections/presidentielle-2027-edouard-philippe-campe-la-stature-face-a-la-rupture-20261217_54RDVS6A7RH47OPKKOWDRAE66Q/",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-17T18:05+00:00"
+    },
+    {
+     "n": "Libération",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lunion-des-etudiants-juifs-de-france-diffuse-des-paroles-de-ginette-kolinka-sur-la-facade-du-siege-du-rn-20261217_BASXQVSA5NGD5KSPM2PVICSATU/",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-17T17:37+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z43b5f08f",
+   "sez": "mondo",
+   "titolo": "Spagna, attacco hacker all'Agenzia delle entrate: violati dati anagrafici",
+   "orig": "La Agencia Tributaria alerta de consultas masivas no autorizadas de datos de contribuyentes en su web",
+   "lead": "L'Agenzia delle entrate spagnola ha segnalato una serie di accessi informatici non autorizzati ai danni dei propri sistemi web tra il quattro e il nove dicembre. Le intrusioni hanno consentito di visualizzare soltanto le identità associate ai codici fiscali, ma il fisco teme che possano essere impiegate per truffe telematiche.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "El País",
+     "p": "XX",
+     "c": "Madrid",
+     "u": "https://elpais.com/economia/2026-12-17/la-agencia-tributaria-alerta-de-consultas-masivas-no-autorizadas-de-datos-de-contribuyentes-en-su-web.html",
+     "angolo": "",
+     "atlas": "Spain",
+     "t": "2026-12-17T17:19+00:00"
+    },
+    {
+     "n": "El Mundo",
+     "p": "XX",
+     "c": "Madrid",
+     "u": "https://www.elmundo.es/economia/ahorro-y-consumo/2026/12/17/6b241d1de4d4d8920c8b457f.html",
+     "angolo": "",
+     "atlas": "Spain",
+     "t": "2026-12-17T19:16+01:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z74826e59",
+   "sez": "mondo",
+   "titolo": "Bolivia, la legge di bilancio 2027 resta bloccata prima della pausa parlamentare",
+   "orig": "Legislativo se va al receso sin completar el tratamiento del PGE 2027",
+   "lead": "L'Assemblea legislativa della Bolivia ha deliberato la pausa di fine anno senza riuscire ad approvare il bilancio generale dello Stato per il 2027. La legge finanziaria è stata rinviata alla Commissione di pianificazione dopo i duri contrasti parlamentari riguardanti la distribuzione delle risorse pubbliche e le priorità economiche fissate dal governo.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "El Deber",
+     "p": "XX",
+     "c": "Santa Cruz",
+     "u": "https://eldeber.com.bo/economia/legislativo-va-receso-completar-tratamiento-pge-2027_1797530389",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-17T17:59+00:00"
+    },
+    {
+     "n": "Opinión (Bolivia)",
+     "p": "XX",
+     "c": "La Paz",
+     "u": "https://www.opinion.com.bo/pais/medio-discusiones-asamblea-aprueba-mas-dos-tercios-receso-legislativob/202612171212531000625.html",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-17T12:12-04:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "zf46c2705",
+   "sez": "mondo",
+   "titolo": "Bolivia, scade lo stato di eccezione tra timori di nuove proteste",
+   "orig": "¿Habrá otro estado de excepción en 2027? Esto dice el Gobierno",
+   "lead": "In Bolivia scade questo 17 dicembre lo stato di eccezione introdotto a giugno dal governo per contrastare i blocchi stradali. La misura straordinaria non potrà essere prorogata per la terza volta consecutiva, mentre le organizzazioni degli insegnanti di La Paz hanno già proclamato nuove mobilitazioni e proteste contro le autorità.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "El Deber",
+     "p": "XX",
+     "c": "Santa Cruz",
+     "u": "https://eldeber.com.bo/pais/habra-otro-estado-excepcion-2027-esto-dice-gobierno_1797530155",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-17T17:55+00:00"
+    },
+    {
+     "n": "Opinión (Bolivia)",
+     "p": "XX",
+     "c": "La Paz",
+     "u": "https://www.opinion.com.bo/pais/magisterio-anuncia-mas-protestas-vez-fenecido-estado-excepcion/202612171211271000624.html",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-17T12:11-04:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "zb0df1970",
+   "sez": "mondo",
+   "titolo": "Andorra, il Greco chiede trasparenza sui patrimoni e riforme anticorruzione",
+   "orig": "El GRECO reclama fer públic el patrimoni dels membres del Govern i alerta de mancances anticorrupció a la policia",
+   "lead": "Il Gruppo di Stati contro la corruzione del Consiglio d'Europa ha sollecitato Andorra a rendere pubblici i patrimoni dei membri del governo, segnalando carenze nella polizia. L'organismo ha rimproverato al piccolo Stato pirenaico di aver attuato solo tre raccomandazioni su ventitré, mentre l'esecutivo assicura che proseguirà gli sforzi di trasparenza.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Diari d'Andorra",
+     "p": "XX",
+     "c": "Andorra la Vella",
+     "u": "https://www.diariandorra.ad/nacional/261217/greco-retreu-andorra-nomes-hagi-complert-tres-les-23-recomanacions-anticorrupcio_211264.html",
+     "angolo": "",
+     "atlas": "Andorra",
+     "t": "2026-12-17T10:30+01:00"
+    },
+    {
+     "n": "Bondia",
+     "p": "XX",
+     "c": "Andorra la Vella",
+     "u": "https://www.bondia.ad/politica/el-ps-atribueix-les-mancances-en-la-lluita-contra-la-corrupcio-assenyalades-pel-greco-a-setze-anys-de-governs-democrates",
+     "angolo": "",
+     "atlas": "Andorra",
+     "t": "2026-12-17T19:39+01:00"
+    },
+    {
+     "n": "Bondia",
+     "p": "XX",
+     "c": "Andorra la Vella",
+     "u": "https://www.bondia.ad/politica/el-govern-assegura-que-continuara-treballant-per-complir-les-recomanacions-del-greco",
+     "angolo": "",
+     "atlas": "Andorra",
+     "t": "2026-12-17T12:16+01:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z80cf107a",
+   "sez": "mondo",
+   "titolo": "Stati Uniti, l'emigrazione supera l'immigrazione per la prima volta dagli anni Trenta",
+   "orig": "Per la prima volta dagli anni Trenta più persone hanno lasciato gli Stati Uniti di quelle che ci si sono trasferite",
+   "lead": "Per la prima volta dagli anni Trenta il flusso migratorio in uscita dagli Stati Uniti ha superato quello in entrata, registrando un numero maggiore di persone che lasciano il Paese rispetto a quelle che vi si stabiliscono. La rilevazione demografica segna un'inversione di tendenza storica per la società americana.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Il Post",
+     "p": "IT",
+     "c": "Milano",
+     "u": "https://www.ilpost.it/2026/12/17/stati-uniti-saldo-migratorio/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-17T18:23+00:00"
+    },
+    {
+     "n": "Geopop",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.geopop.it/le-montagne-piu-alte-dellantartide-e-il-texas-erano-uniti-500-milioni-di-anni-fa-la-scoperta-geologica/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-17T14:30+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z2655270d",
+   "sez": "mondo",
+   "titolo": "Germania, dibattito sui poteri del primo presidente regionale dell'AfD",
+   "orig": "How much power does Germany's first AfD state premier have?",
+   "lead": "In Germania l'elezione di Ulrich Siegmund alla guida di un governo regionale segna l'arrivo al potere del primo presidente di Land appartenente all'Alternative für Deutschland dal dopoguerra. La nomina dell'esponente di estrema destra solleva interrogativi istituzionali sui reali poteri e sui limiti dell'autorità previsti dall'ordinamento federale tedesco. Lo riferisce Deutsche Welle.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Deutsche Welle",
+     "p": "DE",
+     "c": "Bonn",
+     "u": "https://www.dw.com/en/how-much-power-does-germany-s-first-afd-state-premier-have/a-80255079",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-17T17:18+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "ze95e4edb",
+   "sez": "mondo",
+   "titolo": "Germania, condannato l'ex ministro dei Trasporti Andreas Scheuer",
+   "orig": "Germany: Former transport minister sentenced for deceiving parliament",
+   "lead": "L'ex ministro dei Trasporti tedesco Andreas Scheuer è stato condannato per aver rilasciato false dichiarazioni davanti al Parlamento di Berlino. Il processo riguardava le informazioni ingannevoli fornite dall'esponente politico sul controverso progetto fallito di imporre un pedaggio autostradale agli automobilisti stranieri sulle strade della Germania. Lo riferisce Deutsche Welle.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Deutsche Welle",
+     "p": "DE",
+     "c": "Bonn",
+     "u": "https://www.dw.com/en/germany-former-transport-minister-sentenced-for-deceiving-parliament/a-80259282",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-17T17:14+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "zb589f0dd",
+   "sez": "mondo",
+   "titolo": "Cpi, mandati di arresto per due funzionari venezuelani",
+   "orig": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
+   "lead": "La Corte penale internazionale dell'Aia ha emesso mandati di arresto contro due funzionari venezuelani accusati di crimini contro l'umanità. Secondo i giudici internazionali, le autorità di Caracas sarebbero responsabili di atti di tortura e violenze sessuali perpetrati sistematicamente contro gli oppositori politici dell'ex presidente Nicolás Maduro. Lo riferisce Al Jazeera.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-17T16:51+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "ze42926fb",
+   "sez": "economia",
+   "titolo": "Irlanda, la compagnia aerea Aer Lingus sotto pressione sui costi",
+   "orig": "Why is Aer Lingus under pressure to cut costs?",
+   "lead": "A Dublino la compagnia aerea Aer Lingus si trova sotto forte pressione per tagliare i costi operativi, nonostante registri un apparente stato di redditività finanziaria. La dirigenza del vettore irlandese affronta dinamiche aziendali complesse dovute alle sfide commerciali globali e ai crescenti oneri di gestione nel settore dell'aviazione. Lo riferisce RTÉ News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "RTÉ News",
+     "p": "XX",
+     "c": "Dublino",
+     "u": "https://www.rte.ie/news/2026/1217/1603301-aer-lingus-financials/",
+     "angolo": "",
+     "atlas": "Ireland",
+     "t": "2026-12-17T18:26+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z216da5b4",
+   "sez": "mondo",
+   "titolo": "Usa, revocato lo status di protezione per i cittadini del Sudan",
+   "orig": "Trump administration is ending Temporary Protected Status for Sudanese nationals",
+   "lead": "L'amministrazione guidata da Donald Trump ha annunciato la revoca dello status di protezione temporanea per circa milleottocento cittadini del Sudan residenti negli Stati Uniti. Il provvedimento cancella le tutele legali e i permessi di lavoro che consentivano alla comunità sudanese di vivere regolarmente nel Paese da quasi trent'anni. Lo riferisce PBS NewsHour.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "PBS NewsHour",
+     "p": "US",
+     "c": "Arlington",
+     "u": "https://www.pbs.org/newshour/politics/trump-administration-is-ending-temporary-protected-status-for-sudanese-nationals",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-17T13:17-05:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z56089ee4",
+   "sez": "mondo",
+   "titolo": "Corea del Sud e Perù rafforzano l'intesa su cantieristica e minerali critici",
+   "orig": "(2nd LD) S. Korea, Peru agree to strengthen cooperation in shipbuilding, critical minerals",
+   "lead": "A Lima i governi di Corea del Sud e Perù hanno stipulato un accordo bilaterale per rafforzare la cooperazione economica e industriale nei settori della cantieristica navale e dei minerali critici. L'intesa mira a consolidare le catene di approvvigionamento strategiche e sviluppare investimenti congiunti nei rispettivi mercati d'interesse. Lo riferisce Yonhap.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Yonhap",
+     "p": "XX",
+     "c": "Seul",
+     "u": "https://en.yna.co.kr/view/AEN20261218000252315",
+     "angolo": "",
+     "atlas": "South Korea",
+     "t": "2026-12-18T03:48+09:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "zd368ca3e",
+   "sez": "mondo",
+   "titolo": "Usa, incriminato civile delle forze armate per documenti riservati sulla difesa",
+   "orig": "USFK civilian employee charged over unlawful retention of classified defense information",
+   "lead": "A Washington un dipendente civile statunitense assegnato alle United States Forces Korea è stato formalmente incriminato con l'accusa di aver trattenuto illegalmente informazioni riservate relative alla difesa nazionale. La violazione dei protocolli federali di sicurezza coinvolge dossier segreti destinati alle operazioni militari nella penisola coreana. Lo riferisce Yonhap.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Yonhap",
+     "p": "XX",
+     "c": "Seul",
+     "u": "https://en.yna.co.kr/view/AEN20261218000300315",
+     "angolo": "",
+     "atlas": "South Korea",
+     "t": "2026-12-18T03:26+09:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "zcbacd826",
+   "sez": "mondo",
+   "titolo": "Perù, Seul punta a rafforzare la cooperazione nel settore della difesa",
+   "orig": "(LEAD) Lee says hopes Korean defense industry will strengthen Peru's security",
+   "lead": "A Lima il rappresentante sudcoreano Lee ha dichiarato che l'industria della difesa della Corea del Sud è pronta a contribuire attivamente al rafforzamento della sicurezza nazionale del Perù. Seul intende incrementare le forniture di equipaggiamenti militari e potenziare i programmi di addestramento con le forze armate peruviane. Lo riferisce Yonhap.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Yonhap",
+     "p": "XX",
+     "c": "Seul",
+     "u": "https://en.yna.co.kr/view/AEN20261218000251315",
+     "angolo": "",
+     "atlas": "South Korea",
+     "t": "2026-12-18T02:50+09:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z5d6defc6",
+   "sez": "mondo",
+   "titolo": "Vertice a Lima tra il presidente sudcoreano Lee e la controparte peruviana",
+   "orig": "Lee, Fujimori hold 1st summit in Lima to discuss cooperation",
+   "lead": "Il presidente sudcoreano Lee Jae Myung e il capo di Stato peruviano si sono incontrati a Lima il 17 dicembre per il loro primo vertice bilaterale, mirato a rafforzare la cooperazione tra i due Paesi in diversi settori strategici. Lo riferisce Yonhap.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Yonhap",
+     "p": "XX",
+     "c": "Seul",
+     "u": "https://en.yna.co.kr/view/AEN20261218000200315",
+     "angolo": "",
+     "atlas": "South Korea",
+     "t": "2026-12-18T01:42+09:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z032263b6",
+   "sez": "mondo",
+   "titolo": "Giornalista ucraino scrive a tutti i deputati neozelandesi per chiedere asilo",
+   "orig": "Ukrainian family with one-year-old write to every MP in bid to move to New Zealand",
+   "lead": "Un giornalista ucraino ha inviato una lettera a ogni parlamentare della Nuova Zelanda per chiedere una via d'uscita dal Paese in guerra per sé, la moglie e il figlio di un anno, sperando di iniziare una nuova vita. Lo riferisce RNZ.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "RNZ",
+     "p": "XX",
+     "c": "Wellington",
+     "u": "https://www.rnz.co.nz/news/political/3255481/ukrainian-family-with-one-year-old-write-to-every-mp-in-bid-to-move-to-new-zealand",
+     "angolo": "",
+     "atlas": "New Zealand",
+     "t": "2026-12-18T07:47+13:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "zeb78b05a",
+   "sez": "ambiente",
+   "titolo": "Nuova Zelanda, riapre al pubblico un'area dell'East Harbour dopo 150 anni",
+   "orig": "New section of East Harbour Regional Park opens to public after 150 years in private hands",
+   "lead": "Un'area di zone umide e vegetazione autoctona nella valle di Gollans, sul lato orientale del porto di Wellington, riapre ai visitatori dopo essere rimasta privata per 150 anni, integrandosi nell'East Harbour Regional Park. Lo riferisce RNZ.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "RNZ",
+     "p": "XX",
+     "c": "Wellington",
+     "u": "https://www.rnz.co.nz/news/regions_wellington/3255498/new-section-of-east-harbour-regional-park-opens-to-public-after-150-years-in-private-hands",
+     "angolo": "",
+     "atlas": "New Zealand",
+     "t": "2026-12-18T07:13+13:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z9413219c",
+   "sez": "mondo",
+   "titolo": "Frana a Mt Maunganui, il consiglio ammette le colpe per sei morti",
+   "orig": "Mt Maunganui landslide: Lawyer applauds council's guilty plea, ratepayers fear costs",
+   "lead": "Il consiglio municipale ha ammesso la propria colpevolezza per le tre imputazioni presentate da WorkSafe dopo la frana al Mount Maunganui Beachside Holiday Park di gennaio, costata la vita a sei persone; i residenti ora temono i costi legali. Lo riferisce RNZ.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "RNZ",
+     "p": "XX",
+     "c": "Wellington",
+     "u": "https://www.rnz.co.nz/news/crime-and-justice/3255450/mt-maunganui-landslide-lawyer-applauds-council-s-guilty-plea-ratepayers-fear-costs",
+     "angolo": "",
+     "atlas": "New Zealand",
+     "t": "2026-12-18T07:13+13:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "zf0160367",
+   "sez": "mondo",
+   "titolo": "Nuova Zelanda, chiude la scuola cristiana Gloriavale per motivi di sicurezza",
+   "orig": "Gloriavale families consider education options as Christian school closes",
+   "lead": "La scuola cristiana Gloriavale cessa le attività dopo il rigetto del ricorso da parte dell'Alta Corte neozelandese, confermando la revoca della registrazione decisa dal ministero dell'Istruzione per motivi di sicurezza e lasciando le famiglie senza opzioni educative immediate. Lo riferisce RNZ.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "RNZ",
+     "p": "XX",
+     "c": "Wellington",
+     "u": "https://www.rnz.co.nz/news/education/3255482/gloriavale-families-consider-education-options-as-christian-school-closes",
+     "angolo": "",
+     "atlas": "New Zealand",
+     "t": "2026-12-18T07:08+13:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "zd6817569",
+   "sez": "mondo",
+   "titolo": "Grecia, sondaggio Alco: cala Nea Dimokratia ma resta prima al 22,8%",
+   "orig": "Δημοσκόπηση Alco: Χάνει μισή μονάδα η ΝΔ σε σχέση με το Νοέμβριο – Οριακή αύξηση για ΠΑΣΟΚ, απώλεια για ΕΛ.Α.Σ.",
+   "lead": "Secondo un sondaggio Alco per flash.gr, il partito di governo Nea Dimokratia perde mezzo punto ma resta al comando con il 22,8% delle intenzioni di voto; stabili con lievi oscillazioni la sinistra guidata da Tsipras e il Pasok. Lo riferisce ERT News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "ERT News",
+     "p": "XX",
+     "c": "Atene",
+     "u": "https://www.ertnews.gr/eidiseis/dimoskopisi-alco-xanei-misi-monada-i-nd-se-sxesi-me-to-noemvrio-oriaki-ayksisi-gia-pasok-apoleia-gia-el-a-s/",
+     "angolo": "",
+     "atlas": "Greece",
+     "t": "2026-12-17T18:52+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z5291f8d4",
+   "sez": "mondo",
+   "titolo": "Spagna, la procura europea perquisisce la sede centrale di Vox a Madrid",
+   "orig": "Ισπανία: Έφοδος εισαγγελέων της ΕΕ στα κεντρικά γραφεία του Vox στη Μαδρίτη",
+   "lead": "La Procura europea ha effettuato una perquisizione nella sede madrilena del partito spagnolo di estrema destra Vox il 17 dicembre, nell'ambito di un'indagine su presunte frodi ai danni del bilancio dell'Unione europea, malversazione e falso documentale. Lo riferisce ERT News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "ERT News",
+     "p": "XX",
+     "c": "Atene",
+     "u": "https://www.ertnews.gr/eidiseis/diethni/ispania-efodos-eisaggeleon-tis-ee-sta-kentrika-grafeia-tou-vox-sti-madriti/",
+     "angolo": "",
+     "atlas": "Greece",
+     "t": "2026-12-17T18:33+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "zfeea4b4a",
+   "sez": "mondo",
+   "titolo": "Giappone promette altri 3,5 miliardi di dollari di aiuti all'Ucraina",
+   "orig": "Јапонија вети дополнителни 3,5 милијарди долари помош за Украина",
+   "lead": "Il governo del Giappone ha annunciato un ulteriore pacchetto di aiuti finanziari all'Ucraina da 3,5 miliardi di dollari attraverso la Banca Mondiale, durante una riunione ministeriale online tenutasi il 17 dicembre a Tokyo per sostenere Kiev. Lo riferisce MIA.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "MIA (inglese)",
+     "p": "XX",
+     "c": "Skopje",
+     "u": "https://mia.mk/story/%D1%98%D0%B0%D0%BF%D0%BE%D0%BD%D0%B8%D1%98%D0%B0-%D0%B2%D0%B5%D1%82%D0%B8-%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D0%BD%D0%B8-35-%D0%BC%D0%B8%D0%BB%D0%B8%D1%98%D0%B0%D1%80%D0%B4%D0%B8-%D0%B4%D0%BE%D0%BB%D0%B0%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%88-%D0%B7%D0%B0-%D1%83%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0",
+     "angolo": "",
+     "atlas": "Macedonia",
+     "t": "2026-12-17T19:55+01:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z1e55e1ad",
+   "sez": "mondo",
+   "titolo": "Pristina, protesta contro l'arresto di Haradinaj: danneggiata una stazione di polizia",
+   "orig": "Протест во Приштина поради апсењето на Харадинај, искршени прозорци на полициска станица",
+   "lead": "Centinaia di manifestanti si sono radunati in piazza Skanderbeg a Pristina, nei pressi del parlamento e del governo kosovaro, per contestare l'arresto del deputato Haradinaj, infrangendo anche i vetri di una stazione di polizia durante i disordini. Lo riferisce MIA.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "MIA (inglese)",
+     "p": "XX",
+     "c": "Skopje",
+     "u": "https://mia.mk/story/%D0%BF%D1%80%D0%BE%D1%82%D0%B5%D1%81%D1%82-%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%88%D1%82%D0%B8%D0%BD%D0%B0-%D0%BF%D0%BE%D1%80%D0%B0%D0%B4%D0%B8-%D0%B0%D0%BF%D1%81%D0%B5%D1%9A%D0%B5%D1%82%D0%BE-%D0%BD%D0%B0-%D1%85%D0%B0%D1%80%D0%B0%D0%B4%D0%B8%D0%BD%D0%B0%D1%98-%D0%B8%D1%81%D0%BA%D1%80%D1%88%D0%B5%D0%BD%D0%B8-%D0%BF%D1%80%D0%BE%D0%B7%D0%BE%D1%80%D1%86%D0%B8-%D0%BD%D0%B0-%D0%BF%D0%BE%D0%BB%D0%B8%D1%86%D0%B8%D1%81%D0%BA%D0%B0-%D1%81%D1%82%D0%B0%D0%BD%D0%B8%D1%86%D0%B0",
+     "angolo": "",
+     "atlas": "Macedonia",
+     "t": "2026-12-17T19:29+01:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z9ec723ab",
+   "sez": "mondo",
+   "titolo": "Francia, mobilitati 70mila agenti contro gli appelli social alla rivolta",
+   "orig": "Француските власти мобилизираат 70.000 полицајци и жандармери за в сабота поради повици на социјалните мрежи за бунт",
+   "lead": "Il governo francese schiererà sabato 70.000 tra poliziotti e gendarmi su tutto il territorio nazionale per prevenire incidenti, vietando cortei nei centri cittadini dopo il moltiplicarsi di appelli alla rivolta diffusi sulle piattaforme social online. Lo riferisce MIA.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "MIA (inglese)",
+     "p": "XX",
+     "c": "Skopje",
+     "u": "https://mia.mk/story/%D1%84%D1%80%D0%B0%D0%BD%D1%86%D1%83%D1%81%D0%BA%D0%B8%D1%82%D0%B5-%D0%B2%D0%BB%D0%B0%D1%81%D1%82%D0%B8-%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D0%B8%D0%B7%D0%B8%D1%80%D0%B0%D0%B0%D1%82-70.000-%D0%BF%D0%BE%D0%BB%D0%B8%D1%86%D0%B0%D1%98%D1%86%D0%B8-%D0%B8-%D0%B6%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D0%BC%D0%B5%D1%80%D0%B8-%D0%B2-%D1%81%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D0%BF%D0%BE%D1%80%D0%B0%D0%B4%D0%B8-%D0%BF%D0%BE%D0%B2%D0%B8%D1%86%D0%B8-%D0%BD%D0%B0-%D1%81%D0%BE%D1%86%D0%B8%D1%98%D0%B0%D0%BB%D0%BD%D0%B8-%D0%BC%D1%80%D0%B5%D0%B6%D0%B8-%D0%B7%D0%B0-%D0%B1%D1%83%D0%BD%D1%82",
+     "angolo": "",
+     "atlas": "Macedonia",
+     "t": "2026-12-17T18:28+01:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z34ab4b1e",
+   "sez": "mondo",
+   "titolo": "Armenia, seconda udienza della commissione parlamentare sulla Chiesa",
+   "orig": "Եկեղեցու հարցով ԱԺ քննիչ հանձնաժողովի երկրորդ նիստը. ինչ է պատմել Գևորգ Սարոյանը",
+   "lead": "A Erevan si è svolta la seconda seduta della commissione d'inchiesta parlamentare sulle vicende della Chiesa, durante la quale Gevorg Saroyan ha ribadito le posizioni espresse nell'ultimo anno a sostegno del movimento per la riforma ecclesiastica. Lo riferisce Azatutyun.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Azatutyun (inglese)",
+     "p": "XX",
+     "c": "Erevan",
+     "u": "https://www.azatutyun.am/a/ekeghetsou-hartsov-azh-knnich-handznazhoghovi-erkrord-nisty/33922951.html",
+     "angolo": "",
+     "atlas": "Armenia",
+     "t": "2026-12-17T21:56+04:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z96347508",
+   "sez": "mondo",
+   "titolo": "Armenia, l'opposizione strappa al partito di governo un distretto settentrionale",
+   "orig": "Ruling Party Loses Control Of Armenian District",
+   "lead": "L'alleanza Strong Armenia e un'altra forza di opposizione hanno insediato il nuovo capo di un distretto nel nord dell'Armenia, a tre settimane dalla vittoria elettorale contro il partito di governo Contratto Civile guidato dalla maggioranza nazionale. Lo riferisce Azatutyun.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Azatutyun (inglese)",
+     "p": "XX",
+     "c": "Erevan",
+     "u": "https://www.azatutyun.am/a/33922947.html",
+     "angolo": "",
+     "atlas": "Armenia",
+     "t": "2026-12-17T21:25+04:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z3bf1b17b",
+   "sez": "mondo",
+   "titolo": "Papa Leone XIV riceve i vescovi polacchi e invita all'unità",
+   "orig": "Leone XIV incontra i vescovi polacchi: costruite l'unità, costruite ponti",
+   "lead": "Il Pontefice ha ricevuto in Vaticano i vertici della Conferenza episcopale polacca, affrontando i temi della riconciliazione sociale, degli aiuti all'Ucraina e delle divisioni interne, rinnovando l'esortazione a costruire ponti dopo l'invito a visitare la Polonia. Lo riferisce Vatican News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Vatican News (italiano)",
+     "p": "XX",
+     "c": "Città del Vaticano",
+     "u": "https://www.vaticannews.va/it/papa/news/2026-12/papa-leone-xiv-udienza-vescovi-polonia-in-vaticano.html",
+     "angolo": "",
+     "atlas": "Vatican",
+     "t": "2026-12-17T17:30+01:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z21c59981",
+   "sez": "mondo",
+   "titolo": "Figi, scontro sui vertici della Camera di commercio di Nadi",
+   "orig": "Concerns raised over NCCI presidency",
+   "lead": "A Nadi è riesplosa la contestazione sulla leadership della locale Camera di commercio e industria, dopo che il dottor Ram Raju ha disconosciuto il ruolo di Lawrence Kumar, autore di commenti polemici sulla proclamazione dello status di città. Lo riferisce FBC News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "FBC News",
+     "p": "XX",
+     "c": "Suva",
+     "u": "https://www.fbcnews.com.fj/news/concerns-raised-over-ncci-presidency/",
+     "angolo": "",
+     "atlas": "Fiji",
+     "t": "2026-12-17T18:05+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z4208f7eb",
+   "sez": "mondo",
+   "titolo": "Figi, i veterani dell'esercito per potenziare l'educazione musicale nelle scuole",
+   "orig": "Army veterans could help strengthen music education",
+   "lead": "Il ministro dell'Istruzione figiano Aseri Radrodro ha incontrato l'associazione dei veterani della banda militare per valutare il loro coinvolgimento nell'insegnamento di strumenti e teoria musicale agli studenti delle scuole nazionali del Paese del Pacifico. Lo riferisce FBC News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "FBC News",
+     "p": "XX",
+     "c": "Suva",
+     "u": "https://www.fbcnews.com.fj/news/army-veterans-could-help-strengthen-music-education/",
+     "angolo": "",
+     "atlas": "Fiji",
+     "t": "2026-12-17T18:04+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z4bccdb30",
+   "sez": "mondo",
+   "titolo": "Figi, borse di studio quinquennali in Indonesia per studenti e funzionari",
+   "orig": "New scholarships to benefit Fijians",
+   "lead": "Venti tra studenti e dipendenti pubblici figiani beneficeranno di un programma di borse di studio universitarie interamente finanziate in Indonesia nei prossimi cinque anni, mirato a potenziare competenze professionali e qualifiche accademiche della nazione insulare. Lo riferisce FBC News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "FBC News",
+     "p": "XX",
+     "c": "Suva",
+     "u": "https://www.fbcnews.com.fj/news/new-scholarships-to-benefit-fijians/",
+     "angolo": "",
+     "atlas": "Fiji",
+     "t": "2026-12-17T18:03+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z373c314f",
+   "sez": "mondo",
+   "titolo": "Mosca, il ministro Belousov accusa la Nato di preparare una guerra entro il 2030",
+   "orig": "Russian Defense Minister Belousov says NATO aims to inflict ‘strategic defeat’ on Moscow ‘around 2030’",
+   "lead": "Il ministro della Difesa russo Andrei Belousov, intervenendo davanti a Vladimir Putin in una riunione ministeriale, ha accusato i Paesi membri della Nato di accelerare i preparativi per un conflitto su larga scala volto a infliggere una sconfitta strategica a Mosca. Lo riferisce Meduza.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Meduza",
+     "p": "XX",
+     "c": "Riga (in esilio)",
+     "u": "https://meduza.io/en/news/2026/12/17/russian-defense-minister-belousov-says-nato-aims-to-inflict-strategic-defeat-on-moscow-around-2030",
+     "angolo": "",
+     "atlas": "Russia",
+     "t": "2026-12-17T21:32+03:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "zc7bab22d",
+   "sez": "mondo",
+   "titolo": "Russia e Ucraina completano il più grande scambio di prigionieri della guerra",
+   "orig": "At the largest prisoner exchange of the war in Ukraine, families waited at the border with portraits of the missing. These photos show who came home.",
+   "lead": "Al valico di Novaya Guta, al confine bielorusso, Russia e Ucraina hanno concluso il più ampio scambio di prigionieri dall'inizio dell'invasione, rimpatriando 1.002 persone per parte in due giorni alla presenza di funzionari locali e inviati speciali statunitensi. Lo riferisce Meduza.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Meduza",
+     "p": "XX",
+     "c": "Riga (in esilio)",
+     "u": "https://meduza.io/en/feature/2026/12/17/at-the-largest-prisoner-exchange-of-the-war-in-ukraine-families-waited-at-the-border-with-portraits-of-the-missing-these-photos-show-who-came-home",
+     "angolo": "",
+     "atlas": "Russia",
+     "t": "2026-12-17T21:17+03:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "zb452623b",
+   "sez": "economia",
+   "titolo": "Mosca supera del 54% le spese militari previste nel bilancio 2026",
+   "orig": "Russia Spends 54% More Than Planned on Military in 2026",
+   "lead": "La spesa per la difesa sostenuta dalla Russia nel 2026 ha oltrepassato del 54% i livelli preventivati, confermando una tendenza al sistematico sforamento del budget militare registrata ogni anno a partire dall'avvio della guerra in Ucraina nel 2022. Lo riferisce Moscow Times.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Moscow Times",
+     "p": "XX",
+     "c": "Amsterdam (in esilio)",
+     "u": "https://www.themoscowtimes.com/2026/12/17/russia-spends-54-more-than-planned-on-military-in-2026-a812560",
+     "angolo": "",
+     "atlas": "Russia",
+     "t": "2026-12-17T17:16+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z7a414cd4",
+   "sez": "mondo",
+   "titolo": "Zaporizhzhia occupata, le autorità filorusse consentono il matrimonio a 14 anni",
+   "orig": "Russian proxies allow child marriage from 14 in occupied Zaporizhzhia Oblast to boost control, expert says",
+   "lead": "Nei territori occupati della regione di Zaporizhzhia, le autorità filorusse hanno abbassato l'età minima per sposarsi a 14 anni, un provvedimento che secondo gli attivisti per i diritti umani mira a contrastare la crisi demografica e ad accrescere il controllo sociale. Lo riferisce The Kyiv Independent.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "The Kyiv Independent",
+     "p": "XX",
+     "c": "Kyiv",
+     "u": "https://kyivindependent.com/russian-proxies-allow-child-marriage-from-14-in-occupied-zaporizhzhia-oblast-to-boost-control-expert-says/",
+     "angolo": "",
+     "atlas": "Ukraine",
+     "t": "2026-12-17T18:50+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "zefd7e4ee",
+   "sez": "mondo",
+   "titolo": "Ucraina, colloquio telefonico tra Zelensky e il nuovo premier israeliano Eisenkot",
+   "orig": "Zelensky holds first talk with Israel's new PM, invites him to Ukraine",
+   "lead": "Il presidente Volodymyr Zelensky ha avuto il primo colloquio ufficiale con il nuovo primo ministro israeliano Gadi Eisenkot, invitandolo a recarsi in Ucraina e rimarcando la necessità di una stretta collaborazione bilaterale nel settore della sicurezza internazionale. Lo riferisce The Kyiv Independent.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "The Kyiv Independent",
+     "p": "XX",
+     "c": "Kyiv",
+     "u": "https://kyivindependent.com/zelensky-holds-first-talk-with-israels-new-pm-invites-him-to-ukraine/",
+     "angolo": "",
+     "atlas": "Ukraine",
+     "t": "2026-12-17T18:31+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "zc9d11ed0",
+   "sez": "mondo",
+   "titolo": "Kiev rivendica raid che ferma commessa russa di missili Iskander e Yars",
+   "orig": "Ukrainian strike disrupts Russian defense order for 250 Iskander missiles, all Yars missiles, General Staff says",
+   "lead": "Lo Stato Maggiore ucraino ha annunciato che un attacco aereo mirato ha bloccato gli ordini di difesa russi per 250 missili Iskander e per i vettori balistici Yars, nell'ambito della campagna contro le capacità offensive di Mosca. Lo riferisce The Kyiv Independent.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "The Kyiv Independent",
+     "p": "XX",
+     "c": "Kyiv",
+     "u": "https://kyivindependent.com/ukrainian-strike-disrupts-russian-defense-order-for-250-iskander-missiles-all-yars-missiles-general-staff-says/",
+     "angolo": "",
+     "atlas": "Ukraine",
+     "t": "2026-12-17T18:21+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "za9196963",
+   "sez": "economia",
+   "titolo": "Sudafrica, atenei in crisi per miliardi di debiti accumulati dallo Stato",
+   "orig": "The state has turned universities into its unwilling creditors",
+   "lead": "Le università pubbliche sudafricane affrontano una grave crisi finanziaria a causa di miliardi di rand non corrisposti dallo schema statale di assistenza finanziaria agli studenti NSFAS, una situazione che trasforma de facto gli istituti accademici in creditori forzati dello Stato. Lo riferisce Mail & Guardian.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Mail & Guardian",
+     "p": "XX",
+     "c": "Johannesburg",
+     "u": "https://mg.co.za/thought-leader/2026-12-17-the-state-has-turned-universities-into-its-unwilling-creditors/",
+     "angolo": "",
+     "atlas": "South Africa",
+     "t": "2026-12-17T17:28+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z3a714b43",
+   "sez": "mondo",
+   "titolo": "Nigeria: l'autorità dell'aviazione impone l'indicazione dei terminal sui biglietti aerei",
+   "orig": "NCAA directs airlines to include departure terminals on flight tickets",
+   "lead": "L'Autorità per l'aviazione civile della Nigeria ha ordinato alle compagnie aeree di specificare i terminal di partenza sui biglietti di volo. Il provvedimento punta a impedire che i passeggeri perdano i voli presentandosi nel terminal sbagliato all'interno degli scali aeroportuali dotati di più strutture. Lo riferisce Premium Times.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Premium Times",
+     "p": "XX",
+     "c": "Abuja",
+     "u": "https://www.premiumtimesng.com/business/business-news/933233-ncaa-directs-airlines-to-include-departure-terminals-on-flight-tickets.html",
+     "angolo": "",
+     "atlas": "Nigeria",
+     "t": "2026-12-17T18:20+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z1f77f812",
+   "sez": "mondo",
+   "titolo": "Nigeria: ong e giornalisti contestano la legge sui reati informatici dopo 18 arresti",
+   "orig": "SERAP, editors to challenge Cybercrimes Act as CPJ documents 18 journalists detained or charged",
+   "lead": "L'ong SERAP e i direttori di testata nigeriani hanno annunciato ricorsi legali contro il Cybercrimes Act, dopo che il Comitato per la protezione dei giornalisti ha documentato diciotto reporter arrestati o incriminati. Secondo le organizzazioni, la norma non deve diventare un pretesto per silenziare il dissenso. Lo riferisce Premium Times.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Premium Times",
+     "p": "XX",
+     "c": "Abuja",
+     "u": "https://www.premiumtimesng.com/news/headlines/933227-serap-editors-to-challenge-cybercrimes-act-as-cpj-documents-18-journalists-detained-or-charged.html",
+     "angolo": "",
+     "atlas": "Nigeria",
+     "t": "2026-12-17T18:09+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z2b952fb0",
+   "sez": "mondo",
+   "titolo": "Nigeria: spazio civico ancora classificato come \"represso\" per violazioni dei diritti",
+   "orig": "Nigeria retains ‘Repressed’ civic space rating over rights violations – Report",
+   "lead": "La Nigeria ha mantenuto la classificazione di spazio civico «represso» all'interno di un nuovo rapporto sulle libertà fondamentali. Il documento denuncia il ricorso continuato a leggi restrittive, arresti arbitrari e detenzioni prolungate, indicandoli come minacce costanti alla libertà di espressione, di associazione e di riunione pacifica. Lo riferisce Premium Times.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Premium Times",
+     "p": "XX",
+     "c": "Abuja",
+     "u": "https://www.premiumtimesng.com/news/top-news/933222-nigeria-retains-repressed-civic-space-rating-over-rights-violations-report.html",
+     "angolo": "",
+     "atlas": "Nigeria",
+     "t": "2026-12-17T17:54+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z7348efcd",
+   "sez": "italia",
+   "titolo": "Pd-M5S: cresce il pessimismo di Boccia su un'intesa dopo lo stop ai negoziati",
+   "orig": "Persino Francesco Boccia ora è pessimista sull’accordo col Movimento 5 Stelle",
+   "lead": "Francesco Boccia ha espresso forte scetticismo sulla possibilità di raggiungere un accordo politico tra il Partito Democratico e il Movimento 5 Stelle. Il capogruppo dem al Senato ha manifestato le proprie preoccupazioni in un messaggio notturno inviato ai senatori del Pd dopo la sospensione delle trattative. Lo riferisce Il Post.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Il Post",
+     "p": "IT",
+     "c": "Milano",
+     "u": "https://www.ilpost.it/2026/12/17/armi-ucraina-pd-m5s-campo-largo-tavoli-francesco-boccia/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-17T17:17+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z0512ed38",
+   "sez": "italia",
+   "titolo": "Sicilia: arriva il \"reddito di restanza\" da 500 euro al mese per i giovani",
+   "orig": "500 euro al mese per convincere i giovani a restare in Sicilia",
+   "lead": "La Regione Siciliana ha varato una misura che prevede un contributo mensile di 500 euro per convincere i giovani a non abbandonare l'isola. Lo stanziamento complessivo ammonta a un milione di euro, una cifra che tuttavia riuscirà a coprire il beneficio soltanto per una platea limitata. Lo riferisce Il Post.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Il Post",
+     "p": "IT",
+     "c": "Milano",
+     "u": "https://www.ilpost.it/2026/12/17/500-euro-sicilia/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-17T17:17+00:00"
+    }
+   ],
+   "data": "17 dic",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
    "id": "z5b8f23c2",
    "sez": "prima",
    "titolo": "Blackout nazionale in Nigeria dopo un doppio collasso della rete elettrica",
@@ -125,6 +2193,15 @@ window.EDIZIONI["2026-12-17-sera"] = {
      "angolo": "",
      "atlas": "United Kingdom",
      "t": "2026-12-17T16:30+00:00"
+    },
+    {
+     "n": "ERT News",
+     "p": "XX",
+     "c": "Atene",
+     "u": "https://www.ertnews.gr/eidiseis/ipa-to-kogkreso-enekrine-tin-apagoreysi-kinezikon-aytokiniton-stin-amerikaniki-agora-eos-to-2042/",
+     "angolo": "",
+     "atlas": "Greece",
+     "t": "2026-12-17T18:03+00:00"
     }
    ],
    "data": "17 dic",
@@ -1471,6 +3548,15 @@ window.EDIZIONI["2026-12-17-sera"] = {
      "angolo": "",
      "atlas": "France",
      "t": "2026-12-17T17:33+00:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-17T18:28+00:00"
     }
    ],
    "data": "17 dic",
@@ -1594,7 +3680,7 @@ window.EDIZIONI["2026-12-17-sera"] = {
   },
   {
    "id": "zc621875b",
-   "sez": "prima",
+   "sez": "economia",
    "titolo": "L'uscita di Christine Lagarde dalla Bce e il nodo della presenza femminile",
    "orig": "L’addio amaro di Christine Lagarde alla Bce: “Resterà una sola donna”",
    "lead": "Christine Lagarde si prepara all'addio alla Banca Centrale Europea lasciando un quadro che vedrà rimanere soltanto una donna all'interno del vertice dell'Eurotower. L'ex ministra francese ed ex direttrice del Fondo Monetario Internazionale, destinata a un incarico legato al forum di Davos dopo essere stata la prima donna nel consiglio di McKinsey, ha espresso amarezza per questo primato di genere. Lagarde ha infatti definito deludente il fatto di essere stata spesso una pioniera senza che questo abbia garantito una presenza paritaria duratura.",
@@ -1623,9 +3709,7 @@ window.EDIZIONI["2026-12-17-sera"] = {
    ],
    "data": "17 dic",
    "ora": "20:08",
-   "uscita": "sera",
-   "sez_prima": "economia",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "zd271c2ba",
@@ -2990,14 +5074,89 @@ window.EDIZIONI["2026-12-17-sera"] = {
   "z240c5b7e": "Middle East Eye sottolinea la portata a livello nazionale del blocco delle lezioni universitarie.",
   "ze839faed": "Il Messaggero evidenzia l'emendamento sulle agevolazioni fiscali per i giovani e i fondi per la sicurezza.",
   "z3d03daf7": "Il Messaggero analizza l'impatto contrastante dei tassi su mutuatari e risparmiatori.",
-  "z38456565": "Il Messaggero chiarisce le modalità di calcolo delle buste paga invernali per i dipendenti."
+  "z38456565": "Il Messaggero chiarisce le modalità di calcolo delle buste paga invernali per i dipendenti.",
+  "z2e0a68a4": "Il Messaggero – Economia sottolinea il vantaggio temporale garantito dal nuovo schema di Quota 64 rispetto alle formule precedenti.",
+  "zc09fa7d5": "la Repubblica – Economia mette in luce il superamento della concentrazione esclusiva dei rendimenti nei titoli legati all'intelligenza artificiale.",
+  "z86fad5ae": "la Repubblica – Economia pone l'accento sull'impatto delle nuove norme sulla filiera italiana, forte importatrice di caffè.",
+  "zb1ffb650": "la Repubblica – Economia evidenzia l'effetto cumulativo dei nuovi rincari sui bilanci familiari in un contesto di tariffe già alte.",
+  "zd99a5a70": "la Repubblica – Economia pone in risalto l'aumento delle vendite e la consistenza degli investimenti pianificati per il 2027.",
+  "ze7f98086": "la Repubblica – Economia evidenzia le divergenze tra governo e vertici ferroviari sui cronoprogrammi dell'infrastruttura ligure.",
+  "zf75993c6": "The Baltic Times sottolinea l'ottenimento della licenza bancaria lituana per facilitare l'espansione baltica ed europea di XTB.",
+  "z2732bf20": "The Baltic Times rimarca la portata dell'investimento congiunto tra governo lituano e università per l'intelligenza artificiale.",
+  "z9b855d52": "The Baltic Times evidenzia la marcia indietro governativa per salvaguardare l'accessibilità economica dei prezzi delle abitazioni.",
+  "z72603598": "Hespress English mette in risalto il volume record dei fondi della Banca Africana di Sviluppo mobilitati nel quinquennio.",
+  "zcaf48ee3": "3News sottolinea il forte dislivello tra tassi sui prestiti e rendimenti sui conti correnti rilevato dal Fondo Monetario Internazionale.",
+  "zdbdab73e": "Financial Times evidenzia i limiti della ricostruzione senza garanzie politiche, mentre i quotidiani statunitensi e israeliani rimarcano l'intesa addestrativa con l'Egitto.",
+  "zd16e62ae": "Gabonreview sottolinea la volontà delle autorità del Madagascar di trarre ispirazione dalla transizione gabonese.",
+  "z59d28666": "La stampa austriaca e tedesca sottolinea la netta sconfitta parlamentare di Donald Trump e la schiacciante maggioranza bipartisan a favore della trasparenza.",
+  "z03424c9a": "Meduza e le testate indipendenti russe rimarcano la giustificazione difensiva invocata da Putin per l'espansione dei ranghi militari al confine Nato.",
+  "z0639e3ad": "NPR sottolinea come il calo di residenti in diciassette Stati rappresenti un primato negativo mai registrato dal dopoguerra.",
+  "za0312aa0": "The Kyiv Independent e Luxembourg Times evidenziano il ribaltamento del verdetto favorevole agli oligarchi emesso nel 2024.",
+  "z7a247d33": "Notes from Poland pone l'accento sulle parole del ministro dell'Interno circa l'esigenza di preparare i cittadini alle minacce attuali.",
+  "z370119f2": "N1 Serbia e i quotidiani italiani sottolineano lo stanziamento di sessanta milioni a fronte dei sospetti di sabotaggio industriale.",
+  "zf793325b": "The Straits Times focalizza l'attenzione sulla combinazione tra fondi per le riforme di gennaio e aiuti per il ripristino post-esplosioni.",
+  "zcf5d9731": "El Mundo ed El Comercio mettono in evidenza la sfida strategica di ridurre la dipendenza dagli Stati Uniti attraverso una difesa missilistica autonoma.",
+  "z4c2a59a9": "Lefaso.net e Actu Cameroun pongono sotto esame i metodi della cosiddetta Françafrique e le pesanti richieste avanzate dalla procura anticorruzione.",
+  "z2146b497": "Le fonti evidenziano la vittoria di «aura» e il podio completato da verbi e sostantivi iconici del linguaggio giovanile come «flexare» e «malessere».",
+  "z2f4307c5": "L'attenzione dei media locali è focalizzata sull'inclusività e la sostenibilità economica delle prossime scadenze elettorali.",
+  "z5ce4f2e8": "La stampa sud-sudanese documenta le continue contese interne alle forze di opposizione e le controversie istituzionali.",
+  "z80d6c07b": "I media transalpini mettono in risalto l'attrito politico tra la memoria dell'Olocausto e il passato del movimento lepenista.",
+  "z27ef0360": "Le analisi tedesche si concentrano sull'impatto del nuovo duo di comando sulla stabilità del governo di coalizione.",
+  "z2a8bab80": "Le testate portoghesi ricordano all'unisono l'eredità professionale e l'autorevolezza della decana del giornalismo televisivo.",
+  "z0d1ca310": "La stampa pone l'accento sulla fermezza dell'Unione Europea nel perseguire le violazioni del diritto internazionale.",
+  "zc6219a4e": "I quotidiani parigini evidenziano il superamento del vaglio costituzionale nonostante le accese contestazioni della sinistra.",
+  "z22b177db": "Le testate francesi analizzano la frammentazione del panorama politico e il ruolo decisivo delle diverse fasce d'età.",
+  "z43b5f08f": "I media spagnoli monitorano l'allerta frodi dopo l'ennesima incursione cibernetica contro banche dati pubbliche.",
+  "z74826e59": "La stampa boliviana segue da vicino lo stallo istituzionale e le frizioni parlamentari sulla manovra economica statale.",
+  "zf46c2705": "I quotidiani locali descrivono la crescente tensione sociale in vista del ritorno alle ordinarie garanzie costituzionali.",
+  "zb0df1970": "I media andorrani registrano le preoccupazioni dell'opposizione e la risposta difensiva del governo alle critiche europee.",
+  "z80cf107a": "L'analisi evidenzia un mutamento sociologico e statistico inedito nella storia contemporanea degli Stati Uniti.",
+  "z2655270d": "La testata tedesca esamina i vincoli costituzionali e amministrativi posti a tutela dell'assetto federale.",
+  "ze95e4edb": "L'emittente tedesca ripercorre la vicenda giudiziaria legata al fallimentare e contestato pedaggio per gli automobilisti esteri.",
+  "zb589f0dd": "Il canale arabo evidenzia la determinazione della giustizia internazionale nel perseguire i reati attribuiti al regime venezuelano.",
+  "ze42926fb": "L'emittente pubblica irlandese approfondisce il divario tra bilanci apparentemente positivi e le reali criticità strutturali del vettore.",
+  "z216da5b4": "L'approfondimento statunitense si focalizza sull'impatto umanitario della stretta migratoria sui residenti di lungo corso.",
+  "z56089ee4": "L'agenzia sudcoreana valorizza l'espansione economica strategica di Seul nei mercati chiave dell'America Latina.",
+  "zd368ca3e": "La fonte sudcoreana pone l'attenzione sulla sicurezza militare e sulla gestione di dossier segreti tra alleati.",
+  "zcbacd826": "La copertura sudcoreana evidenzia le prospettive commerciali e di partenariato militare all'estero.",
+  "z5d6defc6": "L'agenzia sudcoreana mette in risalto l'iniziativa diplomatica del presidente a livello internazionale.",
+  "z032263b6": "La testata neozelandese evidenzia l'appello umanitario rivolto direttamente ai rappresentanti politici locali.",
+  "zeb78b05a": "L'emittente pubblica neozelandese si sofferma sull'apertura estiva di un'area naturale storicamente inaccessibile.",
+  "z9413219c": "La radio pubblica neozelandese punta sui timori dei contribuenti circa le spese del contenzioso.",
+  "zf0160367": "La testata neozelandese analizza il disorientamento delle famiglie coinvolte dalla chiusura giudiziaria.",
+  "zd6817569": "L'emittente pubblica ellenica riporta con neutralità le variazioni registrate dai principali partiti.",
+  "z5291f8d4": "L'organo greco riporta i risvolti giudiziari dell'indagine sui fondi europei legati a Vox.",
+  "zfeea4b4a": "L'agenzia macedone sottolinea l'impegno finanziario nipponico canalizzato tramite istituzioni multilaterali.",
+  "z1e55e1ad": "L'agenzia macedone descrive le tensioni di piazza scaturite dal fermo del politico kosovaro.",
+  "z9ec723ab": "La testata macedone pone l'accento sull'imponente dispositivo di sicurezza varato da Parigi.",
+  "z34ab4b1e": "Il media armeno segue i lavori istituzionali incentrati sul confronto interno al clero.",
+  "z96347508": "La testata armena evidenzia la sconfitta elettorale locale subita dal partito del premier.",
+  "z3bf1b17b": "Il canale informativo vaticano si focalizza sul messaggio pastorale di riconciliazione del Pontefice.",
+  "z21c59981": "L'emittente figiana copre le dispute interne tra i vertici economici della cittadina.",
+  "z4208f7eb": "Il media locale guarda con favore alla collaborazione tra forze armate in congedo e sistema scolastico.",
+  "z4bccdb30": "La testata figiana sottolinea le opportunità educative derivanti dalla cooperazione regionale asiatica.",
+  "z373c314f": "Il media indipendente in esilio riferisce i toni allarmistici della retorica militare del Cremlino.",
+  "zc7bab22d": "La testata indipendente mette in rilievo le scene di attesa e sollievo delle famiglie al confine.",
+  "zb452623b": "Il giornale indipendente analizza i pesanti costi finanziari del prolungamento dell'invasione.",
+  "z7a414cd4": "Il giornale ucraino evidenzia le misure coercive adottate da Mosca nelle aree occupate.",
+  "zefd7e4ee": "La testata di Kiev punta sul tentativo di rinsaldare le relazioni diplomatiche e militari con Israele.",
+  "zc9d11ed0": "Il media ucraino dà conto dei successi dichiarati dalle forze armate nel colpire la produzione nemica.",
+  "za9196963": "Il giornale sudafricano analizza la crisi di liquidità che paralizza l'istruzione terziaria del Paese.",
+  "z3a714b43": "L'organo nigeriano sottolinea l'impatto pratico della misura per ridurre i disagi dei viaggiatori negli aeroporti.",
+  "z1f77f812": "La testata evidenzia l'allarme dei difensori dei diritti civili contro l'uso delle norme informatiche per reprimere l'informazione.",
+  "z2b952fb0": "La testata nigeriana mette a fuoco le criticità strutturali del Paese nel garantire i diritti civili e politici.",
+  "z7348efcd": "Il giornale online si concentra sui retroscena e sulle tensioni interne al Partito Democratico nei colloqui con i Cinque Stelle.",
+  "z0512ed38": "La testata analizza la discrepanza tra gli obiettivi del provvedimento regionale e i fondi effettivamente messi a disposizione."
  },
  "contesti": {
   "z5b8f23c2": "Negli ultimi mesi la rete elettrica nigeriana ha subito frequenti interruzioni parziali e cali di tensione dovuti a guasti tecnici e carenza di manutenzione. Nei giorni precedenti al disservizio generalizzato, le autorità energetiche avevano segnalato forti oscillazioni di frequenza e sovraccarichi sui nodi di trasmissione principali. Il progressivo deterioramento degli impianti ha infine innescato un primo cedimento strutturale, seguito a breve distanza da un secondo blocco totale della fornitura nazionale.",
   "z04337f83": "La crisi istituzionale tra la presidenza Marcos e la vicepresidente Sara Duterte si è aggravata progressivamente nell'ultimo anno, culminando nell'apertura di un lungo procedimento giudiziario al Senato. Nel corso del processo, protrattosi per ventitré settimane, l'accusa ha esaminato presunte irregolarità patrimoniali e fondi non giustificati. Nelle settimane antecedenti al verdetto, la rottura politica si è tradotta in forti manifestazioni di piazza e in crescenti attriti tra opposte fazioni in tutto il Paese.",
   "z3405676c": "Nelle scorse settimane il Consiglio direttivo della Banca Centrale Europea ha monitorato con attenzione la persistenza delle pressioni inflazionistiche nell'Eurozona, acuite dai costi energetici e dalla dinamica salariale. Nonostante i precedenti aumenti del costo del denaro, gli indicatori economici hanno continuato a mostrare una rigidità dei prezzi al consumo. Di fronte a stime che allontanano il rientro all'obiettivo del due per cento, i banchieri centrali hanno preparato i mercati a una nuova stretta.",
   "z74c4f133": "Nelle ultime settimane i rappresentanti permanenti dei Paesi membri dell'Unione Europea hanno negoziato i dettagli del ventiduesimo pacchetto sanzionatorio, mirando a rafforzare la pressione su Mosca. I colloqui diplomatici si sono intensificati in vista della visita istituzionale a Bruxelles del presidente ucraino Volodymyr Zelenskyy. Il testo finale ha superato le riserve di alcune cancellerie, integrando restrizioni allo sport e sanzioni mirate contro oltre cento soggetti, aprendo parallelamente nuovi capitoli negoziali con Kiev.",
-  "zc621875b": "Nelle settimane scorse la definizione del futuro assetto di vertice della Banca Centrale Europea ha aperto un vivace dibattito internazionale sulle nomine istituzionali e sull'equilibrio di genere. Con l'avvicinarsi della conclusione del mandato di Christine Lagarde e l'annuncio del suo passaggio a un nuovo ruolo collegato al forum di Davos, le analisi interne hanno evidenziato la progressiva riduzione della presenza femminile negli organi direttivi, sollevando perplessità sulla reale parità ai vertici comunitari."
+  "zc621875b": "Nelle settimane scorse la definizione del futuro assetto di vertice della Banca Centrale Europea ha aperto un vivace dibattito internazionale sulle nomine istituzionali e sull'equilibrio di genere. Con l'avvicinarsi della conclusione del mandato di Christine Lagarde e l'annuncio del suo passaggio a un nuovo ruolo collegato al forum di Davos, le analisi interne hanno evidenziato la progressiva riduzione della presenza femminile negli organi direttivi, sollevando perplessità sulla reale parità ai vertici comunitari.",
+  "zdbdab73e": "Nelle ultime settimane i funzionari diplomatici hanno intensificato gli incontri negli Emirati Arabi Uniti per definire la governance provvisoria di Gaza. Il ministro degli Esteri israeliano Yair Lapid ha manifestato sostegno alle trattative, mentre a Tel Aviv il cambio di guida politica ha riaperto i canali di dialogo con i mediatori egiziani e statunitensi.",
+  "z59d28666": "Pochi giorni prima della prevista pubblicazione dei nuovi atti su Jeffrey Epstein, Donald Trump aveva posto il veto formale sulla proposta di legge approvata a livello bipartisan. La mossa aveva suscitato forti proteste nell'opinione pubblica e l'immediata reazione parlamentare per forzare l'entrata in vigore del provvedimento.",
+  "z2146b497": "L'iniziativa sulla parola giovanile dell'anno, promossa dal linguista Massimo Arcangeli insieme all'Accademia della Crusca e alla casa editrice Zanichelli, è giunta alla sua seconda edizione dopo il successo di «chill». Nelle scorse settimane il comitato ha raccolto e monitorato i termini più diffusi tra i ragazzi, aprendo le selezioni a una doppia giuria che ha infine premiato «aura», vocabolo di tendenza sui social, preferendolo a «flexare» e «malessere»."
  },
  "cronologie": {
   "z5b8f23c2": [
@@ -3069,6 +5228,40 @@ window.EDIZIONI["2026-12-17-sera"] = {
     "Oggi",
     "Dichiarazioni di Christine Lagarde sul bilancio di genere alla guida dell'istituto"
    ]
+  ],
+  "zdbdab73e": [
+   [
+    "15 dicembre 2026",
+    "Incontri riservati ad Abu Dhabi tra delegati israeliani, tecnocrati palestinesi e responsabili del Board of Peace."
+   ],
+   [
+    "17 dicembre 2026",
+    "Firma dell'accordo tra l'Egitto e il Board of Peace per l'addestramento delle forze di polizia per Gaza."
+   ]
+  ],
+  "z59d28666": [
+   [
+    "16 dicembre 2026",
+    "Donald Trump pone il veto presidenziale all'Epstein Files Transparency Act."
+   ],
+   [
+    "17 dicembre 2026",
+    "La Camera dei Rappresentanti vota a favore della legge con 415 voti contro 5, seguita dalla conferma del Senato."
+   ]
+  ],
+  "z2146b497": [
+   [
+    "2025",
+    "Prima edizione del concorso e proclamazione di «chill» come parola vincitrice"
+   ],
+   [
+    "Nelle scorse settimane",
+    "Selezione della rosa dei neologismi ed esame delle candidature giovanili"
+   ],
+   [
+    "Nei giorni scorsi",
+    "Votazione della doppia giuria e proclamazione ufficiale di «aura»"
+   ]
   ]
  },
  "confronti": {
@@ -3097,6 +5290,72 @@ window.EDIZIONI["2026-12-17-sera"] = {
     }
    ],
    "divergono": "Le testate divergono nettamente nella selezione dei fatti principali. The Guardian dedica spazio dettagliato al varo del ventiduesimo pacchetto sanzionatorio contro la Russia, specificando le restrizioni a piattaforme crittografiche, atleti ed entità industriali. Al contrario, Euronews non cita affatto le nuove sanzioni, preferendo evidenziare i progressi negoziali per l'adesione ucraina all'UE e la multa record a TikTok. Tagesschau, limitatamente ai soli titoli disponibili, pone l'attenzione unicamente sulle sanzioni inflitte a TikTok, ignorando il contesto della guerra in Ucraina."
+  },
+  "z59d28666": {
+   "voci": [
+    {
+     "n": "ORF",
+     "c": "Vienna",
+     "p": "XX",
+     "t": "La testata pubblica austriaca riporta l'annullamento del veto di Donald Trump da parte della Camera con 415 voti contro 5. L'articolo approfondisce i legami storici tra il presidente ed Epstein, citando le posizioni dei parlamentari promotori. Il tono è descrittivo e informativo.",
+     "b": "t"
+    },
+    {
+     "n": "Der Spiegel",
+     "c": "Amburgo",
+     "p": "DE",
+     "t": "Il settimanale tedesco mette al centro il voto del Senato che rende la legge esecutiva, definendo la mossa di Trump un «autogol politico». Vengono evidenziati il dissenso repubblicano e le recenti sconfitte elettorali della presidenza. Il tono unisce cronaca politica e analisi critica.",
+     "b": "a"
+    },
+    {
+     "n": "Der Standard",
+     "c": "Vienna",
+     "p": "XX",
+     "t": "Il quotidiano austriaco dà notizia del voto bipartisan alla Camera (415 a 5) contro il veto presidenziale. A causa dell'interruzione per il blocco del sito, il testo è incompleto e il giudizio resta parziale.",
+     "b": "a"
+    },
+    {
+     "n": "ORF",
+     "c": "Vienna",
+     "p": "XX",
+     "t": "Disponendo soltanto del titolo sul voto della Camera, il testo non è leggibile e il giudizio è parziale. La testata pubblica austriaca riassume semplicemente il pronunciamento dei deputati contro il veto di Trump in modo neutro.",
+     "b": "t"
+    },
+    {
+     "n": "Rai News",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Avendo a disposizione solo titolo e occhiello, il testo non era leggibile e il giudizio è parziale. La testata pubblica italiana riferisce l'esito del voto alla Camera (415 favorevoli, 5 contrari) e il successivo passaggio del testo al Senato.",
+     "b": "t"
+    }
+   ],
+   "divergono": "Der Spiegel riporta che il Senato ha già votato annullando definitivamente il veto presidenziale ed evidenzia le ripercussioni politiche per Trump, definendo l'episodio un «autogol politico». Al contrario, il primo articolo di ORF e il sommario di Rai News presentano il voto del Senato come ancora da svolgersi o appena avviato. ORF dedica inoltre ampio spazio ai trascorsi personali tra Trump ed Epstein, mentre Der Standard, il secondo articolo di ORF e Rai News, leggibili solo parzialmente, registrano esclusivamente l'esito del passaggio alla Camera dei rappresentanti."
+  },
+  "z2146b497": {
+   "voci": [
+    {
+     "n": "ANSA",
+     "c": "Roma",
+     "p": "IT",
+     "t": "L'agenzia descrive con tono neutro la vittoria di «aura» come parola giovanile del 2026, promossa da Massimo Arcangeli con l'Accademia della Crusca. Riporta i voti del podio (408 per la prima, 181 per le successive) e spiega i derivati gergali legati a punteggi e sfide.",
+     "b": "a"
+    },
+    {
+     "n": "Il Sole 24 Ore",
+     "c": "Milano",
+     "p": "IT",
+     "t": "Il giornale illustra la vittoria di «aura» con 408 preferenze, citando promotori e modalità di voto delle due giurie. Rispetto alla definizione del gergo giovanile, arricchisce la cronaca menzionando il video virale di un poliziotto francese impegnato in una sfida di pose studentesca.",
+     "b": "a"
+    },
+    {
+     "n": "Orizzonte Scuola",
+     "c": "Italia",
+     "p": "IT",
+     "t": "La testata scolastica riporta i risultati della votazione, soffermandosi in modo analitico sull'intera classifica dei termini finalisti, come «cucinare», «moggare» e le espressioni calcistiche «3-5-2» e «5-3-2». Menziona inoltre la candidatura del termine nel 2025 con il linguista Paolo D'Achille. Il resoconto è prettamente informativo.",
+     "b": "a"
+    }
+   ],
+   "divergono": "Le testate concordano sulla classifica di vertice, ma differiscono nell'ampiezza e nei dettagli del resoconto. Orizzonte Scuola è l'unica a riportare l'intera graduatoria dei termini finalisti con i rispettivi voti e a citare la precedente candidatura con Paolo D'Achille. Il Sole 24 Ore è invece la sola a inserire un fatto di cronaca estera, il video del poliziotto francese, per esemplificare l'uso concreto dell'espressione. ANSA offre una trattazione essenziale dei significati senza menzionare l'episodio virale né i vocaboli oltre il podio."
   }
  },
  "luoghi": {
@@ -3846,13 +6105,530 @@ window.EDIZIONI["2026-12-17-sera"] = {
     "Italy"
    ],
    "pt": []
+  },
+  "z2e0a68a4": {
+   "n": "Roma",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "zc09fa7d5": {
+   "n": "Roma",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z86fad5ae": {
+   "n": "Bruxelles",
+   "p": [
+    "Belgium",
+    "Italy"
+   ],
+   "pt": []
+  },
+  "zb1ffb650": {
+   "n": "Roma",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "zd99a5a70": {
+   "n": "Roma",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "ze7f98086": {
+   "n": "Genova",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "zf75993c6": {
+   "n": "Vilnius",
+   "p": [
+    "Lithuania"
+   ],
+   "pt": []
+  },
+  "z2732bf20": {
+   "n": "Vilnius",
+   "p": [
+    "Lithuania"
+   ],
+   "pt": []
+  },
+  "z9b855d52": {
+   "n": "Tallinn",
+   "p": [
+    "Estonia"
+   ],
+   "pt": []
+  },
+  "z72603598": {
+   "n": "Rabat",
+   "p": [
+    "Morocco"
+   ],
+   "pt": []
+  },
+  "zcaf48ee3": {
+   "n": "Accra",
+   "p": [
+    "Ghana"
+   ],
+   "pt": []
+  },
+  "zdbdab73e": {
+   "n": "Gaza",
+   "p": [
+    "Egypt",
+    "Israel",
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "zd16e62ae": {
+   "n": "Libreville",
+   "p": [
+    "Gabon",
+    "Madagascar"
+   ],
+   "pt": []
+  },
+  "z59d28666": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z03424c9a": {
+   "n": "Mosca",
+   "p": [
+    "Russia"
+   ],
+   "pt": []
+  },
+  "z0639e3ad": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "za0312aa0": {
+   "n": "Lussemburgo",
+   "p": [
+    "Luxembourg",
+    "Russia",
+    "Ukraine"
+   ],
+   "pt": []
+  },
+  "z7a247d33": {
+   "n": "Varsavia",
+   "p": [
+    "Poland"
+   ],
+   "pt": []
+  },
+  "z370119f2": {
+   "n": "Belgrado",
+   "p": [
+    "Serbia"
+   ],
+   "pt": []
+  },
+  "zf793325b": {
+   "n": "Belgrado",
+   "p": [
+    "Serbia"
+   ],
+   "pt": []
+  },
+  "zcf5d9731": {
+   "n": "Bruxelles",
+   "p": [
+    "Belgium",
+    "Ukraine",
+    "Spain"
+   ],
+   "pt": []
+  },
+  "z4c2a59a9": {
+   "n": "Parigi",
+   "p": [
+    "France",
+    "Togo"
+   ],
+   "pt": []
+  },
+  "z2146b497": {
+   "n": "Firenze",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z2f4307c5": {
+   "n": "Juba",
+   "p": [
+    "S. Sudan"
+   ],
+   "pt": []
+  },
+  "z5ce4f2e8": {
+   "n": "Juba",
+   "p": [
+    "S. Sudan"
+   ],
+   "pt": []
+  },
+  "z80d6c07b": {
+   "n": "Parigi",
+   "p": [
+    "France"
+   ],
+   "pt": []
+  },
+  "z27ef0360": {
+   "n": "Berlino",
+   "p": [
+    "Germany"
+   ],
+   "pt": []
+  },
+  "z2a8bab80": {
+   "n": "Lisbona",
+   "p": [
+    "Portugal"
+   ],
+   "pt": []
+  },
+  "z0d1ca310": {
+   "n": "Strasburgo",
+   "p": [
+    "France",
+    "Israel"
+   ],
+   "pt": []
+  },
+  "zc6219a4e": {
+   "n": "Parigi",
+   "p": [
+    "France"
+   ],
+   "pt": []
+  },
+  "z22b177db": {
+   "n": "Parigi",
+   "p": [
+    "France"
+   ],
+   "pt": []
+  },
+  "z43b5f08f": {
+   "n": "Madrid",
+   "p": [
+    "Spain"
+   ],
+   "pt": []
+  },
+  "z74826e59": {
+   "n": "La Paz",
+   "p": [
+    "Bolivia"
+   ],
+   "pt": []
+  },
+  "zf46c2705": {
+   "n": "La Paz",
+   "p": [
+    "Bolivia"
+   ],
+   "pt": []
+  },
+  "zb0df1970": {
+   "n": "Andorra la Vella",
+   "p": [
+    "Andorra"
+   ],
+   "pt": []
+  },
+  "z80cf107a": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z2655270d": {
+   "n": "Germania",
+   "p": [
+    "Germany"
+   ],
+   "pt": []
+  },
+  "ze95e4edb": {
+   "n": "Berlino",
+   "p": [
+    "Germany"
+   ],
+   "pt": []
+  },
+  "zb589f0dd": {
+   "n": "L'Aia",
+   "p": [
+    "Netherlands",
+    "Venezuela"
+   ],
+   "pt": []
+  },
+  "ze42926fb": {
+   "n": "Dublino",
+   "p": [
+    "Ireland"
+   ],
+   "pt": []
+  },
+  "z216da5b4": {
+   "n": "Washington",
+   "p": [
+    "United States of America",
+    "Sudan"
+   ],
+   "pt": []
+  },
+  "z56089ee4": {
+   "n": "Lima",
+   "p": [
+    "Peru",
+    "South Korea"
+   ],
+   "pt": []
+  },
+  "zd368ca3e": {
+   "n": "Washington",
+   "p": [
+    "United States of America",
+    "South Korea"
+   ],
+   "pt": []
+  },
+  "zcbacd826": {
+   "n": "Lima",
+   "p": [
+    "Peru",
+    "South Korea"
+   ],
+   "pt": []
+  },
+  "z5d6defc6": {
+   "n": "Lima",
+   "p": [
+    "Peru"
+   ],
+   "pt": []
+  },
+  "z032263b6": {
+   "n": "Wellington",
+   "p": [
+    "New Zealand"
+   ],
+   "pt": []
+  },
+  "zeb78b05a": {
+   "n": "Wellington",
+   "p": [
+    "New Zealand"
+   ],
+   "pt": []
+  },
+  "z9413219c": {
+   "n": "Mount Maunganui",
+   "p": [
+    "New Zealand"
+   ],
+   "pt": []
+  },
+  "zf0160367": {
+   "n": "Wellington",
+   "p": [
+    "New Zealand"
+   ],
+   "pt": []
+  },
+  "zd6817569": {
+   "n": "Atene",
+   "p": [
+    "Greece"
+   ],
+   "pt": []
+  },
+  "z5291f8d4": {
+   "n": "Madrid",
+   "p": [
+    "Spain"
+   ],
+   "pt": []
+  },
+  "zfeea4b4a": {
+   "n": "Tokyo",
+   "p": [
+    "Japan"
+   ],
+   "pt": []
+  },
+  "z1e55e1ad": {
+   "n": "Pristina",
+   "p": [
+    "Kosovo"
+   ],
+   "pt": []
+  },
+  "z9ec723ab": {
+   "n": "Parigi",
+   "p": [
+    "France"
+   ],
+   "pt": []
+  },
+  "z34ab4b1e": {
+   "n": "Erevan",
+   "p": [
+    "Armenia"
+   ],
+   "pt": []
+  },
+  "z96347508": {
+   "n": "Armenia",
+   "p": [
+    "Armenia"
+   ],
+   "pt": []
+  },
+  "z3bf1b17b": {
+   "n": "Città del Vaticano",
+   "p": [],
+   "pt": []
+  },
+  "z21c59981": {
+   "n": "Nadi",
+   "p": [
+    "Fiji"
+   ],
+   "pt": []
+  },
+  "z4208f7eb": {
+   "n": "Suva",
+   "p": [
+    "Fiji"
+   ],
+   "pt": []
+  },
+  "z4bccdb30": {
+   "n": "Suva",
+   "p": [
+    "Fiji"
+   ],
+   "pt": []
+  },
+  "z373c314f": {
+   "n": "Mosca",
+   "p": [
+    "Russia"
+   ],
+   "pt": []
+  },
+  "zc7bab22d": {
+   "n": "Novaya Guta",
+   "p": [
+    "Belarus"
+   ],
+   "pt": []
+  },
+  "zb452623b": {
+   "n": "Mosca",
+   "p": [
+    "Russia"
+   ],
+   "pt": []
+  },
+  "z7a414cd4": {
+   "n": "Zaporizhzhia",
+   "p": [
+    "Ukraine"
+   ],
+   "pt": []
+  },
+  "zefd7e4ee": {
+   "n": "Kyiv",
+   "p": [
+    "Ukraine"
+   ],
+   "pt": []
+  },
+  "zc9d11ed0": {
+   "n": "Kyiv",
+   "p": [
+    "Ukraine"
+   ],
+   "pt": []
+  },
+  "za9196963": {
+   "n": "Johannesburg",
+   "p": [
+    "South Africa"
+   ],
+   "pt": []
+  },
+  "z3a714b43": {
+   "n": "Abuja",
+   "p": [
+    "Nigeria"
+   ],
+   "pt": []
+  },
+  "z1f77f812": {
+   "n": "Abuja",
+   "p": [
+    "Nigeria"
+   ],
+   "pt": []
+  },
+  "z2b952fb0": {
+   "n": "Abuja",
+   "p": [
+    "Nigeria"
+   ],
+   "pt": []
+  },
+  "z7348efcd": {
+   "n": "Roma",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z0512ed38": {
+   "n": "Palermo",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
   }
  },
  "rilievo": {
   "z5b8f23c2": 2,
   "z04337f83": 2,
   "z3405676c": 2,
-  "z8e9d74f0": 1,
+  "z8e9d74f0": 2,
   "z74c4f133": 2,
   "zaf8a3385": 1,
   "z925e17f1": 1,
@@ -3898,7 +6674,7 @@ window.EDIZIONI["2026-12-17-sera"] = {
   "z6e3f7060": 1,
   "zccaee637": 1,
   "za8cf1ae2": 1,
-  "za0d880c5": 1,
+  "za0d880c5": 2,
   "z08823342": 1,
   "zc94c793a": 1,
   "z83a99981": 1,
@@ -3955,7 +6731,79 @@ window.EDIZIONI["2026-12-17-sera"] = {
   "z240c5b7e": 1,
   "ze839faed": 1,
   "z3d03daf7": 1,
-  "z38456565": 1
+  "z38456565": 1,
+  "z2e0a68a4": 1,
+  "zc09fa7d5": 1,
+  "z86fad5ae": 1,
+  "zb1ffb650": 1,
+  "zd99a5a70": 1,
+  "ze7f98086": 1,
+  "zf75993c6": 1,
+  "z2732bf20": 1,
+  "z9b855d52": 1,
+  "z72603598": 1,
+  "zcaf48ee3": 1,
+  "zdbdab73e": 1,
+  "zd16e62ae": 1,
+  "z59d28666": 3,
+  "z03424c9a": 2,
+  "z0639e3ad": 1,
+  "za0312aa0": 2,
+  "z7a247d33": 2,
+  "z370119f2": 2,
+  "zf793325b": 2,
+  "zcf5d9731": 2,
+  "z4c2a59a9": 2,
+  "z2146b497": 2,
+  "z2f4307c5": 1,
+  "z5ce4f2e8": 1,
+  "z80d6c07b": 1,
+  "z27ef0360": 1,
+  "z2a8bab80": 1,
+  "z0d1ca310": 1,
+  "zc6219a4e": 1,
+  "z22b177db": 1,
+  "z43b5f08f": 1,
+  "z74826e59": 1,
+  "zf46c2705": 1,
+  "zb0df1970": 1,
+  "z80cf107a": 1,
+  "z2655270d": 1,
+  "ze95e4edb": 1,
+  "zb589f0dd": 1,
+  "ze42926fb": 1,
+  "z216da5b4": 1,
+  "z56089ee4": 1,
+  "zd368ca3e": 1,
+  "zcbacd826": 1,
+  "z5d6defc6": 1,
+  "z032263b6": 1,
+  "zeb78b05a": 1,
+  "z9413219c": 1,
+  "zf0160367": 1,
+  "zd6817569": 1,
+  "z5291f8d4": 1,
+  "zfeea4b4a": 1,
+  "z1e55e1ad": 1,
+  "z9ec723ab": 1,
+  "z34ab4b1e": 1,
+  "z96347508": 1,
+  "z3bf1b17b": 1,
+  "z21c59981": 1,
+  "z4208f7eb": 1,
+  "z4bccdb30": 1,
+  "z373c314f": 1,
+  "zc7bab22d": 1,
+  "zb452623b": 1,
+  "z7a414cd4": 1,
+  "zefd7e4ee": 1,
+  "zc9d11ed0": 1,
+  "za9196963": 1,
+  "z3a714b43": 1,
+  "z1f77f812": 1,
+  "z2b952fb0": 1,
+  "z7348efcd": 1,
+  "z0512ed38": 1
  },
  "video": {},
  "pillole": []
