@@ -1375,30 +1375,8 @@ window.EDIZIONI["2026-12-17-sera"] = {
    "uscita": "sera"
   },
   {
-   "id": "z216da5b4",
-   "sez": "mondo",
-   "titolo": "Usa, revocato lo status di protezione per i cittadini del Sudan",
-   "orig": "Trump administration is ending Temporary Protected Status for Sudanese nationals",
-   "lead": "L'amministrazione guidata da Donald Trump ha annunciato la revoca dello status di protezione temporanea per circa milleottocento cittadini del Sudan residenti negli Stati Uniti. Il provvedimento cancella le tutele legali e i permessi di lavoro che consentivano alla comunità sudanese di vivere regolarmente nel Paese da quasi trent'anni. Lo riferisce PBS NewsHour.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "PBS NewsHour",
-     "p": "US",
-     "c": "Arlington",
-     "u": "https://www.pbs.org/newshour/politics/trump-administration-is-ending-temporary-protected-status-for-sudanese-nationals",
-     "angolo": "",
-     "atlas": "United States of America",
-     "t": "2026-12-17T13:17-05:00"
-    }
-   ],
-   "data": "17 dic",
-   "ora": "20:17",
-   "uscita": "sera"
-  },
-  {
    "id": "z56089ee4",
-   "sez": "mondo",
+   "sez": "economia",
    "titolo": "Corea del Sud e Perù rafforzano l'intesa su cantieristica e minerali critici",
    "orig": "(2nd LD) S. Korea, Peru agree to strengthen cooperation in shipbuilding, critical minerals",
    "lead": "A Lima i governi di Corea del Sud e Perù hanno stipulato un accordo bilaterale per rafforzare la cooperazione economica e industriale nei settori della cantieristica navale e dei minerali critici. L'intesa mira a consolidare le catene di approvvigionamento strategiche e sviluppare investimenti congiunti nei rispettivi mercati d'interesse. Lo riferisce Yonhap.",
@@ -2169,6 +2147,24 @@ window.EDIZIONI["2026-12-17-sera"] = {
      "angolo": "",
      "atlas": "Germany",
      "t": "2026-12-17T17:14+01:00"
+    },
+    {
+     "n": "Consiglio dell'Unione europea",
+     "p": "XX",
+     "c": "Bruxelles",
+     "u": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
+     "angolo": "",
+     "atlas": "",
+     "t": "2026-12-17T11:20+01:00"
+    },
+    {
+     "n": "AKIpress",
+     "p": "XX",
+     "c": "Bishkek",
+     "u": "https://akipress.com/news:937240",
+     "angolo": "",
+     "atlas": "Kyrgyzstan",
+     "t": "2026-12-17T17:25+06:00"
     }
    ],
    "data": "17 dic",
@@ -2707,39 +2703,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
    "uscita": "sera"
   },
   {
-   "id": "zb67b9f9a",
-   "sez": "organizzazioni",
-   "titolo": "L'Unione Europea convoca le conferenze di adesione con Ucraina, Moldova e Albania",
-   "orig": "Media advisory - Accession conferences with Ukraine, Republic of Moldova and Albania of 18 December 2026",
-   "lead": "Il Consiglio dell'Unione Europea ha fissato per il diciotto dicembre lo svolgimento delle conferenze intergovernative di adesione con le delegazioni di Ucraina, Repubblica di Moldova e Albania, diffondendo il calendario delle sessioni negoziali e delle occasioni di confronto con la stampa a Bruxelles. Nelle stesse ore, la presidente moldava Maia Sandu ha discusso dell'avanzamento delle riforme e delle trattative di integrazione europea nel corso di un colloquio telefonico con il primo ministro irlandese Micheál Martin, consolidando il supporto diplomatico in vista della formale apertura dei nuovi capitoli di negoziato con i ventisette Paesi membri.",
-   "more": [
-    "Il processo di allargamento dell'Unione Europea prevede il superamento di conferenze intergovernative in cui i Paesi candidati negoziano capitoli tematici su giustizia, economia, mercato interno e diritti fondamentali. L'adesione definitiva richiede l'unanimità di tutti gli Stati membri e la piena armonizzazione dell'ordinamento nazionale del candidato con l'insieme delle norme e dei trattati comunitari."
-   ],
-   "fonti": [
-    {
-     "n": "Consiglio dell'Unione europea",
-     "p": "XX",
-     "c": "Bruxelles",
-     "u": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/media-advisory-accession-conferences-with-ukraine-republic-of-moldova-and-albania-of-18-december-2026/",
-     "angolo": "",
-     "atlas": "",
-     "t": "2026-12-17T17:25+01:00"
-    },
-    {
-     "n": "IPN (inglese)",
-     "p": "XX",
-     "c": "Chisinau",
-     "u": "https://ipn.md/en/maia-sandu-discusses-moldovas-eu-accession-process-with-irelands-prime-minister/",
-     "angolo": "",
-     "atlas": "Moldova",
-     "t": "2026-12-17T15:51+00:00"
-    }
-   ],
-   "data": "17 dic",
-   "ora": "20:08",
-   "uscita": "sera"
-  },
-  {
    "id": "z9a97dd03",
    "sez": "spazio",
    "titolo": "Il telescopio spaziale Hubble immortala la Nebulosa Sacco di Carbone Settentrionale",
@@ -2762,31 +2725,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
    "data": "17 dic",
    "ora": "20:08",
    "uscita": "sera"
-  },
-  {
-   "id": "z92211fe5",
-   "sez": "adolescenti",
-   "titolo": "Il governo britannico progetta la riforma della Camera dei Lord in un piano decennale",
-   "orig": "What is the House of Lords?",
-   "lead": "Il primo ministro del Regno Unito ha espresso la volontà di riformare e sostituire l'attuale Camera dei Lord, inserendo la revisione dell'organo parlamentare all'interno di una strategia istituzionale decennale per il Paese. La proposta di modifica costituzionale punta a ridefinire la composizione della camera alta di Westminster, i cui membri storicamente non vengono scelti tramite il voto dei cittadini ma ottengono la carica per nomina governativa o per diritto ereditario. L'iniziativa governativa intende trasformare l'istituzione per adeguarla ai principi di rappresentanza moderna e rendere il parlamento britannico più vicino alle esigenze della società contemporanea. Lo riferisce BBC Newsround.",
-   "more": [
-    "Il parlamento del Regno Unito è diviso nella Camera dei Comuni, eletta a suffragio universale dai cittadini, e nella Camera dei Lord, composta da pari nominati a vita, pari ereditari e vescovi. I Lord hanno la funzione di verificare ed emendare le leggi proposte dai Comuni, ma non dispongono del potere di bloccare definitivamente i disegni di legge."
-   ],
-   "fonti": [
-    {
-     "n": "BBC Newsround",
-     "p": "UK",
-     "c": "Londra",
-     "u": "https://www.bbc.co.uk/newsround/articles/ckvg22v7lp4xo",
-     "angolo": "",
-     "atlas": "United Kingdom",
-     "t": "2026-12-17T17:29+00:00"
-    }
-   ],
-   "data": "17 dic",
-   "ora": "20:08",
-   "uscita": "sera",
-   "sub": "natura"
   },
   {
    "id": "zd45b44cd",
@@ -7234,6 +7172,15 @@ window.EDIZIONI["2026-12-17-sera"] = {
      "angolo": "",
      "atlas": "Qatar",
      "t": "2026-12-17T14:26+00:00"
+    },
+    {
+     "n": "BBC Newsround",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/newsround/articles/ckvg22v7lp4xo",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-17T17:29+00:00"
     }
    ],
    "data": "17 dic",
@@ -8194,39 +8141,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
      "angolo": "",
      "atlas": "Indonesia",
      "t": "2026-12-17T18:29+07:00"
-    }
-   ],
-   "data": "17 dic",
-   "ora": "12:35",
-   "uscita": "13"
-  },
-  {
-   "id": "z5bc67284",
-   "sez": "organizzazioni",
-   "titolo": "Ue, adottato il 22º pacchetto di sanzioni contro la Russia",
-   "orig": "22nd package of sanctions: EU extends sanctions for three more years and cuts off Russia’s financial networks, revenue streams, and access to the EU",
-   "lead": "Il Consiglio dell'Unione europea ha adottato il 22º pacchetto di sanzioni contro la Russia. Le misure economiche e individuali colpiscono settori chiave dell'economia russa e mirano a ridurne la capacità di sostenere la guerra di aggressione contro l'Ucraina, ad accrescerne l'isolamento internazionale e a rafforzare l'applicazione delle restrizioni già in vigore. Il Consiglio ha anche prorogato le sanzioni per altri tre anni e dichiara di voler tagliare fuori le reti finanziarie russe, le fonti di entrate e l'accesso al mercato Ue. Secondo AKIpress, il pacchetto colpisce anche tre entità in Kazakistan, Uzbekistan e Turkmenistan.",
-   "more": [
-    "Le sanzioni Ue sono misure restrittive, come divieti commerciali, congelamento dei beni e limiti ai servizi finanziari, adottate all'unanimità dai 27 Stati membri. Dal 2022, dopo l'invasione dell'Ucraina, l'Unione le ha introdotte a ondate successive, chiamate pacchetti. Colpire anche società di Paesi terzi serve a limitare l'elusione, cioè i tentativi di aggirare le restrizioni attraverso altri mercati."
-   ],
-   "fonti": [
-    {
-     "n": "Consiglio dell'Unione europea",
-     "p": "XX",
-     "c": "Bruxelles",
-     "u": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
-     "angolo": "",
-     "atlas": "",
-     "t": "2026-12-17T11:20+01:00"
-    },
-    {
-     "n": "AKIpress",
-     "p": "XX",
-     "c": "Bishkek",
-     "u": "https://akipress.com/news:937240",
-     "angolo": "",
-     "atlas": "Kyrgyzstan",
-     "t": "2026-12-17T17:25+06:00"
     }
    ],
    "data": "17 dic",
@@ -9521,6 +9435,24 @@ window.EDIZIONI["2026-12-17-sera"] = {
      "angolo": "",
      "atlas": "Ukraine",
      "t": "2026-12-17T12:28+02:00"
+    },
+    {
+     "n": "Consiglio dell'Unione europea",
+     "p": "XX",
+     "c": "Bruxelles",
+     "u": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/media-advisory-accession-conferences-with-ukraine-republic-of-moldova-and-albania-of-18-december-2026/",
+     "angolo": "",
+     "atlas": "",
+     "t": "2026-12-17T17:25+01:00"
+    },
+    {
+     "n": "IPN (inglese)",
+     "p": "XX",
+     "c": "Chisinau",
+     "u": "https://ipn.md/en/maia-sandu-discusses-moldovas-eu-accession-process-with-irelands-prime-minister/",
+     "angolo": "",
+     "atlas": "Moldova",
+     "t": "2026-12-17T15:51+00:00"
     }
    ],
    "data": "17 dic",
@@ -9655,6 +9587,15 @@ window.EDIZIONI["2026-12-17-sera"] = {
      "angolo": "",
      "atlas": "S. Sudan",
      "t": "2026-12-17T11:03+00:00"
+    },
+    {
+     "n": "PBS NewsHour",
+     "p": "US",
+     "c": "Arlington",
+     "u": "https://www.pbs.org/newshour/politics/trump-administration-is-ending-temporary-protected-status-for-sudanese-nationals",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-17T13:17-05:00"
     }
    ],
    "data": "17 dic",
@@ -10163,7 +10104,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
   "z97eb19ae": "La NASA punta sul campo visivo e sulle potenzialità scientifiche del telescopio; il Guardian sull'esperienza di esplorare immagini da miliardi di pixel.",
   "zf1a9de98": "Al Jazeera evidenzia la corsa urgente della CAF per trovare un ospitante; Hiiraan riporta la smentita etiope sul presunto ritiro.",
   "z4c034d9c": "BBC Travel affida il tema della sicurezza dei dati nelle prenotazioni al parere di esperti di cybersicurezza.",
-  "z5bc67284": "Il Consiglio presenta il pacchetto come un irrigidimento della pressione sulla Russia e dell'applicazione delle misure; AKIpress sottolinea le tre entità di Paesi dell'Asia centrale colpite.",
   "zc6d84811": "L'Ema presenta l'invito come un passo formale per ampliare la partecipazione di esperti indipendenti al comitato sulla sicurezza dei farmaci.",
   "zac73c5dc": "Rai News mette in primo piano il gelo e le precipitazioni; Geopop indica durata, venti forti e tendenza più fredda verso Natale.",
   "z6ec53236": "Il Guardian inserisce il film tra i migliori dell'anno e sottolinea l'intimità della storia e il ritmo delle battute.",
@@ -10321,9 +10261,7 @@ window.EDIZIONI["2026-12-17-sera"] = {
   "zde7bbf61": "Si evidenzia l'inedito duetto sul palco di Dublino e la convergenza sui temi dell'impegno sociale.",
   "z4663206b": "Il giornale specializzato sottolinea la rottura con la linea dura trumpiana verso i dipendenti pubblici.",
   "z9c33e3ad": "Viene approfondito il dibattito tra gli scienziati per calcolare l'ora ufficiale sulla Luna prima dei nuovi sbarchi.",
-  "zb67b9f9a": "L'avviso istituzionale ufficializza le tappe delle conferenze di allargamento per i tre Paesi candidati.",
   "z9a97dd03": "L'agenzia spaziale statunitense illustra le caratteristiche della rara culla stellare immortalata dal telescopio.",
-  "z92211fe5": "Il servizio per ragazzi illustra i progetti governativi per cambiare il sistema di nomina della camera alta.",
   "zd45b44cd": "Il quotidiano argomenta i motivi del parallelo tra i leader di Lega e M5S sulla politica estera.",
   "z09c2019f": "L'articolo pone in evidenza l'apertura della denominazione al segmento low alcol e la tenuta produttiva del consorzio in un contesto globale complesso.",
   "z96bece35": "La testata mette in luce la presentazione dei nuovi avversari Robot Master nel più recente filmato di presentazione.",
@@ -10443,7 +10381,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
   "z2655270d": "La testata tedesca esamina i vincoli costituzionali e amministrativi posti a tutela dell'assetto federale.",
   "ze95e4edb": "L'emittente tedesca ripercorre la vicenda giudiziaria legata al fallimentare e contestato pedaggio per gli automobilisti esteri.",
   "ze42926fb": "L'emittente pubblica irlandese approfondisce il divario tra bilanci apparentemente positivi e le reali criticità strutturali del vettore.",
-  "z216da5b4": "L'approfondimento statunitense si focalizza sull'impatto umanitario della stretta migratoria sui residenti di lungo corso.",
   "z56089ee4": "L'agenzia sudcoreana valorizza l'espansione economica strategica di Seul nei mercati chiave dell'America Latina.",
   "zd368ca3e": "La fonte sudcoreana pone l'attenzione sulla sicurezza militare e sulla gestione di dossier segreti tra alleati.",
   "zcbacd826": "La copertura sudcoreana evidenzia le prospettive commerciali e di partenariato militare all'estero.",
@@ -11199,13 +11136,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
    "n": "Regno Unito",
    "p": [
     "United Kingdom"
-   ],
-   "pt": []
-  },
-  "z5bc67284": {
-   "n": "Bruxelles",
-   "p": [
-    "Belgium"
    ],
    "pt": []
   },
@@ -12308,24 +12238,10 @@ window.EDIZIONI["2026-12-17-sera"] = {
    ],
    "pt": []
   },
-  "zb67b9f9a": {
-   "n": "Bruxelles",
-   "p": [
-    "Belgium"
-   ],
-   "pt": []
-  },
   "z9a97dd03": {
    "n": "Washington",
    "p": [
     "United States of America"
-   ],
-   "pt": []
-  },
-  "z92211fe5": {
-   "n": "Londra",
-   "p": [
-    "United Kingdom"
    ],
    "pt": []
   },
@@ -13170,14 +13086,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
    ],
    "pt": []
   },
-  "z216da5b4": {
-   "n": "Washington",
-   "p": [
-    "United States of America",
-    "Sudan"
-   ],
-   "pt": []
-  },
   "z56089ee4": {
    "n": "Lima",
    "p": [
@@ -13396,7 +13304,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
   "z97eb19ae": 2,
   "zf1a9de98": 1,
   "z4c034d9c": 1,
-  "z5bc67284": 2,
   "zc6d84811": 1,
   "zac73c5dc": 2,
   "z6ec53236": 1,
@@ -13554,9 +13461,7 @@ window.EDIZIONI["2026-12-17-sera"] = {
   "zde7bbf61": 2,
   "z4663206b": 1,
   "z9c33e3ad": 2,
-  "zb67b9f9a": 2,
   "z9a97dd03": 1,
-  "z92211fe5": 1,
   "zd45b44cd": 1,
   "z09c2019f": 1,
   "z96bece35": 1,
@@ -13676,7 +13581,6 @@ window.EDIZIONI["2026-12-17-sera"] = {
   "z2655270d": 1,
   "ze95e4edb": 1,
   "ze42926fb": 1,
-  "z216da5b4": 1,
   "z56089ee4": 1,
   "zd368ca3e": 1,
   "zcbacd826": 1,
