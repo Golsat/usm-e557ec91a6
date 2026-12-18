@@ -1,1 +1,1 @@
-window.COLLEGAMENTI = Object.assign(window.COLLEGAMENTI||{}, {"z67384a01":[["2026-12-01-sera","z5dd94bc0","1 dic","USA: procura di New York nega l'immunità a Maduro e Flores"]]});
+window.COLLEGAMENTI = Object.assign(window.COLLEGAMENTI||{}, {"z67384a01":[["2026-12-01-sera","z5dd94bc0","1 dic","USA: procura di New York nega l'immunità a Maduro e Flores"]],"za18229df":[["2026-12-17-sera","z60d9ed51","17 dic","Russia, cittadina russo-israeliana in carcere per teppismo commesso in custodia"]]});
