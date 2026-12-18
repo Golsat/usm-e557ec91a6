@@ -221,7 +221,7 @@ window.EDIZIONI["2026-12-18"] = {
   },
   {
    "id": "zd5596172",
-   "sez": "mondo",
+   "sez": "adolescenti",
    "titolo": "Giovane sopravvissuto al cancro dona il suo desiderio Make-A-Wish ai senzatetto",
    "orig": "Teen Cancer Survivor Gives Away Make-A-Wish Wish to Help the Unhoused, Inspiring Others to Pay It Forward",
    "lead": "Jude Baker, 14 anni, di Summerville, in Georgia, ha rinunciato al proprio desiderio con Make-A-Wish dopo aver sconfitto il cancro. Ha scelto invece di fornire cibo e beni essenziali a oltre 300 persone senza fissa dimora. Il ragazzo aveva ricevuto a 12 anni la diagnosi di sarcoma di Ewing, un tumore raro e aggressivo. Lo riferisce Good News Network.",
@@ -249,7 +249,8 @@ window.EDIZIONI["2026-12-18"] = {
    "data": "18 dic",
    "good": true,
    "ora": "07:39",
-   "uscita": "mattino"
+   "uscita": "mattino",
+   "sub": "tech"
   },
   {
    "id": "z29eb559d",
@@ -1379,30 +1380,6 @@ window.EDIZIONI["2026-12-18"] = {
     }
    ],
    "data": "17 dic",
-   "ora": "07:39",
-   "uscita": "mattino"
-  },
-  {
-   "id": "z0eca65b2",
-   "sez": "economia",
-   "titolo": "Washington, scontro sulla decisione di non inserire DeepSeek e CXMT nella lista nera",
-   "orig": "Rift erupts in Washington over decision to spare China’s DeepSeek, CXMT from blacklist",
-   "lead": "Il segretario al Commercio Howard Lutnick ha detto giovedì alla commissione Bancaria del Senato che la squadra commerciale dell'amministrazione Trump ha bloccato, durante i negoziati con Pechino dell'anno scorso, il piano di inserire il produttore di memorie CXMT e lo sviluppatore di intelligenza artificiale DeepSeek nella lista nera delle esportazioni statunitensi. «È stato respinto perché stavano facendo accordi con la Cina», ha spiegato. Lo riferisce South China Morning Post.",
-   "more": [
-    "La lista nera commerciale statunitense limita la vendita di tecnologie a società considerate un rischio per la sicurezza nazionale. L'inserimento di aziende cinesi nel settore dei chip e dell'IA è da anni uno dei nodi della rivalità tecnologica tra Washington e Pechino."
-   ],
-   "fonti": [
-    {
-     "n": "South China Morning Post",
-     "p": "XX",
-     "c": "Hong Kong",
-     "u": "https://www.scmp.com/tech/tech-war/article/3378577/rift-erupts-washington-over-decision-spare-chinas-deepseek-cxmt-blacklist",
-     "angolo": "",
-     "atlas": "China",
-     "t": "2026-12-18T06:00+00:00"
-    }
-   ],
-   "data": "18 dic",
    "ora": "07:39",
    "uscita": "mattino"
   },
@@ -2634,6 +2611,15 @@ window.EDIZIONI["2026-12-18"] = {
      "angolo": "",
      "atlas": "United States of America",
      "t": "2026-12-17T13:25-05:00"
+    },
+    {
+     "n": "South China Morning Post",
+     "p": "XX",
+     "c": "Hong Kong",
+     "u": "https://www.scmp.com/tech/tech-war/article/3378577/rift-erupts-washington-over-decision-spare-chinas-deepseek-cxmt-blacklist",
+     "angolo": "",
+     "atlas": "China",
+     "t": "2026-12-18T06:00+00:00"
     }
    ],
    "data": "18 dic",
@@ -2787,7 +2773,6 @@ window.EDIZIONI["2026-12-18"] = {
   "zebd9df26": "RTP lega il rialzo alla lotta all'inflazione alimentata dal conflitto in Medio Oriente e dallo yen debole.",
   "z0912d7a9": "Il Financial Times indica nelle concessioni sulle pensioni il fattore che aiuta il governo a far passare il bilancio.",
   "zdcc65d9e": "Sky News mette in evidenza la contemporaneità tra l'approvazione dei nuovi piani e l'ordine di sgombero di avamposti illegali.",
-  "z0eca65b2": "Il South China Morning Post evidenzia che la scelta è stata motivata dai negoziati commerciali in corso con la Cina.",
   "z0cc5203a": "Le testate riportano la rivelazione contenuta nella terza parte della docuserie; HotNews precisa che il racconto si basa sulle parole della madre.",
   "z02d4b67c": "RNZ Pacific segnala l'arresto di un 44enne collegato alla scomparsa della donna.",
   "z45b3d7d6": "Il Sana'a Center legge la regolarizzazione come un'occasione di integrazione economica strategica.",
@@ -3554,14 +3539,6 @@ window.EDIZIONI["2026-12-18"] = {
    ],
    "pt": []
   },
-  "z0eca65b2": {
-   "n": "Washington, Stati Uniti",
-   "p": [
-    "United States of America",
-    "China"
-   ],
-   "pt": []
-  },
   "z0cc5203a": {
    "n": "Memphis, Stati Uniti",
    "p": [
@@ -3784,7 +3761,6 @@ window.EDIZIONI["2026-12-18"] = {
   "zebd9df26": 2,
   "z0912d7a9": 2,
   "zdcc65d9e": 2,
-  "z0eca65b2": 2,
   "z0cc5203a": 2,
   "z02d4b67c": 1,
   "z45b3d7d6": 1,
