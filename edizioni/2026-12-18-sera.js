@@ -3,54 +3,6 @@ window.EDIZIONI["2026-12-18-sera"] = {
  "tipo": "sera",
  "news": [
   {
-   "id": "z14123c7b",
-   "sez": "cultura",
-   "titolo": "Negli Usa è il «Dunesday»: due film molto attesi escono lo stesso giorno",
-   "orig": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
-   "lead": "Negli Stati Uniti gli appassionati di cinema hanno vissuto il «Dunesday», la giornata in cui due grandi produzioni sono arrivate insieme nelle sale: Avengers: Doomsday e Dune: Part Three. Lo scontro al botteghino viene paragonato a quello del 2023 noto come «Barbenheimer», quando due film molto diversi uscirono lo stesso giorno. Le fonti disponibili descrivono la sfida come un confronto diretto tra i due titoli e non riportano ancora dati sugli incassi né indicazioni su quale dei due stia prevalendo. Lo riferisce BBC News.",
-   "more": [
-    "Il «Barbenheimer» fu il fenomeno del luglio 2023, quando Barbie e Oppenheimer uscirono nello stesso giorno. Il pubblico trasformò la coincidenza in un evento, andando a vedere entrambi i film. Da allora le uscite simultanee di grandi titoli vengono spesso lette come occasioni per attirare più spettatori, più che come semplici concorrenze."
-   ],
-   "fonti": [
-    {
-     "n": "BBC News",
-     "p": "UK",
-     "c": "Londra",
-     "u": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o",
-     "angolo": "",
-     "atlas": "United Kingdom",
-     "t": "2026-12-18T14:21+00:00"
-    }
-   ],
-   "data": "18 dic",
-   "ora": "17:03",
-   "uscita": "17"
-  },
-  {
-   "id": "zde0217d9",
-   "sez": "mondo",
-   "titolo": "Otto morti per le inondazioni nella principale città della Tanzania",
-   "orig": "Eight people die as floods hit Tanzania's main city",
-   "lead": "Otto persone sono morte a causa delle inondazioni che hanno colpito la principale città della Tanzania. Le piogge hanno provocato un bilancio già pesante e, secondo le agenzie meteorologiche, nei prossimi giorni sono attese altre precipitazioni nel Paese, un avvertimento che lascia temere ulteriori disagi. Le fonti disponibili non forniscono altri dettagli, per esempio sui danni alle abitazioni, sulle persone sfollate o sui soccorsi. Il quadro potrebbe quindi cambiare con l'arrivo di nuove piogge. Lo riferisce BBC News.",
-   "more": [
-    "La città più grande della Tanzania è Dar es Salaam, sulla costa dell'Oceano Indiano. Nelle stagioni delle piogge i forti temporali provocano spesso allagamenti nelle aree urbane, dove il terreno non riesce ad assorbire l'acqua e il drenaggio è insufficiente. Per questo gli avvisi meteorologici sono importanti per prevenire altri danni."
-   ],
-   "fonti": [
-    {
-     "n": "BBC News",
-     "p": "UK",
-     "c": "Londra",
-     "u": "https://www.bbc.co.uk/news/articles/ck053336011zo",
-     "angolo": "",
-     "atlas": "United Kingdom",
-     "t": "2026-12-18T12:34+00:00"
-    }
-   ],
-   "data": "18 dic",
-   "ora": "17:03",
-   "uscita": "17"
-  },
-  {
    "id": "z399fe46a",
    "sez": "tech",
    "titolo": "Mai così tanti attacchi informatici: perché accadono",
@@ -1520,30 +1472,6 @@ window.EDIZIONI["2026-12-18-sera"] = {
    "uscita": "17"
   },
   {
-   "id": "zdcb2f6da",
-   "sez": "mondo",
-   "titolo": "Il Giappone avvia il più grande riarmo del dopoguerra",
-   "orig": "Japan embarks on largest postwar military buildup",
-   "lead": "Il Giappone ha rivisto la propria strategia di sicurezza e aumentato il bilancio della difesa, con il governo che parla di «un forte senso di crisi» alla base della decisione. Secondo Deutsche Welle, il cambio di rotta metterà il Paese in condizione di combattere in un conflitto regionale prolungato. La testata lo definisce il più grande potenziamento militare del dopoguerra. Le fonti disponibili non indicano l'entità dell'aumento di spesa né le misure concrete previste. Lo riferisce Deutsche Welle.",
-   "more": [
-    "Dopo la seconda guerra mondiale la Costituzione giapponese, all'articolo 9, rinuncia alla guerra come strumento di risoluzione delle controversie. Le Forze di autodifesa hanno storicamente un ruolo limitato alla difesa. Negli ultimi anni Tokyo ha progressivamente ampliato spese e compiti della propria difesa."
-   ],
-   "fonti": [
-    {
-     "n": "Deutsche Welle",
-     "p": "DE",
-     "c": "Bonn",
-     "u": "https://www.dw.com/en/japan-embarks-on-largest-postwar-military-buildup/a-80261392",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-18T12:31+00:00"
-    }
-   ],
-   "data": "18 dic",
-   "ora": "17:03",
-   "uscita": "17"
-  },
-  {
    "id": "z5cf28cd0",
    "sez": "italia",
    "titolo": "Maltempo a Roma: pioggia dal mattino, allerta gialla nel Lazio",
@@ -2686,6 +2614,15 @@ window.EDIZIONI["2026-12-18-sera"] = {
      "angolo": "",
      "atlas": "United Kingdom",
      "t": "2026-12-18T10:14+00:00"
+    },
+    {
+     "n": "Deutsche Welle",
+     "p": "DE",
+     "c": "Bonn",
+     "u": "https://www.dw.com/en/japan-embarks-on-largest-postwar-military-buildup/a-80261392",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-18T12:31+00:00"
     }
    ],
    "data": "18 dic",
@@ -5227,8 +5164,6 @@ window.EDIZIONI["2026-12-18-sera"] = {
   "ze441157a": "La Bangkok Post si concentra sulle ricadute economiche per la Thailandia.",
   "z2fba83fc": "La South China Morning Post evidenzia l'avvertimento di Anwar al partner di coalizione, mentre la Malay Mail riporta la smentita di Umno.",
   "zd3237d13": "Il Japan Times si concentra sugli obblighi per comuni e operatori economici.",
-  "z14123c7b": "La BBC racconta l'uscita contemporanea dei due film come una sfida al botteghino che richiama il precedente del «Barbenheimer».",
-  "zde0217d9": "La BBC evidenzia il bilancio di otto morti e l'avviso delle agenzie meteorologiche su nuove piogge.",
   "z399fe46a": "La BBC sottolinea la crescita senza precedenti degli attacchi informatici negli ultimi due mesi e il coinvolgimento sia di servizi sia di grandi marchi.",
   "z4a0ae729": "Al Jazeera presenta la crisi dei rifiuti come conseguenza diretta delle tensioni politiche tra Hezbollah e il governo libanese.",
   "z04afd920": "Al Jazeera presenta la partita come un confronto tra una squadra quarta in classifica e una dodicesima, con il Liverpool reduce dalla semifinale di Coppa di Lega.",
@@ -5277,7 +5212,6 @@ window.EDIZIONI["2026-12-18-sera"] = {
   "zd0db8c63": "La testata presenta lo studio sull'età in cui compaiono le espressioni facciali dei cani e l'appello ai proprietari di retriever.",
   "z746b6662": "La testata inquadra la ricerca della longevità come tema spesso associato ai «cattivi» del cinema, che una coppia vuole cambiare.",
   "z3a65f5ab": "La testata evidenzia la durata della squalifica e il fatto che la vittima sia un arbitro di 18 anni.",
-  "zdcb2f6da": "La testata sottolinea la portata storica del riarmo e il «forte senso di crisi» citato dal governo.",
   "z5cf28cd0": "La testata mette in evidenza la pioggia dalle prime ore, l'allerta gialla e i nuovi rovesci attesi.",
   "z4d918968": "La testata evidenzia il confronto tra Seul e l'AIEA sulle salvaguardie legate ai sottomarini nucleari.",
   "z9d87ecc1": "La testata riporta il commento di Angelucci sul cast e sulla crescita della Capitale in cinque anni.",
@@ -6143,20 +6077,6 @@ window.EDIZIONI["2026-12-18-sera"] = {
    ],
    "pt": []
   },
-  "z14123c7b": {
-   "n": "Stati Uniti",
-   "p": [
-    "United States of America"
-   ],
-   "pt": []
-  },
-  "zde0217d9": {
-   "n": "Dar es Salaam",
-   "p": [
-    "Tanzania"
-   ],
-   "pt": []
-  },
   "z399fe46a": {
    "n": "Mondo",
    "p": [],
@@ -6484,13 +6404,6 @@ window.EDIZIONI["2026-12-18-sera"] = {
    ],
    "pt": []
   },
-  "zdcb2f6da": {
-   "n": "Giappone",
-   "p": [
-    "Japan"
-   ],
-   "pt": []
-  },
   "z5cf28cd0": {
    "n": "Roma",
    "p": [
@@ -6791,8 +6704,6 @@ window.EDIZIONI["2026-12-18-sera"] = {
   "ze441157a": 1,
   "z2fba83fc": 1,
   "zd3237d13": 1,
-  "z14123c7b": 1,
-  "zde0217d9": 2,
   "z399fe46a": 2,
   "z4a0ae729": 2,
   "z04afd920": 1,
@@ -6841,7 +6752,6 @@ window.EDIZIONI["2026-12-18-sera"] = {
   "zd0db8c63": 1,
   "z746b6662": 1,
   "z3a65f5ab": 1,
-  "zdcb2f6da": 2,
   "z5cf28cd0": 1,
   "z4d918968": 1,
   "z9d87ecc1": 1,
