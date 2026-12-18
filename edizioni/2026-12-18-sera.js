@@ -244,30 +244,6 @@ window.EDIZIONI["2026-12-18-sera"] = {
    "uscita": "13"
   },
   {
-   "id": "za6431f64",
-   "sez": "mondo",
-   "titolo": "Guterres lascia l'Onu «profondamente preoccupato»",
-   "orig": "Secretary-General António Guterres bids farewell to the U.N. 'deeply troubled'",
-   "lead": "Il segretario generale delle Nazioni Unite, António Guterres, si congeda dall'incarico dicendosi «profondamente preoccupato per lo stato del nostro mondo». Allo stesso tempo, dice di mantenere una «fede costante nel potere del multilateralismo». Guterres lascerà la guida dell'Onu alla fine del mese, quando si concluderà il suo mandato. Le informazioni disponibili riportano soltanto queste dichiarazioni di commiato, senza altri dettagli sulle questioni citate. Lo riferisce NPR.",
-   "more": [
-    "Guterres, ex primo ministro portoghese ed ex Alto commissario Onu per i rifugiati, guida le Nazioni Unite dal 2017. Il segretario generale è nominato dall'Assemblea generale su raccomandazione del Consiglio di sicurezza. Il multilateralismo è l'idea di risolvere i problemi globali attraverso la cooperazione tra molti Paesi."
-   ],
-   "fonti": [
-    {
-     "n": "NPR",
-     "p": "US",
-     "c": "Washington",
-     "u": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
-     "angolo": "",
-     "atlas": "United States of America",
-     "t": "2026-12-18T06:00-05:00"
-    }
-   ],
-   "data": "18 dic",
-   "ora": "12:34",
-   "uscita": "13"
-  },
-  {
    "id": "z2c46a073",
    "sez": "mondo",
    "titolo": "Musasa, la scarsità d'acqua e la fame allontanano i bambini dalla scuola e li spingono al lavoro",
@@ -2574,7 +2550,6 @@ window.EDIZIONI["2026-12-18-sera"] = {
   "z7cd0b244": "L'ANSA evidenzia il numero degli imputati e dei capi di imputazione: 20 agenti, tre informatori e 84 contestazioni.",
   "zd59840e7": "Rai News riporta il numero delle vittime e dei sopravvissuti dopo l'urto del gommone contro la scogliera.",
   "z6d1f2ac7": "Rai News riporta l'avvio dell'istruttoria e il sospetto di clausole vessatorie, senza altri dettagli.",
-  "za6431f64": "NPR mette in evidenza l'equilibrio tra la preoccupazione di Guterres per il mondo e la sua fiducia nel multilateralismo.",
   "z2c46a073": "SOS Médias Burundi collega la carenza di acqua e cibo nel campo al lavoro dei minori e all'abbandono scolastico.",
   "zefc528f3": "Il South China Morning Post collega l'aumento alla domanda dei prestatari e ai rischi geopolitici, UzDaily alla richiesta di finanziamenti per le infrastrutture.",
   "z461c4b15": "New Civil Engineer evidenzia sia le nuove stazioni per i pendolari sia l'aumento di capacità per la rete regionale.",
@@ -2825,13 +2800,6 @@ window.EDIZIONI["2026-12-18-sera"] = {
    "n": "Italia",
    "p": [
     "Italy"
-   ],
-   "pt": []
-  },
-  "za6431f64": {
-   "n": "New York",
-   "p": [
-    "United States of America"
    ],
    "pt": []
   },
@@ -3336,7 +3304,6 @@ window.EDIZIONI["2026-12-18-sera"] = {
   "z7cd0b244": 1,
   "zd59840e7": 2,
   "z6d1f2ac7": 1,
-  "za6431f64": 2,
   "z2c46a073": 1,
   "zefc528f3": 1,
   "z461c4b15": 1,
