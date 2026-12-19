@@ -3,93 +3,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
  "tipo": "sera",
  "news": [
   {
-   "id": "zd32ecc13",
-   "sez": "prima",
-   "titolo": "Francia, centinaia di arresti nelle proteste contro il caro vita prima di Natale",
-   "orig": "France: Hundreds arrested in cost-of-living protests before Christmas",
-   "lead": "Sabato 19 dicembre decine di migliaia di persone sono tornate in piazza in Francia contro il costo della vita, a pochi giorni da Natale. Il governo ha schierato circa 70.000 agenti per il timore di nuove violenze e saccheggi come quelli di ottobre, e il ministero dell'Interno aveva vietato i cortei in alcune città chiave. Secondo la polizia sono state arrestate 370 persone, anche perché molti hanno sfidato i divieti; sono stati usati lacrimogeni e la giornata ha disturbato uno dei momenti di maggior shopping dell'anno. Il ministero parla di 73.000 partecipanti. Secondo NOS la giornata è stata in gran parte pacifica.",
-   "more": [
-    "Il caro vita indica l'aumento dei prezzi di beni e servizi, che riduce il potere d'acquisto delle famiglie. Il periodo natalizio è decisivo per il commercio al dettaglio, perché concentra molti acquisti. In Francia il ministero dell'Interno può vietare le manifestazioni in determinate aree per ragioni di ordine pubblico, come è avvenuto in questa occasione."
-   ],
-   "fonti": [
-    {
-     "n": "Deutsche Welle",
-     "p": "DE",
-     "c": "Bonn",
-     "u": "https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-19T18:44+00:00"
-    },
-    {
-     "n": "Al Jazeera",
-     "p": "QA",
-     "c": "Doha",
-     "u": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests",
-     "angolo": "",
-     "atlas": "Qatar",
-     "t": "2026-12-19T13:26+00:00"
-    },
-    {
-     "n": "Sky News",
-     "p": "UK",
-     "c": "Londra",
-     "u": "https://news.sky.com/story/hundreds-arrested-as-protesters-take-to-streets-of-france-for-cost-of-living-demonstrations-13625889",
-     "angolo": "",
-     "atlas": "United Kingdom",
-     "t": "2026-12-19T18:37+00:00"
-    },
-    {
-     "n": "RTÉ News",
-     "p": "XX",
-     "c": "Dublino",
-     "u": "https://www.rte.ie/news/world/2026/1219/1603476-france-protests/",
-     "angolo": "",
-     "atlas": "Ireland",
-     "t": "2026-12-19T09:06+00:00"
-    },
-    {
-     "n": "Egypt Independent",
-     "p": "XX",
-     "c": "Il Cairo",
-     "u": "https://www.egyptindependent.com/retailers-fear-shopping-disruption-as-france-braces-for-pre-christmas-protests/",
-     "angolo": "",
-     "atlas": "Egypt",
-     "t": "2026-12-19T13:31+00:00"
-    },
-    {
-     "n": "Bangkok Post",
-     "p": "XX",
-     "c": "Bangkok",
-     "u": "https://www.bangkokpost.com/thailand/general/3375309/73-of-police-officers-face-debts-totalling-b158bn",
-     "angolo": "",
-     "atlas": "Thailand",
-     "t": "2026-12-19T16:41+07:00"
-    },
-    {
-     "n": "NOS",
-     "p": "XX",
-     "c": "Hilversum",
-     "u": "https://nos.nl/l/2644690",
-     "angolo": "",
-     "atlas": "Netherlands",
-     "t": "2026-12-19T19:48+01:00"
-    },
-    {
-     "n": "VRT NWS",
-     "p": "XX",
-     "c": "Bruxelles",
-     "u": "https://www.vrt.be/vrtnws/nl/2026/12/19/betoging-zuidstation-brussel.rss.xml",
-     "angolo": "",
-     "atlas": "Belgium",
-     "t": "2026-12-19T17:42+00:00"
-    }
-   ],
-   "data": "19 dic",
-   "ora": "20:30",
-   "uscita": "sera"
-  },
-  {
    "id": "z89694ded",
    "sez": "mondo",
    "titolo": "Arrestato negli Stati Uniti il pastore che si faceva chiamare «il Mosè della nuova era»",
@@ -596,59 +509,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
    "data": "19 dic",
    "ora": "20:30",
    "uscita": "sera"
-  },
-  {
-   "id": "z52156de8",
-   "sez": "prima",
-   "titolo": "La Romania accusa la Russia di attacchi a navi mercantili nel Mar Nero: ferma condanna dell'UE",
-   "orig": "La Roumanie accuse la Russie d'avoir attaqué des navires marchands en mer Noire, l'UE condamne",
-   "lead": "La Romania ha accusato la Russia di aver colpito con droni tre navi mercantili vicino a Sulina, nel Mar Nero, partendo dalla Crimea. Il presidente romeno ha denunciato i raid sabato, mentre l'Unione Europea ha condannato fermamente l'accaduto e sta preparando un protocollo d'urgenza per assistere gli Stati membri.",
-   "more": [
-    "Gli attacchi nei pressi delle coste romene aumentano le tensioni lungo le rotte commerciali marittime del Mar Nero, spingendo Bruxelles a definire misure per coordinare il sostegno tempestivo ai Paesi membri dinanzi ad atti ostili che non integrano direttamente un'aggressione armata."
-   ],
-   "fonti": [
-    {
-     "n": "France 24",
-     "p": "XX",
-     "c": "Parigi",
-     "u": "https://www.france24.com/fr/europe/20261219-la-roumanie-accuse-la-russie-d-avoir-attaqu%C3%A9-des-navires-marchands-en-mer-noire-l-ue-condamne",
-     "angolo": "",
-     "atlas": "France",
-     "t": "2026-12-19T14:43+00:00"
-    },
-    {
-     "n": "Le Monde",
-     "p": "XX",
-     "c": "Parigi",
-     "u": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-apres-l-attaque-de-navires-marchands-en-mer-noire-l-ue-prepare-un-protocole-d-urgence_6821338_3210.html",
-     "angolo": "",
-     "atlas": "France",
-     "t": "2026-12-19T19:48+01:00"
-    },
-    {
-     "n": "La Nouvelle Tribune",
-     "p": "XX",
-     "c": "Cotonou",
-     "u": "https://lanouvelletribune.info/2026/12/mer-noire-la-russie-accusee-davoir-frappe-trois-navires-marchands-au-large-de-sulina/",
-     "angolo": "",
-     "atlas": "Benin",
-     "t": "2026-12-19T16:26+00:00"
-    },
-    {
-     "n": "Rai News",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.rainews.it/articoli/ultimora/-tre-mercantili-colpiti-in-acque-rumene--1ca7e691-f4de-47cb-a2a0-0d6b950f6bd7.html",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-19T16:46+00:00"
-    }
-   ],
-   "data": "19 dic",
-   "ora": "20:15",
-   "uscita": "sera",
-   "sez_prima": "mondo",
-   "riempimento": true
   },
   {
    "id": "z2dd7a2bf",
@@ -6511,6 +6371,42 @@ window.EDIZIONI["2026-12-19-sera"] = {
      "angolo": "",
      "atlas": "United Kingdom",
      "t": "2026-12-19T15:05+00:00"
+    },
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/europe/20261219-la-roumanie-accuse-la-russie-d-avoir-attaqu%C3%A9-des-navires-marchands-en-mer-noire-l-ue-condamne",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-19T14:43+00:00"
+    },
+    {
+     "n": "Le Monde",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-apres-l-attaque-de-navires-marchands-en-mer-noire-l-ue-prepare-un-protocole-d-urgence_6821338_3210.html",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-19T19:48+01:00"
+    },
+    {
+     "n": "La Nouvelle Tribune",
+     "p": "XX",
+     "c": "Cotonou",
+     "u": "https://lanouvelletribune.info/2026/12/mer-noire-la-russie-accusee-davoir-frappe-trois-navires-marchands-au-large-de-sulina/",
+     "angolo": "",
+     "atlas": "Benin",
+     "t": "2026-12-19T16:26+00:00"
+    },
+    {
+     "n": "Rai News",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.rainews.it/articoli/ultimora/-tre-mercantili-colpiti-in-acque-rumene--1ca7e691-f4de-47cb-a2a0-0d6b950f6bd7.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-19T16:46+00:00"
     }
    ],
    "data": "19 dic",
@@ -8782,7 +8678,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
   "z394bb1a2": "L'incremento percentuale dell'interscambio commerciale tra Kirghizistan e San Marino nei primi nove mesi.",
   "z16147b24": "L'entrata in esercizio di decine di nuovi pozzi petroliferi e di gas sul territorio iraniano.",
   "zd82710d7": "Il blocco temporaneo della miniera cilena di Los Bronces a seguito di uno sversamento acido.",
-  "z52156de8": "L'emittente francese si concentra sulla risposta politica e sulle implicazioni di sicurezza marittima per l'Unione Europea.",
   "z2dd7a2bf": "Il quotidiano argentino offre un ricordo affettuoso della figura del capocomico del Chaco e del suo impatto popolare.",
   "z7a1e9585": "La testata evidenzia le ricadute sulla sicurezza dei consumatori e le azioni preventive adottate dalla grande distribuzione.",
   "z9defcce4": "L'emittente sottolinea il braccio di ferro politico tra l'amministrazione repubblicana e le amministrazioni statali democratiche sulla sicurezza della capitale.",
@@ -8808,7 +8703,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
   "z8d9ba907": "Risalto agli sviluppi giuridici e ai diritti civili delle coppie omogenitoriali in Polonia.",
   "z0bcb0eb0": "Copertura delle politiche ambientali e della gestione idrica da parte dell'esecutivo ungherese.",
   "zb216eee2": "Focus strategico sull'industria europea degli armamenti e sull'asse franco-tedesco per la difesa.",
-  "zd32ecc13": "NOS sottolinea che la giornata è stata in gran parte pacifica; Sky News e RTÉ mettono l'accento sugli arresti e sui lacrimogeni; Egypt Independent sulle preoccupazioni dei commercianti.",
   "z89694ded": "El Tiempo evidenzia il soprannome con cui il pastore si presentava e l'ammontare, circa 3 milioni di dollari, che sarebbe stato deviato dai fondi della congregazione.",
   "z839bf3d2": "Orizzonte Scuola evidenzia che non esiste un unico sistema di valutazione dei titoli e che confondere i due sistemi può causare errori.",
   "zb84f5bb7": "Il Messaggero sottolinea la scelta della negoziante di rinunciare a possibili vendite in pieno periodo natalizio e l'apprezzamento dei clienti.",
@@ -8839,10 +8733,8 @@ window.EDIZIONI["2026-12-19-sera"] = {
   "zc6de51bb": "Delcy Rodríguez e altri alti funzionari venezuelani erano stati citati a giudizio in Florida da cittadini e attivisti con accuse di violazioni dei diritti umani e torture. Nelle ultime settimane, il Dipartimento di Stato e l'esecutivo americano hanno notificato alla corte l'indicazione di riconoscere lo status protetto ai vertici dell'esecutivo venezuelano in carica.",
   "z521dc545": "Negli ultimi mesi la crisi socioeconomica in Siria si è ulteriormente aggravata, esasperata dall'iperinflazione, dai blocchi internazionali e dalla lenta ricostruzione post-bellica. In città storiche come Aleppo e Damasco, le minoranze religiose, in particolare le comunità cristiane già decimate da oltre un decennio di conflitto civile, affrontano crescenti difficoltà quotidiane. Questa prolungata instabilità e l'assenza di prospettive hanno intensificato l'esodo giovanile verso l'estero, allarmando le gerarchie ecclesiastiche locali sulla sopravvivenza della loro presenza millenaria.",
   "z0b362016": "Dall'insediamento del presidente Javier Milei, l'Argentina ha intrapreso un drastico piano di aggiustamento fiscale per azzerare il deficit pubblico e frenare la corsa dei prezzi. Nelle scorse settimane l'esecutivo ha blindato al Congresso i veti sulle leggi di spesa previdenziale e universitaria, rassicurando i mercati sulla tenuta dei conti. Il costante rallentamento dell'inflazione mensile e il rinnovato dialogo con Washington e il Fondo Monetario Internazionale hanno consolidato la fiducia degli investitori, spingendo al rialzo le obbligazioni sovrane.",
-  "z52156de8": "Nelle ultime settimane le forze russe hanno intensificato i raid contro le infrastrutture portuali e i corridoi marittimi nel Mar Nero, mirando a bloccare le esportazioni di grano ucraine. La vicinanza al confine romeno ha provocato frequenti allarmi per droni nello spazio aereo della NATO e ritrovamenti di frammenti sul territorio di Bucarest. La serie di attacchi diretti contro il naviglio mercantile civile segna un'ulteriore e pericolosa escalation nella sicurezza della navigazione.",
   "z17d3cf8e": "Dall'insediamento del presidente Javier Milei, l'Argentina ha avviato una drastica politica di austerità, ribattezzata piano motosega, con tagli radicali alla spesa pubblica, svalutazione del peso e cancellazione di sussidi. Nonostante l'obiettivo di azzerare il deficit fiscale, la terapia d'urto ha provocato una pesante caduta dei consumi, l'impennata della povertà oltre il 50% e una nuova contrazione economica, acuendo il disagio sociale nella capitale Buenos Aires.",
   "zf4f11c8c": "Negli ultimi mesi l'intelligence occidentale ha denunciato una campagna coordinata di sabotaggi orchestrata dal GRU russo contro impianti industriali e depositi di armi in tutta Europa. La Serbia, pur mantenendo legami formali con Mosca, ha consentito l'esportazione indiretta di munizioni verso l'Ucraina. La recente esplosione nella fabbrica bellica Prva Iskra a Barič si inserisce in questo schema di operazioni coperte volte a interrompere le forniture militari a Kiev.",
-  "zd32ecc13": "Il 17 ottobre le proteste contro il costo della vita in Francia erano state accompagnate da scontri e saccheggi. Dopo quegli episodi il ministero dell'Interno ha vietato le manifestazioni in alcune città chiave. Per il fine settimana prima di Natale le autorità hanno schierato 70.000 agenti, temendo il ripetersi delle violenze, mentre i commercianti di Parigi temevano ripercussioni sull'ultimo weekend di acquisti natalizi.",
   "z335467ca": "Negli ultimi anni e nelle scorse settimane, la metropoli di Lagos e diverse aree della Nigeria sono state teatro di ricorrenti incidenti legati alla distribuzione di gas e carburanti. La proliferazione di depositi abusivi, le scarse misure di sicurezza nello stoccaggio e la vetustà delle infrastrutture hanno provocato frequenti esplosioni e incendi, alimentando le polemiche sulla mancata applicazione delle normative e sull'insufficienza dei controlli tecnici nei centri densamente popolati.",
   "z377ec376": "Nelle ultime settimane, la tensione sul Mar Nero è cresciuta costantemente a causa dei ripetuti raid russi contro i porti fluviali e marittimi ucraini. Numerose violazioni dello spazio aereo romeno da parte di droni avevano già spinto Bucarest e la NATO a rafforzare le pattuglie di sorveglianza e i caccia intercettori. L'escalation si è intensificata dopo gli attacchi a navi mercantili al largo delle coste romene, portando alla risposta armata dei caccia.",
   "z7c8b33b8": "Negli ultimi mesi, la sicurezza della navigazione mercantile nel Mar Nero è stata gravemente compromessa dall'intensificarsi dei raid contro le rotte commerciali e le infrastrutture portuali. Dopo la fine dell'accordo sul grano, le navi civili dirette verso i porti ucraini o in transito vicino alle acque dei Paesi NATO hanno affrontato crescenti minacce da mine e droni, fino a quest'ultimo attacco che ha colpito tre cargo a ridosso delle acque territoriali romene."
@@ -9044,20 +8936,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
     "Rally dei titoli di Stato argentini e discesa dell'indice del rischio Paese ai minimi dal 2020"
    ]
   ],
-  "z52156de8": [
-   [
-    "Autunno 2024",
-    "Raid russi ripetuti contro le infrastrutture portuali lungo il Danubio e nel Mar Nero"
-   ],
-   [
-    "Recenti violazioni",
-    "Ritrovamenti di frammenti di droni russi sul territorio della Romania"
-   ],
-   [
-    "Sabato",
-    "Il presidente romeno denuncia il raid contro tre mercantili al largo di Sulina"
-   ]
-  ],
   "z17d3cf8e": [
    [
     "Dicembre 2023",
@@ -9084,20 +8962,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
    [
     "Giorni scorsi",
     "Devastante esplosione nella fabbrica di esplosivi Prva Iskra a Barič"
-   ]
-  ],
-  "zd32ecc13": [
-   [
-    "17 ottobre",
-    "Scontri e saccheggi durante le proteste contro il costo della vita"
-   ],
-   [
-    "Dopo il 17 ottobre",
-    "Il ministero dell'Interno vieta le manifestazioni in alcune città chiave"
-   ],
-   [
-    "19 dicembre",
-    "Nuova giornata di proteste con 70.000 agenti schierati e 370 arresti"
    ]
   ],
   "z335467ca": [
@@ -9356,32 +9220,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
    ],
    "divergono": "El Tiempo sceglie una cornice politica marcata, definendo nel titolo la decisione come un sostegno esplicito di Washington a Rodríguez. Al contrario, Clarín ed El Universo offrono un resoconto prettamente giuridico della vicenda processuale a Miami. Rispetto alla sintesi di Clarín, El Universo fornisce un contesto assai più dettagliato sulle origini dell'azione civile, indicando l'identità degli ex ostaggi statunitensi, il ruolo di Alex Saab e i nomi degli altri dirigenti venezuelani ancora incriminati. Infine, per 14ymedio ed El Tiempo il confronto resta parziale per l'indisponibilità del corpo dell'articolo."
   },
-  "z52156de8": {
-   "voci": [
-    {
-     "n": "France 24",
-     "c": "Parigi",
-     "p": "XX",
-     "t": "Avendo a disposizione solo titolo e occhiello, il giudizio è parziale. Riferisce in tono neutro che la Romania accusa la Russia di attacchi con droni contro tre mercantili nel Mar Nero. Registra inoltre la ferma condanna espressa dall'Unione europea per l'accaduto.",
-     "b": "t"
-    },
-    {
-     "n": "Le Monde",
-     "c": "Parigi",
-     "p": "XX",
-     "t": "Descrive le accuse del presidente romeno Nicusor Dan a Mosca per gli attacchi vicino a Sulina, che hanno causato la scomparsa di un capitano. Dà rilievo alla risposta diplomatica comunitaria, al «protocollo d'urgenza» preparato da Bruxelles e alla disponibilità di sostegno avanzata da Parigi.",
-     "b": "a"
-    },
-    {
-     "n": "La Nouvelle Tribune",
-     "c": "Cotonou",
-     "p": "XX",
-     "t": "Riferisce l'accusa romena a Mosca di aver lanciato droni dalla Crimea nel quadro di una «guerra ibrida». Registra le condanne dei vertici UE e francesi, ma ricorda le smentite abituali di Mosca e cita i precedenti attacchi avvenuti a ottobre contro navi mercantili.",
-     "b": "a"
-    }
-   ],
-   "divergono": "La Nouvelle Tribune specifica che i droni sarebbero partiti dalla Crimea e rammenta che Mosca ha sempre smentito il proprio coinvolgimento, elemento non riportato da Le Monde. Inoltre, mentre Le Monde descrive dettagliatamente i soccorsi, l'abbattimento di un drone con caccia F-16 e la preparazione di un protocollo d'urgenza UE, La Nouvelle Tribune mette in relazione i fatti con i raid navali di ottobre. La copertura di France 24 resta limitata e priva di dettagli operativi per via dell'inaccessibilità dell'articolo."
-  },
   "zf4f11c8c": {
    "voci": [
     {
@@ -9422,45 +9260,31 @@ window.EDIZIONI["2026-12-19-sera"] = {
    ],
    "divergono": "Sul bilancio delle vittime emerge una discrepanza numerica: N1 Serbia riporta 16 morti, mentre The Kyiv Independent, Telex English e N1 Bosnia ne indicano 14. N1 Serbia si differenzia nettamente dedicando ampio spazio alla replica di Mosca, riportando le smentite dell'ambasciatore russo e di Marija Zaharova. Al contrario, Telex English pone l'accento sulle passate minacce del Cremlino e sui messaggi di esultanza di blogger russi. N1 Bosnia e The Kyiv Independent approfondiscono invece le forniture belliche indirette a Kiev e la complessa posizione geopolitica serba."
   },
-  "zd32ecc13": {
+  "z7c8b33b8": {
    "voci": [
     {
-     "n": "Deutsche Welle",
-     "c": "Bonn",
-     "p": "DE",
-     "t": "La voce della Germania riporta in modo neutrale i 370 arresti e i 73.000 manifestanti, evidenziando il dispiegamento di 70.000 agenti e il blocco dei negozi. Cita il ministro Nunez che definisce i messaggi \"insurrezionali\" e i Gilet Gialli che parlano di \"dichiarazione di guerra\", sottolineando l'impatto economico sul lusso.",
-     "b": "a"
-    },
-    {
-     "n": "Al Jazeera",
-     "c": "Doha",
-     "p": "QA",
-     "t": "La voce del Qatar offre un resoconto informativo focalizzato sulla sicurezza e sulle rivendicazioni sindacali. Riporta 70.000 poliziotti, la stima iniziale di 3.600 dimostranti e l'uso di gas lacrimogeni a Marsiglia. Mette in risalto le richieste sindacali della CFDT e l'anticipo dell'aumento salariale da parte del governo.",
-     "b": "a"
-    },
-    {
-     "n": "Sky News",
-     "c": "Londra",
-     "p": "UK",
-     "t": "Con testo non accessibile, il giudizio è parziale. La testata britannica riferisce in tono informativo e sintetico l'arresto di 370 persone in tutta la Francia, a seguito delle proteste contro il caro vita che hanno sfidato i divieti delle autorità.",
+     "n": "France 24",
+     "c": "Parigi",
+     "p": "XX",
+     "t": "Avendo a disposizione solo titolo e occhiello, il giudizio è parziale. Riferisce in tono neutro che la Romania accusa la Russia di attacchi con droni contro tre mercantili nel Mar Nero. Registra inoltre la ferma condanna espressa dall'Unione europea per l'accaduto.",
      "b": "t"
     },
     {
-     "n": "RTÉ News",
-     "c": "Dublino",
+     "n": "Le Monde",
+     "c": "Parigi",
      "p": "XX",
-     "t": "La voce dell'Irlanda fornisce un resoconto dettagliato e neutrale dei disordini, aggiornando il bilancio a 662 arresti. Cita il ministro Nunez con la frase \"missione compiuta\" e descrive episodi specifici a Parigi, tra cui barricate e l'uso di lacrimogeni, riportando anche il timore dei commercianti.",
+     "t": "Descrive le accuse del presidente romeno Nicusor Dan a Mosca per gli attacchi vicino a Sulina, che hanno causato la scomparsa di un capitano. Dà rilievo alla risposta diplomatica comunitaria, al «protocollo d'urgenza» preparato da Bruxelles e alla disponibilità di sostegno avanzata da Parigi.",
      "b": "a"
     },
     {
-     "n": "Egypt Independent",
-     "c": "Il Cairo",
+     "n": "La Nouvelle Tribune",
+     "c": "Cotonou",
      "p": "XX",
-     "t": "La testata egiziana si concentra sull'impatto economico per i commercianti e sul contesto politico, citando il ministro Papin che definisce la giornata il \"giorno più importante\". Riporta le concessioni del governo, le posizioni dei Gilet Gialli e l'approvazione del bilancio 2027 mediante strumenti costituzionali.",
+     "t": "Riferisce l'accusa romena a Mosca di aver lanciato droni dalla Crimea nel quadro di una «guerra ibrida». Registra le condanne dei vertici UE e francesi, ma ricorda le smentite abituali di Mosca e cita i precedenti attacchi avvenuti a ottobre contro navi mercantili.",
      "b": "a"
     }
    ],
-   "divergono": "Le testate differiscono per tempistica, cifre e focus informativo. Sul numero degli arresti, Deutsche Welle e Sky News riferiscono 370 fermi nel pomeriggio, mentre RTÉ News aggiorna il bilancio a 662 citando la conferenza serale del ministro dell'Interno. Riguardo all'affluenza, Al Jazeera rileva 3.600 manifestanti a metà giornata, a fronte dei 73.000 complessivi indicati da Deutsche Welle e RTÉ News. Sul piano dei contenuti, Egypt Independent dà ampio spazio al contesto politico con l'approvazione del bilancio 2027 e alle concessioni governative, mentre Al Jazeera evidenzia le rivendicazioni salariali dei sindacati; Deutsche Welle e RTÉ News mettono invece in primo piano le misure di sicurezza e l'impatto sul settore del lusso."
+   "divergono": "La Nouvelle Tribune specifica che i droni sarebbero partiti dalla Crimea e rammenta che Mosca ha sempre smentito il proprio coinvolgimento, elemento non riportato da Le Monde. Inoltre, mentre Le Monde descrive dettagliatamente i soccorsi, l'abbattimento di un drone con caccia F-16 e la preparazione di un protocollo d'urgenza UE, La Nouvelle Tribune mette in relazione i fatti con i raid navali di ottobre. La copertura di France 24 resta limitata e priva di dettagli operativi per via dell'inaccessibilità dell'articolo."
   }
  },
  "luoghi": {
@@ -11076,13 +10900,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
    ],
    "pt": []
   },
-  "z52156de8": {
-   "n": "Sulina",
-   "p": [
-    "Romania"
-   ],
-   "pt": []
-  },
   "z2dd7a2bf": {
    "n": "Buenos Aires",
    "p": [
@@ -11255,13 +11072,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
    "n": "Berlino",
    "p": [
     "Germany"
-   ],
-   "pt": []
-  },
-  "zd32ecc13": {
-   "n": "Francia",
-   "p": [
-    "France"
    ],
    "pt": []
   },
@@ -11596,7 +11406,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
   "z394bb1a2": 1,
   "z16147b24": 1,
   "zd82710d7": 1,
-  "z52156de8": 2,
   "z2dd7a2bf": 1,
   "z7a1e9585": 1,
   "z9defcce4": 1,
@@ -11622,7 +11431,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
   "z8d9ba907": 1,
   "z0bcb0eb0": 1,
   "zb216eee2": 1,
-  "zd32ecc13": 2,
   "z89694ded": 1,
   "z839bf3d2": 1,
   "zb84f5bb7": 1,
