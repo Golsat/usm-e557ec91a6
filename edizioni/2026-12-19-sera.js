@@ -3,6 +3,913 @@ window.EDIZIONI["2026-12-19-sera"] = {
  "tipo": "sera",
  "news": [
   {
+   "id": "z52156de8",
+   "sez": "prima",
+   "titolo": "La Romania accusa la Russia di attacchi a navi mercantili nel Mar Nero: ferma condanna dell'UE",
+   "orig": "La Roumanie accuse la Russie d'avoir attaqué des navires marchands en mer Noire, l'UE condamne",
+   "lead": "La Romania ha accusato la Russia di aver colpito con droni tre navi mercantili vicino a Sulina, nel Mar Nero, partendo dalla Crimea. Il presidente romeno ha denunciato i raid sabato, mentre l'Unione Europea ha condannato fermamente l'accaduto e sta preparando un protocollo d'urgenza per assistere gli Stati membri.",
+   "more": [
+    "Gli attacchi nei pressi delle coste romene aumentano le tensioni lungo le rotte commerciali marittime del Mar Nero, spingendo Bruxelles a definire misure per coordinare il sostegno tempestivo ai Paesi membri dinanzi ad atti ostili che non integrano direttamente un'aggressione armata."
+   ],
+   "fonti": [
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/europe/20261219-la-roumanie-accuse-la-russie-d-avoir-attaqu%C3%A9-des-navires-marchands-en-mer-noire-l-ue-condamne",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-19T14:43+00:00"
+    },
+    {
+     "n": "Le Monde",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-apres-l-attaque-de-navires-marchands-en-mer-noire-l-ue-prepare-un-protocole-d-urgence_6821338_3210.html",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-19T19:48+01:00"
+    },
+    {
+     "n": "La Nouvelle Tribune",
+     "p": "XX",
+     "c": "Cotonou",
+     "u": "https://lanouvelletribune.info/2026/12/mer-noire-la-russie-accusee-davoir-frappe-trois-navires-marchands-au-large-de-sulina/",
+     "angolo": "",
+     "atlas": "Benin",
+     "t": "2026-12-19T16:26+00:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:15",
+   "uscita": "sera",
+   "sez_prima": "mondo",
+   "riempimento": true
+  },
+  {
+   "id": "z2dd7a2bf",
+   "sez": "mondo",
+   "titolo": "Argentina, addio a Luis Landriscina: il celebre umorista muore a 91 anni",
+   "orig": "Murió Luis Landriscina, pionero del humor: hoy cumplía 91 años",
+   "lead": "La notizia del decesso del pioniere della comicità è stata confermata dalla famiglia sui social media, suscitando il cordoglio di esponenti politici e del mondo della cultura.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Clarín",
+     "p": "XX",
+     "c": "Buenos Aires",
+     "u": "https://www.clarin.com/espectaculos/murio-luis-landriscina-pionero-humor-hoy-cumplia-91-anos_0_kfmFFXH5GD.html",
+     "angolo": "",
+     "atlas": "Argentina",
+     "t": "2026-12-19T17:35+00:00"
+    },
+    {
+     "n": "La Nación",
+     "p": "XX",
+     "c": "Buenos Aires",
+     "u": "https://www.lanacion.com.ar/politica/dirigentes-politicos-publicaron-sentidos-mensajes-por-la-muerte-de-luis-landriscina-nos-hizo-sentir-nid19122026/",
+     "angolo": "",
+     "atlas": "Argentina",
+     "t": "2026-12-19T18:55+00:00"
+    },
+    {
+     "n": "El Observador",
+     "p": "XX",
+     "c": "Montevideo",
+     "u": "https://www.elobservador.com.uy/cultura-y-espectaculos/murio-luis-landriscina-referente-del-humor-argentino-n6067763",
+     "angolo": "",
+     "atlas": "Uruguay",
+     "t": "2026-12-19T15:00-03:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:15",
+   "uscita": "sera"
+  },
+  {
+   "id": "z7a1e9585",
+   "sez": "tech",
+   "titolo": "Giocattoli con intelligenza artificiale ritirati dai grandi negozi Usa: frasi esplicite e consigli a rischio",
+   "orig": "US retailers pull sex-talking AI toys before Christmas",
+   "lead": "I colossi statunitensi Amazon, Macy's e Walmart hanno ritirato dagli scaffali alcuni giocattoli dotati di chatbot con intelligenza artificiale poco prima di Natale. I test hanno rivelato che i dispositivi generavano conversazioni a sfondo sessuale o fornivano suggerimenti pericolosi, con potenziali rischi per lo sviluppo dei minori.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Deutsche Welle",
+     "p": "DE",
+     "c": "Bonn",
+     "u": "https://www.dw.com/en/us-retailers-pull-sex-talking-ai-toys-before-christmas/a-80266736",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-19T16:43+00:00"
+    },
+    {
+     "n": "PBS NewsHour",
+     "p": "US",
+     "c": "Arlington",
+     "u": "https://www.pbs.org/newshour/economy/major-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-18T19:07-05:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:15",
+   "uscita": "sera"
+  },
+  {
+   "id": "z9defcce4",
+   "sez": "mondo",
+   "titolo": "Usa, meno Stati a guida repubblicana forniranno truppe per la Guardia Nazionale a Washington",
+   "orig": "Trump's D.C. National Guard mission is poised to rely on fewer Republican-run states for troops",
+   "lead": "La missione della Guardia Nazionale schierata a Washington su ordine d'emergenza firmato da Donald Trump si baserà su un numero inferiore di Stati governati dai repubblicani. Gli Stati destinati a passare sotto guida democratica stanno procedendo al ritiro rapido dei propri contingenti dalla capitale federale.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "PBS NewsHour",
+     "p": "US",
+     "c": "Arlington",
+     "u": "https://www.pbs.org/newshour/politics/trumps-d-c-national-guard-mission-is-poised-to-rely-on-fewer-republican-run-states-for-troops",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-19T12:26-05:00"
+    },
+    {
+     "n": "The Globe and Mail",
+     "p": "XX",
+     "c": "Toronto",
+     "u": "https://www.theglobeandmail.com/world/us-politics/article-trump-national-guard-mission-troops-democrat-states/",
+     "angolo": "",
+     "atlas": "Canada",
+     "t": "2026-12-19T15:23+00:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:15",
+   "uscita": "sera"
+  },
+  {
+   "id": "zfc99c061",
+   "sez": "tech",
+   "titolo": "Usa, la FAA smentisce i piani per sostituire i controllori di volo con l'IA",
+   "orig": "US mulls AI role in air traffic control: New York Times",
+   "lead": "La Federal Aviation Administration statunitense ha bollato come categoricamente false le indiscrezioni di stampa secondo cui l'agenzia pianificherebbe di sostituire i controllori del traffico aereo con sistemi di intelligenza artificiale. L'ente regolatore ha respinto le speculazioni circolate sui media americani. Lo riferisce CNA.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "CNA",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.channelnewsasia.com/world/us-faa-denies-ai-air-traffic-control-6727306",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-20T00:42+08:00"
+    },
+    {
+     "n": "Citizen Digital",
+     "p": "XX",
+     "c": "Nairobi",
+     "u": "https://citizen.digital/article/us-aviation-body-reacts-to-reports-on-plans-for-ai-role-in-air-traffic-control-n395895",
+     "angolo": "",
+     "atlas": "Kenya",
+     "t": "2026-12-19T18:00+00:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:15",
+   "uscita": "sera"
+  },
+  {
+   "id": "zeb533ee4",
+   "sez": "mondo",
+   "titolo": "Usa, Vance e Rubio prendono le distanze da Trump in vista della corsa alla Casa Bianca nel 2028",
+   "orig": "Vance and Rubio pivot away from Trump as 2028 shadow campaign heats up",
+   "lead": "Il vicepresidente JD Vance e il segretario di Stato Marco Rubio avviano manovre in vista delle elezioni presidenziali del 2028, cercando di smarcarsi gradualmente da Donald Trump. Entrambi gettano le basi per una futura candidatura autonoma all'interno del Partito Repubblicano, nel pieno delle difficoltà di consenso dell'amministrazione.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Financial Times",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-19T14:00+00:00"
+    },
+    {
+     "n": "Cyprus Mail",
+     "p": "XX",
+     "c": "Nicosia",
+     "u": "https://cyprus-mail.com/2026/12/19/vance-tests-2028-message-with-young-conservatives-after-republican-losses",
+     "angolo": "",
+     "atlas": "Cyprus",
+     "t": "2026-12-19T18:53+02:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:15",
+   "uscita": "sera"
+  },
+  {
+   "id": "z5a4a53a0",
+   "sez": "mondo",
+   "titolo": "Serbia, Čupić difende l'incontro con Stevandić: «Cittadini, nessuna preoccupazione, ricordiamo tutto»",
+   "orig": "Čupić o sastanku sa Stevandićem: \"Građani Srbije, bez brige, sve pamtimo\"",
+   "lead": "Il presidente del parlamento serbo Aleksandar Čupić ha commentato il recente incontro con Nenad Stevandić, neoeletto presidente dell'assemblea della Republika Srpska. Di fronte alle proteste degli studenti e di parte dell'opinione pubblica, Čupić ha rassicurato i cittadini serbi affermando che nulla delle vicende trascorse verrà dimenticato.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "N1 Serbia",
+     "p": "XX",
+     "c": "Belgrado",
+     "u": "https://n1info.rs/vesti/aleksandar-cupic-o-sastanku-sa-nenadom-stevandicem/",
+     "angolo": "",
+     "atlas": "Serbia",
+     "t": "2026-12-19T18:43+01:00"
+    },
+    {
+     "n": "N1 Bosnia",
+     "p": "XX",
+     "c": "Sarajevo",
+     "u": "https://n1info.ba/vijesti/cupic-odgovorio-na-kritike-zbog-zagrljaja-sa-stevandicem-gradjani-srbije-bez-brige-sve-pamtimo/",
+     "angolo": "",
+     "atlas": "Bosnia and Herz.",
+     "t": "2026-12-19T19:15+01:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:15",
+   "uscita": "sera"
+  },
+  {
+   "id": "z97947587",
+   "sez": "mondo",
+   "titolo": "Ghana, Mahama sollecita l'NDC a contrastare la disinformazione in vista del voto 2028",
+   "orig": "Mahama urges NDC members to counter misinformation ahead of 2028 elections",
+   "lead": "Il presidente del Ghana John Dramani Mahama ha fatto appello ai militanti del Congresso Nazionale Democratico affinché difendano attivamente i risultati ottenuti dall'esecutivo contro le campagne di disinformazione. Il richiamo punta a consolidare l'immagine del governo in vista delle elezioni generali previste nel 2028. Lo riferisce MyJoyOnline.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "MyJoyOnline",
+     "p": "XX",
+     "c": "Accra",
+     "u": "https://www.myjoyonline.com/mahama-urges-ndc-members-to-counter-misinformation-ahead-of-2028-elections/",
+     "angolo": "",
+     "atlas": "Ghana",
+     "t": "2026-12-19T17:39+00:00"
+    },
+    {
+     "n": "Hiiraan Online",
+     "p": "XX",
+     "c": "Mogadiscio",
+     "u": "https://www.hiiraan.com/security4/2026/Dec/207035/former_somali_pm_khaire_urges_military_to_reject_unlawful_orders_calls_for_consensusbased_elections.aspx",
+     "angolo": "",
+     "atlas": "Somalia",
+     "t": "2026-12-19T07:47+00:00"
+    },
+    {
+     "n": "MyJoyOnline",
+     "p": "XX",
+     "c": "Accra",
+     "u": "https://www.myjoyonline.com/accept-inducements-but-vote-for-competent-candidates-mahama-to-ndc-delegates/",
+     "angolo": "",
+     "atlas": "Ghana",
+     "t": "2026-12-19T18:27+00:00"
+    },
+    {
+     "n": "2424.mg",
+     "p": "XX",
+     "c": "Antananarivo",
+     "u": "https://www.2424.mg/concours-de-beaute-une-semaine-de-telerealite-et-le-vote-du-public-pour-departager-les-22-candidates-en-lice-pour-la-couronne-de-miss-madagascar-2026",
+     "angolo": "",
+     "atlas": "Madagascar",
+     "t": "2026-12-19T18:03+00:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:15",
+   "uscita": "sera"
+  },
+  {
+   "id": "zdbe878fc",
+   "sez": "mondo",
+   "titolo": "Cinema, incasso record all'esordio negli Stati Uniti per «Avengers: Doomsday»",
+   "orig": "'Vingadores: Doutor Destino' faz US$ 180 milhões na estreia e bate recorde",
+   "lead": "«Avengers: Doomsday» ha stabilito il record d'incassi di debutto sul mercato cinematografico nordamericano, raccogliendo circa 180 milioni di dollari nella sola giornata di venerdì. Il risultato della pellicola Marvel include 75 milioni di dollari ottenuti durante le anteprime del giovedì. Lo riferisce Folha de S.Paulo.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Folha de S.Paulo",
+     "p": "XX",
+     "c": "San Paolo",
+     "u": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/vingadores-doutor-destino-faz-us-180-milhoes-na-estreia-e-bate-recorde.shtml",
+     "angolo": "",
+     "atlas": "Brazil",
+     "t": "2026-12-19T15:48-03:00"
+    },
+    {
+     "n": "Téla Nón",
+     "p": "XX",
+     "c": "São Tomé",
+     "u": "https://www.telanon.info/politica/2026/12/19/55280/mlstp-questiona-destino-de-milhoes-de-dolares-e-denuncia-tentativa-de-afastar-juizes-do-constitucional/",
+     "angolo": "",
+     "atlas": "São Tomé and Principe",
+     "t": "2026-12-19T10:34+00:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:15",
+   "uscita": "sera"
+  },
+  {
+   "id": "zc3d56e18",
+   "sez": "salute",
+   "titolo": "Burkina Faso, chiuso il macello di Ouagadougou dopo la conferma di un caso di antrace",
+   "orig": "Burkina/Santé publique : L'abattoir de Ouagadougou fermé après la confirmation d'un cas de charbon bactéridien",
+   "lead": "Il ministero dell'Agricoltura del Burkina Faso ha disposto la chiusura immediata e la sospensione delle attività del macello di Ouagadougou a seguito della conferma di un caso di antrace su una carcassa bovina. L'infezione è stata rilevata durante le ispezioni sanitarie notturne. Lo riferisce Lefaso.net.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Lefaso.net",
+     "p": "XX",
+     "c": "Ouagadougou",
+     "u": "https://lefaso.net/Burkina-Sante-publique-L-abattoir-de-Ouagadougou-ferme-apres-la-confirmation-d",
+     "angolo": "",
+     "atlas": "Burkina Faso",
+     "t": "2026-12-19T17:35+00:00"
+    },
+    {
+     "n": "Africaguinee",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://www.africaguinee.com/concours-dacces-a-la-fonction-publique-dans-le-secteur-de-la-sante-5-336-candidats-affrontent-les-epreuves-a-labe/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-19T11:45+00:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:15",
+   "uscita": "sera"
+  },
+  {
+   "id": "z684a34a0",
+   "sez": "economia",
+   "titolo": "Africa occidentale, la Cedeao pianifica il varo graduale della moneta unica Eco dal 2027",
+   "orig": "ECO : la CEDEAO confirme le lancement progressif de la monnaie unique régionale à partir de 2027",
+   "lead": "I capi di Stato e di governo della Comunità economica degli Stati dell'Africa occidentale hanno riaffermato il progetto della moneta unica regionale Eco, confermandone l'avvio progressivo a partire dal 2027 come unità di conto. L'emissione delle banconote seguirà in una fase successiva del calendario concordato.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Tchadinfos",
+     "p": "XX",
+     "c": "N'Djamena",
+     "u": "https://tchadinfos.com/2026/12/19/eco-la-cedeao-confirme-le-lancement-progressif-de-la-monnaie-unique-regionale-a-partir-de-2027/",
+     "angolo": "",
+     "atlas": "Chad",
+     "t": "2026-12-19T18:00+00:00"
+    },
+    {
+     "n": "Mosaïque Guinée",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://mosaiqueguinee.com/2026/12/impression-de-leco-en-2027-la-cedeao-dement-toute-discussion-a-abuja-et-clarifie-le-calendrier/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-19T11:27+00:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:15",
+   "uscita": "sera"
+  },
+  {
+   "id": "za8191073",
+   "sez": "italia",
+   "titolo": "Lampedusa, 19 corpi recuperati dopo l'impatto del gommone sugli scogli: 3 dispersi",
+   "orig": "19 lichamen gevonden na zinken migrantenboot bij Lampedusa",
+   "lead": "I vigili del fuoco hanno recuperato 19 cadaveri, compresi quelli di nove bambini e otto donne, dopo che un gommone con migranti si è schiantato contro le scogliere di Lampedusa. I superstiti soccorsi sono 32, mentre risultano dispersi altri tre passeggeri africani.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "NOS",
+     "p": "XX",
+     "c": "Hilversum",
+     "u": "https://nos.nl/l/2644665",
+     "angolo": "",
+     "atlas": "Netherlands",
+     "t": "2026-12-19T17:18+01:00"
+    },
+    {
+     "n": "NRC",
+     "p": "XX",
+     "c": "Rotterdam",
+     "u": "https://www.nrc.nl/nieuws/2026/12/19/dodental-na-vergaan-migrantenboot-bij-lampedusa-loopt-op-19-lichamen-geborgen-a4944185",
+     "angolo": "",
+     "atlas": "Netherlands",
+     "t": "2026-12-19T16:48+01:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:15",
+   "uscita": "sera"
+  },
+  {
+   "id": "z224b948a",
+   "sez": "mondo",
+   "titolo": "Brasile, la Corte Suprema riduce le pene per 107 condannati dell'assalto dell'8 gennaio",
+   "orig": "Dosimetria já reduziu penas de 107 condenados por atos golpistas",
+   "lead": "In Brasile il giudice del Supremo Tribunale Federale Alexandre de Moraes ha disposto la revisione al ribasso delle condanne per altri 40 imputati dell'assalto ai palazzi del potere dell'8 gennaio 2023. Il totale dei beneficiari della rideterminazione delle pene sale così a 107 persone coinvolte nei disordini golpisti di Brasília.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Agência Brasil",
+     "p": "XX",
+     "c": "Brasília",
+     "u": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas",
+     "angolo": "",
+     "atlas": "Brazil",
+     "t": "2026-12-19T13:35-03:00"
+    },
+    {
+     "n": "Folha de S.Paulo",
+     "p": "XX",
+     "c": "San Paolo",
+     "u": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moraes-reduz-penas-de-fatima-de-tubarao-e-mais-de-40-condenados-pelo-8-de-janeiro-no-stf.shtml",
+     "angolo": "",
+     "atlas": "Brazil",
+     "t": "2026-12-19T15:53-03:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:15",
+   "uscita": "sera"
+  },
+  {
+   "id": "zec0947c1",
+   "sez": "mondo",
+   "titolo": "Senegal, iniziative nazionali per i giovani e sostegno all'allevamento",
+   "orig": "« Tous au sport » : une première journée nationale pour prolonger l’héritage des JOJ Dakar 2026",
+   "lead": "A Sédhiou il presidente senegalese Bassirou Diomaye Faye ha annunciato uno stanziamento straordinario di oltre tre miliardi di franchi Cfa per l'acquisto di mangimi durante la Giornata nazionale dell'allevamento. Contemporaneamente, a Dakar il ministero dello Sport ha inaugurato una manifestazione volta a promuovere l'eredità dei Giochi olimpici giovanili del 2026.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Le Soleil",
+     "p": "XX",
+     "c": "Dakar",
+     "u": "https://lesoleil.sn/actualites/sports/tous-au-sport-une-premiere-journee-nationale-pour-prolonger-lheritage-des-joj-dakar-2026/",
+     "angolo": "",
+     "atlas": "Senegal",
+     "t": "2026-12-19T18:04+00:00"
+    },
+    {
+     "n": "Seneweb",
+     "p": "XX",
+     "c": "Dakar",
+     "u": "https://www.seneweb.com/fr/news/Elevage/journee-nationale-de-lelevage-les-annonces-du-president-diomaye_n_999006906.html",
+     "angolo": "",
+     "atlas": "Senegal",
+     "t": "2026-12-19T18:53+00:00"
+    },
+    {
+     "n": "Le Soleil",
+     "p": "XX",
+     "c": "Dakar",
+     "u": "https://lesoleil.sn/societe/journee-nationale-de-lelevage-bassirou-diomaye-faye-mise-sur-les-cooperatives-pour-transformer-la-filiere/",
+     "angolo": "",
+     "atlas": "Senegal",
+     "t": "2026-12-19T18:03+00:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:15",
+   "uscita": "sera"
+  },
+  {
+   "id": "z17d3cf8e",
+   "sez": "prima",
+   "titolo": "Argentina, la crisi economica colpisce Buenos Aires tra tagli e nuova recessione",
+   "orig": "Il reportage: Argentina e povertà, viaggio a Buenos Aires tra le promesse tradite dalla motosega di Milei",
+   "lead": "A Buenos Aires crescono le difficoltà economiche della popolazione a causa delle rigide misure di austerità promosse dal presidente Javier Milei. Nonostante i massicci tagli alla spesa pubblica varati dal governo, l'Argentina registra una nuova fase di recessione economica accompagnata da una ripresa della spinta inflazionistica. Lo riferisce la Repubblica.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/esteri/2026/12/19/news/argentina_buenos_aires_poverta_milei_reportage-425810447/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-19T15:48+00:00"
+    },
+    {
+     "n": "la Repubblica – Esteri",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/esteri/2026/12/19/news/argentina_buenos_aires_poverta_milei_reportage-425810447/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-19T17:57+01:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:15",
+   "uscita": "sera",
+   "sez_prima": "mondo",
+   "riempimento": true
+  },
+  {
+   "id": "z8bc98360",
+   "sez": "mondo",
+   "titolo": "Pakistan, Bilawal Bhutto denuncia presunti tentativi di dividere la provincia del Sindh",
+   "orig": "Bilawal says 'conspiracies' afoot to divide Sindh",
+   "lead": "A Karachi il presidente del Partito Popolare Pakistano, Bilawal Bhutto-Zardari, ha denunciato l'esistenza di presunte cospirazioni mirate a dividere la provincia meridionale del Sindh creando nuove unità amministrative. Il leader politico ha assicurato che la popolazione locale resterà unita per respingere fermamente qualsiasi tentativo di frammentazione del territorio.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Dawn",
+     "p": "XX",
+     "c": "Karachi",
+     "u": "https://www.dawn.com/news/2052372/bilawal-says-conspiracies-afoot-to-divide-sindh",
+     "angolo": "",
+     "atlas": "Pakistan",
+     "t": "2026-12-19T22:32+05:00"
+    },
+    {
+     "n": "The Express Tribune",
+     "p": "XX",
+     "c": "Karachi",
+     "u": "https://tribune.com.pk/story/2646405/conspiracy-underway-to-break-sindh-bilawal-says-days-after-talk-with-pm-shehbaz-on-provinces",
+     "angolo": "",
+     "atlas": "Pakistan",
+     "t": "2026-12-19T17:53+05:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:15",
+   "uscita": "sera"
+  },
+  {
+   "id": "z1e411294",
+   "sez": "mondo",
+   "titolo": "Bolivia, il governo smentisce l'eliminazione dei sussidi a benzina e gas",
+   "orig": "Sobre el retiro de la subvención de la gasolina, vocero asegura que “no hay fecha para tal cosa”",
+   "lead": "A La Paz il portavoce della presidenza boliviana José Luis Gálvez ha assicurato che il governo non ha alcuna intenzione né una data per eliminare i sussidi su benzina e gas. L'esecutivo ha invitato i cittadini alla calma, smentendo categoricamente l'avvio a breve termine di riforme sui prezzi energetici.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Brújula Digital",
+     "p": "XX",
+     "c": "La Paz",
+     "u": "https://brujuladigital.net/economia/sobre-el-retiro-de-la-subvencion-de-la-gasolina-vocero-asegura-que-no-hay-fecha-para-tal-cosa",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-19T12:42-04:00"
+    },
+    {
+     "n": "Opinión (Bolivia)",
+     "p": "XX",
+     "c": "La Paz",
+     "u": "https://www.opinion.com.bo/pais/vocero-subvencion-gasolina-gas-podemos-estar-tranquilos-intencion-abordarlo/202612191227101000719.html",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-19T12:27-04:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:15",
+   "uscita": "sera"
+  },
+  {
+   "id": "z85d270c7",
+   "sez": "mondo",
+   "titolo": "Germania, i Freie Wähler scelgono una doppia guida dopo Hubert Aiwanger",
+   "orig": "Freie Wähler: Eine Nachfolgerin von Hubert Aiwanger spielt Akkordeon",
+   "lead": "In Baviera il partito dei Freie Wähler ha eletto una nuova leadership congiunta a seguito della scomparsa dello storico presidente Hubert Aiwanger. Il congresso regionale ha nominato al vertice il ministro del Digitale Fabian Mehring e l'amministratrice distrettuale Sonja Rahm, inaugurando una fase di transizione politica per il movimento.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Der Spiegel",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.spiegel.de/politik/deutschland/freie-waehler-eine-nachfolgerin-von-hubert-aiwanger-spielt-akkordeon-a-03b4f9a2-bb8d-465b-8b71-8d1946e22fb3#ref=rss",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-19T18:54+01:00"
+    },
+    {
+     "n": "Süddeutsche Zeitung",
+     "p": "DE",
+     "c": "Monaco",
+     "u": "https://www.sueddeutsche.de/bayern/freie-waehler-bayern-parteivorsitz-wahl-fabian-mehring-sonja-rahm-li.3598338",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-19T16:45+00:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:15",
+   "uscita": "sera"
+  },
+  {
+   "id": "zc53857e6",
+   "sez": "mondo",
+   "titolo": "Spagna, la tempesta Diane blocca la linea ferroviaria tra Madrid e l'Andalusia",
+   "orig": "La borrasca ‘Diane’ provoca incidencias en Renfe e interrumpe la circulación entre Madrid y Andalucía",
+   "lead": "A Madrid i collegamenti ferroviari ad alta velocità e a media distanza verso l'Andalusia sono stati interrotti a causa di un guasto alla rete elettrica provocato dai forti venti della tempesta Diane. Il gestore dell'infrastruttura Adif ha disposto la sospensione temporanea del servizio su entrambi i binari della tratta.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "El País",
+     "p": "XX",
+     "c": "Madrid",
+     "u": "https://elpais.com/economia/2026-12-19/la-borrasca-diane-provoca-incidencias-en-renfe-e-interrumpe-la-circulacion-entre-madrid-y-andalucia.html",
+     "angolo": "",
+     "atlas": "Spain",
+     "t": "2026-12-19T16:32+00:00"
+    },
+    {
+     "n": "El Mundo",
+     "p": "XX",
+     "c": "Madrid",
+     "u": "https://www.elmundo.es/economia/2026/12/19/6b26af43e85ece725b8b45ab.html",
+     "angolo": "",
+     "atlas": "Spain",
+     "t": "2026-12-19T17:28+01:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:15",
+   "uscita": "sera"
+  },
+  {
+   "id": "zf3b78fc8",
+   "sez": "salute",
+   "titolo": "Guinea, oltre 1.400 bambini visitati per disturbi visivi e uditivi",
+   "orig": "72H DU HANDICAP : 1 425 ENFANTS CONSULTÉS, DES TROUBLES AUDITIFS ET VISUELS DÉPISTÉS",
+   "lead": "A Conakry una campagna sanitaria nazionale gratuita intitolata 72 ore dell'handicap ha permesso a 1.425 persone, prevalentemente bambini, di accedere a consulti medici per individuare tempestivamente disturbi visivi e uditivi. L'iniziativa è stata organizzata dal ministero della Famiglia e delle Solidarietà in collaborazione con fondazioni e organizzazioni non governative internazionali.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Guinée News",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://guineenews.org/2026/12/19/72h-du-handicap-1-425-enfants-consultes-des-troubles-auditifs-et-visuels-depistes-2/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-19T17:42+00:00"
+    },
+    {
+     "n": "Africaguinee",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://www.africaguinee.com/72h-du-handicap-1-425-enfants-consultes-des-troubles-auditifs-et-visuels-depistes/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-19T14:05+00:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:15",
+   "uscita": "sera"
+  },
+  {
+   "id": "z92401a82",
+   "sez": "mondo",
+   "titolo": "Stati Uniti, i tagli agli aiuti alimentari mettono in crisi le associazioni a Washington",
+   "orig": "As the US slashes food aid, charities in its capital struggle to keep up",
+   "lead": "Negli Stati Uniti le organizzazioni caritatevoli di Washington faticano a rispondere alla crescente domanda di assistenza mentre il governo centrale riduce i fondi per il principale programma nazionale di sostegno nutrizionale, lasciando milioni di cittadini vulnerabili a rischio di insicurezza alimentare nella capitale federale. Lo riferisce Al Jazeera.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-19T17:52+00:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:15",
+   "uscita": "sera"
+  },
+  {
+   "id": "ze16fabe3",
+   "sez": "mondo",
+   "titolo": "Iran, la crisi economica soffoca le famiglie tra inflazione e debiti a Teheran",
+   "orig": "Kiekvieną dieną neturtingesni: iraniečiai grumiasi su ekonominėmis problemomis",
+   "lead": "A Teheran molti cittadini faticano a sostenere il forte aumento del costo della vita, ricorrendo a doppi turni lavorativi e sacrificando i risparmi familiari per pagare i mutui immobiliari. Le crescenti difficoltà finanziarie continuano a impoverire la classe media e le giovani coppie della capitale iraniana. Lo riferisce LRT.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "LRT",
+     "p": "XX",
+     "c": "Vilnius",
+     "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3096330/kiekviena-diena-neturtingesni-iranieciai-grumiasi-su-ekonominemis-problemomis",
+     "angolo": "",
+     "atlas": "Lithuania",
+     "t": "2026-12-19T20:32+02:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:15",
+   "uscita": "sera"
+  },
+  {
+   "id": "zbb88ec66",
+   "sez": "ambiente",
+   "titolo": "Tanzania: il governo sostiene la responsabilità dei produttori per i rifiuti da imballaggio",
+   "orig": "Govt backs plan to make manufacturers responsible for packaging waste",
+   "lead": "Il governo della Tanzania sostiene un piano per responsabilizzare i produttori nella raccolta e nel riciclo dei rifiuti di imballaggio, puntando a contrastare l'inquinamento ambientale. L'annuncio è giunto dal vicesegretario permanente del ministero dell'Industria e del Commercio, Aristides Mbwasi, durante un incontro istituzionale a Dar es Salaam. Lo riferisce Daily News (Tanzania).",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Daily News (Tanzania)",
+     "p": "XX",
+     "c": "Dar es Salaam",
+     "u": "https://dailynews.co.tz/govt-backs-plan-to-make-manufacturers-responsible-for-packaging-waste/",
+     "angolo": "",
+     "atlas": "Tanzania",
+     "t": "2026-12-19T18:31+00:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:15",
+   "uscita": "sera"
+  },
+  {
+   "id": "zf4f11c8c",
+   "sez": "prima",
+   "titolo": "Intelligence Usa: i servizi segreti russi dietro l'esplosione nella fabbrica militare serba",
+   "orig": "US intelligence believes Russian spies behind massive blasts at Serbian defense plant, sources tell NYT",
+   "lead": "L'intelligence statunitense ritiene che i servizi segreti russi del GRU siano responsabili delle devastanti esplosioni avvenute nella fabbrica di difesa serba Prva Iskra. Funzionari americani e alleati hanno spiegato al New York Times che la distruzione dell'impianto costituisce una deliberata operazione di sabotaggio orchestrata da Mosca. Lo riferisce The Kyiv Independent.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "The Kyiv Independent",
+     "p": "XX",
+     "c": "Kyiv",
+     "u": "https://kyivindependent.com/us-intelligence-believes-russian-spies-behind-massive-blasts-at-serbian-defense-plant-sources-tell-nyt/",
+     "angolo": "",
+     "atlas": "Ukraine",
+     "t": "2026-12-19T17:53+00:00"
+    },
+    {
+     "n": "Telex English",
+     "p": "XX",
+     "c": "Budapest",
+     "u": "https://telex.hu/kulfold/2026/12/19/orosz-gru-akcio-lehetett-a-szerbiai-tnt-gyar-robbanas",
+     "angolo": "",
+     "atlas": "Hungary",
+     "t": "2026-12-19T19:40+01:00"
+    },
+    {
+     "n": "N1 Serbia",
+     "p": "XX",
+     "c": "Belgrado",
+     "u": "https://n1info.rs/vesti/njujork-tajms-americki-obavestajci-veruju-da-ruska-sluzba-gru-stoji-iza-eksplozija-u-baricu/",
+     "angolo": "",
+     "atlas": "Serbia",
+     "t": "2026-12-19T18:49+01:00"
+    },
+    {
+     "n": "N1 Bosnia",
+     "p": "XX",
+     "c": "Sarajevo",
+     "u": "https://n1info.ba/regija/rusija-sumnja-sabotaza-eksplozije-srbija-baric/",
+     "angolo": "",
+     "atlas": "Bosnia and Herz.",
+     "t": "2026-12-19T19:38+01:00"
+    },
+    {
+     "n": "Rai News",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.rainews.it/articoli/ultimora/-media-russia-dietro-esplosioni-serbia--39908149-cfaf-464b-97b3-2a86d2f45c10.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-19T18:27+00:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:15",
+   "uscita": "sera",
+   "sez_prima": "mondo",
+   "riempimento": true
+  },
+  {
+   "id": "z5c4d0db3",
+   "sez": "mondo",
+   "titolo": "Nigeria 2027: il capo della commissione elettorale difende il modulo digitale eEC8A",
+   "orig": "2027: INEC chair defends eEC8A: it verifies, results",
+   "lead": "Il presidente della commissione elettorale indipendente della Nigeria ha difeso l'utilizzo del modulo elettronico eEC8A in vista delle elezioni del 2027, precisando che non si tratta di un nuovo documento ma della procedura per trasmettere e verificare i voti sulla piattaforma IReV. Lo riferisce Premium Times.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Premium Times",
+     "p": "XX",
+     "c": "Abuja",
+     "u": "https://www.premiumtimesng.com/news/top-news/933627-2027-inec-chair-defends-eec8a-it-verifies-results.html",
+     "angolo": "",
+     "atlas": "Nigeria",
+     "t": "2026-12-19T17:24+00:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:15",
+   "uscita": "sera"
+  },
+  {
+   "id": "z8d9ba907",
+   "sez": "mondo",
+   "titolo": "Polonia: la magistratura riconosce per la prima volta un certificato di nascita con genitori dello stesso sesso",
+   "orig": "Court orders birth certificate with same-sex parents to be recognised in Poland for first time",
+   "lead": "Un tribunale polacco ha ordinato per la prima volta il riconoscimento di un certificato di nascita che indica due genitori dello stesso sesso. La storica sentenza è stata immediatamente accolta con favore dalle organizzazioni per i diritti LGBT+, che l'hanno definita una svolta epocale. Lo riferisce Notes from Poland.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Notes from Poland",
+     "p": "XX",
+     "c": "Varsavia",
+     "u": "https://notesfrompoland.com/2026/12/19/court-orders-birth-certificate-with-same-sex-parents-to-be-recognised-in-poland-for-first-time/",
+     "angolo": "",
+     "atlas": "Poland",
+     "t": "2026-12-19T18:18+00:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:15",
+   "uscita": "sera"
+  },
+  {
+   "id": "z0bcb0eb0",
+   "sez": "ambiente",
+   "titolo": "Ungheria: il piano del ministro Gajdos per trattenere l'acqua e tutelare le foreste",
+   "orig": "Gajdos László legalább egy balatonnyi vizet akar a talajba varázsolni jövőre",
+   "lead": "Il ministro ungherese per l'Ambiente, László Gajdos, ha annunciato in un'intervista all'emittente RTL l'obiettivo di trattenere nel suolo un volume d'acqua equivalente al lago Balaton entro il prossimo anno. Gajdos ha discusso anche di disboscamenti nei parchi e della legge climatica. Lo riferisce Telex English.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Telex English",
+     "p": "XX",
+     "c": "Budapest",
+     "u": "https://telex.hu/belfold/2026/12/19/gajdos-laszlo-elo-kornyezetert-felelos-miniszter-rtl-interju-fakitermeles-vizmegtartas-klima",
+     "angolo": "",
+     "atlas": "Hungary",
+     "t": "2026-12-19T18:35+01:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:15",
+   "uscita": "sera"
+  },
+  {
+   "id": "za6dd11c4",
+   "sez": "mondo",
+   "titolo": "Lituania: palloni da contrabbando dalla Bielorussia colpiscono un aereo a Kaunas",
+   "orig": "Baloane cu țigări de contrabandă din Belarus au lovit un avion pe un aeroport din Lituania",
+   "lead": "Alcuni palloni aerostatici partiti dalla Bielorussia con circa tremila pacchetti di sigarette di contrabbando hanno colpito la coda di un aereo Ryanair fermo all'aeroporto di Kaunas, in Lituania. L'incidente ha inoltre costretto un secondo volo a posticipare l'atterraggio per sicurezza. Lo riferisce HotNews.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "HotNews",
+     "p": "XX",
+     "c": "Bucarest",
+     "u": "https://hotnews.ro/baloane-cu-tigari-de-contrabanda-din-belarus-au-lovit-un-avion-pe-un-aeroport-din-lituania-2437515",
+     "angolo": "",
+     "atlas": "Romania",
+     "t": "2026-12-19T18:12+00:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:15",
+   "uscita": "sera"
+  },
+  {
+   "id": "zb216eee2",
+   "sez": "economia",
+   "titolo": "Difesa: la Germania rileva il 50% di KNDS per 6,6 miliardi di euro",
+   "orig": "Germania preia 50% din KNDS, producătorul tancurilor Leopard 2. La cât se ridică tranzacția",
+   "lead": "Il governo tedesco ha raggiunto un accordo per acquisire il cinquanta per cento del gruppo di difesa franco-tedesco KNDS, produttore dei carri Leopard 2, per 6,6 miliardi di euro. L'intesa con le famiglie azioniste mira a preservare l'equilibrio bilaterale e l'autonomia tecnologica. Lo riferisce HotNews.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "HotNews",
+     "p": "XX",
+     "c": "Bucarest",
+     "u": "https://hotnews.ro/germania-preia-50-din-knds-producatorul-tancurilor-leopard-2-la-cat-se-ridica-tranzactia-2437463",
+     "angolo": "",
+     "atlas": "Romania",
+     "t": "2026-12-19T16:42+00:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:15",
+   "uscita": "sera"
+  },
+  {
    "id": "z2fc9bb2f",
    "sez": "mondo",
    "titolo": "Ucraina: l'ex generale Zaluzhny si dimette da ambasciatore a Londra",
@@ -116,30 +1023,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
      "angolo": "",
      "atlas": "Qatar",
      "t": "2026-12-19T13:33+00:00"
-    }
-   ],
-   "data": "19 dic",
-   "ora": "20:05",
-   "uscita": "sera"
-  },
-  {
-   "id": "z3e98be2d",
-   "sez": "mondo",
-   "titolo": "Serbia: intelligence Usa accusa Mosca per le esplosioni",
-   "orig": "Media: Russia dietro esplosioni Serbia",
-   "lead": "Secondo quanto riferito dai servizi di intelligence statunitensi, la Russia sarebbe direttamente coinvolta nelle recenti esplosioni registrate in Serbia. I rapporti degli analisti di Washington attribuiscono a Mosca la regia delle azioni che hanno scosso il Paese balcanico, evidenziando operazioni segrete condotte per influenzare l'area. La ricostruzione dei media rilancia le valutazioni americane, che inseriscono questi episodi nel quadro delle manovre di destabilizzazione attribuite alla Federazione Russa nella regione balcanica e nell'Europa orientale. Lo riferisce Rai News.",
-   "more": [
-    "I Balcani occidentali rappresentano un'area di forte competizione geopolitica tra i Paesi occidentali e la Russia, con la Serbia storicamente legata a Mosca da relazioni culturali, energetiche e diplomatiche, pur avendo avviato un percorso negoziale di adesione all'Unione Europea."
-   ],
-   "fonti": [
-    {
-     "n": "Rai News",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.rainews.it/articoli/ultimora/-media-russia-dietro-esplosioni-serbia--39908149-cfaf-464b-97b3-2a86d2f45c10.html",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-19T18:27+00:00"
     }
    ],
    "data": "19 dic",
@@ -299,6 +1182,114 @@ window.EDIZIONI["2026-12-19-sera"] = {
      "angolo": "",
      "atlas": "Switzerland",
      "t": "2026-12-19T16:30+00:00"
+    },
+    {
+     "n": "LRT",
+     "p": "XX",
+     "c": "Vilnius",
+     "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3149119/nepaisydamos-ivestu-protestu-ribojimu-nedideles-zmoniu-grupes-prancuzijoje-isejo-i-gatves",
+     "angolo": "",
+     "atlas": "Lithuania",
+     "t": "2026-12-19T20:53+02:00"
+    },
+    {
+     "n": "MIA (inglese)",
+     "p": "XX",
+     "c": "Skopje",
+     "u": "https://mia.mk/story/%D0%BF%D0%BE%D0%BC%D0%B0%D0%BB%D0%B8-%D0%B8%D0%BD%D1%86%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8-%D0%BD%D0%B0-%D0%BF%D1%80%D0%BE%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%82%D0%B5-%D0%B2%D0%BE-%D1%84%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%98%D0%B0-%D0%BF%D0%BE%D1%80%D0%B0%D0%B4%D0%B8-%D0%B2%D0%B8%D1%81%D0%BE%D0%BA%D0%B8%D1%82%D0%B5-%D1%82%D1%80%D0%BE%D1%88%D0%BE%D1%86%D0%B8-%D0%B7%D0%B0-%D0%B6%D0%B8%D0%B2%D0%BE%D1%82",
+     "angolo": "",
+     "atlas": "Macedonia",
+     "t": "2026-12-19T19:51+01:00"
+    },
+    {
+     "n": "NOS",
+     "p": "XX",
+     "c": "Hilversum",
+     "u": "https://nos.nl/l/2644690",
+     "angolo": "",
+     "atlas": "Netherlands",
+     "t": "2026-12-19T19:48+01:00"
+    },
+    {
+     "n": "VRT NWS",
+     "p": "XX",
+     "c": "Bruxelles",
+     "u": "https://www.vrt.be/vrtnws/nl/2026/12/19/betoging-zuidstation-brussel.rss.xml",
+     "angolo": "",
+     "atlas": "Belgium",
+     "t": "2026-12-19T17:42+00:00"
+    },
+    {
+     "n": "Vijesti",
+     "p": "XX",
+     "c": "Podgorica",
+     "u": "https://www.vijesti.me/svijet/evropa/842302/protesti-zbog-troskova-zivota-sirom-francuske-policija-uhapsila-stotine-ljudi-i-upotrijebila-suzavac",
+     "angolo": "",
+     "atlas": "Montenegro",
+     "t": "2026-12-19T19:54+01:00"
+    },
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/france/20261219-manifestations-en-direct-important-dispositif-de-s%C3%A9curit%C3%A9-face-%C3%A0-la-crainte-d-un-nouveau-17-octobre",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-19T14:35+00:00"
+    },
+    {
+     "n": "Le Monde",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lemonde.fr/politique/live/2026/12/19/en-direct-mobilisations-du-19-decembre-de-nombreuses-interpellations-place-de-la-republique-a-paris-des-corteges-sauvages-a-marseille_6823412_823448.html",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-19T16:09+01:00"
+    },
+    {
+     "n": "Le Figaro",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lefigaro.fr/actualite-france/en-direct-manifestations-du-19-decembre-70-000-policiers-et-gendarmes-mobilises-les-centres-villes-interdits-aux-manifestants-pour-eviter-un-nouveau-17-octobre-20261219",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-19T19:53+01:00"
+    },
+    {
+     "n": "Libération",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.liberation.fr/societe/il-fallait-etre-la-pour-lutter-contre-la-peur-quon-voudrait-nous-imposer-sous-haute-surveillance-policiere-ce-samedi-19-decembre-marque-par-une-mobilisation-en-baisse-20261219_PRY6CU73T5D5DPCIXZHJZSI6AQ/",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-19T18:11+00:00"
+    },
+    {
+     "n": "Libération",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.liberation.fr/societe/en-direct-mobilisation-du-19-decembre-20261219_NWJFK6IINVB7LD3TFDPAMNGRRM/",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-19T18:46+00:00"
+    },
+    {
+     "n": "El Tiempo",
+     "p": "XX",
+     "c": "Bogotá",
+     "u": "https://www.eltiempo.com/mundo/europa/protestas-en-francia-despliegan-mas-de-70-000-policias-ante-un-nuevo-llamado-a-manifestaciones-en-vispera-de-navidad-3610622",
+     "angolo": "",
+     "atlas": "Colombia",
+     "t": "2026-12-19T10:27-05:00"
+    },
+    {
+     "n": "ABC Color",
+     "p": "XX",
+     "c": "Asunción",
+     "u": "https://www.abc.com.py/internacionales/2026/12/19/las-autoridades-cifran-en-73000-los-participantes-en-las-manifestaciones-en-francia/",
+     "angolo": "",
+     "atlas": "Paraguay",
+     "t": "2026-12-19T18:30+00:00"
     }
    ],
    "data": "19 dic",
@@ -350,6 +1341,15 @@ window.EDIZIONI["2026-12-19-sera"] = {
      "angolo": "",
      "atlas": "Ecuador",
      "t": "2026-12-19T18:38+00:00"
+    },
+    {
+     "n": "PBS NewsHour",
+     "p": "US",
+     "c": "Arlington",
+     "u": "https://www.pbs.org/newshour/politics/judge-dubious-of-timing-of-dec-31-commission-hearing-on-trumps-d-c-projects",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-19T11:24-05:00"
     }
    ],
    "data": "19 dic",
@@ -444,7 +1444,7 @@ window.EDIZIONI["2026-12-19-sera"] = {
   },
   {
    "id": "z521dc545",
-   "sez": "prima",
+   "sez": "mondo",
    "titolo": "Siria: l'allarme dei cristiani per il futuro della presenza nel Paese",
    "orig": "Senza cristiani, la Siria non sarebbe più un mosaico culturale",
    "lead": "La comunità cristiana in Siria vive una fase di forte inquietudine per la conservazione della propria identità e del mosaico culturale nazionale. Il perdurare degli episodi di violenza, la grave crisi economica e il forte ritardo nell'avvio della ricostruzione alimentano la disperazione tra i cittadini, spingendo un numero crescente di fedeli a intraprendere la via dell'esilio all'estero. Nonostante il difficile contesto, come testimoniato dai maristi di Aleppo, i residenti cercano di mantenere viva la speranza per il futuro della comunità nel Paese. Lo riferisce Vatican News.",
@@ -473,9 +1473,7 @@ window.EDIZIONI["2026-12-19-sera"] = {
    ],
    "data": "19 dic",
    "ora": "20:05",
-   "uscita": "sera",
-   "sez_prima": "mondo",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "zb55a0a7b",
@@ -512,7 +1510,7 @@ window.EDIZIONI["2026-12-19-sera"] = {
   },
   {
    "id": "z0b362016",
-   "sez": "prima",
+   "sez": "economia",
    "titolo": "Argentina: il rischio Paese scende a 805 punti dopo le riforme",
    "orig": "Riesgo país en 805 puntos: los cinco factores que explican la fuerte caída de esta semana",
    "lead": "L'indice del rischio Paese in Argentina ha toccato gli 805 punti base, segnando un netto ribasso nel corso delle ultime contrattazioni di mercato. La performance positiva dei titoli finanziari argentini è stata favorita da diversi fattori concomitanti, tra cui il rallentamento del tasso d'inflazione mensile, il rinnovo del sostegno diplomatico ed economico da parte degli Stati Uniti e del Fondo Monetario Internazionale, nonché i recenti successi legislativi ottenuti dalla maggioranza governativa nel Congresso nazionale. Lo riferisce La Nación.",
@@ -541,9 +1539,7 @@ window.EDIZIONI["2026-12-19-sera"] = {
    ],
    "data": "19 dic",
    "ora": "20:05",
-   "uscita": "sera",
-   "sez_prima": "economia",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "zba1a32b4",
@@ -635,6 +1631,15 @@ window.EDIZIONI["2026-12-19-sera"] = {
      "angolo": "",
      "atlas": "Indonesia",
      "t": "2026-12-19T23:30+07:00"
+    },
+    {
+     "n": "Antara News",
+     "p": "XX",
+     "c": "Giacarta",
+     "u": "https://en.antaranews.com/news/450758/indonesia-readies-heavy-equipment-for-year-end-travel-season",
+     "angolo": "",
+     "atlas": "Indonesia",
+     "t": "2026-12-19T23:20+07:00"
     }
    ],
    "data": "19 dic",
@@ -2240,6 +3245,15 @@ window.EDIZIONI["2026-12-19-sera"] = {
      "u": "https://asia.nikkei.com/business/finance/japanese-companies-issue-record-160bn-in-foreign-currency-bonds",
      "angolo": "",
      "atlas": "Japan"
+    },
+    {
+     "n": "MIA (inglese)",
+     "p": "XX",
+     "c": "Skopje",
+     "u": "https://mia.mk/story/%D0%B7%D0%B5%D0%BB%D0%B5%D0%BD%D1%81%D0%BA%D0%B8-%D1%98%D0%B0%D0%BF%D0%BE%D0%BD%D0%B8%D1%98%D0%B0-%D1%81%D0%BE-%D0%BD%D0%BE%D0%B2%D0%B0-%D0%BF%D0%BE%D0%BC%D0%BE%D1%88-%D0%B7%D0%B0-%D1%83%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0-%D0%B2%D0%BE-%D0%B2%D0%B8%D1%81%D0%B8%D0%BD%D0%B0-%D0%BE%D0%B4-35-%D0%BC%D0%B8%D0%BB%D0%B8%D1%98%D0%B0%D1%80%D0%B4%D0%B8-%D0%B4%D0%BE%D0%BB%D0%B0%D1%80%D0%B8",
+     "angolo": "",
+     "atlas": "Macedonia",
+     "t": "2026-12-19T18:50+01:00"
     }
    ],
    "data": "",
@@ -2344,7 +3358,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
   "za9383cea": "The Guardian pone l'accento sulla possibilità che Mosca metta alla prova i confini della Nato attraverso provocazioni crescenti.",
   "z20b62546": "Al Jazeera riporta i dettagli dei bombardamenti aerei sauditi contro infrastrutture civili ed energetiche a Sanaa.",
   "zf807bc72": "Al Jazeera evidenzia il presunto invio di droni, fondi e supporto tattico israeliano a milizie rivali di Hamas.",
-  "z3e98be2d": "Rai News evidenzia l'attribuzione della responsabilità delle esplosioni in territorio serbo all'intelligence di Washington.",
   "ze4306a51": "Rai News sottolinea il legame tra l'abbattimento del drone e i precedenti raid russi ai danni di navi mercantili.",
   "z93f52db6": "Rai News mette in luce la decisiva reazione del Sassuolo con tre reti arrivate negli ultimi istanti di gara.",
   "zaa72a859": "Deutsche Welle sottolinea il ruolo negativo degli attori internazionali che alimentano la guerra sostenendo i diversi fronti.",
@@ -2426,13 +3439,45 @@ window.EDIZIONI["2026-12-19-sera"] = {
   "z20a58079": "Il volume record di bond in valute estere emessi dalle imprese giapponesi sui mercati internazionali.",
   "z394bb1a2": "L'incremento percentuale dell'interscambio commerciale tra Kirghizistan e San Marino nei primi nove mesi.",
   "z16147b24": "L'entrata in esercizio di decine di nuovi pozzi petroliferi e di gas sul territorio iraniano.",
-  "zd82710d7": "Il blocco temporaneo della miniera cilena di Los Bronces a seguito di uno sversamento acido."
+  "zd82710d7": "Il blocco temporaneo della miniera cilena di Los Bronces a seguito di uno sversamento acido.",
+  "z52156de8": "L'emittente francese si concentra sulla risposta politica e sulle implicazioni di sicurezza marittima per l'Unione Europea.",
+  "z2dd7a2bf": "Il quotidiano argentino offre un ricordo affettuoso della figura del capocomico del Chaco e del suo impatto popolare.",
+  "z7a1e9585": "La testata evidenzia le ricadute sulla sicurezza dei consumatori e le azioni preventive adottate dalla grande distribuzione.",
+  "z9defcce4": "L'emittente sottolinea il braccio di ferro politico tra l'amministrazione repubblicana e le amministrazioni statali democratiche sulla sicurezza della capitale.",
+  "zfc99c061": "L'emittente asiatica riporta con neutralità la smentita ufficiale dell'autorità aerea americana rispetto alle indiscrezioni dei quotidiani.",
+  "zeb533ee4": "Il quotidiano economico britannico analizza le dinamiche interne e il posizionamento strategico dei vertici conservatori in ottica elettorale.",
+  "z5a4a53a0": "Il canale balcanico evidenzia le reazioni critiche della società civile serba verso i colloqui istituzionali tra Belgrado e Banja Luka.",
+  "z97947587": "Il portale ghanese si focalizza sulla strategia comunicativa del partito al potere per tutelare i propri consensi futuri.",
+  "zdbe878fc": "La testata brasiliana rileva i dati eccezionali di vendita registrati dalla produzione al botteghino statunitense.",
+  "zc3d56e18": "Il quotidiano burkinabé riporta con tempestività le misure sanitarie urgenti disposte dalle autorità locali a tutela dei consumatori.",
+  "z684a34a0": "La testata ciadiana sintetizza le tappe del percorso d'integrazione monetaria regionale concordate nel vertice di Abuja.",
+  "za8191073": "Il servizio pubblico radiotelevisivo olandese ricostruisce i dettagli dell'incidente e i costi pagati dai passeggeri ai trafficanti.",
+  "z224b948a": "L'attenzione della stampa brasiliana si concentra sulla progressiva ricalibrazione giudiziaria delle condanne per l'insurrezione di Brasília.",
+  "zec0947c1": "I media senegalesi mettono in risalto gli interventi economici del governo a sostegno degli allevatori e le iniziative sportive giovanili.",
+  "z17d3cf8e": "La testata evidenzia l'impatto sociale delle politiche di rigore e i contraccolpi recessivi sull'economia argentina.",
+  "z8bc98360": "I quotidiani pakistani evidenziano le forti tensioni politiche attorno alla proposta di creare nuove province amministrative nel Paese.",
+  "z1e411294": "La stampa boliviana sottolinea le rassicurazioni del palazzo presidenziale per scongiurare allarmismi e proteste legate al costo dei carburanti.",
+  "z85d270c7": "I media tedeschi evidenziano il riassetto interno del partito bavarese alle prese con una complicata successione collegiale.",
+  "zc53857e6": "I quotidiani spagnoli evidenziano i disagi per i passeggeri e i danni alle infrastrutture causati dalla perturbazione Diane.",
+  "zf3b78fc8": "Le fonti locali guineane pongono l'accento sull'accesso gratuito alle cure specialistiche per le fasce giovanili più vulnerabili.",
+  "z92401a82": "L'emittente qatariota evidenzia le contraddizioni sociali e l'aumento della povertà alimentare nella capitale degli Stati Uniti.",
+  "ze16fabe3": "L'emittente pubblica lituana offre uno spaccato delle difficoltà quotidiane vissute dalla popolazione iraniana a causa del peggioramento economico.",
+  "zbb88ec66": "Focus sull'impegno del governo tanzaniano per la sostenibilità e la gestione ecologica dei rifiuti industriali.",
+  "zf4f11c8c": "Attenzione dell'emittente ucraina sulle operazioni di sabotaggio della Russia contro impianti militari all'estero.",
+  "z5c4d0db3": "Attenzione del quotidiano nigeriano sulla trasparenza delle procedure elettorali per il voto del 2027.",
+  "z8d9ba907": "Risalto agli sviluppi giuridici e ai diritti civili delle coppie omogenitoriali in Polonia.",
+  "z0bcb0eb0": "Copertura delle politiche ambientali e della gestione idrica da parte dell'esecutivo ungherese.",
+  "za6dd11c4": "Attenzione alle interferenze e ai rischi per la sicurezza aerea provocati dal contrabbando bielorusso.",
+  "zb216eee2": "Focus strategico sull'industria europea degli armamenti e sull'asse franco-tedesco per la difesa."
  },
  "contesti": {
   "zd32ecc13": "Lo scorso 17 ottobre la Francia era stata teatro di violente proteste contro il carovita, sfociate in scontri diffusi con la polizia e saccheggi in varie aree commerciali. In vista del nuovo fine settimana di shopping natalizio, le autorità hanno disposto rigidi divieti di manifestazione nelle grandi città e preparato un imponente dispositivo di sicurezza preventiva.",
   "zc6de51bb": "Delcy Rodríguez e altri alti funzionari venezuelani erano stati citati a giudizio in Florida da cittadini e attivisti con accuse di violazioni dei diritti umani e torture. Nelle ultime settimane, il Dipartimento di Stato e l'esecutivo americano hanno notificato alla corte l'indicazione di riconoscere lo status protetto ai vertici dell'esecutivo venezuelano in carica.",
   "z521dc545": "Negli ultimi mesi la crisi socioeconomica in Siria si è ulteriormente aggravata, esasperata dall'iperinflazione, dai blocchi internazionali e dalla lenta ricostruzione post-bellica. In città storiche come Aleppo e Damasco, le minoranze religiose, in particolare le comunità cristiane già decimate da oltre un decennio di conflitto civile, affrontano crescenti difficoltà quotidiane. Questa prolungata instabilità e l'assenza di prospettive hanno intensificato l'esodo giovanile verso l'estero, allarmando le gerarchie ecclesiastiche locali sulla sopravvivenza della loro presenza millenaria.",
-  "z0b362016": "Dall'insediamento del presidente Javier Milei, l'Argentina ha intrapreso un drastico piano di aggiustamento fiscale per azzerare il deficit pubblico e frenare la corsa dei prezzi. Nelle scorse settimane l'esecutivo ha blindato al Congresso i veti sulle leggi di spesa previdenziale e universitaria, rassicurando i mercati sulla tenuta dei conti. Il costante rallentamento dell'inflazione mensile e il rinnovato dialogo con Washington e il Fondo Monetario Internazionale hanno consolidato la fiducia degli investitori, spingendo al rialzo le obbligazioni sovrane."
+  "z0b362016": "Dall'insediamento del presidente Javier Milei, l'Argentina ha intrapreso un drastico piano di aggiustamento fiscale per azzerare il deficit pubblico e frenare la corsa dei prezzi. Nelle scorse settimane l'esecutivo ha blindato al Congresso i veti sulle leggi di spesa previdenziale e universitaria, rassicurando i mercati sulla tenuta dei conti. Il costante rallentamento dell'inflazione mensile e il rinnovato dialogo con Washington e il Fondo Monetario Internazionale hanno consolidato la fiducia degli investitori, spingendo al rialzo le obbligazioni sovrane.",
+  "z52156de8": "Nelle ultime settimane le forze russe hanno intensificato i raid contro le infrastrutture portuali e i corridoi marittimi nel Mar Nero, mirando a bloccare le esportazioni di grano ucraine. La vicinanza al confine romeno ha provocato frequenti allarmi per droni nello spazio aereo della NATO e ritrovamenti di frammenti sul territorio di Bucarest. La serie di attacchi diretti contro il naviglio mercantile civile segna un'ulteriore e pericolosa escalation nella sicurezza della navigazione.",
+  "z17d3cf8e": "Dall'insediamento del presidente Javier Milei, l'Argentina ha avviato una drastica politica di austerità, ribattezzata piano motosega, con tagli radicali alla spesa pubblica, svalutazione del peso e cancellazione di sussidi. Nonostante l'obiettivo di azzerare il deficit fiscale, la terapia d'urto ha provocato una pesante caduta dei consumi, l'impennata della povertà oltre il 50% e una nuova contrazione economica, acuendo il disagio sociale nella capitale Buenos Aires.",
+  "zf4f11c8c": "Negli ultimi mesi l'intelligence occidentale ha denunciato una campagna coordinata di sabotaggi orchestrata dal GRU russo contro impianti industriali e depositi di armi in tutta Europa. La Serbia, pur mantenendo legami formali con Mosca, ha consentito l'esportazione indiretta di munizioni verso l'Ucraina. La recente esplosione nella fabbrica bellica Prva Iskra a Barič si inserisce in questo schema di operazioni coperte volte a interrompere le forniture militari a Kiev."
  },
  "cronologie": {
   "zd32ecc13": [
@@ -2493,6 +3538,48 @@ window.EDIZIONI["2026-12-19-sera"] = {
    [
     "Novembre 2024",
     "Rally dei titoli di Stato argentini e discesa dell'indice del rischio Paese ai minimi dal 2020"
+   ]
+  ],
+  "z52156de8": [
+   [
+    "Autunno 2024",
+    "Raid russi ripetuti contro le infrastrutture portuali lungo il Danubio e nel Mar Nero"
+   ],
+   [
+    "Recenti violazioni",
+    "Ritrovamenti di frammenti di droni russi sul territorio della Romania"
+   ],
+   [
+    "Sabato",
+    "Il presidente romeno denuncia il raid contro tre mercantili al largo di Sulina"
+   ]
+  ],
+  "z17d3cf8e": [
+   [
+    "Dicembre 2023",
+    "Insediamento di Javier Milei e annuncio della terapia shock economica"
+   ],
+   [
+    "Metà 2024",
+    "Azzeramento temporaneo del deficit a fronte di un crollo dei consumi e dei salari reali"
+   ],
+   [
+    "Ultime settimane",
+    "Nuovi segnali di recessione e ripresa delle pressioni inflazionistiche a Buenos Aires"
+   ]
+  ],
+  "zf4f11c8c": [
+   [
+    "Estate 2024",
+    "Rapporti sull'export serbo di munizioni destinate indirettamente all'Ucraina"
+   ],
+   [
+    "Autunno 2024",
+    "Allarmi di intelligence NATO su sabotaggi russi a infrastrutture militari europee"
+   ],
+   [
+    "Giorni scorsi",
+    "Devastante esplosione nella fabbrica di esplosivi Prva Iskra a Barič"
    ]
   ]
  },
@@ -2569,6 +3656,72 @@ window.EDIZIONI["2026-12-19-sera"] = {
     }
    ],
    "divergono": "El Tiempo sceglie una cornice politica marcata, definendo nel titolo la decisione come un sostegno esplicito di Washington a Rodríguez. Al contrario, Clarín ed El Universo offrono un resoconto prettamente giuridico della vicenda processuale a Miami. Rispetto alla sintesi di Clarín, El Universo fornisce un contesto assai più dettagliato sulle origini dell'azione civile, indicando l'identità degli ex ostaggi statunitensi, il ruolo di Alex Saab e i nomi degli altri dirigenti venezuelani ancora incriminati. Infine, per 14ymedio ed El Tiempo il confronto resta parziale per l'indisponibilità del corpo dell'articolo."
+  },
+  "z52156de8": {
+   "voci": [
+    {
+     "n": "France 24",
+     "c": "Parigi",
+     "p": "XX",
+     "t": "Avendo a disposizione solo titolo e occhiello, il giudizio è parziale. Riferisce in tono neutro che la Romania accusa la Russia di attacchi con droni contro tre mercantili nel Mar Nero. Registra inoltre la ferma condanna espressa dall'Unione europea per l'accaduto.",
+     "b": "t"
+    },
+    {
+     "n": "Le Monde",
+     "c": "Parigi",
+     "p": "XX",
+     "t": "Descrive le accuse del presidente romeno Nicusor Dan a Mosca per gli attacchi vicino a Sulina, che hanno causato la scomparsa di un capitano. Dà rilievo alla risposta diplomatica comunitaria, al «protocollo d'urgenza» preparato da Bruxelles e alla disponibilità di sostegno avanzata da Parigi.",
+     "b": "a"
+    },
+    {
+     "n": "La Nouvelle Tribune",
+     "c": "Cotonou",
+     "p": "XX",
+     "t": "Riferisce l'accusa romena a Mosca di aver lanciato droni dalla Crimea nel quadro di una «guerra ibrida». Registra le condanne dei vertici UE e francesi, ma ricorda le smentite abituali di Mosca e cita i precedenti attacchi avvenuti a ottobre contro navi mercantili.",
+     "b": "a"
+    }
+   ],
+   "divergono": "La Nouvelle Tribune specifica che i droni sarebbero partiti dalla Crimea e rammenta che Mosca ha sempre smentito il proprio coinvolgimento, elemento non riportato da Le Monde. Inoltre, mentre Le Monde descrive dettagliatamente i soccorsi, l'abbattimento di un drone con caccia F-16 e la preparazione di un protocollo d'urgenza UE, La Nouvelle Tribune mette in relazione i fatti con i raid navali di ottobre. La copertura di France 24 resta limitata e priva di dettagli operativi per via dell'inaccessibilità dell'articolo."
+  },
+  "zf4f11c8c": {
+   "voci": [
+    {
+     "n": "The Kyiv Independent",
+     "c": "Kyiv",
+     "p": "XX",
+     "t": "Riprende l'inchiesta del New York Times sull'attribuzione dell'esplosione allo stabilimento Prva Iskra ai servizi russi del GRU. Riporta un bilancio di 14 morti e quasi 1.800 feriti, collegando la fabbrica alle forniture indirette a Kiev e a un incremento dei sabotaggi russi in Europa.",
+     "b": "a"
+    },
+    {
+     "n": "Telex English",
+     "c": "Budapest",
+     "p": "XX",
+     "t": "Illustra con tono analitico l'indiscrezione del New York Times sul sabotaggio russo a Barič, menzionando 14 morti. Ricorda i moniti formali di Mosca contro le industrie che armano Kiev e i commenti esultanti di un blogger russo, inquadrando la crisi nella transizione politica a Belgrado.",
+     "b": "a"
+    },
+    {
+     "n": "N1 Serbia",
+     "c": "Belgrado",
+     "p": "XX",
+     "t": "Riferisce la valutazione d'intelligence riportata dal New York Times, segnalando 16 morti e oltre 1.700 feriti. Pone al centro le decise smentite di Mosca, citando l'ambasciatore Bocan-Harčenko che liquida la vicenda come un'«assoluta menzogna» e le dichiarazioni del ministero degli esteri russo.",
+     "b": "a"
+    },
+    {
+     "n": "N1 Bosnia",
+     "c": "Sarajevo",
+     "p": "XX",
+     "t": "Illustra la ricostruzione del New York Times sulla pista russa, attestando 14 morti ed estesi danni civili riportati dai soccorritori. Approfondisce le relazioni bilaterali serbo-russe, i contratti di munizioni per l'Ucraina da 13 milioni di dollari e il delicato passaggio elettorale in Serbia.",
+     "b": "a"
+    },
+    {
+     "n": "Rai News",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Avendo a disposizione solo titolo e occhiello, il giudizio è parziale. Riporta in modo essenziale e privo di dettagli che, secondo fonti dell'intelligence statunitense rilanciate dai media, la Russia sarebbe dietro le esplosioni nella fabbrica in Serbia.",
+     "b": "t"
+    }
+   ],
+   "divergono": "Sul bilancio delle vittime emerge una discrepanza numerica: N1 Serbia riporta 16 morti, mentre The Kyiv Independent, Telex English e N1 Bosnia ne indicano 14. N1 Serbia si differenzia nettamente dedicando ampio spazio alla replica di Mosca, riportando le smentite dell'ambasciatore russo e di Marija Zaharova. Al contrario, Telex English pone l'accento sulle passate minacce del Cremlino e sui messaggi di esultanza di blogger russi. N1 Bosnia e The Kyiv Independent approfondiscono invece le forniture belliche indirette a Kiev e la complessa posizione geopolitica serba."
   }
  },
  "luoghi": {
@@ -2607,15 +3760,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
    "p": [
     "Israel",
     "Palestine"
-   ],
-   "pt": []
-  },
-  "z3e98be2d": {
-   "n": "Belgrado",
-   "p": [
-    "Serbia",
-    "Russia",
-    "United States of America"
    ],
    "pt": []
   },
@@ -3196,6 +4340,209 @@ window.EDIZIONI["2026-12-19-sera"] = {
     "Chile"
    ],
    "pt": []
+  },
+  "z52156de8": {
+   "n": "Sulina",
+   "p": [
+    "Romania"
+   ],
+   "pt": []
+  },
+  "z2dd7a2bf": {
+   "n": "Buenos Aires",
+   "p": [
+    "Argentina"
+   ],
+   "pt": []
+  },
+  "z7a1e9585": {
+   "n": "Stati Uniti",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z9defcce4": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "zfc99c061": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "zeb533ee4": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z5a4a53a0": {
+   "n": "Belgrado",
+   "p": [
+    "Serbia"
+   ],
+   "pt": []
+  },
+  "z97947587": {
+   "n": "Accra",
+   "p": [
+    "Ghana"
+   ],
+   "pt": []
+  },
+  "zdbe878fc": {
+   "n": "San Paolo",
+   "p": [
+    "Brazil"
+   ],
+   "pt": []
+  },
+  "zc3d56e18": {
+   "n": "Ouagadougou",
+   "p": [
+    "Burkina Faso"
+   ],
+   "pt": []
+  },
+  "z684a34a0": {
+   "n": "Abuja",
+   "p": [
+    "Nigeria"
+   ],
+   "pt": []
+  },
+  "za8191073": {
+   "n": "Lampedusa",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z224b948a": {
+   "n": "Brasília",
+   "p": [
+    "Brazil"
+   ],
+   "pt": []
+  },
+  "zec0947c1": {
+   "n": "Dakar",
+   "p": [
+    "Senegal"
+   ],
+   "pt": []
+  },
+  "z17d3cf8e": {
+   "n": "Buenos Aires",
+   "p": [
+    "Argentina"
+   ],
+   "pt": []
+  },
+  "z8bc98360": {
+   "n": "Karachi",
+   "p": [
+    "Pakistan"
+   ],
+   "pt": []
+  },
+  "z1e411294": {
+   "n": "La Paz",
+   "p": [
+    "Bolivia"
+   ],
+   "pt": []
+  },
+  "z85d270c7": {
+   "n": "Monaco di Baviera",
+   "p": [
+    "Germany"
+   ],
+   "pt": []
+  },
+  "zc53857e6": {
+   "n": "Madrid",
+   "p": [
+    "Spain"
+   ],
+   "pt": []
+  },
+  "zf3b78fc8": {
+   "n": "Conakry",
+   "p": [
+    "Guinea"
+   ],
+   "pt": []
+  },
+  "z92401a82": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "ze16fabe3": {
+   "n": "Teheran",
+   "p": [
+    "Iran"
+   ],
+   "pt": []
+  },
+  "zbb88ec66": {
+   "n": "Dar es Salaam",
+   "p": [
+    "Tanzania"
+   ],
+   "pt": []
+  },
+  "zf4f11c8c": {
+   "n": "Barič",
+   "p": [
+    "Serbia"
+   ],
+   "pt": []
+  },
+  "z5c4d0db3": {
+   "n": "Abuja",
+   "p": [
+    "Nigeria"
+   ],
+   "pt": []
+  },
+  "z8d9ba907": {
+   "n": "Varsavia",
+   "p": [
+    "Poland"
+   ],
+   "pt": []
+  },
+  "z0bcb0eb0": {
+   "n": "Budapest",
+   "p": [
+    "Hungary"
+   ],
+   "pt": []
+  },
+  "za6dd11c4": {
+   "n": "Kaunas",
+   "p": [
+    "Lithuania"
+   ],
+   "pt": []
+  },
+  "zb216eee2": {
+   "n": "Berlino",
+   "p": [
+    "Germany"
+   ],
+   "pt": []
   }
  },
  "rilievo": {
@@ -3204,7 +4551,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
   "za9383cea": 1,
   "z20b62546": 1,
   "zf807bc72": 1,
-  "z3e98be2d": 1,
   "ze4306a51": 1,
   "z93f52db6": 1,
   "zaa72a859": 1,
@@ -3283,10 +4629,39 @@ window.EDIZIONI["2026-12-19-sera"] = {
   "zfb36de13": 1,
   "z1a880e82": 1,
   "z1ad47747": 1,
-  "z20a58079": 1,
+  "z20a58079": 2,
   "z394bb1a2": 1,
   "z16147b24": 1,
-  "zd82710d7": 1
+  "zd82710d7": 1,
+  "z52156de8": 2,
+  "z2dd7a2bf": 1,
+  "z7a1e9585": 1,
+  "z9defcce4": 1,
+  "zfc99c061": 1,
+  "zeb533ee4": 1,
+  "z5a4a53a0": 1,
+  "z97947587": 2,
+  "zdbe878fc": 1,
+  "zc3d56e18": 1,
+  "z684a34a0": 1,
+  "za8191073": 1,
+  "z224b948a": 1,
+  "zec0947c1": 1,
+  "z17d3cf8e": 2,
+  "z8bc98360": 1,
+  "z1e411294": 1,
+  "z85d270c7": 1,
+  "zc53857e6": 1,
+  "zf3b78fc8": 1,
+  "z92401a82": 1,
+  "ze16fabe3": 1,
+  "zbb88ec66": 1,
+  "zf4f11c8c": 2,
+  "z5c4d0db3": 1,
+  "z8d9ba907": 1,
+  "z0bcb0eb0": 1,
+  "za6dd11c4": 1,
+  "zb216eee2": 1
  },
  "video": {},
  "pillole": []
