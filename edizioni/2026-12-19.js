@@ -983,7 +983,7 @@ window.EDIZIONI["2026-12-19"] = {
   },
   {
    "id": "z0c6a5239",
-   "sez": "organizzazioni",
+   "sez": "salute",
    "titolo": "Aiea: il Libano fa progressi costanti nel controllo del cancro",
    "orig": "Lebanon Makes Steady Progress in Cancer Control, Review Finds",
    "lead": "L'Agenzia internazionale per l'energia atomica (Aiea), con sede a Vienna, riferisce che una revisione ha rilevato progressi costanti del Libano nel controllo del cancro. Il materiale a disposizione è limitato al titolo e non fornisce dati, date o dettagli sulla valutazione, per cui non è possibile indicare quali aspetti della prevenzione, della diagnosi o della cura siano stati esaminati. Resta quindi come unico elemento certo il giudizio positivo sull'andamento del Paese. Lo riferisce Agenzia internazionale per l'energia atomica (Aiea).",
