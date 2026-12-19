@@ -3,6 +3,601 @@ window.EDIZIONI["2026-12-19-sera"] = {
  "tipo": "sera",
  "news": [
   {
+   "id": "zd32ecc13",
+   "sez": "prima",
+   "titolo": "Francia, centinaia di arresti nelle proteste contro il caro vita prima di Natale",
+   "orig": "France: Hundreds arrested in cost-of-living protests before Christmas",
+   "lead": "Sabato 19 dicembre decine di migliaia di persone sono tornate in piazza in Francia contro il costo della vita, a pochi giorni da Natale. Il governo ha schierato circa 70.000 agenti per il timore di nuove violenze e saccheggi come quelli di ottobre, e il ministero dell'Interno aveva vietato i cortei in alcune città chiave. Secondo la polizia sono state arrestate 370 persone, anche perché molti hanno sfidato i divieti; sono stati usati lacrimogeni e la giornata ha disturbato uno dei momenti di maggior shopping dell'anno. Il ministero parla di 73.000 partecipanti. Secondo NOS la giornata è stata in gran parte pacifica.",
+   "more": [
+    "Il caro vita indica l'aumento dei prezzi di beni e servizi, che riduce il potere d'acquisto delle famiglie. Il periodo natalizio è decisivo per il commercio al dettaglio, perché concentra molti acquisti. In Francia il ministero dell'Interno può vietare le manifestazioni in determinate aree per ragioni di ordine pubblico, come è avvenuto in questa occasione."
+   ],
+   "fonti": [
+    {
+     "n": "Deutsche Welle",
+     "p": "DE",
+     "c": "Bonn",
+     "u": "https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-19T18:44+00:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-19T13:26+00:00"
+    },
+    {
+     "n": "Sky News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://news.sky.com/story/hundreds-arrested-as-protesters-take-to-streets-of-france-for-cost-of-living-demonstrations-13625889",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-19T18:37+00:00"
+    },
+    {
+     "n": "RTÉ News",
+     "p": "XX",
+     "c": "Dublino",
+     "u": "https://www.rte.ie/news/world/2026/1219/1603476-france-protests/",
+     "angolo": "",
+     "atlas": "Ireland",
+     "t": "2026-12-19T09:06+00:00"
+    },
+    {
+     "n": "Egypt Independent",
+     "p": "XX",
+     "c": "Il Cairo",
+     "u": "https://www.egyptindependent.com/retailers-fear-shopping-disruption-as-france-braces-for-pre-christmas-protests/",
+     "angolo": "",
+     "atlas": "Egypt",
+     "t": "2026-12-19T13:31+00:00"
+    },
+    {
+     "n": "Bangkok Post",
+     "p": "XX",
+     "c": "Bangkok",
+     "u": "https://www.bangkokpost.com/thailand/general/3375309/73-of-police-officers-face-debts-totalling-b158bn",
+     "angolo": "",
+     "atlas": "Thailand",
+     "t": "2026-12-19T16:41+07:00"
+    },
+    {
+     "n": "NOS",
+     "p": "XX",
+     "c": "Hilversum",
+     "u": "https://nos.nl/l/2644690",
+     "angolo": "",
+     "atlas": "Netherlands",
+     "t": "2026-12-19T19:48+01:00"
+    },
+    {
+     "n": "VRT NWS",
+     "p": "XX",
+     "c": "Bruxelles",
+     "u": "https://www.vrt.be/vrtnws/nl/2026/12/19/betoging-zuidstation-brussel.rss.xml",
+     "angolo": "",
+     "atlas": "Belgium",
+     "t": "2026-12-19T17:42+00:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:30",
+   "uscita": "sera"
+  },
+  {
+   "id": "z89694ded",
+   "sez": "mondo",
+   "titolo": "Arrestato negli Stati Uniti il pastore che si faceva chiamare «il Mosè della nuova era»",
+   "orig": "Pastor que se hacía llamar 'El Moisés de la nueva era' fue detenido en EE. UU.: habría utilizado millones de dólares de sus seguidores para sus lujos",
+   "lead": "Negli Stati Uniti è stato arrestato Matthew Louis Wirgler, pastore che si faceva chiamare «il Mosè della nuova era». Secondo le autorità avrebbe sottratto circa 3 milioni di dollari ai fondi raccolti dalla sua congregazione, destinandoli a spese di lusso. Si tratta di accuse formulate dagli inquirenti, non di una condanna: la vicenda riguarda il presunto uso personale del denaro versato dai seguaci. Le informazioni disponibili non precisano la data dell'arresto, lo Stato in cui è avvenuto né i capi d'imputazione. Lo riferisce El Tiempo.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "El Tiempo",
+     "p": "XX",
+     "c": "Bogotá",
+     "u": "https://www.eltiempo.com/mundo/eeuu-y-canada/pastor-que-se-hacia-llamar-el-moises-de-la-nueva-era-fue-detenido-en-ee-uu-habria-utilizado-millones-de-dolares-de-sus-seguidores-para-sus-lujos-3610434",
+     "angolo": "",
+     "atlas": "Colombia",
+     "t": "2026-12-18T21:29-05:00"
+    },
+    {
+     "n": "El Nacional",
+     "p": "XX",
+     "c": "Caracas",
+     "u": "https://www.elnacional.com/2026/12/record-de-taquilla-para-avengers-doomsday-en-ee-uu-con-75-millones-de-dolares-en-el-preestreno/",
+     "angolo": "",
+     "atlas": "Venezuela",
+     "t": "2026-12-19T18:06+00:00"
+    },
+    {
+     "n": "ABC Color",
+     "p": "XX",
+     "c": "Asunción",
+     "u": "https://www.abc.com.py/internacionales/2026/12/19/peru-adjudica-cuatro-proyectos-electricos-a-celeo-redes-por-1677-millones-de-dolares/",
+     "angolo": "",
+     "atlas": "Paraguay",
+     "t": "2026-12-19T18:30+00:00"
+    },
+    {
+     "n": "Prensa Libre",
+     "p": "XX",
+     "c": "Città del Guatemala",
+     "u": "https://www.prensalibre.com/web-stories/instituto-guatemalteco-de-migracion-adjudica-por-q192-38-millones-la-emision-de-pasaportes-electronicos/",
+     "angolo": "",
+     "atlas": "Guatemala",
+     "t": "2026-12-19T00:03+00:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:30",
+   "uscita": "sera"
+  },
+  {
+   "id": "z839bf3d2",
+   "sez": "adolescenti",
+   "titolo": "Graduatorie ATA: come si calcolano i punteggi per terza fascia e 24 mesi",
+   "orig": "Graduatorie ATA: come si calcolano i punti di diplomi, lauree, certificazioni e servizi. Le differenze tra terza fascia e 24 mesi",
+   "lead": "Il personale ATA della scuola, cioè amministrativo, tecnico e ausiliario, è valutato con sistemi diversi a seconda della graduatoria. Per la terza fascia, relativa al triennio 2024-2027, vale il decreto ministeriale n. 89 del 21 maggio 2024, con tabelle distinte allegate. I concorsi provinciali per soli titoli, i cosiddetti 24 mesi, si fondano invece sull'articolo 554 del decreto legislativo 297 del 1994, sull'ordinanza ministeriale n. 21 del 2009 e sui bandi annuali. Orizzonte Scuola avverte che confondere i due sistemi può portare a errori nel calcolo del punteggio e nelle verifiche. Lo riferisce Orizzonte Scuola.",
+   "more": [
+    "Il personale ATA comprende figure non docenti come collaboratori scolastici, assistenti amministrativi e assistenti tecnici. Le graduatorie servono a stabilire l'ordine con cui vengono assegnati gli incarichi: il punteggio dipende da elementi come titoli di studio, certificazioni e servizio prestato, secondo regole fissate da norme e bandi."
+   ],
+   "fonti": [
+    {
+     "n": "Orizzonte Scuola",
+     "p": "IT",
+     "c": "Italia",
+     "u": "https://www.orizzontescuola.it/graduatorie-ata-come-si-calcolano-i-punti-di-diplomi-lauree-certificazioni-e-servizi-le-differenze-tra-terza-fascia-e-24-mesi/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-19T18:21+00:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:30",
+   "uscita": "sera",
+   "sub": "musica"
+  },
+  {
+   "id": "zb84f5bb7",
+   "sez": "italia",
+   "titolo": "Roma, il cartello della negoziante alla recita del nipote conquista i clienti",
+   "orig": "«Sono alla recita di mio nipote, torno alle ore 17»: il cartello di una negoziante a Roma (che conquista i clienti)",
+   "lead": "A Roma una negoziante ha affisso sulla porta del suo negozio un cartello con scritto «Sono alla recita di mio nipote, torno alle ore 17». Il gesto arriva mentre la corsa ai regali di Natale entra nel vivo e la commerciante ha scelto di fermarsi, anche a costo di perdere qualche cliente e qualche vendita. Secondo Il Messaggero, però, il cartello sta conquistando la clientela. La storia, di costume, mette in evidenza la scelta di dare priorità agli impegni familiari in uno dei periodi di maggiore lavoro per i negozi. Lo riferisce Il Messaggero.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Il Messaggero – Roma",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ilmessaggero.it/roma/eur/chiude_negozio_per_andare_recita_natale_nipote_cartello-9961751.html",
+     "angolo": "",
+     "atlas": "Italy"
+    }
+   ],
+   "data": "",
+   "ora": "20:30",
+   "uscita": "sera"
+  },
+  {
+   "id": "z7a175d3b",
+   "sez": "manga",
+   "titolo": "Sette vecchi film di Pokémon difficili da rivedere oggi, secondo CBR",
+   "orig": "7 Classic Pokémon Movies That Are Unwatchable Today",
+   "lead": "La testata CBR ha pubblicato una classifica di sette film classici di Pokémon che oggi risultano difficili da guardare. Secondo l'articolo, i lungometraggi rappresentano una parte importante del franchise, ma alcuni sono invecchiati male e rivederli oggi può risultare imbarazzante. Il pezzo è un'opinione della redazione più che una notizia, e le informazioni disponibili non indicano quali siano i titoli scelti né i criteri usati per la selezione. Lo riferisce CBR.",
+   "more": [
+    "Pokémon è un franchise giapponese nato nel 1996 con i videogiochi e poi esteso ad anime, carte collezionabili e altri prodotti. I film d'animazione sono usciti a partire dal 1998 e sono proseguiti negli anni, accompagnando la serie televisiva e le nuove generazioni di giochi."
+   ],
+   "fonti": [
+    {
+     "n": "CBR – Anime",
+     "p": "US",
+     "c": "Los Angeles",
+     "u": "https://www.cbr.com/classic-pokemon-movies-unwatchable-today/",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-19T17:15+00:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:30",
+   "uscita": "sera"
+  },
+  {
+   "id": "z54c2df83",
+   "sez": "organizzazioni",
+   "titolo": "Aiea, aggiornamento 380: dichiarazione del direttore generale sull'Ucraina",
+   "orig": "Update 380 – IAEA Director General Statement on Situation in Ukraine",
+   "lead": "L'Agenzia internazionale per l'energia atomica ha diffuso l'aggiornamento numero 380 con una dichiarazione del direttore generale sulla situazione in Ucraina. Il testo fa parte di una serie di comunicati con cui l'Aiea informa periodicamente sulla sicurezza nucleare nel Paese. Le informazioni disponibili comprendono soltanto il titolo, senza indicazioni sul contenuto: non è quindi possibile riferire quali impianti o quali eventi siano trattati nella dichiarazione. Lo riferisce l'Agenzia internazionale per l'energia atomica (Aiea).",
+   "more": [
+    "Dall'inizio dell'invasione russa nel 2022 l'Aiea segue la sicurezza degli impianti nucleari ucraini, tra cui la centrale di Zaporizhzhia, la più grande d'Europa. L'agenzia, con sede a Vienna, pubblica aggiornamenti regolari numerati sulla situazione e sul lavoro dei suoi esperti presenti nel Paese."
+   ],
+   "fonti": [
+    {
+     "n": "Agenzia internazionale per l'energia atomica (Aiea)",
+     "p": "XX",
+     "c": "Vienna",
+     "u": "http://www.iaea.org/newscenter/pressreleases/update-380-iaea-director-general-statement-on-situation-in-ukraine",
+     "angolo": "",
+     "atlas": ""
+    }
+   ],
+   "data": "",
+   "ora": "20:30",
+   "uscita": "sera"
+  },
+  {
+   "id": "z15cdb874",
+   "sez": "mondo",
+   "titolo": "La famiglia di Ivana e Katja chiede il ritiro del video del ministero dell'Interno",
+   "orig": "The family of Ivana and Katja demands the withdrawal of the Ministry of Interior’s video and a public apology.",
+   "lead": "La famiglia di Ivana e Katja chiede il ritiro di un video diffuso dal ministero dell'Interno e delle scuse pubbliche. Secondo Meta.mk, testata di Skopje, i familiari vogliono che il filmato sia rimosso subito da tutti i canali ufficiali e che ne siano interrotte la diffusione e la distribuzione. Chiedono inoltre di sapere chi abbia promosso e approvato la produzione del video. Le informazioni disponibili non precisano il contenuto del video né le circostanze in cui Ivana e Katja sono coinvolte. Lo riferisce Meta.mk.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Meta.mk",
+     "p": "XX",
+     "c": "Skopje",
+     "u": "https://meta.mk/en/the-family-of-ivana-and-katja-demands-the-withdrawal-of-the-ministry-of-interiors-video-and-a-public-apology/",
+     "angolo": "",
+     "atlas": "Macedonia",
+     "t": "2026-12-12T19:43+00:00"
+    },
+    {
+     "n": "Tehran Times",
+     "p": "XX",
+     "c": "Teheran",
+     "u": "https://www.tehrantimes.com/news/533328/Iran-rejects-US-accusations-demands-unconditional-Israeli-withdrawal",
+     "angolo": "",
+     "atlas": "Iran",
+     "t": "2026-12-19T18:07+00:00"
+    },
+    {
+     "n": "Hiiraan Online",
+     "p": "XX",
+     "c": "Mogadiscio",
+     "u": "https://www.hiiraan.com/politics4/2026/Dec/207034/youre_out_of_order_duale_urges_somali_speaker_to_respect_diplomatic_protocols.aspx",
+     "angolo": "",
+     "atlas": "Somalia",
+     "t": "2026-12-19T07:03+00:00"
+    },
+    {
+     "n": "Hiiraan Online",
+     "p": "XX",
+     "c": "Mogadiscio",
+     "u": "https://www.hiiraan.com/news4/2026/Dec/207033/jubbaland_rejects_somali_parliament_speakers_accusations_against_kenya_intelligence_chief.aspx",
+     "angolo": "",
+     "atlas": "Somalia",
+     "t": "2026-12-19T06:51+00:00"
+    },
+    {
+     "n": "Somali Guardian",
+     "p": "XX",
+     "c": "Mogadiscio",
+     "u": "https://www.somaliguardian.com/news/somalia-news/kenya-rebukes-somali-speaker-al-shabaab-claims-spy-chief/",
+     "angolo": "",
+     "atlas": "Somalia",
+     "t": "2026-12-19T12:38+00:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:30",
+   "uscita": "sera"
+  },
+  {
+   "id": "zf5e199ba",
+   "sez": "mondo",
+   "titolo": "Sud-Kivu, tre mesi senza pensione per gli insegnanti in pensione",
+   "orig": "Trois mois sans pension pour les enseignants retraités du Sud-Kivu",
+   "lead": "Nel Sud-Kivu, provincia dell'est della Repubblica Democratica del Congo, gli insegnanti in pensione non ricevono la pensione da tre mesi. La notizia è nel titolo di un servizio di Radio Okapi, di cui non sono disponibili ulteriori dettagli: non risultano indicati i motivi del ritardo, il numero delle persone coinvolte né le eventuali risposte delle autorità. La vicenda riguarda dunque una categoria di ex docenti rimasti senza il reddito previsto per la vecchiaia da una parte consistente dell'anno scolastico. Lo riferisce Radio Okapi.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Radio Okapi",
+     "p": "XX",
+     "c": "Kinshasa",
+     "u": "https://www.radiookapi.net/2026/12/19/actualite/societe/trois-mois-sans-pension-pour-les-enseignants-retraites-du-sud-kivu",
+     "angolo": "",
+     "atlas": "Dem. Rep. Congo",
+     "t": "2026-12-19T19:55+01:00"
+    },
+    {
+     "n": "Le Figaro",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lefigaro.fr/social/la-mauvaise-surprise-qui-attend-certains-retraites-en-janvier-2027-deux-ans-apres-la-revalorisation-de-leur-pension-20261219",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-19T17:41+01:00"
+    },
+    {
+     "n": "Radio Okapi",
+     "p": "XX",
+     "c": "Kinshasa",
+     "u": "https://www.radiookapi.net/2026/12/19/actualite/societe/bas-uele-la-mesp-lance-ses-activites-pour-ameliorer-lacces-aux-soins-de",
+     "angolo": "",
+     "atlas": "Dem. Rep. Congo",
+     "t": "2026-12-19T14:40+01:00"
+    },
+    {
+     "n": "Tchadinfos",
+     "p": "XX",
+     "c": "N'Djamena",
+     "u": "https://tchadinfos.com/2026/12/19/salamat-28-enseignants-sans-salaire-en-decembre-2026-la-section-du-set-lance-un-preavis-de-greve-de-trois-jours/",
+     "angolo": "",
+     "atlas": "Chad",
+     "t": "2026-12-19T16:40+00:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:30",
+   "uscita": "sera"
+  },
+  {
+   "id": "z444878bc",
+   "sez": "italia",
+   "titolo": "Naufragio a Lampedusa, sale a 19 il numero dei morti",
+   "orig": "Death toll in Lampedusa shipwreck rises to 19",
+   "lead": "Sale a 19 il numero dei migranti morti nel naufragio avvenuto venerdì al largo di Lampedusa, quando un gommone ha urtato gli scogli ed è affondato. Secondo Citizen Digital ed Euronews le vittime sono nove donne, nove bambini e un adolescente, mentre 32 persone sono state soccorse. Sabato i vigili del fuoco italiani hanno recuperato altri due corpi. Lo South China Morning Post, in un resoconto precedente, parlava di 17 morti, tutti donne e bambini. Il presidente della Croce Rossa Italiana, Rosario Valastro, ha detto che le vittime hanno pagato un «prezzo intollerabile» nella ricerca di pace e sicurezza.",
+   "more": [
+    "Lampedusa è un'isola siciliana nel Mediterraneo centrale, tra i principali punti di arrivo in Italia per i migranti che partono dal Nord Africa. Le traversate su gommoni e barche precarie sono tra le più pericolose, e i naufragi in questa zona causano ogni anno numerose vittime."
+   ],
+   "fonti": [
+    {
+     "n": "Citizen Digital",
+     "p": "XX",
+     "c": "Nairobi",
+     "u": "https://citizen.digital/article/death-toll-in-lampedusa-shipwreck-rises-to-19-n395896",
+     "angolo": "",
+     "atlas": "Kenya",
+     "t": "2026-12-19T18:30+00:00"
+    },
+    {
+     "n": "South China Morning Post",
+     "p": "XX",
+     "c": "Hong Kong",
+     "u": "https://www.scmp.com/news/world/europe/article/3378721/italy-death-toll-migrant-shipwreck-rises-17-all-women-and-children",
+     "angolo": "",
+     "atlas": "China",
+     "t": "2026-12-19T12:02+00:00"
+    },
+    {
+     "n": "Euronews",
+     "p": "XX",
+     "c": "Lione",
+     "u": "https://www.euronews.com/2026/12/19/death-toll-rises-to-19-after-migrant-boat-hits-rocks-off-italys-lampedusa-island",
+     "angolo": "",
+     "atlas": "",
+     "t": "2026-12-19T15:34+01:00"
+    },
+    {
+     "n": "NOS",
+     "p": "XX",
+     "c": "Hilversum",
+     "u": "https://nos.nl/l/2644665",
+     "angolo": "",
+     "atlas": "Netherlands",
+     "t": "2026-12-19T17:18+01:00"
+    },
+    {
+     "n": "NRC",
+     "p": "XX",
+     "c": "Rotterdam",
+     "u": "https://www.nrc.nl/nieuws/2026/12/19/dodental-na-vergaan-migrantenboot-bij-lampedusa-loopt-op-19-lichamen-geborgen-a4944185",
+     "angolo": "",
+     "atlas": "Netherlands",
+     "t": "2026-12-19T16:48+01:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:30",
+   "uscita": "sera"
+  },
+  {
+   "id": "z268a9a38",
+   "sez": "sport",
+   "titolo": "Cricket, l'India batte lo Sri Lanka e vince la serie con Gill e Kohli",
+   "orig": "India vs. Sri Lanka third ODI: Gill and Kohli deliver as Men in Blue clinch series with ease",
+   "lead": "L'India ha battuto lo Sri Lanka di nove wicket nella terza partita della serie ODI, aggiudicandosi la serie. Inseguendo un obiettivo di 312 punti, Shubman Gill e Virat Kohli hanno costruito una partnership da 273 run senza essere eliminati: Gill ha chiuso con 172 not out, Kohli con un secolo imbattuto, l'88° della sua carriera. Kohli ha detto di non essersi sentito il più fluido e di aver adattato il proprio approccio. Secondo Gulf News, Gill avrebbe superato Babar Azam e lo stesso Kohli, battendo diversi record. Lo riferiscono The Hindu, Times of India e Gulf News.",
+   "more": [
+    "Gli ODI sono partite internazionali di cricket a limite di 50 overs per squadra. La squadra che gioca per seconda deve superare il punteggio dell'avversaria prima di perdere dieci giocatori in battuta, i wicket. Una partnership indica i punti messi insieme da due battitori in coppia."
+   ],
+   "fonti": [
+    {
+     "n": "The Hindu",
+     "p": "XX",
+     "c": "Chennai",
+     "u": "https://www.thehindu.com/sport/cricket/india-sri-lanka-3rd-final-odi-match/article71834759.ece",
+     "angolo": "",
+     "atlas": "India",
+     "t": "2026-12-20T00:28+05:30"
+    },
+    {
+     "n": "Times of India",
+     "p": "XX",
+     "c": "Mumbai",
+     "u": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/virat-kohli-opens-up-on-his-88th-century-says-knock-against-sri-lanka-not-the-most-fluent/articleshow/136881726.cms",
+     "angolo": "",
+     "atlas": "India",
+     "t": "2026-12-19T22:44+05:30"
+    },
+    {
+     "n": "Gulf News",
+     "p": "XX",
+     "c": "Dubai",
+     "u": "https://gulfnews.com/sport/cricket/shubman-gill-surpasses-babar-azam-and-virat-kohli-breaks-multiple-world-records-with-stunning-odi-century-1.500789945",
+     "angolo": "",
+     "atlas": "United Arab Emirates",
+     "t": "2026-12-19T20:35+04:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:30",
+   "uscita": "sera"
+  },
+  {
+   "id": "z2cbe6635",
+   "sez": "mondo",
+   "titolo": "Kenya, quattro arresti per corruzione e frode nel reclutamento della polizia",
+   "orig": "Four arrested over bribery, fraud during police recruitment exercise",
+   "lead": "In Kenya quattro persone sono state arrestate con l'accusa di corruzione e frode legate alla selezione di nuove reclute della polizia. In un comunicato diffuso sabato, il National Police Service ha spiegato che tra gli arrestati ci sono agenti e altre persone accusate di approfittare di chi cerca lavoro, promettendo posti inesistenti nel corpo. Le informazioni disponibili non indicano i nomi, il luogo preciso degli arresti né l'entità delle somme eventualmente richieste ai candidati. Lo riferisce Citizen Digital.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Citizen Digital",
+     "p": "XX",
+     "c": "Nairobi",
+     "u": "https://citizen.digital/article/four-arrested-over-bribery-fraud-during-police-recruitment-exercise-n395892",
+     "angolo": "",
+     "atlas": "Kenya",
+     "t": "2026-12-19T16:41+00:00"
+    },
+    {
+     "n": "UzDaily",
+     "p": "XX",
+     "c": "Tashkent",
+     "u": "https://www.uzdaily.uz/en/uzbekistan-dismisses-tax-officials-after-four-bribery-arrests/",
+     "angolo": "",
+     "atlas": "Uzbekistan",
+     "t": "2026-12-19T22:10+05:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:30",
+   "uscita": "sera"
+  },
+  {
+   "id": "zf315b022",
+   "sez": "mondo",
+   "titolo": "Papua Nuova Guinea, aperti i Media Awards 2026: «meno paura dell'IA, più innovazione»",
+   "orig": "Less fear of AI, more innovation : MCPNG President opens 2026 PNG Media Awards",
+   "lead": "Il presidente del MCPNG ha aperto l'edizione 2026 dei Media Awards della Papua Nuova Guinea con un messaggio: meno paura dell'intelligenza artificiale e più innovazione. Secondo Post-Courier, la serata è dedicata a celebrare il miglior giornalismo del Paese e a ricordare chi non c'è più. L'articolo completo è accessibile solo agli abbonati, per cui non sono noti i vincitori né altri dettagli della cerimonia. Il tema dell'intelligenza artificiale nei media è stato quindi al centro dell'intervento di apertura. Lo riferisce Post-Courier.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Post-Courier",
+     "p": "XX",
+     "c": "Port Moresby",
+     "u": "https://www.postcourier.com.pg/less-fear-of-ai-more-innovation-mcpng-president-opens-2026-png-media-awards/",
+     "angolo": "",
+     "atlas": "Papua New Guinea",
+     "t": "2026-12-19T09:52+00:00"
+    },
+    {
+     "n": "UzDaily",
+     "p": "XX",
+     "c": "Tashkent",
+     "u": "https://www.uzdaily.uz/en/tashkent-hosts-fifth-science-and-innovation-awards-ceremony/",
+     "angolo": "",
+     "atlas": "Uzbekistan",
+     "t": "2026-12-19T21:30+05:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:30",
+   "uscita": "sera"
+  },
+  {
+   "id": "z808b880c",
+   "sez": "sport",
+   "titolo": "Cile e Venezuela si contendono Gedeón Díaz: la Roja Sub 20 lo convoca",
+   "orig": "Sigue la disputa entre Chile y Venezuela: la Roja Sub 20 convoca a Gedeón Díaz a un microciclo",
+   "lead": "Continua la disputa tra Cile e Venezuela per Gedeón Díaz, giovane promessa del Colo Colo. Il giocatore interessa sia alla nazionale cilena sia alla Vinotinto venezuelana in vista del Sudamericano Under 20 in Colombia. Il tecnico della Roja Sub 20, Sebastián Miranda, lo ha convocato per un microciclo di allenamento a Pinto Durán. Le informazioni disponibili non indicano la risposta del giocatore né quale selezione rappresenterà alla fine. Lo riferisce La Tercera.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "La Tercera",
+     "p": "XX",
+     "c": "Santiago",
+     "u": "https://www.latercera.com/el-deportivo/noticia/sigue-la-disputa-entre-chile-y-venezuela-la-roja-sub-20-convoca-a-gedeon-diaz-a-un-microciclo/",
+     "angolo": "",
+     "atlas": "Chile",
+     "t": "2026-12-19T18:50+00:00"
+    },
+    {
+     "n": "El Comercio",
+     "p": "XX",
+     "c": "Lima",
+     "u": "https://elcomercio.pe/eldominical/actualidad/paginas-heroicas-como-la-superproduccion-peruana-de-los-anos-20-termino-vetada-a-dias-de-su-estreno-noticia/",
+     "angolo": "",
+     "atlas": "Peru",
+     "t": "2026-12-19T18:54+00:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:30",
+   "uscita": "sera"
+  },
+  {
+   "id": "ze43c4183",
+   "sez": "mondo",
+   "titolo": "Venezuela, l'OVP chiede di indagare sulla morte di un detenuto nel carcere 26 de Julio",
+   "orig": "OVP pidió al Ministerio Público investigar muerte de recluso en la cárcel 26 de Julio de Guárico",
+   "lead": "L'Osservatorio venezuelano delle prigioni (OVP) ha chiesto al Pubblico Ministero di indagare sulla morte di un detenuto, Policarpio Belén Márquez, avvenuta dopo il trasferimento dal carcere 26 de Julio di Guárico, in Venezuela. L'ONG attende il certificato di morte e chiede di chiarire se abbia ricevuto assistenza medica in tempo. Le circostanze del decesso non sono ancora accertate. Lo riferisce El Nacional.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "El Nacional",
+     "p": "XX",
+     "c": "Caracas",
+     "u": "https://www.elnacional.com/2026/12/ovp-pidio-al-ministerio-publico-investigar-muerte-de-recluso-en-la-carcel-26-de-julio-de-guarico/",
+     "angolo": "",
+     "atlas": "Venezuela",
+     "t": "2026-12-19T17:17+00:00"
+    },
+    {
+     "n": "Expresso das Ilhas",
+     "p": "XX",
+     "c": "Praia",
+     "u": "https://expressodasilhas.cv/pais/2026/12/19/cne-remete-ao-ministerio-publico-queixa-de-gilson-alves-contra-pgr-por-alegada-violacao-da-neutralidade-eleitoral/106037",
+     "angolo": "",
+     "atlas": "Cabo Verde",
+     "t": "2026-12-19T16:27+00:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:30",
+   "uscita": "sera"
+  },
+  {
+   "id": "zce602738",
+   "sez": "sport",
+   "titolo": "Imola in festa per il titolo mondiale di Formula 1 di Kimi Antonelli",
+   "orig": "Italian fans celebrate Antonelli's historic F1 title at Imola",
+   "lead": "Migliaia di tifosi italiani hanno festeggiato a Imola il titolo mondiale di Formula 1 di Kimi Antonelli, il primo titolo piloti per l'Italia dopo 73 anni. Secondo San Marino RTV, all'autodromo si sono radunate 20.000 persone per l'evento «From here» («da qui»), con la presenza di Belinelli, Bezzecchi e Furlani. CNA parla di una celebrazione storica dei tifosi italiani. Il resoconto è di CNA e San Marino RTV.",
+   "more": [
+    "L'autodromo di Imola, in Emilia-Romagna, è uno dei circuiti storici dell'automobilismo italiano e ha ospitato per molti anni il Gran Premio di San Marino di Formula 1. Il titolo piloti è assegnato al pilota che ottiene più punti nella stagione."
+   ],
+   "fonti": [
+    {
+     "n": "CNA",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.channelnewsasia.com/sport/italian-fans-celebrate-antonellis-historic-f1-title-imola-6727381",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-20T02:41+08:00"
+    },
+    {
+     "n": "San Marino RTV",
+     "p": "XX",
+     "c": "San Marino",
+     "u": "https://www.sanmarinortv.sm/sport/motori-c17/kimi-antonelli-e-qui-la-festa-20-000-a-imola-per-il-campione-del-mondo-a300073",
+     "angolo": "",
+     "atlas": "San Marino",
+     "t": "2026-12-19T06:53+01:00"
+    }
+   ],
+   "data": "19 dic",
+   "ora": "20:30",
+   "uscita": "sera"
+  },
+  {
    "id": "z52156de8",
    "sez": "prima",
    "titolo": "La Romania accusa la Russia di attacchi a navi mercantili nel Mar Nero: ferma condanna dell'UE",
@@ -362,68 +957,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
    "uscita": "sera"
   },
   {
-   "id": "z684a34a0",
-   "sez": "economia",
-   "titolo": "Africa occidentale, la Cedeao pianifica il varo graduale della moneta unica Eco dal 2027",
-   "orig": "ECO : la CEDEAO confirme le lancement progressif de la monnaie unique régionale à partir de 2027",
-   "lead": "I capi di Stato e di governo della Comunità economica degli Stati dell'Africa occidentale hanno riaffermato il progetto della moneta unica regionale Eco, confermandone l'avvio progressivo a partire dal 2027 come unità di conto. L'emissione delle banconote seguirà in una fase successiva del calendario concordato.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "Tchadinfos",
-     "p": "XX",
-     "c": "N'Djamena",
-     "u": "https://tchadinfos.com/2026/12/19/eco-la-cedeao-confirme-le-lancement-progressif-de-la-monnaie-unique-regionale-a-partir-de-2027/",
-     "angolo": "",
-     "atlas": "Chad",
-     "t": "2026-12-19T18:00+00:00"
-    },
-    {
-     "n": "Mosaïque Guinée",
-     "p": "XX",
-     "c": "Conakry",
-     "u": "https://mosaiqueguinee.com/2026/12/impression-de-leco-en-2027-la-cedeao-dement-toute-discussion-a-abuja-et-clarifie-le-calendrier/",
-     "angolo": "",
-     "atlas": "Guinea",
-     "t": "2026-12-19T11:27+00:00"
-    }
-   ],
-   "data": "19 dic",
-   "ora": "20:15",
-   "uscita": "sera"
-  },
-  {
-   "id": "za8191073",
-   "sez": "italia",
-   "titolo": "Lampedusa, 19 corpi recuperati dopo l'impatto del gommone sugli scogli: 3 dispersi",
-   "orig": "19 lichamen gevonden na zinken migrantenboot bij Lampedusa",
-   "lead": "I vigili del fuoco hanno recuperato 19 cadaveri, compresi quelli di nove bambini e otto donne, dopo che un gommone con migranti si è schiantato contro le scogliere di Lampedusa. I superstiti soccorsi sono 32, mentre risultano dispersi altri tre passeggeri africani.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "NOS",
-     "p": "XX",
-     "c": "Hilversum",
-     "u": "https://nos.nl/l/2644665",
-     "angolo": "",
-     "atlas": "Netherlands",
-     "t": "2026-12-19T17:18+01:00"
-    },
-    {
-     "n": "NRC",
-     "p": "XX",
-     "c": "Rotterdam",
-     "u": "https://www.nrc.nl/nieuws/2026/12/19/dodental-na-vergaan-migrantenboot-bij-lampedusa-loopt-op-19-lichamen-geborgen-a4944185",
-     "angolo": "",
-     "atlas": "Netherlands",
-     "t": "2026-12-19T16:48+01:00"
-    }
-   ],
-   "data": "19 dic",
-   "ora": "20:15",
-   "uscita": "sera"
-  },
-  {
    "id": "z224b948a",
    "sez": "mondo",
    "titolo": "Brasile, la Corte Suprema riduce le pene per 107 condannati dell'assalto dell'8 gennaio",
@@ -496,7 +1029,7 @@ window.EDIZIONI["2026-12-19-sera"] = {
   },
   {
    "id": "z17d3cf8e",
-   "sez": "prima",
+   "sez": "mondo",
    "titolo": "Argentina, la crisi economica colpisce Buenos Aires tra tagli e nuova recessione",
    "orig": "Il reportage: Argentina e povertà, viaggio a Buenos Aires tra le promesse tradite dalla motosega di Milei",
    "lead": "A Buenos Aires crescono le difficoltà economiche della popolazione a causa delle rigide misure di austerità promosse dal presidente Javier Milei. Nonostante i massicci tagli alla spesa pubblica varati dal governo, l'Argentina registra una nuova fase di recessione economica accompagnata da una ripresa della spinta inflazionistica. Lo riferisce la Repubblica.",
@@ -523,9 +1056,7 @@ window.EDIZIONI["2026-12-19-sera"] = {
    ],
    "data": "19 dic",
    "ora": "20:15",
-   "uscita": "sera",
-   "sez_prima": "mondo",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "z8bc98360",
@@ -875,28 +1406,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
    "uscita": "sera"
   },
   {
-   "id": "za6dd11c4",
-   "sez": "mondo",
-   "titolo": "Lituania: palloni da contrabbando dalla Bielorussia colpiscono un aereo a Kaunas",
-   "orig": "Baloane cu țigări de contrabandă din Belarus au lovit un avion pe un aeroport din Lituania",
-   "lead": "Alcuni palloni aerostatici partiti dalla Bielorussia con circa tremila pacchetti di sigarette di contrabbando hanno colpito la coda di un aereo Ryanair fermo all'aeroporto di Kaunas, in Lituania. L'incidente ha inoltre costretto un secondo volo a posticipare l'atterraggio per sicurezza. Lo riferisce HotNews.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "HotNews",
-     "p": "XX",
-     "c": "Bucarest",
-     "u": "https://hotnews.ro/baloane-cu-tigari-de-contrabanda-din-belarus-au-lovit-un-avion-pe-un-aeroport-din-lituania-2437515",
-     "angolo": "",
-     "atlas": "Romania",
-     "t": "2026-12-19T18:12+00:00"
-    }
-   ],
-   "data": "19 dic",
-   "ora": "20:15",
-   "uscita": "sera"
-  },
-  {
    "id": "zb216eee2",
    "sez": "economia",
    "titolo": "Difesa: la Germania rileva il 50% di KNDS per 6,6 miliardi di euro",
@@ -1015,30 +1524,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
    "uscita": "sera"
   },
   {
-   "id": "ze4306a51",
-   "sez": "mondo",
-   "titolo": "Mar Nero: jet F-16 romeno intercetta e abbatte un drone",
-   "orig": "F-16 romeno abbatte drone sul Mar Nero",
-   "lead": "Un caccia F-16 dell'aeronautica militare romena ha intercettato e distrutto un drone nello spazio aereo sopra il Mar Nero. L'azione della difesa aerea di Bucarest è scattata a seguito dei recenti attacchi condotti dalle forze russe contro navi mercantili nella medesima area marittima. L'episodio conferma la crescente tensione lungo le rotte commerciali marittime vicine ai confini della Nato, con il dispositivo militare romeno in costante allerta per proteggere le acque territoriali e il traffico civile. Lo riferisce Rai News.",
-   "more": [
-    "Dall'interruzione degli accordi sull'esportazione del grano attraverso il Mar Nero, le infrastrutture portuali ucraine e le acque internazionali contigue sono teatro di frequenti attacchi con droni e missili russi, provocando incidenti anche in prossimità della Romania, membro della Nato."
-   ],
-   "fonti": [
-    {
-     "n": "Rai News",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.rainews.it/articoli/ultimora/f-16-romeno-abbatte-drone-sul-mar-nero-8b232404-43e0-4a26-a72a-04b84f30cabe.html",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-19T17:23+00:00"
-    }
-   ],
-   "data": "19 dic",
-   "ora": "20:05",
-   "uscita": "sera"
-  },
-  {
    "id": "z93f52db6",
    "sez": "sport",
    "titolo": "Serie A: rimonta del Sassuolo che batte il Parma 4-1",
@@ -1088,7 +1573,7 @@ window.EDIZIONI["2026-12-19-sera"] = {
   },
   {
    "id": "zc6de51bb",
-   "sez": "prima",
+   "sez": "mondo",
    "titolo": "Stati Uniti: riconosciuta l'immunità giudiziaria a Delcy Rodríguez",
    "orig": "Un juez de EE UU reconoce la inmunidad de Delcy Rodríguez y desestima una demanda por torturas",
    "lead": "Un giudice federale di Miami ha riconosciuto l'immunità giudiziaria alla leader interina venezuelana Delcy Rodríguez per la durata del suo incarico ufficiale, respingendo conseguentemente le accuse e le richieste di risarcimento presentate contro di lei in una causa per presunte torture e altri reati. Il verdetto del tribunale statunitense recepisce formalmente la posizione assunta dall'amministrazione di Donald Trump, che ha sostenuto la concessione della protezione diplomatica nei procedimenti legali sul suolo americano, nei quali figuravano contestazioni anche nei riguardi di Nicolás Maduro.",
@@ -1144,9 +1629,7 @@ window.EDIZIONI["2026-12-19-sera"] = {
    ],
    "data": "19 dic",
    "ora": "20:05",
-   "uscita": "sera",
-   "sez_prima": "mondo",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "z1d6fb7e2",
@@ -1461,30 +1944,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
    "uscita": "sera"
   },
   {
-   "id": "z39c6a7a9",
-   "sez": "ambiente",
-   "titolo": "Senegal: il governo avvia la revisione della legge sulla plastica",
-   "orig": "Pollution plastique: le Sénégal engage la révision de sa loi de 2020",
-   "lead": "A cinque anni dall'approvazione delle prime norme sulla prevenzione e riduzione dei rifiuti plastici, il ministero dell'Ambiente e della Transizione ecologica del Senegal ha deciso di avviare la revisione della legge del 2020. Constatati i limiti emersi nell'applicazione pratica delle restrizioni, le autorità di Dakar hanno promosso un ampio processo di consultazione con tutti i soggetti interessati nell'ambito del progetto Soluplast, con l'obiettivo di definire soluzioni sostenibili ed efficaci contro l'inquinamento da plastica. Lo riferisce Le Soleil.",
-   "more": [
-    "Molti Paesi dell'Africa occidentale hanno introdotto norme severe per vietare i sacchetti monouso e gli imballaggi in plastica non riciclabile. L'assenza di filiere industriali alternative e le difficoltà nei controlli doganali hanno tuttavia spesso limitato l'impatto reale di tali legislazioni."
-   ],
-   "fonti": [
-    {
-     "n": "Le Soleil",
-     "p": "XX",
-     "c": "Dakar",
-     "u": "https://lesoleil.sn/actualites/environnement/pollution-plastique-le-senegal-engage-la-revision-de-sa-loi-de-2020-2/",
-     "angolo": "",
-     "atlas": "Senegal",
-     "t": "2026-12-19T17:44+00:00"
-    }
-   ],
-   "data": "19 dic",
-   "ora": "20:05",
-   "uscita": "sera"
-  },
-  {
    "id": "z4ee4673f",
    "sez": "musica",
    "titolo": "Musica country: la Grand Ole Opry non è più in vendita",
@@ -1640,30 +2099,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
      "angolo": "",
      "atlas": "Portugal",
      "t": "2026-12-19T17:59+00:00"
-    }
-   ],
-   "data": "19 dic",
-   "ora": "20:05",
-   "uscita": "sera"
-  },
-  {
-   "id": "zb23e0f7d",
-   "sez": "dibattito",
-   "titolo": "Sciopero dei macchinisti a Lisbona: cancellati oltre duecentocinquanta treni",
-   "orig": "Greve dos maquinistas já cancelou pelo menos duas centenas e meia de comboios",
-   "lead": "I macchinisti dei treni urbani di Lisbona hanno avviato una protesta sindacale che ha provocato la cancellazione di oltre duecentocinquanta corse ferroviarie, bloccando più del sessanta per cento dei collegamenti della società pubblica CP nella mattinata. La mobilitazione, estesa su più giornate fino a mercoledì, è stata indetta dai lavoratori per richiedere miglioramenti concreti delle condizioni di lavoro e dei turni di servizio. La vertenza coinvolge il personale di bordo da una parte e l'azienda ferroviaria statale dall'altra, mentre migliaia di pendolari dell'area metropolitana affrontano forti disagi negli spostamenti quotidiani. Lo riferisce RTP.",
-   "more": [
-    "Lo sciopero nei servizi ferroviari urbani riaccende il dibattito europeo sulla sostenibilità del lavoro nel trasporto pubblico locale. Da un lato i sindacati dei macchinisti lamentano orari logoranti, carenza di organico e mancati rinnovi contrattuali; dall'altro i gestori pubblici devono garantire la regolarità delle corse per centinaia di migliaia di pendolari, spesso all'interno di precisi vincoli di bilancio statale."
-   ],
-   "fonti": [
-    {
-     "n": "RTP",
-     "p": "XX",
-     "c": "Lisbona",
-     "u": "https://www.rtp.pt/noticias/lusa/greve-dos-maquinistas-ja-cancelou-pelo-menos-duas-centenas-e-meia-de-comboios_n1786779",
-     "angolo": "",
-     "atlas": "Portugal",
-     "t": "2026-12-19T17:41+00:00"
     }
    ],
    "data": "19 dic",
@@ -2923,30 +3358,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
    "uscita": "sera"
   },
   {
-   "id": "zfb36de13",
-   "sez": "tech",
-   "titolo": "Spagna, attacco informatico contro Renfe e GLS: violati i dati personali degli utenti",
-   "orig": "Ola de ciberataques en España alcanza a dos nuevas empresas y compromete datos personales de usuarios",
-   "lead": "Una nuova ondata di attacchi informatici ha colpito in Spagna l'operatore ferroviario statale Renfe e la società di spedizioni logistiche GLS, compromettendo archivi contenenti dati personali dei clienti. Tra le informazioni esposte dalle violazioni di sicurezza figurano indirizzi di posta elettronica, numeri telefonici e recapiti postali dei residenti. Le due aziende colpite non hanno tuttavia precisato il numero totale delle persone coinvolte dall'incidente cibernetico mentre proseguono le verifiche tecniche sui sistemi. Lo riferisce La Nación CR.",
-   "more": [
-    "I data breach che colpiscono grandi aziende di trasporto e logistica espongono gli utenti al rischio di campagne di phishing mirato, truffe telefoniche e furti d'identità. In ambito europeo, il Regolamento Generale sulla Protezione dei Dati (GDPR) obbliga le società a notificare tempestivamente le violazioni alle autorità di vigilanza e ad adottare misure correttive per limitare i danni."
-   ],
-   "fonti": [
-    {
-     "n": "La Nación CR",
-     "p": "XX",
-     "c": "San José",
-     "u": "https://www.nacion.com/el-mundo/ola-de-ciberataques-en-espana-alcanza-a-dos-nuevas/RKQD47JGENCO5OB4VXZPSEADMU/story/",
-     "angolo": "",
-     "atlas": "Costa Rica",
-     "t": "2026-12-19T18:04+00:00"
-    }
-   ],
-   "data": "19 dic",
-   "ora": "20:05",
-   "uscita": "sera"
-  },
-  {
    "id": "z1a880e82",
    "sez": "ambiente",
    "titolo": "Bolivia, a Sucre convertito il primo minibus del trasporto pubblico da diesel a gas naturale",
@@ -3217,6 +3628,15 @@ window.EDIZIONI["2026-12-19-sera"] = {
      "angolo": "",
      "atlas": "Germany",
      "t": "2026-12-19T15:37+00:00"
+    },
+    {
+     "n": "HotNews",
+     "p": "XX",
+     "c": "Bucarest",
+     "u": "https://hotnews.ro/baloane-cu-tigari-de-contrabanda-din-belarus-au-lovit-un-avion-pe-un-aeroport-din-lituania-2437515",
+     "angolo": "",
+     "atlas": "Romania",
+     "t": "2026-12-19T18:12+00:00"
     }
    ],
    "data": "19 dic",
@@ -3344,7 +3764,7 @@ window.EDIZIONI["2026-12-19-sera"] = {
   },
   {
    "id": "z335467ca",
-   "sez": "mondo",
+   "sez": "prima",
    "titolo": "Esplosione di gas a Lagos: tre feriti e 42 auto danneggiate",
    "orig": "Gas explosion injures three, damages 42 cars in Lagos",
    "lead": "Un'esplosione di gas a Lagos, in Nigeria, ha ferito tre persone e danneggiato 42 auto. Secondo Premium Times sono stati colpiti anche tre risciò a motore, un'autocisterna per gas e un serbatoio fisso in un'area vicina dove erano parcheggiati circa 50 veicoli. Le informazioni disponibili non indicano le cause dell'esplosione né le condizioni dei feriti. Non ci sono dettagli su eventuali indagini. Lo riferisce Premium Times.",
@@ -3367,11 +3787,22 @@ window.EDIZIONI["2026-12-19-sera"] = {
      "angolo": "",
      "atlas": "Ukraine",
      "t": "2026-12-19T15:29+02:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-19T17:22+00:00"
     }
    ],
    "data": "19 dic",
    "ora": "17:03",
-   "uscita": "17"
+   "uscita": "17",
+   "sez_prima": "mondo",
+   "riempimento": true
   },
   {
    "id": "z55283728",
@@ -3400,6 +3831,24 @@ window.EDIZIONI["2026-12-19-sera"] = {
      "angolo": "",
      "atlas": "Sierra Leone",
      "t": "2026-12-19T15:27+00:00"
+    },
+    {
+     "n": "Tchadinfos",
+     "p": "XX",
+     "c": "N'Djamena",
+     "u": "https://tchadinfos.com/2026/12/19/eco-la-cedeao-confirme-le-lancement-progressif-de-la-monnaie-unique-regionale-a-partir-de-2027/",
+     "angolo": "",
+     "atlas": "Chad",
+     "t": "2026-12-19T18:00+00:00"
+    },
+    {
+     "n": "Mosaïque Guinée",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://mosaiqueguinee.com/2026/12/impression-de-leco-en-2027-la-cedeao-dement-toute-discussion-a-abuja-et-clarifie-le-calendrier/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-19T11:27+00:00"
     }
    ],
    "data": "19 dic",
@@ -3816,6 +4265,15 @@ window.EDIZIONI["2026-12-19-sera"] = {
      "angolo": "",
      "atlas": "Portugal",
      "t": "2026-12-19T12:52+00:00"
+    },
+    {
+     "n": "RTP",
+     "p": "XX",
+     "c": "Lisbona",
+     "u": "https://www.rtp.pt/noticias/lusa/greve-dos-maquinistas-ja-cancelou-pelo-menos-duas-centenas-e-meia-de-comboios_n1786779",
+     "angolo": "",
+     "atlas": "Portugal",
+     "t": "2026-12-19T17:41+00:00"
     }
    ],
    "data": "19 dic",
@@ -4421,7 +4879,7 @@ window.EDIZIONI["2026-12-19-sera"] = {
   },
   {
    "id": "z377ec376",
-   "sez": "mondo",
+   "sez": "prima",
    "titolo": "Un F-16 romeno abbatte un drone sul Mar Nero",
    "orig": "++ Media, F-16 romeno abbatte un drone sul Mar Nero ++",
    "lead": "Un caccia F-16 romeno ha abbattuto un drone nello spazio aereo del Paese, sopra il Mar Nero. Lo ha comunicato il ministero della Difesa di Bucarest, dopo che il presidente Nicusor Dan ha attribuito alla Russia la responsabilità di attacchi contro tre navi mercantili. Secondo il Fatto Quotidiano, le autorità romene parlano di «aggressione della Russia». Nelle informazioni disponibili non sono riportate la risposta di Mosca né i dettagli su danni o vittime.",
@@ -4446,11 +4904,22 @@ window.EDIZIONI["2026-12-19-sera"] = {
      "angolo": "",
      "atlas": "Italy",
      "t": "2026-12-19T16:00+00:00"
+    },
+    {
+     "n": "Rai News",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.rainews.it/articoli/ultimora/f-16-romeno-abbatte-drone-sul-mar-nero-8b232404-43e0-4a26-a72a-04b84f30cabe.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-19T17:23+00:00"
     }
    ],
    "data": "19 dic",
    "ora": "17:03",
-   "uscita": "17"
+   "uscita": "17",
+   "sez_prima": "mondo",
+   "riempimento": true
   },
   {
    "id": "zdf29d3da",
@@ -4672,6 +5141,15 @@ window.EDIZIONI["2026-12-19-sera"] = {
      "angolo": "",
      "atlas": "United Arab Emirates",
      "t": "2026-12-19T18:19+04:00"
+    },
+    {
+     "n": "La Nación CR",
+     "p": "XX",
+     "c": "San José",
+     "u": "https://www.nacion.com/el-mundo/ola-de-ciberataques-en-espana-alcanza-a-dos-nuevas/RKQD47JGENCO5OB4VXZPSEADMU/story/",
+     "angolo": "",
+     "atlas": "Costa Rica",
+     "t": "2026-12-19T18:04+00:00"
     }
    ],
    "data": "19 dic",
@@ -5990,7 +6468,7 @@ window.EDIZIONI["2026-12-19-sera"] = {
   },
   {
    "id": "z7c8b33b8",
-   "sez": "mondo",
+   "sez": "prima",
    "titolo": "Droni colpiscono tre navi al largo della costa romena nel Mar Nero",
    "orig": "Drones strike 3 ships off Romania's Black Sea coast",
    "lead": "Tre navi mercantili sono state colpite da droni nel Mar Nero, al largo della costa romena, il 18 dicembre. Secondo Euronews, il capitano è disperso. Il ministero degli Esteri romeno ha «fermamente condannato» gli attacchi alle navi commerciali, definendoli «un'altra escalation irresponsabile», e ha ricordato che la Russia continua la guerra di aggressione contro l'Ucraina e che le sue azioni destabilizzanti hanno conseguenze dirette sulla sicurezza della Romania. Le fonti citate sono The Kyiv Independent, Ukrinform ed Euronews; i testi disponibili non indicano la nazionalità delle navi né chi abbia lanciato i droni.",
@@ -6037,7 +6515,9 @@ window.EDIZIONI["2026-12-19-sera"] = {
    ],
    "data": "19 dic",
    "ora": "12:35",
-   "uscita": "13"
+   "uscita": "13",
+   "sez_prima": "mondo",
+   "riempimento": true
   },
   {
    "id": "z46a46f81",
@@ -6504,6 +6984,15 @@ window.EDIZIONI["2026-12-19-sera"] = {
      "angolo": "",
      "atlas": "Senegal",
      "t": "2026-12-19T08:38+00:00"
+    },
+    {
+     "n": "Le Soleil",
+     "p": "XX",
+     "c": "Dakar",
+     "u": "https://lesoleil.sn/actualites/environnement/pollution-plastique-le-senegal-engage-la-revision-de-sa-loi-de-2020-2/",
+     "angolo": "",
+     "atlas": "Senegal",
+     "t": "2026-12-19T17:44+00:00"
     }
    ],
    "data": "19 dic",
@@ -8217,7 +8706,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
   "z0bc84014": "La testata boliviana riepiloga le allerte ufficiali per il rischio di piene nel Paese.",
   "zf93e7448": "Público punta sul recupero dei proventi illeciti come strumento di contrasto alla criminalità.",
   "z20b62546": "Al Jazeera riporta i dettagli dei bombardamenti aerei sauditi contro infrastrutture civili ed energetiche a Sanaa.",
-  "ze4306a51": "Rai News sottolinea il legame tra l'abbattimento del drone e i precedenti raid russi ai danni di navi mercantili.",
   "z93f52db6": "Rai News mette in luce la decisiva reazione del Sassuolo con tre reti arrivate negli ultimi istanti di gara.",
   "zaa72a859": "Deutsche Welle sottolinea il ruolo negativo degli attori internazionali che alimentano la guerra sostenendo i diversi fronti.",
   "zc6de51bb": "Clarín evidenzia il sostegno esplicito dell'amministrazione Trump all'immunità di Rodríguez finché resterà in carica.",
@@ -8231,14 +8719,12 @@ window.EDIZIONI["2026-12-19-sera"] = {
   "z2429a2b4": "Rai News evidenzia la presa di posizione ufficiale della Farnesina a sostegno di Bucarest.",
   "z7955e34e": "Antara News riporta l'iniziativa della società aeroportuale per gestire i flussi del periodo festivo.",
   "z2271f061": "HotNews valorizza l'analisi sulle reali potenzialità della nuova opera di Mungiu verso la selezione dell'Academy.",
-  "z39c6a7a9": "Le Soleil si concentra sui limiti applicativi della legge del 2020 e sul percorso avviato dal progetto Soluplast.",
   "z4ee4673f": "Billboard pone l'accento sulla scelta di Ryman Hospitality di mantenere la quota di maggioranza della società.",
   "z10eae463": "CBR – Anime sottolinea il sorpasso compiuto da Mushoku Tensei su Re:Zero nelle vendite della piattaforma BookWalker.",
   "z7b50e539": "The Guardian segue la diretta della partita riportando i commenti tecnici dei protagonisti a bordo campo.",
   "z308e15a3": "The Guardian – Spazio sottolinea i passi eccezionali compiuti dal governo statale per aggirare i vincoli ambientali a favore del polo spaziale.",
   "z08b77111": "Antara News pone l'accento sul raggiungimento di una tappa storica nelle relazioni commerciali dopo dieci anni di negoziati.",
   "zb958fc0f": "RTP evidenzia la determinazione del partito Livre nel richiedere spiegazioni formali fino a minacciare audizioni in Parlamento.",
-  "zb23e0f7d": "RTP pone l'accento sull'ampia percentuale di corse soppresse e sulle previsioni di un'adesione ancora più elevata.",
   "z90f81a85": "St. Lucia Times evidenzia l'integrazione tra tutela ecologica, formazione tecnica e creazione di reddito autonomo per le donne dell'isola.",
   "ze7460a2d": "Le testate internazionali celebrano l'addio agonistico del campione elvetico ricordando il suo inconfondibile stile di gioco e la longevità della carriera.",
   "z4057e218": "la Repubblica mette a fuoco il recupero dell'eredità intellettuale di Adèle attraverso l'accesso accademico ai suoi manoscritti autografi.",
@@ -8290,7 +8776,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
   "zadd10724": "L'avvio dell'azienda agritech a Bamenda da parte di due ricercatori universitari camerunesi.",
   "z24d9708a": "L'aumento del numero di imprese brasiliane inadempienti rilevato dalle analisi di Serasa Experian.",
   "z0bf93880": "La complessa battaglia giudiziaria a Londra sulla custodia delle 31 tonnellate di oro venezuelano.",
-  "zfb36de13": "L'ondata di cyberattacchi in Spagna che ha sottratto dati personali agli utenti di Renfe e GLS.",
   "z1a880e82": "La prima conversione a gas naturale di un mezzo di trasporto pubblico realizzata a Sucre.",
   "z1ad47747": "Il via libera dell'assemblea dei soci alla fusione tra Dubai Islamic Bank ed Emirates Islamic Bank.",
   "z20a58079": "Il volume record di bond in valute estere emessi dalle imprese giapponesi sui mercati internazionali.",
@@ -8307,8 +8792,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
   "z97947587": "Il portale ghanese si focalizza sulla strategia comunicativa del partito al potere per tutelare i propri consensi futuri.",
   "zdbe878fc": "La testata brasiliana rileva i dati eccezionali di vendita registrati dalla produzione al botteghino statunitense.",
   "zc3d56e18": "Il quotidiano burkinabé riporta con tempestività le misure sanitarie urgenti disposte dalle autorità locali a tutela dei consumatori.",
-  "z684a34a0": "La testata ciadiana sintetizza le tappe del percorso d'integrazione monetaria regionale concordate nel vertice di Abuja.",
-  "za8191073": "Il servizio pubblico radiotelevisivo olandese ricostruisce i dettagli dell'incidente e i costi pagati dai passeggeri ai trafficanti.",
   "z224b948a": "L'attenzione della stampa brasiliana si concentra sulla progressiva ricalibrazione giudiziaria delle condanne per l'insurrezione di Brasília.",
   "zec0947c1": "I media senegalesi mettono in risalto gli interventi economici del governo a sostegno degli allevatori e le iniziative sportive giovanili.",
   "z17d3cf8e": "La testata evidenzia l'impatto sociale delle politiche di rigore e i contraccolpi recessivi sull'economia argentina.",
@@ -8324,8 +8807,22 @@ window.EDIZIONI["2026-12-19-sera"] = {
   "z5c4d0db3": "Attenzione del quotidiano nigeriano sulla trasparenza delle procedure elettorali per il voto del 2027.",
   "z8d9ba907": "Risalto agli sviluppi giuridici e ai diritti civili delle coppie omogenitoriali in Polonia.",
   "z0bcb0eb0": "Copertura delle politiche ambientali e della gestione idrica da parte dell'esecutivo ungherese.",
-  "za6dd11c4": "Attenzione alle interferenze e ai rischi per la sicurezza aerea provocati dal contrabbando bielorusso.",
-  "zb216eee2": "Focus strategico sull'industria europea degli armamenti e sull'asse franco-tedesco per la difesa."
+  "zb216eee2": "Focus strategico sull'industria europea degli armamenti e sull'asse franco-tedesco per la difesa.",
+  "zd32ecc13": "NOS sottolinea che la giornata è stata in gran parte pacifica; Sky News e RTÉ mettono l'accento sugli arresti e sui lacrimogeni; Egypt Independent sulle preoccupazioni dei commercianti.",
+  "z89694ded": "El Tiempo evidenzia il soprannome con cui il pastore si presentava e l'ammontare, circa 3 milioni di dollari, che sarebbe stato deviato dai fondi della congregazione.",
+  "z839bf3d2": "Orizzonte Scuola evidenzia che non esiste un unico sistema di valutazione dei titoli e che confondere i due sistemi può causare errori.",
+  "zb84f5bb7": "Il Messaggero sottolinea la scelta della negoziante di rinunciare a possibili vendite in pieno periodo natalizio e l'apprezzamento dei clienti.",
+  "z7a175d3b": "CBR giudica che alcuni film del franchise siano invecchiati male, pur riconoscendone l'importanza.",
+  "z54c2df83": "L'Aiea presenta la dichiarazione del direttore generale come un aggiornamento numerato della serie sull'Ucraina.",
+  "z15cdb874": "Meta.mk riporta le richieste della famiglia: rimozione del video, stop alla diffusione, scuse pubbliche e chiarimenti su chi l'ha voluto.",
+  "zf5e199ba": "Radio Okapi mette al centro la durata del mancato pagamento, tre mesi, per gli insegnanti in pensione del Sud-Kivu.",
+  "z444878bc": "Citizen Digital riporta la composizione delle vittime e il numero dei soccorsi; lo SCMP parla di 17 morti e dei recuperi dei vigili del fuoco; Euronews riporta le parole del presidente della Croce Rossa.",
+  "z268a9a38": "The Hindu sottolinea la facilità della vittoria, Times of India le parole di Kohli, Gulf News i record battuti da Gill.",
+  "z2cbe6635": "Citizen Digital riporta la versione del National Police Service: gli arrestati avrebbero sfruttato chi cercava lavoro promettendo vacanze inesistenti.",
+  "zf315b022": "Post-Courier evidenzia l'invito del presidente del MCPNG ad affrontare l'intelligenza artificiale con meno timori e più innovazione.",
+  "z808b880c": "La Tercera evidenzia che il Cile ha convocato il giocatore mentre anche il Venezuela è interessato a lui per il Sudamericano di Colombia.",
+  "ze43c4183": "El Nacional evidenzia la richiesta dell'OVP di accertare se il detenuto abbia ricevuto assistenza medica tempestiva.",
+  "zce602738": "San Marino RTV mette l'accento sul numero dei presenti e sul significato di un titolo atteso da 73 anni; CNA sulla festa dei tifosi a Imola."
  },
  "contesti": {
   "z6d5c7c70": "Il caso nasce dall'operazione statunitense del 3 gennaio 2026 a Caracas, con cui Nicolás Maduro è stato catturato e portato a New York per essere processato. Sulla piattaforma Polymarket erano state piazzate scommesse sulla sua destituzione. Un soldato delle forze speciali coinvolto nella missione è stato poi accusato di aver sfruttato quelle conoscenze riservate. Il processo si è chiuso con il verdetto di venerdì a Manhattan.",
@@ -8344,7 +8841,11 @@ window.EDIZIONI["2026-12-19-sera"] = {
   "z0b362016": "Dall'insediamento del presidente Javier Milei, l'Argentina ha intrapreso un drastico piano di aggiustamento fiscale per azzerare il deficit pubblico e frenare la corsa dei prezzi. Nelle scorse settimane l'esecutivo ha blindato al Congresso i veti sulle leggi di spesa previdenziale e universitaria, rassicurando i mercati sulla tenuta dei conti. Il costante rallentamento dell'inflazione mensile e il rinnovato dialogo con Washington e il Fondo Monetario Internazionale hanno consolidato la fiducia degli investitori, spingendo al rialzo le obbligazioni sovrane.",
   "z52156de8": "Nelle ultime settimane le forze russe hanno intensificato i raid contro le infrastrutture portuali e i corridoi marittimi nel Mar Nero, mirando a bloccare le esportazioni di grano ucraine. La vicinanza al confine romeno ha provocato frequenti allarmi per droni nello spazio aereo della NATO e ritrovamenti di frammenti sul territorio di Bucarest. La serie di attacchi diretti contro il naviglio mercantile civile segna un'ulteriore e pericolosa escalation nella sicurezza della navigazione.",
   "z17d3cf8e": "Dall'insediamento del presidente Javier Milei, l'Argentina ha avviato una drastica politica di austerità, ribattezzata piano motosega, con tagli radicali alla spesa pubblica, svalutazione del peso e cancellazione di sussidi. Nonostante l'obiettivo di azzerare il deficit fiscale, la terapia d'urto ha provocato una pesante caduta dei consumi, l'impennata della povertà oltre il 50% e una nuova contrazione economica, acuendo il disagio sociale nella capitale Buenos Aires.",
-  "zf4f11c8c": "Negli ultimi mesi l'intelligence occidentale ha denunciato una campagna coordinata di sabotaggi orchestrata dal GRU russo contro impianti industriali e depositi di armi in tutta Europa. La Serbia, pur mantenendo legami formali con Mosca, ha consentito l'esportazione indiretta di munizioni verso l'Ucraina. La recente esplosione nella fabbrica bellica Prva Iskra a Barič si inserisce in questo schema di operazioni coperte volte a interrompere le forniture militari a Kiev."
+  "zf4f11c8c": "Negli ultimi mesi l'intelligence occidentale ha denunciato una campagna coordinata di sabotaggi orchestrata dal GRU russo contro impianti industriali e depositi di armi in tutta Europa. La Serbia, pur mantenendo legami formali con Mosca, ha consentito l'esportazione indiretta di munizioni verso l'Ucraina. La recente esplosione nella fabbrica bellica Prva Iskra a Barič si inserisce in questo schema di operazioni coperte volte a interrompere le forniture militari a Kiev.",
+  "zd32ecc13": "Il 17 ottobre le proteste contro il costo della vita in Francia erano state accompagnate da scontri e saccheggi. Dopo quegli episodi il ministero dell'Interno ha vietato le manifestazioni in alcune città chiave. Per il fine settimana prima di Natale le autorità hanno schierato 70.000 agenti, temendo il ripetersi delle violenze, mentre i commercianti di Parigi temevano ripercussioni sull'ultimo weekend di acquisti natalizi.",
+  "z335467ca": "Negli ultimi anni e nelle scorse settimane, la metropoli di Lagos e diverse aree della Nigeria sono state teatro di ricorrenti incidenti legati alla distribuzione di gas e carburanti. La proliferazione di depositi abusivi, le scarse misure di sicurezza nello stoccaggio e la vetustà delle infrastrutture hanno provocato frequenti esplosioni e incendi, alimentando le polemiche sulla mancata applicazione delle normative e sull'insufficienza dei controlli tecnici nei centri densamente popolati.",
+  "z377ec376": "Nelle ultime settimane, la tensione sul Mar Nero è cresciuta costantemente a causa dei ripetuti raid russi contro i porti fluviali e marittimi ucraini. Numerose violazioni dello spazio aereo romeno da parte di droni avevano già spinto Bucarest e la NATO a rafforzare le pattuglie di sorveglianza e i caccia intercettori. L'escalation si è intensificata dopo gli attacchi a navi mercantili al largo delle coste romene, portando alla risposta armata dei caccia.",
+  "z7c8b33b8": "Negli ultimi mesi, la sicurezza della navigazione mercantile nel Mar Nero è stata gravemente compromessa dall'intensificarsi dei raid contro le rotte commerciali e le infrastrutture portuali. Dopo la fine dell'accordo sul grano, le navi civili dirette verso i porti ucraini o in transito vicino alle acque dei Paesi NATO hanno affrontato crescenti minacce da mine e droni, fino a quest'ultimo attacco che ha colpito tre cargo a ridosso delle acque territoriali romene."
  },
  "cronologie": {
   "z9420720e": [
@@ -8583,6 +9084,62 @@ window.EDIZIONI["2026-12-19-sera"] = {
    [
     "Giorni scorsi",
     "Devastante esplosione nella fabbrica di esplosivi Prva Iskra a Barič"
+   ]
+  ],
+  "zd32ecc13": [
+   [
+    "17 ottobre",
+    "Scontri e saccheggi durante le proteste contro il costo della vita"
+   ],
+   [
+    "Dopo il 17 ottobre",
+    "Il ministero dell'Interno vieta le manifestazioni in alcune città chiave"
+   ],
+   [
+    "19 dicembre",
+    "Nuova giornata di proteste con 70.000 agenti schierati e 370 arresti"
+   ]
+  ],
+  "z335467ca": [
+   [
+    "Mesi scorsi",
+    "Crescente allarme pubblico per la proliferazione di rivendite e stazioni di gas prive di autorizzazione"
+   ],
+   [
+    "Settimane recenti",
+    "Nuovi appelli delle autorità locali per rafforzare le verifiche sulla sicurezza degli impianti a Lagos"
+   ],
+   [
+    "Giorno dell'esplosione",
+    "Deflagrazione nell'area di parcheggio con decine di veicoli distrutti e tre feriti"
+   ]
+  ],
+  "z377ec376": [
+   [
+    "Autunno 2024",
+    "Frequenti sconfinamenti di droni e ritrovamento di rottami sul territorio romeno"
+   ],
+   [
+    "18 dicembre",
+    "Tre navi commerciali colpite da velivoli senza pilota al largo della Romania"
+   ],
+   [
+    "A seguire",
+    "Decollo immediato e intercettazione con abbattimento del drone da parte di un F-16 romeno"
+   ]
+  ],
+  "z7c8b33b8": [
+   [
+    "Novembre-dicembre",
+    "Rinnovata serie di raid contro le infrastrutture portuali e i corridoi marittimi nel Mar Nero"
+   ],
+   [
+    "18 dicembre",
+    "Attacco con droni contro tre navi mercantili al largo delle coste romene e scomparsa di un capitano"
+   ],
+   [
+    "Stesso giorno",
+    "Dura condanna del ministero degli Esteri di Bucarest contro la destabilizzazione dell'area"
    ]
   ]
  },
@@ -8864,6 +9421,46 @@ window.EDIZIONI["2026-12-19-sera"] = {
     }
    ],
    "divergono": "Sul bilancio delle vittime emerge una discrepanza numerica: N1 Serbia riporta 16 morti, mentre The Kyiv Independent, Telex English e N1 Bosnia ne indicano 14. N1 Serbia si differenzia nettamente dedicando ampio spazio alla replica di Mosca, riportando le smentite dell'ambasciatore russo e di Marija Zaharova. Al contrario, Telex English pone l'accento sulle passate minacce del Cremlino e sui messaggi di esultanza di blogger russi. N1 Bosnia e The Kyiv Independent approfondiscono invece le forniture belliche indirette a Kiev e la complessa posizione geopolitica serba."
+  },
+  "zd32ecc13": {
+   "voci": [
+    {
+     "n": "Deutsche Welle",
+     "c": "Bonn",
+     "p": "DE",
+     "t": "La voce della Germania riporta in modo neutrale i 370 arresti e i 73.000 manifestanti, evidenziando il dispiegamento di 70.000 agenti e il blocco dei negozi. Cita il ministro Nunez che definisce i messaggi \"insurrezionali\" e i Gilet Gialli che parlano di \"dichiarazione di guerra\", sottolineando l'impatto economico sul lusso.",
+     "b": "a"
+    },
+    {
+     "n": "Al Jazeera",
+     "c": "Doha",
+     "p": "QA",
+     "t": "La voce del Qatar offre un resoconto informativo focalizzato sulla sicurezza e sulle rivendicazioni sindacali. Riporta 70.000 poliziotti, la stima iniziale di 3.600 dimostranti e l'uso di gas lacrimogeni a Marsiglia. Mette in risalto le richieste sindacali della CFDT e l'anticipo dell'aumento salariale da parte del governo.",
+     "b": "a"
+    },
+    {
+     "n": "Sky News",
+     "c": "Londra",
+     "p": "UK",
+     "t": "Con testo non accessibile, il giudizio è parziale. La testata britannica riferisce in tono informativo e sintetico l'arresto di 370 persone in tutta la Francia, a seguito delle proteste contro il caro vita che hanno sfidato i divieti delle autorità.",
+     "b": "t"
+    },
+    {
+     "n": "RTÉ News",
+     "c": "Dublino",
+     "p": "XX",
+     "t": "La voce dell'Irlanda fornisce un resoconto dettagliato e neutrale dei disordini, aggiornando il bilancio a 662 arresti. Cita il ministro Nunez con la frase \"missione compiuta\" e descrive episodi specifici a Parigi, tra cui barricate e l'uso di lacrimogeni, riportando anche il timore dei commercianti.",
+     "b": "a"
+    },
+    {
+     "n": "Egypt Independent",
+     "c": "Il Cairo",
+     "p": "XX",
+     "t": "La testata egiziana si concentra sull'impatto economico per i commercianti e sul contesto politico, citando il ministro Papin che definisce la giornata il \"giorno più importante\". Riporta le concessioni del governo, le posizioni dei Gilet Gialli e l'approvazione del bilancio 2027 mediante strumenti costituzionali.",
+     "b": "a"
+    }
+   ],
+   "divergono": "Le testate differiscono per tempistica, cifre e focus informativo. Sul numero degli arresti, Deutsche Welle e Sky News riferiscono 370 fermi nel pomeriggio, mentre RTÉ News aggiorna il bilancio a 662 citando la conferenza serale del ministro dell'Interno. Riguardo all'affluenza, Al Jazeera rileva 3.600 manifestanti a metà giornata, a fronte dei 73.000 complessivi indicati da Deutsche Welle e RTÉ News. Sul piano dei contenuti, Egypt Independent dà ampio spazio al contesto politico con l'approvazione del bilancio 2027 e alle concessioni governative, mentre Al Jazeera evidenzia le rivendicazioni salariali dei sindacati; Deutsche Welle e RTÉ News mettono invece in primo piano le misure di sicurezza e l'impatto sul settore del lusso."
   }
  },
  "luoghi": {
@@ -9943,13 +10540,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
    ],
    "pt": []
   },
-  "ze4306a51": {
-   "n": "Mar Nero",
-   "p": [
-    "Romania"
-   ],
-   "pt": []
-  },
   "z93f52db6": {
    "n": "Reggio Emilia",
    "p": [
@@ -10043,13 +10633,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
    ],
    "pt": []
   },
-  "z39c6a7a9": {
-   "n": "Dakar",
-   "p": [
-    "Senegal"
-   ],
-   "pt": []
-  },
   "z4ee4673f": {
    "n": "Nashville",
    "p": [
@@ -10086,13 +10669,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
    "pt": []
   },
   "zb958fc0f": {
-   "n": "Lisbona",
-   "p": [
-    "Portugal"
-   ],
-   "pt": []
-  },
-  "zb23e0f7d": {
    "n": "Lisbona",
    "p": [
     "Portugal"
@@ -10457,13 +11033,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
    ],
    "pt": []
   },
-  "zfb36de13": {
-   "n": "Madrid",
-   "p": [
-    "Spain"
-   ],
-   "pt": []
-  },
   "z1a880e82": {
    "n": "Sucre",
    "p": [
@@ -10577,20 +11146,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
    ],
    "pt": []
   },
-  "z684a34a0": {
-   "n": "Abuja",
-   "p": [
-    "Nigeria"
-   ],
-   "pt": []
-  },
-  "za8191073": {
-   "n": "Lampedusa",
-   "p": [
-    "Italy"
-   ],
-   "pt": []
-  },
   "z224b948a": {
    "n": "Brasília",
    "p": [
@@ -10696,17 +11251,115 @@ window.EDIZIONI["2026-12-19-sera"] = {
    ],
    "pt": []
   },
-  "za6dd11c4": {
-   "n": "Kaunas",
-   "p": [
-    "Lithuania"
-   ],
-   "pt": []
-  },
   "zb216eee2": {
    "n": "Berlino",
    "p": [
     "Germany"
+   ],
+   "pt": []
+  },
+  "zd32ecc13": {
+   "n": "Francia",
+   "p": [
+    "France"
+   ],
+   "pt": []
+  },
+  "z89694ded": {
+   "n": "Stati Uniti",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z839bf3d2": {
+   "n": "Italia",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "zb84f5bb7": {
+   "n": "Roma",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z7a175d3b": {
+   "n": "Giappone",
+   "p": [
+    "Japan"
+   ],
+   "pt": []
+  },
+  "z54c2df83": {
+   "n": "Ucraina",
+   "p": [
+    "Ukraine"
+   ],
+   "pt": []
+  },
+  "z15cdb874": {
+   "n": "Skopje",
+   "p": [
+    "Macedonia"
+   ],
+   "pt": []
+  },
+  "zf5e199ba": {
+   "n": "Sud-Kivu",
+   "p": [
+    "Dem. Rep. Congo"
+   ],
+   "pt": []
+  },
+  "z444878bc": {
+   "n": "Lampedusa",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z268a9a38": {
+   "n": "India",
+   "p": [
+    "India"
+   ],
+   "pt": []
+  },
+  "z2cbe6635": {
+   "n": "Kenya",
+   "p": [
+    "Kenya"
+   ],
+   "pt": []
+  },
+  "zf315b022": {
+   "n": "Papua Nuova Guinea",
+   "p": [
+    "Papua New Guinea"
+   ],
+   "pt": []
+  },
+  "z808b880c": {
+   "n": "Cile",
+   "p": [
+    "Chile"
+   ],
+   "pt": []
+  },
+  "ze43c4183": {
+   "n": "Guárico",
+   "p": [
+    "Venezuela"
+   ],
+   "pt": []
+  },
+  "zce602738": {
+   "n": "Imola",
+   "p": [
+    "Italy"
    ],
    "pt": []
   }
@@ -10799,11 +11452,11 @@ window.EDIZIONI["2026-12-19-sera"] = {
   "zf807bc72": 1,
   "zee69fc24": 2,
   "zdc335488": 1,
-  "z08d1bea3": 1,
+  "z08d1bea3": 2,
   "z9c4b5d9d": 1,
   "z18bebd50": 1,
-  "z335467ca": 1,
-  "z55283728": 1,
+  "z335467ca": 2,
+  "z55283728": 2,
   "zc828bb4e": 1,
   "z5012ec1f": 1,
   "zfb7e30df": 2,
@@ -10818,7 +11471,7 @@ window.EDIZIONI["2026-12-19-sera"] = {
   "z9e58a519": 1,
   "z20a49995": 1,
   "z86471be9": 1,
-  "z60eb1e9a": 1,
+  "z60eb1e9a": 2,
   "z89cf78d7": 1,
   "z0dccbb92": 1,
   "z51873ed5": 1,
@@ -10846,7 +11499,7 @@ window.EDIZIONI["2026-12-19-sera"] = {
   "zf4bcc3e9": 1,
   "z1b4765f9": 2,
   "za322f621": 1,
-  "z1f72b44f": 1,
+  "z1f72b44f": 2,
   "z6500f6ec": 1,
   "zda2cd42b": 1,
   "zae0026eb": 1,
@@ -10867,7 +11520,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
   "z0bc84014": 1,
   "zf93e7448": 1,
   "z20b62546": 1,
-  "ze4306a51": 1,
   "z93f52db6": 1,
   "zaa72a859": 1,
   "zc6de51bb": 2,
@@ -10881,14 +11533,12 @@ window.EDIZIONI["2026-12-19-sera"] = {
   "z2429a2b4": 1,
   "z7955e34e": 1,
   "z2271f061": 1,
-  "z39c6a7a9": 1,
   "z4ee4673f": 1,
   "z10eae463": 1,
   "z7b50e539": 2,
   "z308e15a3": 1,
   "z08b77111": 1,
   "zb958fc0f": 1,
-  "zb23e0f7d": 1,
   "z90f81a85": 1,
   "ze7460a2d": 2,
   "z4057e218": 1,
@@ -10940,7 +11590,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
   "zadd10724": 1,
   "z24d9708a": 1,
   "z0bf93880": 1,
-  "zfb36de13": 1,
   "z1a880e82": 1,
   "z1ad47747": 1,
   "z20a58079": 2,
@@ -10957,8 +11606,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
   "z97947587": 2,
   "zdbe878fc": 1,
   "zc3d56e18": 1,
-  "z684a34a0": 1,
-  "za8191073": 1,
   "z224b948a": 1,
   "zec0947c1": 1,
   "z17d3cf8e": 2,
@@ -10974,8 +11621,22 @@ window.EDIZIONI["2026-12-19-sera"] = {
   "z5c4d0db3": 1,
   "z8d9ba907": 1,
   "z0bcb0eb0": 1,
-  "za6dd11c4": 1,
-  "zb216eee2": 1
+  "zb216eee2": 1,
+  "zd32ecc13": 2,
+  "z89694ded": 1,
+  "z839bf3d2": 1,
+  "zb84f5bb7": 1,
+  "z7a175d3b": 1,
+  "z54c2df83": 1,
+  "z15cdb874": 1,
+  "zf5e199ba": 1,
+  "z444878bc": 2,
+  "z268a9a38": 1,
+  "z2cbe6635": 1,
+  "zf315b022": 1,
+  "z808b880c": 1,
+  "ze43c4183": 1,
+  "zce602738": 2
  },
  "video": {},
  "pillole": []
