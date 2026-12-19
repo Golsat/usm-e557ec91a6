@@ -3,30 +3,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
  "tipo": "sera",
  "news": [
   {
-   "id": "z6e97b599",
-   "sez": "mondo",
-   "titolo": "La Romania accusa la Russia di aver attaccato tre navi mercantili nelle sue acque",
-   "orig": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-   "lead": "La Romania accusa la Russia di aver attaccato tre navi mercantili nelle acque del Paese, che fa parte della Nato. L'accusa arriva mentre in Europa cresce la preoccupazione per gli attacchi ibridi attribuiti a Mosca contro gli Stati che sostengono l'Ucraina. Dai testi disponibili non risultano la data precisa degli episodi, il punto esatto in cui sarebbero avvenuti né le conseguenze per le navi e per gli equipaggi. Non è riportata nemmeno una risposta da parte di Mosca. Lo riferisce BBC News.",
-   "more": [
-    "La Romania aderisce alla Nato dal 2004 e confina con l'Ucraina, oltre ad affacciarsi sul Mar Nero. Con «attacchi ibridi» si indicano azioni che non sono una guerra dichiarata, come sabotaggi, attacchi informatici o disinformazione, spesso difficili da attribuire con certezza a uno Stato."
-   ],
-   "fonti": [
-    {
-     "n": "BBC News",
-     "p": "UK",
-     "c": "Londra",
-     "u": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
-     "angolo": "",
-     "atlas": "United Kingdom",
-     "t": "2026-12-19T15:05+00:00"
-    }
-   ],
-   "data": "19 dic",
-   "ora": "17:03",
-   "uscita": "17"
-  },
-  {
    "id": "ze7156458",
    "sez": "mondo",
    "titolo": "Sydney ospiterà nel 2027 l'Earthshot Prize del principe William",
@@ -175,75 +151,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
      "angolo": "",
      "atlas": "Germany",
      "t": "2026-12-19T15:37+00:00"
-    }
-   ],
-   "data": "19 dic",
-   "ora": "17:03",
-   "uscita": "17"
-  },
-  {
-   "id": "z561b9148",
-   "sez": "prima",
-   "titolo": "La Francia si prepara a nuove proteste sul costo della vita prima di Natale",
-   "orig": "France braces for fresh cost-of-living protests before Christmas",
-   "lead": "La Francia si prepara a una nuova giornata di proteste contro il costo della vita e le misure di austerità, nell'ultimo fine settimana di acquisti prima di Natale. Il governo ha schierato circa 70.000 tra poliziotti e gendarmi e ha vietato le manifestazioni in diverse città. Sindacati e studenti dovrebbero scendere in piazza. Da Parigi a Marsiglia i negozianti hanno protetto le vetrine con pannelli, temendo nuovi disordini dopo i saccheggi di ottobre e un calo dei visitatori stranieri.",
-   "more": [
-    "In Francia il ministero dell'Interno coordina l'ordine pubblico e i prefetti possono vietare i cortei se temono rischi per la sicurezza. L'ultimo weekend prima di Natale è tra i più importanti per il commercio, perciò i negozianti sono particolarmente esposti agli effetti di eventuali disordini."
-   ],
-   "fonti": [
-    {
-     "n": "Deutsche Welle",
-     "p": "DE",
-     "c": "Bonn",
-     "u": "https://www.dw.com/en/france-braces-for-fresh-cost-of-living-protests-before-christmas/a-80266005",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-19T12:16+00:00"
-    },
-    {
-     "n": "Al Jazeera",
-     "p": "QA",
-     "c": "Doha",
-     "u": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests",
-     "angolo": "",
-     "atlas": "Qatar",
-     "t": "2026-12-19T13:26+00:00"
-    },
-    {
-     "n": "RTÉ News",
-     "p": "XX",
-     "c": "Dublino",
-     "u": "https://www.rte.ie/news/world/2026/1219/1603476-france-protests/",
-     "angolo": "",
-     "atlas": "Ireland",
-     "t": "2026-12-19T09:06+00:00"
-    },
-    {
-     "n": "The Globe and Mail",
-     "p": "XX",
-     "c": "Toronto",
-     "u": "https://www.theglobeandmail.com/world/article-france-imposes-restrictions-police-more-protests/",
-     "angolo": "",
-     "atlas": "Canada",
-     "t": "2026-12-19T13:15+00:00"
-    },
-    {
-     "n": "Egypt Independent",
-     "p": "XX",
-     "c": "Il Cairo",
-     "u": "https://www.egyptindependent.com/retailers-fear-shopping-disruption-as-france-braces-for-pre-christmas-protests/",
-     "angolo": "",
-     "atlas": "Egypt",
-     "t": "2026-12-19T13:31+00:00"
-    },
-    {
-     "n": "IPN (inglese)",
-     "p": "XX",
-     "c": "Chisinau",
-     "u": "https://ipn.md/en/around-70000-police-officers-and-gendarmes-deployed-in-france-amid-protests/",
-     "angolo": "",
-     "atlas": "Moldova",
-     "t": "2026-12-19T09:44+00:00"
     }
    ],
    "data": "19 dic",
@@ -785,7 +692,7 @@ window.EDIZIONI["2026-12-19-sera"] = {
   },
   {
    "id": "z86471be9",
-   "sez": "economia",
+   "sez": "viaggi",
    "titolo": "Brasile, spesa record dei turisti stranieri nel 2026",
    "orig": "Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026",
    "lead": "I turisti internazionali hanno speso in Brasile 55,5 miliardi di real, circa 10,1 miliardi di dollari, tra gennaio e novembre del 2026. Il dato è stato diffuso sabato 19 dicembre dal Ministero del Turismo ed è il più alto mai registrato per questo periodo. Rispetto ai 51,7 miliardi di real (9,4 miliardi di dollari) dello stesso intervallo del 2025 la crescita è del 7,88%. Lo riferisce Agência Brasil.",
@@ -2332,37 +2239,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
    "uscita": "17"
   },
   {
-   "id": "zeea8eeb6",
-   "sez": "mondo",
-   "titolo": "Francia, oltre 500 manifestazioni contenute dalla polizia: proteste disperse",
-   "orig": "La jornada de \"insurrección\" en Francia deriva en manifestaciones dispersas y contenidas por la vigilancia policial: \"La consigna era dividirnos y lo han conseguido\"",
-   "lead": "In Francia oltre 500 manifestazioni hanno scosso il Paese in una giornata definita ad «alto rischio», con 70.000 agenti schierati per prevenire proteste violente. Le proteste sono rimaste disperse e contenute dalla vigilanza della polizia: «La consegna era dividerci e ci sono riusciti».",
-   "more": [],
-   "fonti": [
-    {
-     "n": "El Mundo",
-     "p": "XX",
-     "c": "Madrid",
-     "u": "https://www.elmundo.es/internacional/2026/12/19/6b26859621efa01e6d8b456e.html",
-     "angolo": "",
-     "atlas": "Spain",
-     "t": "2026-12-19T14:41+01:00"
-    },
-    {
-     "n": "El Tiempo",
-     "p": "XX",
-     "c": "Bogotá",
-     "u": "https://www.eltiempo.com/mundo/europa/protestas-en-francia-despliegan-mas-de-70-000-policias-ante-un-nuevo-llamado-a-manifestaciones-en-vispera-de-navidad-3610622",
-     "angolo": "",
-     "atlas": "Colombia",
-     "t": "2026-12-19T10:27-05:00"
-    }
-   ],
-   "data": "19 dic",
-   "ora": "17:03",
-   "uscita": "17"
-  },
-  {
    "id": "zf93e7448",
    "sez": "mondo",
    "titolo": "Portogallo, la PJ ha sequestrato oltre 100 milioni di euro quest'anno",
@@ -3106,6 +2982,15 @@ window.EDIZIONI["2026-12-19-sera"] = {
      "angolo": "",
      "atlas": "",
      "t": "2026-12-19T09:51+01:00"
+    },
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-19T15:05+00:00"
     }
    ],
    "data": "19 dic",
@@ -5217,14 +5102,12 @@ window.EDIZIONI["2026-12-19-sera"] = {
   "zc73283ed": "Libération dà spazio alle voci dei produttori, insistendo sulla fragilità economica del settore.",
   "z4b1c6ce9": "La NZZ si concentra sulla cancellazione per il maltempo, con un taglio di cronaca sportiva essenziale.",
   "z59bd8cc7": "El Tiempo mette in primo piano la repressione e il dato diffuso da Prisoners Defenders.",
-  "z6e97b599": "La BBC inquadra l'accusa romena nel timore europeo per gli attacchi ibridi russi contro i Paesi che appoggiano Kiev.",
   "ze7156458": "La BBC riporta le parole del principe, che definisce la regione in prima linea rispetto alle sfide del pianeta.",
   "z97b9a66c": "Il Guardian presenta lo studio come un'alternativa alla riabilitazione residenziale e riporta anche testimonianze di successo.",
   "zf807bc72": "Al Jazeera formula il tema come domanda e riporta le accuse di aiuti israeliani ai gruppi che combattono Hamas.",
   "zee69fc24": "Repubblica presenta le dimissioni come un passo verso la sfida politica a Zelensky.",
   "zdc335488": "Repubblica sottolinea che i murales non attribuibili all'artista sono oltre mille.",
   "z08d1bea3": "Deutsche Welle riporta le dichiarazioni delle autorità lituane e quella di Ryanair, secondo cui l'aereo non ha subito danni.",
-  "z561b9148": "Le testate sottolineano il dispiegamento di forze dell'ordine e i timori dei commercianti per l'ultimo weekend prima di Natale.",
   "z9c4b5d9d": "Le testate riportano il braccio di ferro tra l'allenatore, che vuole trattenere il giocatore, e Endrick, che chiede più minuti in campo.",
   "z18bebd50": "Le testate indicano nel cartellino rosso a Kelleher e nella doppietta di Barnes gli elementi decisivi della partita.",
   "z335467ca": "Premium Times elenca i mezzi danneggiati, dalle auto ai risciò, fino all'autocisterna e al serbatoio di gas.",
@@ -5290,7 +5173,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
   "zb9e8b150": "La testata presenta il risultato come motivo di orgoglio per il Belize e riporta le congratulazioni della polizia.",
   "zb3297ac3": "La testata boliviana denuncia le violenze subite dai cronisti e chiede responsabilità all'intera catena di comando.",
   "z0bc84014": "La testata boliviana riepiloga le allerte ufficiali per il rischio di piene nel Paese.",
-  "zeea8eeb6": "La testata spagnola sottolinea la frammentazione delle proteste sotto il controllo della polizia.",
   "zf93e7448": "Público punta sul recupero dei proventi illeciti come strumento di contrasto alla criminalità."
  },
  "contesti": {
@@ -5300,7 +5182,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
   "zf8395483": "La Banca d'Inghilterra aveva avviato un ciclo di riduzioni dei tassi, portandoli al 4% nell'agosto 2025. Da allora il dibattito interno si è concentrato sull'equilibrio tra il rallentamento dell'economia e l'inflazione ancora alta. Nell'ultima riunione il comitato ha lasciato il costo del denaro invariato con un voto molto equilibrato, mentre molti analisti si attendevano un rialzo.",
   "z5ee29106": "Come ogni anno, le festività di fine anno comportano un aumento degli spostamenti sulle strade italiane. Nei giorni scorsi la Polizia di Stato ha diffuso le proprie previsioni sull'esodo natalizio, riprese da Rai News e ANSA. Le indicazioni segnalano maggiori criticità in due date, il 31 dicembre e il 6 gennaio, senza specificare tratti stradali o fasce orarie.",
   "zcfb1d23c": "David Lisnard è sindaco di Cannes dal 2014 e guida il movimento Nouvelle Énergie. In vista delle presidenziali francesi del 2027 ha rafforzato la propria posizione a destra con proposte di taglio della spesa pubblica e di maggiore rigore sull'immigrazione. Il suo profilo liberista, descritto da Le Monde, ha acceso lo scontro con François Bayrou, che lo accusa di aprire a un'intesa con l'estrema destra.",
-  "z561b9148": "Le fonti ricordano gli scontri e i saccheggi sparsi di ottobre, in particolare quelli del 17 ottobre, che hanno portato il ministero dell'Interno a vietare le manifestazioni in alcune città chiave. Da allora, secondo i resoconti, il commercio ha subito un calo di visitatori stranieri e i negozianti temono nuovi disordini.",
   "zee69fc24": "Valerii Zaluzhnyi, capo delle forze armate ucraine nei primi due anni dell'invasione russa, fu rimosso da Zelensky nel febbraio 2024 e nominato poco dopo ambasciatore nel Regno Unito. Ora, secondo la Repubblica, ha lasciato l'incarico a Londra senza prima parlarne con il presidente, che avrebbe saputo della decisione dai giornali. Il rientro a Kiev viene collegato a una possibile candidatura: nei sondaggi sarebbe davanti a Zelensky.",
   "zfb7e30df": "Il Comitato nazionale per la bioetica, organismo consultivo che affianca il governo sui temi etici legati alla scienza e alla medicina, è stato rinnovato con un decreto del presidente del Consiglio. Vescovi resta alla presidenza, mentre tra i nuovi componenti figura la scrittrice Susanna Tamaro. Secondo le fonti, nella scelta si è guardato in particolare ai disagi degli adolescenti e all'intelligenza artificiale. Mancano l'elenco completo e la durata del mandato.",
   "zd93372dd": "L'articolo 78 della legge di bilancio italiana, che riguarda il settore idroelettrico, è contestato da aziende ed enti locali. Ora la direzione concorrenza della Commissione europea ha inviato una lettera al governo per chiedere chiarimenti sull'impatto della norma sul mercato. Secondo la Repubblica si tratta di un passaggio formale. Non sono noti i contenuti precisi della norma né l'eventuale risposta dell'esecutivo.",
@@ -5382,16 +5263,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
    [
     "Nei giorni scorsi",
     "Bayrou lo accusa di «aprire la porta a un'intesa con l'estrema destra»; Lisnard risponde con durezza"
-   ]
-  ],
-  "z561b9148": [
-   [
-    "17 ottobre",
-    "Scontri e saccheggi in diverse città francesi"
-   ],
-   [
-    "19 dicembre",
-    "Nuove proteste nazionali con circa 70.000 agenti schierati e divieti in varie città"
    ]
   ],
   "zee69fc24": [
@@ -5586,46 +5457,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
     }
    ],
    "divergono": "Le cifre di base coincidono (42 morti, 34 corpi recuperati), ma The Hindu riporta sei arresti contro i «almeno tre» di RTÉ News, Dawn e Gulf News, e indica 8 corpi ancora da recuperare e circa 20 lavoratori temuti intrappolati. The Hindu cita bollettini ufficiali, PTI e ANI, mentre le altre tre si basano su AFP. The Hindu aggiunge il ventilatore ricostruito, le trivellazioni, il comitato d'inchiesta e la visita del primo ministro del Bengala; RTÉ News, Dawn e Gulf News danno più spazio alle testimonianze dei familiari e alle accuse dei sopravvissuti. Dawn e Gulf News datano al venerdì la sospensione per guasto, RTÉ News scrive «ieri»."
-  },
-  "z561b9148": {
-   "voci": [
-    {
-     "n": "Deutsche Welle",
-     "c": "Bonn",
-     "p": "DE",
-     "t": "Mette al centro il dispiegamento di 70.000 agenti e il timore di violenze nell'ultimo weekend di shopping prima di Natale. Cita il ministro Nuñez, che definisce «insurrezionale» il tono di alcuni appelli, e ricorda i disordini del 17 ottobre, le inchieste interne sulla polizia e il calo dei turisti.",
-     "b": "a"
-    },
-    {
-     "n": "Al Jazeera",
-     "c": "Doha",
-     "p": "QA",
-     "t": "Racconta in modo breve e informativo il dispiegamento nazionale di polizia, deciso per evitare il ripetersi del 17 ottobre. Riporta il divieto di corteo a Parigi, la proposta di un presidio statico e la revoca della marcia da parte della CGT; ricorda che Macron ha ammesso carenze di preparazione.",
-     "b": "a"
-    },
-    {
-     "n": "RTÉ News",
-     "c": "Dublino",
-     "p": "XX",
-     "t": "Riferisce di 70.000 agenti, divieti nei centri cittadini e controlli nelle stazioni, con le parole di Nuñez («inflessibili»). Aggiunge la voce di un dirigente della grande distribuzione che parla di sicurezza privata, quasi 2.500 negozi danneggiati il 17 ottobre e le accuse di violenza alla polizia.",
-     "b": "a"
-    },
-    {
-     "n": "The Globe and Mail",
-     "c": "Toronto",
-     "p": "XX",
-     "t": "Racconta lo svolgimento della giornata: folle disperse con lacrimogeni in varie città, multe, circa 3.600 manifestanti secondo il ministero dell'Interno, 600 a Parigi. Dà spazio a un'attivista, a una studentessa, alla CGT e al sindacato UNEF, oltre a Nuñez che parla di gruppi di «estrema sinistra radicalizzati».",
-     "b": "a"
-    },
-    {
-     "n": "Egypt Independent",
-     "c": "Il Cairo",
-     "p": "XX",
-     "t": "Mette in primo piano i timori dei commercianti e la vigilia delle proteste, con le dichiarazioni del ministro del Commercio Papin. Riporta i circa 1.500 appuntamenti annunciati dai Gilet gialli, le concessioni del governo, l'approvazione del bilancio 2027 e i mezzi di polizia previsti, citati da Nuñez.",
-     "b": "a"
-    }
-   ],
-   "divergono": "Le testate differiscono soprattutto per momento e angolatura. Egypt Independent, Deutsche Welle e RTÉ News raccontano la vigilia, mentre The Globe and Mail riferisce l'accaduto di sabato, con lacrimogeni, multe e 3.600 partecipanti. Solo RTÉ News riporta i quasi 2.500 negozi danneggiati e la sicurezza privata dei supermercati; solo Egypt Independent cita il bilancio approvato e l'appello dei Gilet gialli. Deutsche Welle parla di calo dei turisti, The Globe and Mail dell'UNEF e delle concessioni sugli studenti. Sul 17 ottobre, Deutsche Welle e RTÉ News ricordano le critiche alla polizia."
   },
   "z52d300a5": {
    "voci": [
@@ -6265,13 +6096,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
    ],
    "pt": []
   },
-  "z6e97b599": {
-   "n": "Romania",
-   "p": [
-    "Romania"
-   ],
-   "pt": []
-  },
   "ze7156458": {
    "n": "Sydney",
    "p": [
@@ -6312,13 +6136,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
    "n": "Kaunas",
    "p": [
     "Lithuania"
-   ],
-   "pt": []
-  },
-  "z561b9148": {
-   "n": "Francia",
-   "p": [
-    "France"
    ],
    "pt": []
   },
@@ -6769,13 +6586,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
    ],
    "pt": []
   },
-  "zeea8eeb6": {
-   "n": "Francia",
-   "p": [
-    "France"
-   ],
-   "pt": []
-  },
   "zf93e7448": {
    "n": "Portogallo",
    "p": [
@@ -6867,14 +6677,12 @@ window.EDIZIONI["2026-12-19-sera"] = {
   "zc73283ed": 1,
   "z4b1c6ce9": 1,
   "z59bd8cc7": 1,
-  "z6e97b599": 2,
   "ze7156458": 1,
   "z97b9a66c": 1,
   "zf807bc72": 2,
   "zee69fc24": 2,
   "zdc335488": 1,
   "z08d1bea3": 1,
-  "z561b9148": 2,
   "z9c4b5d9d": 1,
   "z18bebd50": 1,
   "z335467ca": 1,
@@ -6940,7 +6748,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
   "zb9e8b150": 1,
   "zb3297ac3": 1,
   "z0bc84014": 1,
-  "zeea8eeb6": 1,
   "zf93e7448": 1
  },
  "video": {},
