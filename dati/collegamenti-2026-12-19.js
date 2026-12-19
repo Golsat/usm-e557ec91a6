@@ -1,0 +1,1 @@
+window.COLLEGAMENTI = Object.assign(window.COLLEGAMENTI||{}, {"z1313fad6":[["2026-12-13-sera","zf4df6dea","13 dic","MLS Cup: Vancouver ospiterà i New England Revolution nella finale per il titolo"]]});
