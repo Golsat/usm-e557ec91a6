@@ -653,57 +653,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
    "uscita": "13"
   },
   {
-   "id": "ze278701e",
-   "sez": "dibattito",
-   "titolo": "Francia, mobilitazione del 19 dicembre contro il caro vita: che cosa chiedono e come rispondono le autorità",
-   "orig": "Mobilisation du 19 décembre : la CGT n’appelle pas à rejoindre le cortège parisien",
-   "lead": "Oggi, 19 dicembre, primo sabato delle vacanze di Natale, in Francia sono annunciate quasi 1.500 iniziative di mobilitazione. Chiamano a manifestare i «gilet gialli», organizzazioni di giovani e studenti, Solidaires e la CGT Parigi, soprattutto contro il caro vita. Le autorità hanno classificato la giornata «ad alto rischio», mobilitato 70.000 tra poliziotti e gendarmi e, secondo Libération e Le Figaro, vietato le manifestazioni nei centri città, citando il timore di ripetere quanto accaduto il 17 ottobre. La CGT non invita a raggiungere il corteo di Parigi tra République e Nation: teme un «effetto nasse», con manifestanti ammessi nel perimetro ma più difficilmente in uscita.",
-   "more": [
-    "I gilet gialli sono un movimento nato in Francia nel 2018 per protestare contro il rincaro dei carburanti e il costo della vita. In Francia le manifestazioni vanno dichiarate alla prefettura, che può vietarle o limitarle per ragioni di ordine pubblico. La CGT è uno dei maggiori sindacati francesi e ha spesso partecipato alle mobilitazioni sociali."
-   ],
-   "fonti": [
-    {
-     "n": "France 24",
-     "p": "XX",
-     "c": "Parigi",
-     "u": "https://www.france24.com/fr/vid%C3%A9o/20261219-mobilisation-du-19-d%C3%A9cembre-la-cgt-n-appelle-pas-%C3%A0-rejoindre-le-cort%C3%A8ge-parisien",
-     "angolo": "",
-     "atlas": "France",
-     "t": "2026-12-19T11:18+00:00"
-    },
-    {
-     "n": "Le Monde",
-     "p": "XX",
-     "c": "Parigi",
-     "u": "https://www.lemonde.fr/politique/live/2026/12/19/en-direct-mobilisations-du-19-decembre-suivez-cette-journee-de-manifestations-classee-a-haut-risque-par-les-autorites-70-000-policiers-et-gendarmes-mobilises-dans-tout-le-pays_6823412_823448.html",
-     "angolo": "",
-     "atlas": "France",
-     "t": "2026-12-19T12:12+01:00"
-    },
-    {
-     "n": "Le Figaro",
-     "p": "XX",
-     "c": "Parigi",
-     "u": "https://www.lefigaro.fr/actualite-france/en-direct-manifestations-du-19-decembre-70-000-policiers-et-gendarmes-mobilises-les-centres-villes-interdits-aux-manifestants-pour-eviter-un-nouveau-17-octobre-20261219",
-     "angolo": "",
-     "atlas": "France",
-     "t": "2026-12-19T12:28+01:00"
-    },
-    {
-     "n": "Libération",
-     "p": "XX",
-     "c": "Parigi",
-     "u": "https://www.liberation.fr/societe/en-direct-mobilisation-du-19-decembre-20261219_NWJFK6IINVB7LD3TFDPAMNGRRM/",
-     "angolo": "",
-     "atlas": "France",
-     "t": "2026-12-19T11:21+00:00"
-    }
-   ],
-   "data": "19 dic",
-   "ora": "12:35",
-   "uscita": "13"
-  },
-  {
    "id": "z7c8b33b8",
    "sez": "mondo",
    "titolo": "Droni colpiscono tre navi al largo della costa romena nel Mar Nero",
@@ -2380,39 +2329,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
    "uscita": "13"
   },
   {
-   "id": "z1ce618f3",
-   "sez": "dibattito",
-   "titolo": "Francia, 70mila agenti schierati per le proteste contro il caro vita e l'austerità",
-   "orig": "Around 70,000 police officers and gendarmes deployed in France amid protests",
-   "lead": "Circa 70mila agenti di polizia e gendarmi sono stati schierati sabato in Francia per le proteste contro il rincaro del costo della vita e le misure di austerità. Secondo le fonti, le autorità hanno vietato le manifestazioni in alcune zone, tra cui parti di Parigi e Marsiglia, e i tribunali hanno confermato le restrizioni su un corteo nel centro; l'obiettivo è evitare nuove violenze e saccheggi. A Parigi alcuni negozi hanno protetto le vetrine con pannelli. Le proteste arrivano dopo l'approvazione del bilancio.",
-   "more": [
-    "Con austerità si intende un insieme di misure, come tagli alla spesa pubblica o aumenti delle tasse, volte a ridurre il deficit dello Stato. Chi protesta contesta in genere l'impatto di queste scelte sul potere d'acquisto. Il governo francese ha fatto approvare il bilancio venerdì, dopo aver superato diverse mozioni di sfiducia."
-   ],
-   "fonti": [
-    {
-     "n": "IPN (inglese)",
-     "p": "XX",
-     "c": "Chisinau",
-     "u": "https://ipn.md/en/around-70000-police-officers-and-gendarmes-deployed-in-france-amid-protests/",
-     "angolo": "",
-     "atlas": "Moldova",
-     "t": "2026-12-19T09:44+00:00"
-    },
-    {
-     "n": "Times of India",
-     "p": "XX",
-     "c": "Mumbai",
-     "u": "https://timesofindia.indiatimes.com/world/europe/watch-shops-boarded-up-in-paris-as-france-prepares-for-fresh-protests-possible-looting-70000-police-deployed/articleshow/136874525.cms",
-     "angolo": "",
-     "atlas": "India",
-     "t": "2026-12-19T16:29+05:30"
-    }
-   ],
-   "data": "19 dic",
-   "ora": "12:35",
-   "uscita": "13"
-  },
-  {
    "id": "z5621cc75",
    "sez": "economia",
    "titolo": "Papua Nuova Guinea, accordo finale sul progetto Papua LNG",
@@ -2788,7 +2704,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
   "zad98e21f": "Designboom evidenzia che i marchi spagnoli trattano i materiali come elementi attivi del progetto, legati a sostenibilità e produzione.",
   "z60b4709e": "Radio Okapi evidenzia la cifra settimanale della spesa e lo scopo dichiarato: sostenere il potere d'acquisto delle famiglie.",
   "zd8f6ee50": "Le testate ricordano le candidature precedenti andate a vuoto e che il premio sarà ritirato dalla vedova Laurie Anderson.",
-  "ze278701e": "Le testate riportano due posizioni: gli organizzatori chiedono misure contro il caro vita, le autorità limitano i cortei citando i rischi per l'ordine pubblico.",
   "z7c8b33b8": "Le testate riportano la condanna di Bucarest e il capitano disperso, e collegano l'episodio alla guerra in Ucraina secondo il ministero romeno.",
   "z46a46f81": "Le testate sottolineano il ruolo di Horikoshi come Chief Executive Producer e il ritorno della serie al cinema con il quinto film.",
   "z5ee29106": "Rai News e ANSA evidenziano le due date indicate dalla Polizia come più critiche: il 31 dicembre e il 6 gennaio.",
@@ -2844,7 +2759,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
   "z0c4a7545": "RTÉ News riporta la valutazione dell'inviato per l'Europa: presidenza in gran parte riuscita pur in un contesto geopolitico teso.",
   "z3aa1e521": "FBC News presenta la riorganizzazione come un passo per migliorare il sostegno agli atleti in vista dei Giochi del Pacifico.",
   "ze2263072": "Le testate sottolineano il carattere temporaneo del limite e il legame con il rischio di attacchi informatici.",
-  "z1ce618f3": "Le testate mettono in evidenza il grande dispiegamento di forze, i divieti di manifestare e i timori di nuovi disordini.",
   "z5621cc75": "RNZ Pacific riporta l'entusiasmo del premier, che considera l'intesa un passaggio trasformativo per l'economia nazionale.",
   "z347c55fd": "Premium Times riporta la promessa del governatore e la richiesta di riscatto di 1,24 miliardi di naira.",
   "z3ab753cf": "Asia-Plus elenca i progetti discussi dai funzionari tagichi con le società cinesi, dalle rinnovabili al gas.",
@@ -3166,13 +3080,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
    "n": "New York",
    "p": [
     "United States of America"
-   ],
-   "pt": []
-  },
-  "ze278701e": {
-   "n": "Parigi",
-   "p": [
-    "France"
    ],
    "pt": []
   },
@@ -3558,13 +3465,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
    ],
    "pt": []
   },
-  "z1ce618f3": {
-   "n": "Francia",
-   "p": [
-    "France"
-   ],
-   "pt": []
-  },
   "z5621cc75": {
    "n": "Papua Nuova Guinea",
    "p": [
@@ -3661,7 +3561,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
   "zad98e21f": 1,
   "z60b4709e": 1,
   "zd8f6ee50": 1,
-  "ze278701e": 2,
   "z7c8b33b8": 2,
   "z46a46f81": 1,
   "z5ee29106": 2,
@@ -3717,7 +3616,6 @@ window.EDIZIONI["2026-12-19-sera"] = {
   "z0c4a7545": 1,
   "z3aa1e521": 1,
   "ze2263072": 1,
-  "z1ce618f3": 2,
   "z5621cc75": 1,
   "z347c55fd": 1,
   "z3ab753cf": 1,
