@@ -435,7 +435,7 @@ window.EDIZIONI["2026-12-20-sera"] = {
   },
   {
    "id": "z8ec7fbc6",
-   "sez": "cultura",
+   "sez": "musica",
    "titolo": "A Lagos si apre il festival UBA Locale con 2Baba, Davido atteso lunedì",
    "orig": "UBA Locale opens in Lagos to massive crowd as 2Baba headlines opening night",
    "lead": "A Lagos è iniziato il festival UBA Locale, con il cantante 2Baba protagonista della serata inaugurale davanti a una grande folla. Secondo Premium Times, oltre centomila persone si sono registrate per l'evento, che dura tre giorni. La serata conclusiva di lunedì sarà guidata da un'altra star della musica, Davido. La testata evidenzia dunque l'affluenza e il programma musicale della manifestazione. Le informazioni disponibili non precisano il luogo esatto del festival né l'elenco completo degli artisti. Lo riferisce Premium Times.",
@@ -781,7 +781,7 @@ window.EDIZIONI["2026-12-20-sera"] = {
   },
   {
    "id": "za3a339bb",
-   "sez": "organizzazioni",
+   "sez": "salute",
    "titolo": "Sudan, l'istituto nazionale del cancro riprende la radioterapia con l'aiuto dell'Aiea",
    "orig": "Sudan National Cancer Institute Restarts Radiotherapy Services with Support of IAEA Rays of Hope Initiative",
    "lead": "Il Sudan National Cancer Institute ha ripreso a offrire servizi di radioterapia grazie al sostegno dell'iniziativa Rays of Hope dell'Agenzia internazionale per l'energia atomica (Aiea). L'annuncio arriva dall'agenzia, che ha sede a Vienna, e riguarda l'istituto nazionale sudanese per la cura dei tumori. Il titolo non fornisce altri dettagli, per esempio sulla data esatta della ripartenza, sulle apparecchiature impiegate o sul numero di pazienti che potranno essere assistiti. Lo riferisce l'Agenzia internazionale per l'energia atomica (Aiea).",
@@ -866,59 +866,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
    "data": "20 dic",
    "ora": "12:35",
    "uscita": "13"
-  },
-  {
-   "id": "zd316e39d",
-   "sez": "prima",
-   "titolo": "Tel Aviv, manifestazione a sostegno di Netanyahu degenera in scontri con la polizia",
-   "orig": "En Israël, une manifestation pro-Netanyahu dégénère à Tel-Aviv",
-   "lead": "Sabato sera a Tel Aviv una manifestazione a sostegno di Benjamin Netanyahu, promossa dall'ex premier, è degenerata in scontri tra polizia e manifestanti. Le fonti francesi divergono sui numeri: France 24 e Libération parlano di 29 agenti feriti e oltre 20 fermi, Le Monde di 43 poliziotti feriti e 45 persone fermate, citando la polizia israeliana. Netanyahu ha promesso di «battersi», mentre il primo ministro Gadi Eisenkot ha invitato a proseguire il confronto politico «nel rispetto», dicendo che il governo non cederà alla violenza e chiedendo all'opposizione di essere «responsabile». Lo riferiscono France 24, Le Monde e Libération.",
-   "more": [
-    "Israele ha un sistema parlamentare in cui il governo dipende dalla fiducia della Knesset, e le manifestazioni di piazza sono una forma frequente di espressione politica. Secondo le fonti, l'attuale primo ministro è Gadi Eisenkot, mentre Netanyahu, già premier, guida ora le mobilitazioni dell'opposizione."
-   ],
-   "fonti": [
-    {
-     "n": "France 24",
-     "p": "XX",
-     "c": "Parigi",
-     "u": "https://www.france24.com/fr/vid%C3%A9o/20261220-en-isra%C3%ABl-une-manifestation-pro-netanyahu-d%C3%A9g%C3%A9n%C3%A8re-%C3%A0-tel-aviv",
-     "angolo": "",
-     "atlas": "France",
-     "t": "2026-12-20T10:50+00:00"
-    },
-    {
-     "n": "Le Monde",
-     "p": "XX",
-     "c": "Parigi",
-     "u": "https://www.lemonde.fr/international/article/2026/12/20/israel-gadi-eisenkot-appelle-l-opposition-a-se-montrer-responsable-apres-une-mobilisation-violente-contre-son-gouvernement-lancee-par-benyamin-netanyahou_6823728_3210.html",
-     "angolo": "",
-     "atlas": "France",
-     "t": "2026-12-20T10:34+01:00"
-    },
-    {
-     "n": "Libération",
-     "p": "XX",
-     "c": "Parigi",
-     "u": "https://www.liberation.fr/international/moyen-orient/scenes-de-chaos-en-israel-lors-dune-manifestation-pro-netanyahou-qui-degenere-20261220_MU2K7LO4NJBLJKFXCQH4V4G5KE/",
-     "angolo": "",
-     "atlas": "France",
-     "t": "2026-12-20T11:10+00:00"
-    },
-    {
-     "n": "Rai News",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.rainews.it/articoli/ultimora/governo-eisenkotno-allintifada-di-netanyahu-0a7286bc-e67a-45b3-a8c1-d1d86a6ef4f1.html",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-20T10:00+00:00"
-    }
-   ],
-   "data": "20 dic",
-   "ora": "12:35",
-   "uscita": "13",
-   "sez_prima": "mondo",
-   "riempimento": true
   },
   {
    "id": "z672e7cd2",
@@ -1503,7 +1450,7 @@ window.EDIZIONI["2026-12-20-sera"] = {
   },
   {
    "id": "z997a7bb9",
-   "sez": "economia",
+   "sez": "cucina",
    "titolo": "Regali di Natale, cibo e vino in cima alle preferenze degli italiani",
    "orig": "Nella corsa ai regali di Natale cibo e vino in cima alle preferenze degli italiani",
    "lead": "Nella corsa ai regali di Natale gli italiani indicano come prima scelta i prodotti enogastronomici della tradizione nazionale. È quanto emerge da un'indagine di cui dà conto Il Sole 24 Ore, che inquadra la tendenza come tipica dei periodi difficili, quando si tende ad andare all'essenziale e a privilegiare ciò che è legato alla tradizione italiana. Il testo disponibile non riporta altri dati dell'indagine, come il numero degli intervistati, le percentuali o chi l'abbia condotta. Lo riferisce Il Sole 24 Ore.",
@@ -2684,7 +2631,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "za3a339bb": "L'Aiea presenta la ripresa della radioterapia in Sudan come risultato dell'iniziativa Rays of Hope.",
   "ze1174ffb": "Le testate evidenziano che l'eventuale accordo sarebbe il più ricco di sempre nel cricket delle franchigie, ma si basa su indiscrezioni.",
   "z787ab904": "The Kathmandu Post mette in rilievo l'invito rivolto al Bangladesh per la conferenza dell'Unione interparlamentare in Nepal nel 2027.",
-  "zd316e39d": "Le testate francesi evidenziano l'intensità inusuale degli scontri e le posizioni opposte di Netanyahu e del premier Eisenkot.",
   "z672e7cd2": "Le testate della BBC raccontano la finale di sabato e il Glitterball assegnato dopo l'esibizione delle tre coppie rimaste.",
   "z0a720a4e": "OndaRock raccoglie in un unico articolo le liste dei migliori dischi del 2026 stilate dalle riviste internazionali.",
   "zd5b2df32": "BBC News riporta la motivazione del Kent Wildlife Trust: lasciare alla natura più spazio per riprendersi.",
@@ -2738,27 +2684,12 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "za5cd0283": "ANSA riprende la segnalazione del Messaggero e privilegia il taglio della verifica tecnica sull'opera."
  },
  "contesti": {
-  "zd316e39d": "Gadi Eisenkot è diventato primo ministro all'inizio di questo mese, mentre Benjamin Netanyahu, ex premier, ha promosso una manifestazione di sostegno a Tel Aviv. Sabato sera la piazza è degenerata in scontri con la polizia. I bilanci divergono: France 24 e Libération parlano di 29 agenti feriti e oltre 20 fermi, Le Monde di 43 feriti e 45 fermati. Eisenkot ha chiesto all'opposizione di essere responsabile.",
   "z5b41ec00": "Gadi Eisenkot è diventato primo ministro all'inizio di questo mese. Sabato sera migliaia di manifestanti antigovernativi hanno bloccato un'importante autostrada e acceso falò, nella più grande protesta da quando è in carica. Le autorità hanno intensificato gli avvertimenti contro la violenza rivolta ai cittadini arabi. Benjamin Netanyahu si è rivolto alla piazza in diretta streaming, invitando a tornare a manifestare sabato prossimo.",
   "zccce338b": "Giovedì sera un gommone si è schiantato sugli scogli di Lampedusa: nel naufragio ci sono dei dispersi. Le ricerche sono state sospese per il maltempo, mentre i superstiti restano nell'hotspot. Gli arrivi però proseguono: è sbarcato un gruppo di quarantotto migranti partiti da Zuwara, in Libia. Secondo JLProject, due aerei sorvolavano la zona e la rotta era monitorata da Frontex.",
   "z25b3cef7": "Le due giovani, Arianna Giorgio e Ornella Niro, di 24 e 25 anni, erano appena rientrate a Vallerotonda per le feste di Natale: una lavorava nella radiologia a Roma, l'altra nella moda a Parigi. Nella notte un costone di un terreno privato è crollato sull'auto parcheggiata in cui si trovavano. Le testate parlano di crollo di un muro o di frana, forse per il maltempo; è stata aperta un'inchiesta.",
   "z7d76fd2b": "Le informazioni disponibili sono limitate: Al Jazeera riferisce di una protesta di studenti in Belgio contro la brutalità della polizia e le tasse universitarie, ma non indica città, partecipanti, data, episodi specifici, importo delle rette né reazione delle autorità. Le rivendicazioni toccano due temi: il comportamento delle forze dell'ordine e il costo degli studi. Ulteriori dettagli attendono conferma."
  },
  "cronologie": {
-  "zd316e39d": [
-   [
-    "Inizio dicembre",
-    "Gadi Eisenkot diventa primo ministro"
-   ],
-   [
-    "Sabato sera",
-    "Manifestazione pro-Netanyahu a Tel Aviv, scontri con la polizia"
-   ],
-   [
-    "Dopo gli scontri",
-    "Netanyahu promette di «battersi»; Eisenkot: il governo non cederà alla violenza"
-   ]
-  ],
   "z5b41ec00": [
    [
     "Inizio dicembre",
@@ -2813,39 +2744,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
   ]
  },
  "confronti": {
-  "zd316e39d": {
-   "voci": [
-    {
-     "n": "France 24",
-     "c": "Parigi",
-     "p": "XX",
-     "t": "Testo integrale non disponibile: giudizio parziale, basato su titolo e occhiello. Parla di scontri tra forze dell'ordine e «diverse centinaia» di facinorosi a Tel Aviv, con 29 agenti feriti e oltre 20 fermi. Cita la promessa di Netanyahu di «se…» (frase troncata). È la voce pubblica della Francia.",
-     "b": "t"
-    },
-    {
-     "n": "Le Monde",
-     "c": "Parigi",
-     "p": "XX",
-     "t": "Mette al centro l'appello del premier Eisenkot all'opposizione perché sia «responsabile». Riporta bilancio della polizia (45 fermati, 43 agenti feriti), dati del Magen David Adom (34 feriti), slogan anti-arabi e bandiere Kach viste da giornalisti AFP. Attribuisce a Netanyahu l'«incitamento» tramite il ministro Golan.",
-     "b": "a"
-    },
-    {
-     "n": "Libération",
-     "c": "Parigi",
-     "p": "XX",
-     "t": "Testo integrale non disponibile: giudizio parziale, basato su titolo e occhiello. Parla di «scene di caos» e scontri di intensità inusuale tra forze dell'ordine e facinorosi al raduno promosso da Netanyahu, con 29 agenti feriti e 20 persone fermate.",
-     "b": "t"
-    },
-    {
-     "n": "Rai News",
-     "c": "Roma",
-     "p": "IT",
-     "t": "Testo integrale non disponibile: giudizio parziale, basato su titolo e occhiello. Riferisce il «no» del governo Eisenkot a quella che definisce «intifada» di Netanyahu, con appello alle opposizioni a essere responsabili. È la voce pubblica dell'Italia.",
-     "b": "t"
-    }
-   ],
-   "divergono": "I bilanci differiscono: France 24 e Libération (occhiello) parlano di 29 agenti feriti e circa 20 fermi, Le Monde di 43 agenti feriti e 45 fermati, citando la polizia di domenica mattina; potrebbero essere dati di momenti diversi, ma i testi non lo precisano. Rai News usa nel titolo il termine «intifada» attribuendolo al governo, mentre Le Monde parla di «mobilitazione violenta». Per tre testate il giudizio è parziale."
-  },
   "z5b41ec00": {
    "voci": [
     {
@@ -3102,13 +3000,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
    "p": [
     "Nepal",
     "Bangladesh"
-   ],
-   "pt": []
-  },
-  "zd316e39d": {
-   "n": "Tel Aviv",
-   "p": [
-    "Israel"
    ],
    "pt": []
   },
@@ -3498,7 +3389,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "za3a339bb": 1,
   "ze1174ffb": 1,
   "z787ab904": 1,
-  "zd316e39d": 2,
   "z672e7cd2": 1,
   "z0a720a4e": 1,
   "zd5b2df32": 1,
