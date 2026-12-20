@@ -3,6 +3,267 @@ window.EDIZIONI["2026-12-20-sera"] = {
  "tipo": "sera",
  "news": [
   {
+   "id": "z9bd91e03",
+   "sez": "mondo",
+   "titolo": "Beirut, in piazza i sostenitori di Hezbollah nel braccio di ferro con il governo",
+   "orig": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+   "lead": "A Beirut i sostenitori di Hezbollah sono scesi in piazza in un momento di forte contrapposizione con il governo libanese. Secondo l'agenzia AFP, che cita una fonte della sicurezza rimasta anonima, alla manifestazione hanno partecipato più di 150.000 persone. Il titolo della BBC parla di un «stand-off», cioè di una situazione di stallo tra il movimento e le autorità di Beirut. Dalla sintesi disponibile non emergono altri dettagli sulle richieste dei manifestanti o sulla risposta del governo. Lo riferisce BBC News.",
+   "more": [
+    "Hezbollah è un movimento politico e armato sciita del Libano, sostenuto dall'Iran, con propri rappresentanti in parlamento. Da anni il suo rapporto con lo Stato libanese è fonte di tensioni, anche perché il gruppo dispone di una forza armata propria, distinta dall'esercito regolare del Paese."
+   ],
+   "fonti": [
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-20T16:23+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "20:43",
+   "uscita": "sera"
+  },
+  {
+   "id": "z3a52ae0a",
+   "sez": "prima",
+   "titolo": "Petroliere nel mirino: capitano turco disperso al largo della Romania, attacchi anche nel Golfo",
+   "orig": "Turkish tanker captain missing after drone strike off Romania",
+   "lead": "Il capitano turco di una petroliera è ancora disperso dopo che venerdì 18 dicembre un drone ha colpito la nave al largo della costa rumena del Mar Nero. Il presidente rumeno Nicușor Dan attribuisce alla Russia l'attacco, insieme a quelli contro altre due navi, e sabato ha detto che le traiettorie dei droni indicano un lancio dalla Crimea, come riferito da Reuters. Nelle stesse ore arrivano notizie di altre petroliere colpite nel Golfo: domenica due navi sono state raggiunte da un drone nei porti iracheni di Bassora, con sospensione temporanea del pompaggio di greggio, mentre i Pasdaran iraniani segnalano esplosioni e incendi su due petroliere nello Stretto di Hormuz.",
+   "more": [
+    "La Crimea è la penisola ucraina annessa dalla Russia nel 2014, e da lì Mosca controlla buona parte delle operazioni nel Mar Nero. Lo Stretto di Hormuz, tra Iran e Oman, è uno stretto passaggio marittimo attraverso cui transita una quota molto rilevante del petrolio mondiale."
+   ],
+   "fonti": [
+    {
+     "n": "Turkish Minute",
+     "p": "XX",
+     "c": "Istanbul",
+     "u": "https://www.turkishminute.com/2026/12/19/turkish-tanker-captain-missing-after-drone-strike-off-romania/",
+     "angolo": "",
+     "atlas": "Turkey",
+     "t": "2026-12-19T20:46+00:00"
+    },
+    {
+     "n": "TASS",
+     "p": "XX",
+     "c": "Mosca",
+     "u": "https://tass.com/world/2238529",
+     "angolo": "",
+     "atlas": "Russia",
+     "t": "2026-12-20T20:49+03:00"
+    },
+    {
+     "n": "Citizen Digital",
+     "p": "XX",
+     "c": "Nairobi",
+     "u": "https://citizen.digital/article/drone-hits-oil-tanker-off-iraq-authorities-n395925",
+     "angolo": "",
+     "atlas": "Kenya",
+     "t": "2026-12-20T17:38+00:00"
+    },
+    {
+     "n": "The Straits Times",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.straitstimes.com/world/middle-east/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports-say-sources",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-20T23:07+08:00"
+    },
+    {
+     "n": "Gulf News",
+     "p": "XX",
+     "c": "Dubai",
+     "u": "https://gulfnews.com/world/mena/irgc-harassment-persists-in-hormuz-shipping-remains-subdued-maritime-monitor-says-1.500790651",
+     "angolo": "",
+     "atlas": "United Arab Emirates",
+     "t": "2026-12-20T19:34+04:00"
+    },
+    {
+     "n": "Euronews",
+     "p": "XX",
+     "c": "Lione",
+     "u": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor",
+     "angolo": "",
+     "atlas": "",
+     "t": "2026-12-20T19:04+01:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "20:43",
+   "uscita": "sera"
+  },
+  {
+   "id": "z5fbdeceb",
+   "sez": "prima",
+   "titolo": "Tel Aviv, scontri alle proteste pro Netanyahu: 45 arresti e 43 agenti feriti",
+   "orig": "Tel Aviv, scontri per Netanyahu: 45 arresti",
+   "lead": "A Tel Aviv le proteste dei sostenitori dell'ex premier Benjamin Netanyahu sono degenerate in disordini: 45 persone sono state arrestate e 43 agenti sono rimasti feriti. L'autostrada Ayalon, chiusa durante le manifestazioni, è stata riaperta al traffico sei ore dopo. Secondo il quotidiano svizzero NZZ, gli israeliani di destra vogliono far cadere il nuovo governo guidato da Gadi Eisenkot. Eisenkot ha dichiarato che non si cederà alle violenze. Golan, citato dall'ANSA, ha detto che non sarà permessa «l'intifada di Netanyahu». Le sintesi disponibili non indicano richieste più precise dei manifestanti.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Rai News",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.rainews.it/articoli/ultimora/tel-aviv-scontri-per-netanyahu-45-arresti-6edf85fd-cb28-421e-a450-2a8a31ab4f89.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-20T06:20+00:00"
+    },
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/disordini-a-tel-aviv-45-arresti-e-43-agenti-feriti.-eisenkot-non-cederemo-alle_f37d0afe-f610-45a6-b45e-8b20b89fa2c7.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-20T13:19+01:00"
+    },
+    {
+     "n": "NZZ",
+     "p": "XX",
+     "c": "Zurigo",
+     "u": "https://www.nzz.ch/fotografie/in-tel-aviv-arten-die-proteste-der-netanyahu-anhaenger-aus-ld.10098081",
+     "angolo": "",
+     "atlas": "Switzerland",
+     "t": "2026-12-20T17:26+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "20:43",
+   "uscita": "sera",
+   "sez_prima": "mondo",
+   "riempimento": true
+  },
+  {
+   "id": "z01822542",
+   "sez": "mondo",
+   "titolo": "Esplosione mortale in Serbia: l'intelligence Usa indica la Russia",
+   "orig": "US intelligence points to Russia in deadly Serbian blast",
+   "lead": "La notizia è stata data dal New York Times e ripresa dal Financial Times e da altri media. Belgrado, secondo il Financial Times, è riluttante ad attribuire la responsabilità a Mosca, tradizionale alleata, mentre il Paese si avvicina alle elezioni presidenziali del 27 dicembre. Le sintesi non riportano ulteriori prove né reazioni ufficiali russe.",
+   "more": [
+    "Il servizio segreto militare russo è noto con la sigla GRU. La Serbia è un Paese dei Balcani con legami storici, politici ed energetici con la Russia, pur essendo candidata a entrare nell'Unione europea. Per questo ogni accusa a Mosca ha un peso politico particolare a Belgrado."
+   ],
+   "fonti": [
+    {
+     "n": "Financial Times",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-20T18:28+00:00"
+    },
+    {
+     "n": "Breaking Belize News",
+     "p": "XX",
+     "c": "Belmopan",
+     "u": "https://www.breakingbelizenews.com/2026/12/20/international-news-us-intelligence-believes-russian-spies-were-behind-deadly-serbian-factory-blast-report-says/",
+     "angolo": "",
+     "atlas": "Belize",
+     "t": "2026-12-20T17:40+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "20:43",
+   "uscita": "sera"
+  },
+  {
+   "id": "z3d8f396a",
+   "sez": "mondo",
+   "titolo": "Lagos, Sanwo-Olu nomina Ayoola nuovo segretario del governo statale",
+   "orig": "Sanwo-Olu appoints Ayoola new Lagos SSG",
+   "lead": "Il governatore dello Stato di Lagos, in Nigeria, Babajide Sanwo-Olu ha nominato Oyeyemi Ayoola nuovo segretario del governo statale, l'incarico noto con la sigla SSG. Prende il posto di Abimbola Salu-Hundeyin, che si è dimessa il 5 dicembre per candidarsi al seggio senatoriale di Lagos West con il partito All Progressives Congress (APC). Secondo The Punch, il governatore ha anche scelto un commissario e cinque consiglieri speciali. Premium Times Nigeria conferma la nomina di Ayoola e ricorda le dimissioni della predecessora.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Premium Times",
+     "p": "XX",
+     "c": "Abuja",
+     "u": "https://www.premiumtimesng.com/regional/ssouth-west/933788-sanwo-olu-appoints-ayoola-new-lagos-ssg.html",
+     "angolo": "",
+     "atlas": "Nigeria",
+     "t": "2026-12-20T17:59+00:00"
+    },
+    {
+     "n": "The Punch",
+     "p": "XX",
+     "c": "Lagos",
+     "u": "https://punchng.com/sanwo-olu-appoints-new-lagos-ssg-names-commissioner-five-aides/?utm_source=rss.punchng.com&utm_medium=web",
+     "angolo": "",
+     "atlas": "Nigeria",
+     "t": "2026-12-20T18:59+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "20:43",
+   "uscita": "sera"
+  },
+  {
+   "id": "z2476de81",
+   "sez": "sport",
+   "titolo": "Handball, l'Europeo senza medaglia per la Norvegia: bronzo all'Ungheria ai supplementari",
+   "orig": "Norge missar EM-medalj – efter nytt jättedrama",
+   "lead": "La Norvegia ha perso la finale per il bronzo dell'Europeo di pallamano contro l'Ungheria, 38-41 dopo i tempi supplementari, ed è rimasta senza medaglia. Secondo SVT, è stato un altro dramma ai supplementari per la squadra scandinava, e l'esperta della tv norvegese NRK Camilla Herrem si è detta «senza parole». Dagens Nyheter ricorda che per la terza volta in 32 anni di storia del torneo la Norvegia resta fuori dalle medaglie, e riferisce che dopo la sconfitta la federazione norvegese ha presentato un reclamo. Le sintesi non spiegano i motivi del reclamo.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "SVT Nyheter",
+     "p": "XX",
+     "c": "Stoccolma",
+     "u": "https://www.svt.se/sport/handboll/norge-missar-em-medalj-efter-nytt-jattedrama",
+     "angolo": "",
+     "atlas": "Sweden",
+     "t": "2026-12-20T17:15+01:00"
+    },
+    {
+     "n": "Dagens Nyheter",
+     "p": "XX",
+     "c": "Stoccolma",
+     "u": "https://www.dn.se/sport/norge-lamnar-in-protest-efter-missad-em-medalj/",
+     "angolo": "",
+     "atlas": "Sweden",
+     "t": "2026-12-20T19:12+01:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "20:43",
+   "uscita": "sera"
+  },
+  {
+   "id": "z43928170",
+   "sez": "mondo",
+   "titolo": "Bolivia, nessun giorno festivo aggiuntivo il 26 dicembre e il 2 gennaio",
+   "orig": "Trabajo no dispone feriados para el 26 de diciembre ni el 2 de enero",
+   "lead": "In Bolivia il Ministero del Lavoro ha stabilito che non saranno festivi né il 26 dicembre né il 2 gennaio. Le uniche festività nazionali saranno il 25 dicembre e il 1° gennaio. Per l'amministrazione pubblica è previsto un orario continuato dalle 8 alle 14 nei giorni che precedono le due ricorrenze, cioè giovedì 24 e giovedì 31 dicembre, come riportano Brújula Digital e Opinión. Quest'ultima aggiunge che l'indicazione riguarda il settore pubblico, mentre per quello privato l'applicazione dell'orario ridotto dipende da altre disposizioni, non specificate nella sintesi disponibile.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Brújula Digital",
+     "p": "XX",
+     "c": "La Paz",
+     "u": "https://brujuladigital.net/sociedad/trabajo-no-dispone-feriados-para-el-26-de-diciembre-ni-el-2-de-enero",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-20T12:50-04:00"
+    },
+    {
+     "n": "Opinión (Bolivia)",
+     "p": "XX",
+     "c": "La Paz",
+     "u": "https://www.opinion.com.bo/pais/trabajo-dispone-horario-continuo-24-31-diciembre-fiestas-fin-ano/202612201105521000761.html",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-20T11:05-04:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "20:43",
+   "uscita": "sera"
+  },
+  {
    "id": "zdaf25838",
    "sez": "italia",
    "titolo": "Maltempo in Italia, allerta arancione in Campania e scuole chiuse nel Casertano",
@@ -690,28 +951,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
    "uscita": "sera"
   },
   {
-   "id": "z12471d01",
-   "sez": "mondo",
-   "titolo": "Ponte sul fiume Yalu, traffico intenso in Cina e calma in Corea del Nord",
-   "orig": "New Yalu bridge is busy in China, quiet in North Korea",
-   "lead": "Le immagini satellitari scattate a fine novembre mostrano una netta disparità lungo il nuovo ponte sul fiume Yalu: il lato cinese è affollato di camion e container, mentre l'infrastruttura nordcoreana appare quasi deserta nonostante le sue dimensioni maggiori. Lo riferisce Daily NK.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "Daily NK",
-     "p": "XX",
-     "c": "Seul",
-     "u": "https://www.dailynk.com/english/new-yalu-river-bridge-customs-satellite-images/",
-     "angolo": "",
-     "atlas": "North Korea",
-     "t": "2026-12-20T17:11+00:00"
-    }
-   ],
-   "data": "20 dic",
-   "ora": "20:24",
-   "uscita": "sera"
-  },
-  {
    "id": "zc7b17414",
    "sez": "prima",
    "titolo": "Nuovi attacchi ucraini sul ponte di Kerch bloccano il traffico ferroviario in Crimea",
@@ -782,6 +1021,15 @@ window.EDIZIONI["2026-12-20-sera"] = {
      "angolo": "",
      "atlas": "Vatican",
      "t": "2026-12-20T18:01+01:00"
+    },
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/sito/notizie/politica/2026/12/20/mattarella-a-sorpresa-alla-messa-del-papa-_5fcec0f2-fe34-4e95-a1fa-7447b5f37657.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-20T16:54+01:00"
     }
    ],
    "data": "20 dic",
@@ -817,6 +1065,15 @@ window.EDIZIONI["2026-12-20-sera"] = {
      "angolo": "",
      "atlas": "Italy",
      "t": "2026-12-20T13:02+00:00"
+    },
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/sito/notizie/politica/2026/12/20/migranti-pronta-una-missione-dellitalia-in-ruanda_cc4f792a-b0ec-41b2-af8f-ad340b3159be.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-20T12:22+01:00"
     }
    ],
    "data": "20 dic",
@@ -856,9 +1113,7 @@ window.EDIZIONI["2026-12-20-sera"] = {
    ],
    "data": "20 dic",
    "ora": "20:16",
-   "uscita": "sera",
-   "sez_prima": "italia",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "z3bcf0f01",
@@ -902,30 +1157,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
      "angolo": "",
      "atlas": "Germany",
      "t": "2026-12-20T10:16+00:00"
-    }
-   ],
-   "data": "20 dic",
-   "ora": "20:16",
-   "uscita": "sera"
-  },
-  {
-   "id": "z1c771b25",
-   "sez": "mondo",
-   "titolo": "Il Papa accoglie con favore la liberazione di detenuti a Cuba e la tregua in Ucraina",
-   "orig": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-   "lead": "Al termine della tradizionale benedizione domenicale dell'Angelus a mezzogiorno, l'ultima prima delle solenni celebrazioni natalizie previste in Vaticano alla fine della settimana, Papa Leone ha espresso il proprio plauso per alcune recenti iniziative di distensione internazionale. Il pontefice ha manifestato apprezzamento in particolare per le misure natalizie che hanno portato alla liberazione di prigionieri a Cuba e alle proposte relative a un cessate il fuoco nel conflitto in corso in Ucraina. Lo riferisce NPR.",
-   "more": [
-    "La diplomazia pontificia svolge storicamente un ruolo di mediazione umanitaria nelle crisi internazionali, promuovendo scambi di prigionieri, canali di assistenza umanitaria e appelli alla tregua in occasione delle festività religiose cristiane, mantenendo canali aperti sia con governi autocratici sia con nazioni in guerra."
-   ],
-   "fonti": [
-    {
-     "n": "NPR",
-     "p": "US",
-     "c": "Washington",
-     "u": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
-     "angolo": "",
-     "atlas": "United States of America",
-     "t": "2026-12-20T09:12-05:00"
     }
    ],
    "data": "20 dic",
@@ -1238,6 +1469,15 @@ window.EDIZIONI["2026-12-20-sera"] = {
      "angolo": "",
      "atlas": "Italy",
      "t": "2026-12-20T18:28+00:00"
+    },
+    {
+     "n": "Orizzonte Scuola",
+     "p": "IT",
+     "c": "Italia",
+     "u": "https://www.orizzontescuola.it/concorsi-docenti-ogni-anno-soltanto-per-i-posti-realmente-disponibili-cambia-il-modello-di-reclutamento/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-20T10:02+00:00"
     }
    ],
    "data": "20 dic",
@@ -1394,6 +1634,15 @@ window.EDIZIONI["2026-12-20-sera"] = {
      "angolo": "",
      "atlas": "United Kingdom",
      "t": "2026-12-20T18:20+00:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-20T10:05+00:00"
     }
    ],
    "data": "20 dic",
@@ -1594,30 +1843,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
      "angolo": "",
      "atlas": "Nigeria",
      "t": "2026-12-20T16:59+00:00"
-    }
-   ],
-   "data": "20 dic",
-   "ora": "20:16",
-   "uscita": "sera"
-  },
-  {
-   "id": "zd44fc498",
-   "sez": "musica",
-   "titolo": "La classifica dei 15 migliori album rock del 1967 secondo la rivista Radio X",
-   "orig": "I 15 migliori album classic rock del 1967 secondo il magazine Radio X",
-   "lead": "La testata musicale Radio X ha stilato una graduatoria dei quindici dischi più rappresentativi del classic rock pubblicati nel corso del 1967, stagione ritenuta tra le più straordinarie nella storia della musica contemporanea. Quell'anno fu caratterizzato dall'esplosione della Summer of Love e dalla diffusione globale della psichedelia, dai fermenti creativi di San Francisco alle sperimentazioni negli studi londinesi di Abbey Road. La selezione comprende esordi leggendari come quelli di The Doors, Jimi Hendrix, Pink Floyd e Velvet Underground, accanto alle storiche innovazioni dei Beatles con Sgt. Pepper. Lo riferisce OndaRock.",
-   "more": [
-    "Il 1967 segnò una svolta culturale fondamentale per la musica pop e rock: l'album divenne una vera e propria opera d'arte concettuale. L'introduzione di nuove tecnologie di registrazione su più piste permise ai gruppi musicali di sperimentare arrangiamenti complessi, influenzando intere generazioni di autori."
-   ],
-   "fonti": [
-    {
-     "n": "OndaRock",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.ondarock.it/news/migliori-album-classic-rock-1967-magazine-radio-x/",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-20T17:18+00:00"
     }
    ],
    "data": "20 dic",
@@ -2260,6 +2485,15 @@ window.EDIZIONI["2026-12-20-sera"] = {
      "angolo": "",
      "atlas": "Algeria",
      "t": "2026-12-20T16:30+00:00"
+    },
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/vid%C3%A9o/20261220-tunisie-les-journ%C3%A9es-cin%C3%A9matographiques-de-carthage-c%C3%A9l%C3%A8brent-le-cin%C3%A9ma-africain-et-arabe",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-20T14:39+00:00"
     }
    ],
    "data": "20 dic",
@@ -2850,7 +3084,7 @@ window.EDIZIONI["2026-12-20-sera"] = {
   },
   {
    "id": "z23f2204b",
-   "sez": "mondo",
+   "sez": "prima",
    "titolo": "Senato USA: bloccate le nomine di Trump per Colombia, Riad e il GAO",
    "orig": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
    "lead": "Negli ultimi giorni di controllo a maggioranza repubblicana, il Senato degli Stati Uniti ha respinto alcune nomine presidenziali di spicco proposte da Donald Trump, tra cui quella per il ruolo di ambasciatore in Colombia, rallentando inoltre la designazione per l'Arabia Saudita. L'assemblea ha inoltre negato la conferma di Eric Ueland alla guida del Government Accountability Office (GAO). La candidatura di Ueland ha incontrato la ferma opposizione dei senatori democratici e le perplessità del repubblicano uscente Thom Tillis, che temevano un indebolimento dell'agenzia indipendente di vigilanza sui conti.",
@@ -2891,6 +3125,42 @@ window.EDIZIONI["2026-12-20-sera"] = {
      "angolo": "",
      "atlas": "Canada",
      "t": "2026-12-20T13:53+00:00"
+    },
+    {
+     "n": "The Straits Times",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.straitstimes.com/world/united-states/us-senate-confirms-103-trump-nominees-in-one-of-republican-majoritys-final-acts",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-20T17:50+08:00"
+    },
+    {
+     "n": "Sarajevo Times",
+     "p": "XX",
+     "c": "Sarajevo",
+     "u": "https://sarajevotimes.com/us-senate-confirms-ronald-johnson-as-new-us-ambassador-to-bih/",
+     "angolo": "",
+     "atlas": "Bosnia and Herz.",
+     "t": "2026-12-20T09:30+00:00"
+    },
+    {
+     "n": "Vijesti",
+     "p": "XX",
+     "c": "Podgorica",
+     "u": "https://www.vijesti.me/svijet/globus/842358/americki-senat-potvrdio-vise-od-100-trampovih-kandidata-za-razne-polozaje-u-izvrsnoj-vlasti",
+     "angolo": "",
+     "atlas": "Montenegro",
+     "t": "2026-12-20T12:03+01:00"
+    },
+    {
+     "n": "N1 Serbia",
+     "p": "XX",
+     "c": "Belgrado",
+     "u": "https://n1info.rs/svet/americki-senat-nije-usvojio-zakon-o-odbrani-vredan-1150-milijardi-dolara/",
+     "angolo": "",
+     "atlas": "Serbia",
+     "t": "2026-12-20T12:11+01:00"
     }
    ],
    "data": "20 dic",
@@ -3063,6 +3333,15 @@ window.EDIZIONI["2026-12-20-sera"] = {
      "u": "https://www.ilmessaggero.it/sport/calcio/gila_infortunio_ginocchio_milan_como_rottura_tendine_rotuleo_cosa_e_successo-9961720.html",
      "angolo": "",
      "atlas": "Italy"
+    },
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/sport/calcio/serie-a/milan/2026/12/20/news/infortunio_gila_milan_calciomercato-425812192/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-20T08:50+00:00"
     }
    ],
    "data": "20 dic",
@@ -3302,28 +3581,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
      "angolo": "",
      "atlas": "Italy",
      "t": "2026-12-20T17:07+01:00"
-    }
-   ],
-   "data": "20 dic",
-   "ora": "17:18",
-   "uscita": "17"
-  },
-  {
-   "id": "zd924d6f1",
-   "sez": "italia",
-   "titolo": "Mattarella a sorpresa alla messa del Papa",
-   "orig": "Mattarella a sorpresa alla messa del Papa",
-   "lead": "Il presidente della Repubblica Sergio Mattarella ha partecipato a sorpresa alla messa celebrata dal Papa. Il capo dello Stato è stato accolto da un lungo applauso dei fedeli presenti alla celebrazione. La sua presenza non era stata annunciata, come suggerisce l'espressione «a sorpresa» usata nel titolo dell'agenzia. Il testo disponibile non precisa il luogo della funzione, l'occasione, né altri dettagli sulla cerimonia o su eventuali incontri tra il presidente e il Pontefice. Lo riferisce ANSA.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "ANSA",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.ansa.it/sito/notizie/politica/2026/12/20/mattarella-a-sorpresa-alla-messa-del-papa-_5fcec0f2-fe34-4e95-a1fa-7447b5f37657.html",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-20T16:54+01:00"
     }
    ],
    "data": "20 dic",
@@ -3963,30 +4220,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
      "angolo": "",
      "atlas": "Italy",
      "t": "2026-12-20T15:21+00:00"
-    }
-   ],
-   "data": "20 dic",
-   "ora": "17:18",
-   "uscita": "17"
-  },
-  {
-   "id": "z00e54649",
-   "sez": "cultura",
-   "titolo": "Tunisi, si chiudono le Giornate cinematografiche di Cartagine",
-   "orig": "Tunisie : les Journées cinématographiques de Carthage célèbrent le cinéma africain et arabe",
-   "lead": "A Tunisi si concludono questa sera le Giornate cinematografiche di Cartagine, festival nato nel 1966 e uno dei più antichi appuntamenti del cinema in Africa. Ogni anno la manifestazione offre una vetrina ai registi africani e arabi. France 24 sottolinea il contrasto tra il successo di pubblico dell'evento e il numero ridotto di sale cinematografiche ancora aperte in Tunisia. Il servizio è firmato da Lilia Blaise, corrispondente da Tunisi. Lo riferisce France 24.",
-   "more": [
-    "Le Giornate cinematografiche di Cartagine, create nel 1966, sono tra i festival più longevi del continente africano e puntano a far conoscere le opere di autori africani e arabi. La scarsità di sale in Tunisia, ricordata nel servizio, limita però le occasioni di vedere film al di fuori degli eventi come questo."
-   ],
-   "fonti": [
-    {
-     "n": "France 24",
-     "p": "XX",
-     "c": "Parigi",
-     "u": "https://www.france24.com/fr/vid%C3%A9o/20261220-tunisie-les-journ%C3%A9es-cin%C3%A9matographiques-de-carthage-c%C3%A9l%C3%A8brent-le-cin%C3%A9ma-africain-et-arabe",
-     "angolo": "",
-     "atlas": "France",
-     "t": "2026-12-20T14:39+00:00"
     }
    ],
    "data": "20 dic",
@@ -4916,6 +5149,15 @@ window.EDIZIONI["2026-12-20-sera"] = {
      "angolo": "",
      "atlas": "Serbia",
      "t": "2026-12-20T16:28+01:00"
+    },
+    {
+     "n": "NPR",
+     "p": "US",
+     "c": "Washington",
+     "u": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-20T09:12-05:00"
     }
    ],
    "data": "20 dic",
@@ -5346,52 +5588,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
      "angolo": "",
      "atlas": "Qatar",
      "t": "2026-12-20T10:01+00:00"
-    }
-   ],
-   "data": "20 dic",
-   "ora": "12:35",
-   "uscita": "13"
-  },
-  {
-   "id": "zad52e3c7",
-   "sez": "sport",
-   "titolo": "Milan, il mercato cambia dopo l'infortunio di Gila",
-   "orig": "Milan, come cambia il mercato dopo l’infortunio di Gila: chi può arrivare in difesa",
-   "lead": "Il Milan dovrà ripensare il mercato di gennaio dopo l'infortunio del difensore spagnolo Gila, il cui stop, secondo la Repubblica, sarà lungo. L'infortunio costringe il club rossonero a cambiare strategia nella sessione invernale di trattative e a guardare al reparto difensivo, dove il quotidiano valuta chi può arrivare. Il pezzo analizza come cambiano le priorità della società in vista di gennaio, quando si apriranno le operazioni di mercato, alla luce dell'assenza prolungata del giocatore. Lo riferisce la Repubblica.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "la Repubblica",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.repubblica.it/sport/calcio/serie-a/milan/2026/12/20/news/infortunio_gila_milan_calciomercato-425812192/",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-20T08:50+00:00"
-    }
-   ],
-   "data": "20 dic",
-   "ora": "12:35",
-   "uscita": "13"
-  },
-  {
-   "id": "zf0224339",
-   "sez": "italia",
-   "titolo": "Migranti, pronta una missione italiana in Ruanda",
-   "orig": "Migranti, pronta una missione dell'Italia in Ruanda",
-   "lead": "L'Italia prepara una missione in Ruanda sul tema dei migranti. Secondo l'ANSA, i tecnici del Viminale, il ministero dell'Interno, si recheranno nel Paese africano all'inizio dell'anno per verificare la fattibilità di un hub, cioè una struttura legata alla gestione dei migranti. I tavoli di lavoro sono già stati aperti. Le informazioni disponibili non precisano la natura dell'hub né i tempi dell'eventuale accordo: si tratta per ora di una verifica tecnica preliminare. Lo riferisce ANSA.",
-   "more": [
-    "L'Italia ha già un accordo con l'Albania per strutture dedicate ai migranti. Il Regno Unito aveva firmato nel 2022 un'intesa con il Ruanda per trasferirvi i richiedenti asilo, poi abbandonata nel 2024. Il trasferimento in Paesi terzi della gestione dei migranti è un tema discusso in Europa."
-   ],
-   "fonti": [
-    {
-     "n": "ANSA",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.ansa.it/sito/notizie/politica/2026/12/20/migranti-pronta-una-missione-dellitalia-in-ruanda_cc4f792a-b0ec-41b2-af8f-ad340b3159be.html",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-20T12:22+01:00"
     }
    ],
    "data": "20 dic",
@@ -6224,6 +6420,15 @@ window.EDIZIONI["2026-12-20-sera"] = {
      "angolo": "",
      "atlas": "Italy",
      "t": "2026-12-20T09:28+00:00"
+    },
+    {
+     "n": "OndaRock",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ondarock.it/news/migliori-album-classic-rock-1967-magazine-radio-x/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-20T17:18+00:00"
     }
    ],
    "data": "20 dic",
@@ -6248,30 +6453,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
      "angolo": "",
      "atlas": "United Kingdom",
      "t": "2026-12-20T07:05+00:00"
-    }
-   ],
-   "data": "20 dic",
-   "ora": "12:35",
-   "uscita": "13"
-  },
-  {
-   "id": "z6daac6a4",
-   "sez": "viaggi",
-   "titolo": "Una grande tempesta minaccia i viaggi natalizi sulla costa orientale degli Stati Uniti",
-   "orig": "Huge storm threatening Christmas travel on US East Coast: What to know",
-   "lead": "Una vasta ondata di maltempo sta attraversando gli Stati Uniti e mette a rischio gli spostamenti del periodo natalizio, in particolare sulla costa orientale. Secondo Al Jazeera, le condizioni meteorologiche severe aumentano la possibilità di disagi per chi viaggia durante le festività. I testi disponibili non dicono quali aeroporti o strade siano più colpiti, né quante persone siano coinvolte. Lo riferisce Al Jazeera.",
-   "more": [
-    "Il periodo tra Natale e Capodanno è tra i più trafficati dell'anno negli Stati Uniti, con milioni di persone in viaggio in aereo e in auto. Quando il maltempo colpisce gli snodi più importanti, ritardi e cancellazioni possono estendersi rapidamente al resto della rete."
-   ],
-   "fonti": [
-    {
-     "n": "Al Jazeera",
-     "p": "QA",
-     "c": "Doha",
-     "u": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know",
-     "angolo": "",
-     "atlas": "Qatar",
-     "t": "2026-12-20T10:05+00:00"
     }
    ],
    "data": "20 dic",
@@ -6551,31 +6732,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
    "data": "20 dic",
    "ora": "12:35",
    "uscita": "13"
-  },
-  {
-   "id": "z142b2d60",
-   "sez": "adolescenti",
-   "titolo": "Concorsi per docenti ogni anno, solo per i posti disponibili: cambia il modello di reclutamento",
-   "orig": "Concorsi docenti ogni anno, soltanto per i posti realmente disponibili: cambia il modello di reclutamento",
-   "lead": "Secondo Orizzonte Scuola, cambia il modello di reclutamento degli insegnanti: i concorsi docenti si svolgeranno ogni anno e soltanto per i posti realmente disponibili. Il tema è stato discusso nel Question Time del 12 dicembre su Orizzonte Scuola, condotto da Andrea Carlino con Chiara Cozzetto, della segreteria nazionale di ANIEF, dedicato al nuovo concorso docenti 2027. Sono stati approfonditi i requisiti di accesso, la compilazione della domanda e la valutazione dei titoli. Lo riferisce Orizzonte Scuola.",
-   "more": [
-    "Il reclutamento dei docenti nella scuola pubblica italiana avviene per concorso, ma negli ultimi anni le regole sono cambiate più volte. ANIEF è un'associazione sindacale che si occupa di personale della scuola e partecipa al confronto sulle modalità di assunzione."
-   ],
-   "fonti": [
-    {
-     "n": "Orizzonte Scuola",
-     "p": "IT",
-     "c": "Italia",
-     "u": "https://www.orizzontescuola.it/concorsi-docenti-ogni-anno-soltanto-per-i-posti-realmente-disponibili-cambia-il-modello-di-reclutamento/",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-20T10:02+00:00"
-    }
-   ],
-   "data": "20 dic",
-   "ora": "12:35",
-   "uscita": "13",
-   "sub": "scuola"
   },
   {
    "id": "z284b9122",
@@ -7517,6 +7673,15 @@ window.EDIZIONI["2026-12-20-sera"] = {
      "angolo": "",
      "atlas": "Croatia",
      "t": "2026-12-20T08:27+00:00"
+    },
+    {
+     "n": "Daily NK",
+     "p": "XX",
+     "c": "Seul",
+     "u": "https://www.dailynk.com/english/new-yalu-river-bridge-customs-satellite-images/",
+     "angolo": "",
+     "atlas": "North Korea",
+     "t": "2026-12-20T17:11+00:00"
     }
    ],
    "data": "20 dic",
@@ -7649,57 +7814,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
      "angolo": "",
      "atlas": "Paraguay",
      "t": "2026-12-20T11:05+00:00"
-    }
-   ],
-   "data": "20 dic",
-   "ora": "12:35",
-   "uscita": "13"
-  },
-  {
-   "id": "z51716d4e",
-   "sez": "mondo",
-   "titolo": "Il Senato Usa conferma 103 nomine di Trump tra gli ultimi atti della maggioranza repubblicana",
-   "orig": "US Senate confirms 103 Trump nominees in one of Republican majority’s final acts",
-   "lead": "Il Senato degli Stati Uniti ha confermato 103 nomine del presidente Donald Trump, in uno degli ultimi atti della maggioranza repubblicana, secondo The Straits Times. A gennaio i democratici avranno la maggioranza, con 56 seggi contro 44, e quindi più voce in capitolo sulle future nomine. Il pacchetto, approvato con 50 voti, comprende la conferma di Ronald Johnson come nuovo ambasciatore degli Stati Uniti in Bosnia ed Erzegovina, riporta Sarajevo Times. Il testo disponibile non elenca gli altri incarichi coinvolti.",
-   "more": [
-    "Negli Stati Uniti molte nomine presidenziali, come ambasciatori e alti funzionari, devono essere confermate dal Senato. Una maggioranza di senatori può approvarle, quindi il partito che controlla l'aula ha un peso decisivo; con il cambio di maggioranza previsto a gennaio, per le future nomine servirà il consenso anche di una maggioranza democratica."
-   ],
-   "fonti": [
-    {
-     "n": "The Straits Times",
-     "p": "XX",
-     "c": "Singapore",
-     "u": "https://www.straitstimes.com/world/united-states/us-senate-confirms-103-trump-nominees-in-one-of-republican-majoritys-final-acts",
-     "angolo": "",
-     "atlas": "Singapore",
-     "t": "2026-12-20T17:50+08:00"
-    },
-    {
-     "n": "Sarajevo Times",
-     "p": "XX",
-     "c": "Sarajevo",
-     "u": "https://sarajevotimes.com/us-senate-confirms-ronald-johnson-as-new-us-ambassador-to-bih/",
-     "angolo": "",
-     "atlas": "Bosnia and Herz.",
-     "t": "2026-12-20T09:30+00:00"
-    },
-    {
-     "n": "Vijesti",
-     "p": "XX",
-     "c": "Podgorica",
-     "u": "https://www.vijesti.me/svijet/globus/842358/americki-senat-potvrdio-vise-od-100-trampovih-kandidata-za-razne-polozaje-u-izvrsnoj-vlasti",
-     "angolo": "",
-     "atlas": "Montenegro",
-     "t": "2026-12-20T12:03+01:00"
-    },
-    {
-     "n": "N1 Serbia",
-     "p": "XX",
-     "c": "Belgrado",
-     "u": "https://n1info.rs/svet/americki-senat-nije-usvojio-zakon-o-odbrani-vredan-1150-milijardi-dolara/",
-     "angolo": "",
-     "atlas": "Serbia",
-     "t": "2026-12-20T12:11+01:00"
     }
    ],
    "data": "20 dic",
@@ -7901,8 +8015,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
  "quiz": [],
  "sguardi": {
   "zccda125a": "Al Jazeera evidenzia il legame tra conflitto, difficoltà economiche e mancato accesso alle cure prenatali.",
-  "zad52e3c7": "La Repubblica sottolinea che lo stop lungo di Gila obbliga il Milan a rivedere la strategia di mercato di gennaio.",
-  "zf0224339": "L'ANSA evidenzia che i tecnici del Viminale andranno in Ruanda a inizio anno per verificare la fattibilità dell'hub.",
   "z5b4e58a4": "L'ANSA evidenzia il salvataggio dei quindici migranti da parte dei vigili del fuoco, con l'operazione ancora in corso.",
   "z3cb47732": "Memoria istituzionale e cittadina delle vittime del terrorismo nei mercatini natalizi tedeschi.",
   "z8493be9f": "NPR descrive la riforma come un intervento storico su compensi e trasferimenti degli atleti universitari.",
@@ -7929,7 +8041,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "z672e7cd2": "Le testate della BBC raccontano la finale di sabato e il Glitterball assegnato dopo l'esibizione delle tre coppie rimaste.",
   "z0a720a4e": "OndaRock raccoglie in un unico articolo le liste dei migliori dischi del 2026 stilate dalle riviste internazionali.",
   "zd5b2df32": "BBC News riporta la motivazione del Kent Wildlife Trust: lasciare alla natura più spazio per riprendersi.",
-  "z6daac6a4": "Al Jazeera evidenzia il rischio di interruzioni dei viaggi durante le festività a causa del maltempo.",
   "zc1b8ba27": "Il Daily Maverick mette in dubbio che il gas sia un combustibile di transizione accettabile, ponendo la questione dei suoi impatti climatici.",
   "z34f2662d": "la Repubblica contrappone l'assenza di servizi essenziali alla percezione degli abitanti di una vita più semplice.",
   "zdfd944b4": "Dezeen presenta una raccolta delle case più notevoli pubblicate durante l'anno.",
@@ -7941,7 +8052,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "z802cd2ac": "Premium Times segue la partita dal punto di vista dei due giocatori nigeriani coinvolti.",
   "z7088afe7": "Il Post ricorda il caso Welby come l'inizio di una vicenda sul fine vita che dopo vent'anni non si è ancora chiusa.",
   "z4c05f321": "Egypt Independent riporta che il rinovirus è in cima alla lista dei virus respiratori più diffusi, secondo il portavoce del ministero.",
-  "z142b2d60": "Orizzonte Scuola sottolinea il passaggio a concorsi annuali legati ai posti effettivamente disponibili.",
   "z284b9122": "Daily News Egypt mette in evidenza i tempi di approvazione di quattro giorni e i soli cinque documenti richiesti.",
   "z2405d2dc": "Citizen Digital evidenzia il numero di posti letto e di postazioni per la chemioterapia del nuovo reparto.",
   "z33ce02fb": "Orizzonte Scuola indica la variazione degli importi a partire da gennaio e il tetto di 1.570 euro mensili.",
@@ -7969,7 +8079,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "z3a6d6890": "Meta.mk evidenzia la dichiarazione di crisi elettrica per 30 giorni e la commissione incaricata di proporre misure.",
   "zdb41329f": "MyJoyOnline e Sierra Leone Telegraph evidenziano il rischio che la resistenza ai farmaci renda inefficaci le cure e chiedono una risposta africana all'evoluzione della malaria.",
   "z418a3196": "Clarín e ABC Color evidenziano la mostra del Met sull'influenza greca, con particolare attenzione agli scambi con altre culture mediterranee e ai reperti spagnoli.",
-  "z51716d4e": "The Straits Times evidenzia che il pacchetto di 103 nomine è tra gli ultimi atti della maggioranza repubblicana; Sarajevo Times segnala la conferma del nuovo ambasciatore in Bosnia ed Erzegovina.",
   "z15d98f5a": "El Comercio punta sul formato video e sul racconto della partita, rimandando ai canali per seguire le immagini.",
   "zad74ead5": "La Nación CR adotta un taglio storico-artistico, verificando il rumore attraverso immagini inedite dell'opera.",
   "z50ac9a6e": "Tchadinfos riporta l'annuncio con taglio istituzionale, dando spazio alla linea di dialogo del governo ciadiano.",
@@ -7977,7 +8086,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "za5cd0283": "ANSA riprende la segnalazione del Messaggero e privilegia il taglio della verifica tecnica sull'opera.",
   "zc7b17414": "Attenzione agli effetti dell'attacco sull'infrastruttura ferroviaria e alle ripercussioni sulle tensioni tra Russia ed Europa.",
   "z22d1de6e": "Al Jazeera evidenzia il carattere convincente della vittoria inglese e il contributo di Gus Atkinson.",
-  "zd924d6f1": "L'ANSA evidenzia il carattere inatteso della presenza di Mattarella e il lungo applauso con cui è stato accolto.",
   "z57475586": "Focalizzazione sui passaggi tecnici della commissione e sulla suddivisione dei fondi parlamentari residui.",
   "z484aafaf": "L'ANSA evidenzia la presenza di Mattarella, i due ospiti sportivi e la lezione-concerto con il maestro Muti.",
   "z3dca8e9c": "Al Jazeera evidenzia che la banca ha stornato l'importo di 39,2 milioni di rupie addebitato durante l'attacco.",
@@ -8002,7 +8110,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "zbb7907f9": "Orizzonte Scuola sottolinea il divario tra Pavia, con il 51% di laureati tra i 25 e i 49 anni, e Andria, dove sono meno di uno su cinque.",
   "ze3661aed": "CNA e Cyprus Mail mettono a confronto i 362 milioni di dollari di imposte fuori dall'Irlanda con i circa 100 miliardi di vendite europee.",
   "zf5982d6f": "Il Post evidenzia la frustrazione di chi usa l'assistenza automatica e l'emergere del tema di un diritto all'assistenza umana.",
-  "z00e54649": "France 24 mette in contrasto il successo popolare del festival con il basso numero di sale ancora aperte in Tunisia.",
   "zde213fdf": "la Repubblica ripercorre il passaggio di Repetto dai palchi italiani a Hollywood e al parco Disney di Parigi, fino all'annuncio del ritorno alla musica.",
   "z6d835557": "Orizzonte Scuola riporta il totale di 13.868 posti e invita i candidati a valutare le scelte prima della scadenza.",
   "z3b6801f4": "The Kyiv Independent e Ukrinform evidenziano che gli aiuti coprirebbero per intero il bilancio ucraino della difesa per l'anno.",
@@ -8045,7 +8152,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "z89edc3cc": "Accento sull'inatteso incontro privato tra Mattarella e il Papa e sul monito sociale del pontefice.",
   "zb1089bce": "Evidenziata l'accelerazione governativa sul dossier ruandese e la dura reazione contraria delle opposizioni.",
   "z3bcf0f01": "Attenzione statistica agli oltre centosettanta attacchi navali che destabilizzano il bacino del Mar Nero da luglio.",
-  "z1c771b25": "Sostegno papale ai segnali di pacificazione natalizia tra Cuba e lo scacchiere bellico ucraino.",
   "zc2b52156": "Esaltazione del quarto trionfo stagionale di Pinheiro Braathen e della fuga in classifica su Odermatt.",
   "z9a239b0f": "Rilievo alle potenziali implicazioni per la crittografia, con cautela sull'assenza di verifica indipendente.",
   "zed0649a5": "Ottimismo per il via libera normativo al test ematico capace di rintracciare fino a 100 forme tumorali.",
@@ -8069,7 +8175,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "zf81b6324": "Il portale esamina come il tempo e l'evoluzione tecnologica abbiano compromesso la fruibilità di dieci pietre miliari dell'animazione.",
   "z2858d607": "Le fonti celebrano il sorpasso storico nella classifica dei secoli e l'avvertimento del capitano a non allentare la tensione.",
   "z7802ee0a": "Il giornale nigeriano evidenzia la natura non commerciale della donazione infrastrutturale e aeronautica approvata dai vertici aziendali.",
-  "zd44fc498": "La pubblicazione celebra l'annata musicale del 1967 ripercorrendo i capolavori che hanno ridefinito la storia del rock.",
   "z8c06e34c": "L'agenzia evidenzia l'appello alla prudenza lanciato dall'Autorità contro i rischi informatici legati ai regali tecnologici di Natale.",
   "z48e35401": "Il giornale filippino rimarca il risultato inaspettato del Paese, spinto dall'adozione diffusa del fotovoltaico su piccola scala.",
   "z2e6af667": "Il quotidiano australiano evidenzia come la mostra porti alla luce l'esperienza invisibile delle persone affette dalla malattia.",
@@ -8155,7 +8260,13 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "z85cd4db4": "Il quotidiano analizza i rischi e le opportunità geopolitiche legate al divario tecnologico europeo nell'intelligenza artificiale.",
   "z5b678db1": "La testata rumena rilancia con toni di allerta le dichiarazioni del Cremlino sulle tensioni con le agenzie d'intelligence estere.",
   "z8df681cc": "La testata montenegrina osserva con attenzione l'impatto del caro vita e la fuga di liquidità verso i commercianti dei Paesi limitrofi.",
-  "z12471d01": "La testata di Seul evidenzia l'asimmetria delle attività commerciali ed economiche lungo la frontiera tra Cina e Corea del Nord."
+  "z9bd91e03": "La BBC mette in evidenza la dimensione della partecipazione, attribuendo la cifra di oltre 150.000 persone ad AFP e a una fonte anonima della sicurezza.",
+  "z3a52ae0a": "Le testate collegano tra loro attacchi a navi cisterna nel Mar Nero e nel Golfo, mettendo in evidenza i rischi per la navigazione e l'energia.",
+  "z5fbdeceb": "Rai News e ANSA mettono in evidenza il bilancio di arresti e agenti feriti e le dichiarazioni dei leader contro la violenza; la NZZ sottolinea l'obiettivo dei manifestanti di far cadere il governo.",
+  "z01822542": "Il Financial Times evidenzia la cautela del governo serbo nell'accusare la Russia alla vigilia del voto; l'altra fonte riprende l'attribuzione del New York Times.",
+  "z3d8f396a": "Le testate nigeriane evidenziano la successione nell'incarico lasciato da Salu-Hundeyin e, nel caso del Punch, le altre nomine fatte dal governatore.",
+  "z2476de81": "Le testate svedesi evidenziano la sconfitta ai supplementari e il fatto che per la terza volta in 32 anni la Norvegia manchi il podio; Dagens Nyheter aggiunge il reclamo presentato.",
+  "z43928170": "Le testate boliviane evidenziano quali giorni siano festivi e quali no, e l'orario continuato per gli uffici pubblici alla vigilia di Natale e di Capodanno."
  },
  "contesti": {
   "z5b41ec00": "Gadi Eisenkot è diventato primo ministro all'inizio di questo mese. Sabato sera migliaia di manifestanti antigovernativi hanno bloccato un'importante autostrada e acceso falò, nella più grande protesta da quando è in carica. Le autorità hanno intensificato gli avvertimenti contro la violenza rivolta ai cittadini arabi. Benjamin Netanyahu si è rivolto alla piazza in diretta streaming, invitando a tornare a manifestare sabato prossimo.",
@@ -8172,7 +8283,10 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "zd47de038": "Il torneo europeo femminile di pallamano ha visto la Francia emergere come una delle contendenti più solide fin dalla fase a gironi. In semifinale le transalpine avevano compiuto un'impresa superando le storiche favorite della Norvegia, mentre la nazionale tedesca era riuscita ad accedere all'ultimo atto con lo status di vice-campione mondiale in carica, presentandosi con l'obiettivo di aggiudicarsi il trofeo.",
   "z89edc3cc": "I rapporti tra le massime istituzioni della Repubblica italiana e la Santa Sede hanno visto negli ultimi mesi un costante confronto sui temi della coesione sociale e della lotta alle crescenti disuguaglianze economiche. In vista delle celebrazioni e delle visite pastorali nelle parrocchie romane, sia il Quirinale sia il Vaticano avevano più volte ribadito la necessità di sostenere le fasce deboli, richiamando l'attenzione della classe dirigente e dei cittadini alla solidarietà collettiva.",
   "zb1089bce": "Il governo italiano ha promosso negli ultimi mesi diversi accordi e intese bilaterali con Paesi terzi per la gestione dei flussi migratori e il contenimento degli sbarchi. Sulla scia del modello sperimentato con l'Albania e dei precedenti tentativi internazionali con Kigali, il Viminale ha avviato contatti diplomatici preliminari con il governo ruandese. L'ipotesi di delocalizzare le procedure e i centri di rimpatrio ha subito innescato un acceso dibattito politico e istituzionale in Italia.",
-  "z57475586": "Secondo ANSA e Rai News, l'iter della legge di bilancio è entrato nella fase conclusiva dopo l'approvazione del disegno di legge da parte del Consiglio dei ministri e l'esame nelle commissioni parlamentari. Nelle scorse settimane le forze politiche hanno negoziato la gestione del fondo per le modifiche parlamentari e i relativi emendamenti. L'aggiustamento tecnico si è reso necessario per correggere i profili finanziari prima dell'avvio della discussione generale e del voto finale in aula."
+  "z57475586": "Secondo ANSA e Rai News, l'iter della legge di bilancio è entrato nella fase conclusiva dopo l'approvazione del disegno di legge da parte del Consiglio dei ministri e l'esame nelle commissioni parlamentari. Nelle scorse settimane le forze politiche hanno negoziato la gestione del fondo per le modifiche parlamentari e i relativi emendamenti. L'aggiustamento tecnico si è reso necessario per correggere i profili finanziari prima dell'avvio della discussione generale e del voto finale in aula.",
+  "z3a52ae0a": "Secondo le fonti, nella stessa settimana altre due petroliere erano state colpite da droni al largo del sud dell'Iraq, senza vittime. Il presidente rumeno Dan ha collegato l'attacco alla petroliera turca ad altri due attacchi a navi nel Mar Nero. Un monitoraggio marittimo riferisce che le molestie dei Pasdaran a Hormuz proseguono e il traffico resta ridotto.",
+  "z5fbdeceb": "Nei giorni scorsi i sostenitori dell'ex premier Benjamin Netanyahu sono scesi in piazza a Tel Aviv contro il nuovo governo guidato da Gadi Eisenkot. Le manifestazioni, che hanno portato alla chiusura dell'autostrada Ayalon, sono degenerate in disordini con 45 arresti e 43 agenti feriti. Eisenkot ha escluso cedimenti alla violenza. Le sintesi disponibili non indicano richieste più precise dei manifestanti.",
+  "z23f2204b": "Il Senato americano, negli ultimi giorni di controllo repubblicano, ha respinto alcune nomine di Donald Trump: quella per l'ambasciatore in Colombia, mentre è stata rallentata la designazione per l'Arabia Saudita. Non è stato confermato nemmeno Eric Ueland alla guida del Government Accountability Office, agenzia indipendente di vigilanza sui conti, per l'opposizione dei democratici e i dubbi del repubblicano uscente Thom Tillis."
  },
  "cronologie": {
   "z5b41ec00": [
@@ -8380,6 +8494,60 @@ window.EDIZIONI["2026-12-20-sera"] = {
     "Dicembre",
     "Accordo tra maggioranza e governo sulla ripartizione delle risorse residue"
    ]
+  ],
+  "z3a52ae0a": [
+   [
+    "14-19 dicembre 2026",
+    "Due petroliere sono colpite da droni al largo del sud dell'Iraq, senza vittime."
+   ],
+   [
+    "18 dicembre 2026",
+    "Un drone colpisce una petroliera turca al largo della costa rumena del Mar Nero."
+   ],
+   [
+    "19 dicembre 2026",
+    "Il capitano turco risulta disperso; Dan accusa la Russia e indica la Crimea come luogo di lancio."
+   ],
+   [
+    "20 dicembre 2026",
+    "Due petroliere colpite da un drone a Bassora; i Pasdaran segnalano esplosioni su due navi a Hormuz."
+   ]
+  ],
+  "z5fbdeceb": [
+   [
+    "Nelle settimane precedenti",
+    "Si insedia il nuovo governo guidato da Gadi Eisenkot, contestato dalla destra israeliana"
+   ],
+   [
+    "Giorni scorsi",
+    "Proteste pro Netanyahu a Tel Aviv: l'autostrada Ayalon viene chiusa"
+   ],
+   [
+    "Durante le manifestazioni",
+    "Disordini con 45 arresti e 43 agenti feriti; l'Ayalon riapre dopo sei ore"
+   ],
+   [
+    "Dopo i disordini",
+    "Eisenkot dichiara che non si cederà alle violenze"
+   ]
+  ],
+  "z23f2204b": [
+   [
+    "Ultimi giorni della maggioranza repubblicana",
+    "Il Senato respinge la nomina di Trump per l'ambasciata in Colombia"
+   ],
+   [
+    "Stesso periodo",
+    "Rallenta la designazione per l'ambasciatore in Arabia Saudita"
+   ],
+   [
+    "Voto sul GAO",
+    "Eric Ueland non ottiene la conferma alla guida dell'agenzia"
+   ],
+   [
+    "Alla base del voto",
+    "Opposizione dei democratici e perplessità di Thom Tillis sul possibile indebolimento del GAO"
+   ]
   ]
  },
  "confronti": {
@@ -8514,6 +8682,98 @@ window.EDIZIONI["2026-12-20-sera"] = {
     }
    ],
    "divergono": "Rai News e Il Messaggero parlano di crollo o cedimento di un muro (di contenimento, per Il Messaggero), mentre la Repubblica, nei due titoli, parla di «frana» da un costone di un terreno privato. Il Messaggero e la Repubblica citano il maltempo come possibile causa, con cautela. Su Rai News non è possibile dire altro, perché è leggibile solo l'occhiello."
+  },
+  "z3a52ae0a": {
+   "voci": [
+    {
+     "n": "Turkish Minute",
+     "c": "Istanbul",
+     "p": "XX",
+     "t": "Racconta l'attacco con drone alla petroliera Oris Sofi al largo della Romania: capitano turco disperso, 13 membri dell'equipaggio salvati. Attribuisce la responsabilità alla Russia citando il presidente romeno Dan (via Reuters) e riporta la smentita di Mosca. Aggiunge il contesto della mediazione turca.",
+     "b": "a"
+    },
+    {
+     "n": "TASS",
+     "c": "Mosca",
+     "p": "XX",
+     "t": "Voce della Russia. Dal solo titolo e occhiello, riporta la versione dei Guardiani della Rivoluzione (IRGC): due petroliere avrebbero colpito mine nello Stretto di Hormuz e sarebbero in fiamme. Giudizio parziale: articolo non leggibile.",
+     "b": "t"
+    },
+    {
+     "n": "Citizen Digital",
+     "c": "Nairobi",
+     "p": "XX",
+     "t": "Riferisce di un drone «di origine sconosciuta» che ha colpito la petroliera SHT2 in acque territoriali irachene, citando la cellula media del governo iracheno e UKMTO. Nessuna vittima. Inserisce il contesto della guerra tra Teheran e Washington e delle restrizioni a Hormuz.",
+     "b": "a"
+    },
+    {
+     "n": "The Straits Times",
+     "c": "Singapore",
+     "p": "XX",
+     "t": "Testo breve e informativo, da Reuters: due petroliere colpite da un drone nell'area di carico di Bassora, secondo fonti di sicurezza e portuali e l'ufficio del comandante in capo iracheno. Cita UKMTO e precisa che non è chiaro se si tratti dello stesso episodio. Nessun responsabile indicato.",
+     "b": "a"
+    },
+    {
+     "n": "Gulf News",
+     "c": "Dubai",
+     "p": "XX",
+     "t": "Si concentra sul rapporto del JMIC: traffico a Hormuz molto sotto i livelli prebellici, «molestie» dell'IRGC persistenti ma nessun attacco confermato nelle ultime 72 ore. Riporta cifre su transiti e navi bloccate e osserva che le mine dichiarate dall'Iran non sono confermate.",
+     "b": "a"
+    }
+   ],
+   "divergono": "Le testate raccontano scenari diversi. Turkish Minute si occupa del Mar Nero e indica la Russia come responsabile, secondo il presidente romeno, con smentita di Mosca. TASS riferisce di petroliere colpite da mine a Hormuz secondo l'IRGC; Gulf News sottolinea che tali affermazioni non sono confermate e che non risultano attacchi confermati nel Golfo nelle ultime 72 ore. Citizen Digital e The Straits Times parlano invece di droni su petroliere al largo dell'Iraq, di origine ignota. Gulf News non menziona gli attacchi iracheni."
+  },
+  "z5fbdeceb": {
+   "voci": [
+    {
+     "n": "Rai News",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Dal solo titolo e occhiello: scontri a Tel Aviv per le proteste a sostegno dell'«ex premier» Netanyahu, 45 arresti e almeno 43 agenti feriti. Giudizio parziale: articolo non leggibile.",
+     "b": "t"
+    },
+    {
+     "n": "NZZ",
+     "c": "Zurigo",
+     "p": "XX",
+     "t": "Dal testo disponibile, in gran parte introduttivo, parla di proteste dei sostenitori di Netanyahu che «degenerano» a Tel Aviv, con «un'immagine di distruzione», e del nuovo governo di Gadi Eisenkot. Mancano cifre e fonti sugli scontri; il giudizio è limitato.",
+     "b": "a"
+    },
+    {
+     "n": "ANSA",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Descrive il corteo di sabato con decine di migliaia di persone, blocchi, aggressioni ad autisti arabi, volanti incendiate e feriti. Riporta 51 fermati, le accuse del ministro Golan a Netanyahu («intifada») e la replica di Netanyahu su «provocazioni infiltrate». Aggiunge la leva degli ultraortodossi e la diplomazia.",
+     "b": "a"
+    }
+   ],
+   "divergono": "Sul bilancio degli arresti ANSA offre nel testo una cifra diversa: 51 fermati, circa metà minorenni, quasi tutti già rilasciati, mentre il suo stesso titolo e Rai News parlano di 45 arresti e 43 agenti feriti. Rai News definisce Netanyahu «ex premier» e parla di proteste a suo sostegno; ANSA riporta anche le versioni contrapposte di Golan e Netanyahu sulle responsabilità. NZZ mette in primo piano la distruzione e il quadro politico, senza cifre."
+  },
+  "z89edc3cc": {
+   "voci": [
+    {
+     "n": "la Repubblica",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Giudizio parziale: l'articolo non era leggibile, ci si basa solo su titolo e occhiello. Mette al centro l'arrivo a sorpresa di Mattarella con figli e nipoti alla messa di Leone a San Bellarmino, ai Parioli, e il colloquio privato con il pontefice. Riporta l'appello ai più abbienti: il benessere \"non è un privilegio\".",
+     "b": "t"
+    },
+    {
+     "n": "Vatican News (inglese)",
+     "c": "Città del Vaticano",
+     "p": "XX",
+     "t": "La voce della Santa Sede: racconta la messa come ultima visita parrocchiale dell'Avvento, mettendo al centro l'omelia del Papa su talenti e risorse da mettere al servizio dei più fragili. Cita il legame con san Roberto e con Francesco. Non menziona Mattarella; tono istituzionale e informativo.",
+     "b": "a"
+    },
+    {
+     "n": "ANSA",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Apre con il messaggio del Papa sul benessere \"non è un privilegio\" e con la presenza a sorpresa di Mattarella, in forma privata e con la famiglia, come \"parrocchiani\". Riporta circa 1200 partecipanti, la pioggia, il contesto del quartiere e i temi dell'Angelus: Lampedusa, tregua Russia-Ucraina, prigionieri a Cuba.",
+     "b": "a"
+    }
+   ],
+   "divergono": "Solo la Repubblica (nel titolo e nell'occhiello) e ANSA riportano la presenza di Mattarella; Vatican News (inglese) non la menziona e si concentra sull'omelia. ANSA aggiunge dati assenti nell'altro testo disponibile: 1200 partecipanti, pioggia, descrizione sociale dei Parioli e i temi dell'Angelus. Vatican News (inglese) sviluppa di più il contenuto teologico dell'omelia (Annunciazione, «Dio è amore», parrocchia non «isola felice»). Il giudizio sulla Repubblica resta parziale."
   }
  },
  "luoghi": {
@@ -8521,20 +8781,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
    "n": "Yemen",
    "p": [
     "Yemen"
-   ],
-   "pt": []
-  },
-  "zad52e3c7": {
-   "n": "Milano",
-   "p": [
-    "Italy"
-   ],
-   "pt": []
-  },
-  "zf0224339": {
-   "n": "Ruanda",
-   "p": [
-    "Rwanda"
    ],
    "pt": []
   },
@@ -8720,13 +8966,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
    ],
    "pt": []
   },
-  "z6daac6a4": {
-   "n": "Costa orientale",
-   "p": [
-    "United States of America"
-   ],
-   "pt": []
-  },
   "zc1b8ba27": {
    "n": "Sudafrica",
    "p": [
@@ -8799,13 +9038,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
    "n": "Egitto",
    "p": [
     "Egypt"
-   ],
-   "pt": []
-  },
-  "z142b2d60": {
-   "n": "Italia",
-   "p": [
-    "Italy"
    ],
    "pt": []
   },
@@ -9004,13 +9236,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
    ],
    "pt": []
   },
-  "z51716d4e": {
-   "n": "Stati Uniti",
-   "p": [
-    "United States of America"
-   ],
-   "pt": []
-  },
   "z15d98f5a": {
    "n": "Manizales",
    "p": [
@@ -9049,13 +9274,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
    "p": [
     "Ukraine",
     "Russia"
-   ],
-   "pt": []
-  },
-  "zd924d6f1": {
-   "n": "Italia",
-   "p": [
-    "Italy"
    ],
    "pt": []
   },
@@ -9218,13 +9436,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
    "n": "Italia",
    "p": [
     "Italy"
-   ],
-   "pt": []
-  },
-  "z00e54649": {
-   "n": "Tunisi",
-   "p": [
-    "Tunisia"
    ],
    "pt": []
   },
@@ -9525,11 +9736,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
    ],
    "pt": []
   },
-  "z1c771b25": {
-   "n": "Città del Vaticano",
-   "p": [],
-   "pt": []
-  },
   "zc2b52156": {
    "n": "Alta Badia",
    "p": [
@@ -9691,13 +9897,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
    "n": "Eket",
    "p": [
     "Nigeria"
-   ],
-   "pt": []
-  },
-  "zd44fc498": {
-   "n": "Regno Unito",
-   "p": [
-    "United Kingdom"
    ],
    "pt": []
   },
@@ -10301,19 +10500,56 @@ window.EDIZIONI["2026-12-20-sera"] = {
    ],
    "pt": []
   },
-  "z12471d01": {
-   "n": "Fiume Yalu",
+  "z9bd91e03": {
+   "n": "Beirut",
    "p": [
-    "China",
-    "North Korea"
+    "Lebanon"
+   ],
+   "pt": []
+  },
+  "z3a52ae0a": {
+   "n": "Mar Nero, al largo della Romania",
+   "p": [
+    "Romania"
+   ],
+   "pt": []
+  },
+  "z5fbdeceb": {
+   "n": "Tel Aviv",
+   "p": [
+    "Israel"
+   ],
+   "pt": []
+  },
+  "z01822542": {
+   "n": "Serbia",
+   "p": [
+    "Serbia"
+   ],
+   "pt": []
+  },
+  "z3d8f396a": {
+   "n": "Lagos",
+   "p": [
+    "Nigeria"
+   ],
+   "pt": []
+  },
+  "z2476de81": {
+   "n": "Europa",
+   "p": [],
+   "pt": []
+  },
+  "z43928170": {
+   "n": "Bolivia",
+   "p": [
+    "Bolivia"
    ],
    "pt": []
   }
  },
  "rilievo": {
   "zccda125a": 1,
-  "zad52e3c7": 1,
-  "zf0224339": 2,
   "z5b4e58a4": 1,
   "z3cb47732": 1,
   "z8493be9f": 2,
@@ -10338,9 +10574,8 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "ze1174ffb": 1,
   "z787ab904": 1,
   "z672e7cd2": 1,
-  "z0a720a4e": 1,
+  "z0a720a4e": 2,
   "zd5b2df32": 1,
-  "z6daac6a4": 1,
   "zc1b8ba27": 1,
   "z34f2662d": 1,
   "zdfd944b4": 1,
@@ -10352,7 +10587,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "z802cd2ac": 1,
   "z7088afe7": 1,
   "z4c05f321": 1,
-  "z142b2d60": 1,
   "z284b9122": 1,
   "z2405d2dc": 1,
   "z33ce02fb": 1,
@@ -10375,12 +10609,11 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "z32696b3a": 1,
   "z7e39e296": 1,
   "z2d7b3871": 1,
-  "z82f60f70": 1,
+  "z82f60f70": 2,
   "z7e46f4ff": 1,
   "z3a6d6890": 1,
   "zdb41329f": 1,
   "z418a3196": 1,
-  "z51716d4e": 2,
   "z15d98f5a": 1,
   "zad74ead5": 1,
   "z50ac9a6e": 1,
@@ -10388,7 +10621,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "za5cd0283": 1,
   "zc7b17414": 2,
   "z22d1de6e": 1,
-  "zd924d6f1": 1,
   "z57475586": 2,
   "z484aafaf": 1,
   "z3dca8e9c": 2,
@@ -10413,7 +10645,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "zbb7907f9": 1,
   "ze3661aed": 2,
   "zf5982d6f": 1,
-  "z00e54649": 1,
   "zde213fdf": 1,
   "z6d835557": 1,
   "z3b6801f4": 2,
@@ -10441,7 +10672,7 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "ze889f964": 2,
   "zb2647035": 1,
   "z6a08a877": 1,
-  "z5da0c42f": 1,
+  "z5da0c42f": 2,
   "z13c7c946": 1,
   "z8de3fa84": 1,
   "z59c906f8": 1,
@@ -10456,7 +10687,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "z89edc3cc": 2,
   "zb1089bce": 2,
   "z3bcf0f01": 1,
-  "z1c771b25": 1,
   "zc2b52156": 2,
   "z9a239b0f": 2,
   "zed0649a5": 2,
@@ -10471,7 +10701,7 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "zbd17e0ab": 2,
   "z9909a88d": 1,
   "z3ae95267": 1,
-  "z4d67b4d5": 1,
+  "z4d67b4d5": 2,
   "zcd835794": 1,
   "z2065fed9": 1,
   "z212cf3fb": 1,
@@ -10480,7 +10710,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "zf81b6324": 1,
   "z2858d607": 1,
   "z7802ee0a": 1,
-  "zd44fc498": 1,
   "z8c06e34c": 1,
   "z48e35401": 1,
   "z2e6af667": 1,
@@ -10505,7 +10734,7 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "zebfdc6e4": 1,
   "zfb7fb0d5": 1,
   "z1c085b4b": 1,
-  "zdf333047": 1,
+  "zdf333047": 2,
   "z90fb8c67": 1,
   "z6bd74fc1": 1,
   "z8213dae7": 1,
@@ -10566,7 +10795,13 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "z85cd4db4": 1,
   "z5b678db1": 1,
   "z8df681cc": 1,
-  "z12471d01": 1
+  "z9bd91e03": 2,
+  "z3a52ae0a": 2,
+  "z5fbdeceb": 2,
+  "z01822542": 2,
+  "z3d8f396a": 1,
+  "z2476de81": 1,
+  "z43928170": 1
  },
  "video": {},
  "pillole": []
