@@ -29,6 +29,50 @@ window.EDIZIONI["2026-12-20-sera"] = {
      "angolo": "",
      "atlas": "United Kingdom",
      "t": "2026-12-20T15:28+00:00"
+    },
+    {
+     "n": "Tagesschau",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.tagesschau.de/video/video-1704364.html",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-20T10:28+01:00"
+    },
+    {
+     "n": "NZZ",
+     "p": "XX",
+     "c": "Zurigo",
+     "u": "https://www.nzz.ch/international/krieg-in-der-ukraine-liveticker-ld.10021245",
+     "angolo": "",
+     "atlas": "Switzerland",
+     "t": "2026-12-20T08:03+00:00"
+    },
+    {
+     "n": "Der Standard",
+     "p": "XX",
+     "c": "Vienna",
+     "u": "https://www.derstandard.at/jetzt/livebericht/3000000355167/krim-bruecke-von-ukraine-mit-drohnen-und-raketen-angegriffen?ref=rss",
+     "angolo": "",
+     "atlas": "Austria",
+     "t": "2026-12-20T08:15+00:00"
+    },
+    {
+     "n": "Il Fatto Quotidiano",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ilfattoquotidiano.it/2026/12/20/ponte-kerch-attacco-ucraino-oggi/8608712/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-20T15:03+00:00"
+    },
+    {
+     "n": "Sky TG24",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://tg24.sky.it/mondo/2026/12/20/guerra-ucraina-russia-ultime-notizie-diretta",
+     "angolo": "",
+     "atlas": "Italy"
     }
    ],
    "data": "20 dic",
@@ -406,30 +450,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
    "uscita": "17"
   },
   {
-   "id": "z577578c7",
-   "sez": "dibattito",
-   "titolo": "Francia, 70mila agenti per 73mila manifestanti: cortei vietati e oltre 650 fermi",
-   "orig": "In Francia la polizia ha fortemente limitato le manifestazioni",
-   "lead": "In Francia la polizia ha limitato le manifestazioni: secondo Il Post sono stati impiegati 70mila agenti per 73mila manifestanti. I cortei sono stati vietati, i controlli sono stati continui e i fermi sono stati oltre 650. Secondo il giornale, l'obiettivo era evitare disordini come quelli di ottobre. Il testo disponibile non riporta che cosa chiedessero i manifestanti, né la posizione delle autorità o degli organizzatori sulle limitazioni, né la data delle proteste. Il tema riguarda il rapporto tra il diritto di manifestare e il mantenimento dell'ordine pubblico. Lo riferisce Il Post.",
-   "more": [
-    "In Francia la libertà di manifestare è tutelata, ma i prefetti, rappresentanti dello Stato nei dipartimenti, possono vietare un corteo quando ritengono che l'ordine pubblico sia a rischio. I divieti possono essere contestati davanti ai tribunali amministrativi. Il fermo è una misura con cui la polizia trattiene una persona per un periodo limitato, senza che ciò implichi una condanna."
-   ],
-   "fonti": [
-    {
-     "n": "Il Post",
-     "p": "IT",
-     "c": "Milano",
-     "u": "https://www.ilpost.it/2026/12/20/francia-manifestazioni-polizia-divieti/",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-20T14:32+00:00"
-    }
-   ],
-   "data": "20 dic",
-   "ora": "17:18",
-   "uscita": "17"
-  },
-  {
    "id": "z9924f1c5",
    "sez": "salute",
    "titolo": "Un fegato diviso per due: salvati un uomo e un bambino di tre anni a Torino",
@@ -717,30 +737,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
    "ora": "17:18",
    "uscita": "17",
    "sub": "scuola"
-  },
-  {
-   "id": "z8bf53289",
-   "sez": "musica",
-   "titolo": "Charli XCX all'ultimo SNL dell'anno, con Dev Hynes al violoncello",
-   "orig": "Watch Charli XCX Play the Last SNL of the Year",
-   "lead": "Charli XCX si è esibita nell'ultima puntata dell'anno del programma televisivo statunitense Saturday Night Live, noto come SNL, andato in onda da New York. Sul palco la cantante britannica è stata accompagnata al violoncello da Dev Hynes. Pitchfork, rivista musicale specializzata, ha pubblicato il video dell'esibizione invitando i lettori a guardarla. Le informazioni disponibili non dicono quali brani siano stati eseguiti né i dettagli della scaletta. Lo riferisce Pitchfork.",
-   "more": [
-    "Saturday Night Live è un programma comico e di varietà della televisione americana, in onda da decenni, che ospita ogni settimana un artista musicale. Le esibizioni dal vivo nel programma sono un appuntamento molto seguito dagli appassionati di musica."
-   ],
-   "fonti": [
-    {
-     "n": "Pitchfork",
-     "p": "US",
-     "c": "New York",
-     "u": "https://pitchfork.com/story/watch-charli-xcx-play-the-last-snl-of-the-year/",
-     "angolo": "",
-     "atlas": "United States of America",
-     "t": "2026-12-20T14:40+00:00"
-    }
-   ],
-   "data": "20 dic",
-   "ora": "17:18",
-   "uscita": "17"
   },
   {
    "id": "ze3661aed",
@@ -1658,37 +1654,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
    "uscita": "17",
    "sez_prima": "mondo",
    "riempimento": true
-  },
-  {
-   "id": "zab669851",
-   "sez": "mondo",
-   "titolo": "Cuba avverte gli Usa: Trump vuole rovesciare il governo comunista?",
-   "orig": "Cuba warns against US invasion: Will Trump topple its communist government?",
-   "lead": "Il presidente cubano Díaz-Canel ha avvertito che gli invasori affronteranno «l'inferno sulla terra», mentre circolano notizie su una possibile azione militare statunitense. Lo scenario solleva la domanda se Trump intenda rovesciare il governo comunista. Anche l'oppositore José Daniel Ferrer afferma che i cubani, alle prese con blackout e fame, accolgono favorevolmente un'eventuale azione militare.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "Al Jazeera",
-     "p": "QA",
-     "c": "Doha",
-     "u": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government",
-     "angolo": "",
-     "atlas": "Qatar",
-     "t": "2026-12-20T15:29+00:00"
-    },
-    {
-     "n": "Fox News",
-     "p": "US",
-     "c": "New York",
-     "u": "https://www.foxnews.com/world/desperate-cubans-look-trump-topple-communist-regime-us-military-pressure-grows",
-     "angolo": "",
-     "atlas": "United States of America",
-     "t": "2026-12-19T06:30-05:00"
-    }
-   ],
-   "data": "20 dic",
-   "ora": "17:18",
-   "uscita": "17"
   },
   {
    "id": "zb2647035",
@@ -2663,6 +2628,15 @@ window.EDIZIONI["2026-12-20-sera"] = {
      "angolo": "",
      "atlas": "United Kingdom",
      "t": "2026-12-20T10:38+00:00"
+    },
+    {
+     "n": "Pitchfork",
+     "p": "US",
+     "c": "New York",
+     "u": "https://pitchfork.com/story/watch-charli-xcx-play-the-last-snl-of-the-year/",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-20T14:40+00:00"
     }
    ],
    "data": "20 dic",
@@ -3982,65 +3956,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
    "uscita": "13"
   },
   {
-   "id": "z01048e62",
-   "sez": "mondo",
-   "titolo": "L'Ucraina attacca il ponte di Crimea con droni e missili",
-   "orig": "Anina Pommerenke, ARD-aktuell, zu den ukrainischen Angriffen auf die Krim-Brücke",
-   "lead": "Secondo il live-ticker della NZZ e Der Standard, l'Ucraina ha attaccato il ponte di Crimea con droni e missili. Anche la Tagesschau dedica al tema un commento della corrispondente di ARD-aktuell Anina Pommerenke. I testi disponibili non indicano l'entità dei danni, né eventuali vittime o reazioni russe. La NZZ ricorda che la Russia porta avanti la guerra contro l'Ucraina da quasi cinque anni. Der Standard riferisce inoltre, nello stesso aggiornamento, che secondo un rapporto i servizi segreti americani sospettano la Russia dietro la serie di esplosioni in Serbia e che la Romania ha abbattuto un drone nel proprio spazio aereo.",
-   "more": [
-    "Il ponte di Crimea, inaugurato nel 2018, collega la penisola, annessa dalla Russia nel 2014 con un'annessione non riconosciuta dalla comunità internazionale, al territorio russo ed è un'infrastruttura importante per i rifornimenti. Era già stato colpito in passato, nell'ottobre 2022 e nel 2023."
-   ],
-   "fonti": [
-    {
-     "n": "Tagesschau",
-     "p": "DE",
-     "c": "Amburgo",
-     "u": "https://www.tagesschau.de/video/video-1704364.html",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-20T10:28+01:00"
-    },
-    {
-     "n": "NZZ",
-     "p": "XX",
-     "c": "Zurigo",
-     "u": "https://www.nzz.ch/international/krieg-in-der-ukraine-liveticker-ld.10021245",
-     "angolo": "",
-     "atlas": "Switzerland",
-     "t": "2026-12-20T08:03+00:00"
-    },
-    {
-     "n": "Der Standard",
-     "p": "XX",
-     "c": "Vienna",
-     "u": "https://www.derstandard.at/jetzt/livebericht/3000000355167/krim-bruecke-von-ukraine-mit-drohnen-und-raketen-angegriffen?ref=rss",
-     "angolo": "",
-     "atlas": "Austria",
-     "t": "2026-12-20T08:15+00:00"
-    },
-    {
-     "n": "Il Fatto Quotidiano",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.ilfattoquotidiano.it/2026/12/20/ponte-kerch-attacco-ucraino-oggi/8608712/",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-20T15:03+00:00"
-    },
-    {
-     "n": "Sky TG24",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://tg24.sky.it/mondo/2026/12/20/guerra-ucraina-russia-ultime-notizie-diretta",
-     "angolo": "",
-     "atlas": "Italy"
-    }
-   ],
-   "data": "20 dic",
-   "ora": "12:35",
-   "uscita": "13"
-  },
-  {
    "id": "zec8eac35",
    "sez": "mondo",
    "titolo": "Il Grupo de Diarios América sceglie Leone XIV e Lula come personaggi del 2026",
@@ -4889,7 +4804,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "za14a3b0b": "The Punch evidenzia che i residenti di Abuja riducono i piani natalizi, comprano all'ingrosso e cercano alternative più economiche.",
   "z5b41ec00": "NPR e PBS NewsHour evidenziano le dimensioni della protesta, i blocchi stradali e l'intervento in streaming di Netanyahu, che ha invitato a manifestare ancora sabato prossimo.",
   "z7fc8426b": "Vatican News legge i rilasci di prigionieri come segni di speranza per la pace e la riconciliazione, mentre Confidencial si interroga sulle ragioni delle liberazioni a Cuba e in Venezuela.",
-  "z01048e62": "NZZ e Der Standard raccontano l'attacco ucraino al ponte di Crimea con droni e missili, inserendolo in un quadro di guerra che dura da quasi cinque anni.",
   "zec8eac35": "Le testate del GDA presentano Leone XIV come voce di pace in un mondo polarizzato e Lula come protagonista di una rimonta elettorale storica.",
   "zccce338b": "Rai News e ANSA evidenziano la sospensione delle ricerche per il maltempo e la continuità degli sbarchi, mentre la Repubblica si concentra sul monitoraggio della rotta da parte di Frontex.",
   "z25b3cef7": "Rai News, la Repubblica, Il Post e Il Messaggero raccontano il crollo, ricordano le due giovani e segnalano l'inchiesta aperta.",
@@ -4923,7 +4837,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "za2c795f0": "CNA evidenzia le posizioni diverse dei residenti e i dubbi delle associazioni per la fauna sugli abbattimenti.",
   "z935cf72a": "BBC Travel evidenzia il contrasto tra il nome «inferno» e l'esperienza di relax, e il rinnovamento di una tradizione termale antica.",
   "z27de18ea": "OndaRock evidenzia che l'appuntamento è l'unica data italiana degli Slowdive e che unisce due band simbolo del rock alternativo.",
-  "z577578c7": "Il Post evidenzia il rapporto numerico tra agenti e manifestanti, i divieti dei cortei e i fermi effettuati per evitare disordini.",
   "z9924f1c5": "L'ANSA evidenzia il carattere di record e di prima assoluta in Italia dell'operazione alle Molinette.",
   "zdb643292": "Orizzonte Scuola evidenzia il divario tra l'uso scolastico dell'IA tra i giovani italiani e quello europeo e la forte crescita nell'ultimo anno.",
   "z59f0970d": "Il Libya Herald evidenzia l'avvio dei lavori e l'obiettivo di localizzare la produzione di pannelli solari.",
@@ -4935,7 +4848,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "zef2080ba": "la Repubblica evidenzia la richiesta di Muti alla Francia e la presenza di Mattarella e delle alte cariche dello Stato alla cerimonia.",
   "z96a26e44": "Designboom mette in evidenza il legame tra materiali commestibili, archeologia e rituali del mangiare nelle opere dell'artista.",
   "zbb7907f9": "Orizzonte Scuola sottolinea il divario tra Pavia, con il 51% di laureati tra i 25 e i 49 anni, e Andria, dove sono meno di uno su cinque.",
-  "z8bf53289": "Pitchfork evidenzia la presenza di Dev Hynes al violoncello nell'esibizione di Charli XCX.",
   "ze3661aed": "CNA e Cyprus Mail mettono a confronto i 362 milioni di dollari di imposte fuori dall'Irlanda con i circa 100 miliardi di vendite europee.",
   "zf5982d6f": "Il Post evidenzia la frustrazione di chi usa l'assistenza automatica e l'emergere del tema di un diritto all'assistenza umana.",
   "z00e54649": "France 24 mette in contrasto il successo popolare del festival con il basso numero di sale ancora aperte in Tunisia.",
@@ -4964,7 +4876,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "z06b1e39f": "Daily Nation dà conto del rinvio dei termini e dell'annuncio del ministro sulle assegnazioni.",
   "z69ad4bb7": "Radio Ndeke Luka segnala la scarsa partecipazione al voto nella capitale centrafricana.",
   "ze889f964": "La BBC riporta la motivazione ufficiale del regolatore iraniano, che invoca la tutela dei minori.",
-  "zab669851": "Al Jazeera inquadra la minaccia cubana nel contesto delle voci su un intervento americano.",
   "zb2647035": "Al Jazeera presenta un'inchiesta che collega lo sfruttamento delle donne alle truffe ai genitori.",
   "z6a08a877": "Antara News presenta il piano come iniziativa in fase di elaborazione da parte dell'esecutivo.",
   "z5da0c42f": "Vijesti riporta le parole del pontefice, sottolineando l'auspicio di un passaggio dalla tregua alla pace.",
@@ -5665,13 +5576,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
    ],
    "pt": []
   },
-  "z01048e62": {
-   "n": "Ponte di Crimea",
-   "p": [
-    "Ukraine"
-   ],
-   "pt": []
-  },
   "zec8eac35": {
    "n": "Città del Vaticano e Brasile",
    "p": [
@@ -5900,13 +5804,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
    ],
    "pt": []
   },
-  "z577578c7": {
-   "n": "Francia",
-   "p": [
-    "France"
-   ],
-   "pt": []
-  },
   "z9924f1c5": {
    "n": "Torino",
    "p": [
@@ -5974,13 +5871,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
    "n": "Italia",
    "p": [
     "Italy"
-   ],
-   "pt": []
-  },
-  "z8bf53289": {
-   "n": "New York",
-   "p": [
-    "United States of America"
    ],
    "pt": []
   },
@@ -6180,13 +6070,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
    ],
    "pt": []
   },
-  "zab669851": {
-   "n": "Cuba",
-   "p": [
-    "Cuba"
-   ],
-   "pt": []
-  },
   "zb2647035": {
    "n": "Georgia",
    "p": [
@@ -6344,7 +6227,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "za14a3b0b": 1,
   "z5b41ec00": 3,
   "z7fc8426b": 2,
-  "z01048e62": 2,
   "zec8eac35": 1,
   "zccce338b": 3,
   "z25b3cef7": 2,
@@ -6378,7 +6260,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "za2c795f0": 1,
   "z935cf72a": 1,
   "z27de18ea": 1,
-  "z577578c7": 2,
   "z9924f1c5": 2,
   "zdb643292": 1,
   "z59f0970d": 1,
@@ -6390,7 +6271,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "zef2080ba": 1,
   "z96a26e44": 1,
   "zbb7907f9": 1,
-  "z8bf53289": 1,
   "ze3661aed": 2,
   "zf5982d6f": 1,
   "z00e54649": 1,
@@ -6419,7 +6299,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "z06b1e39f": 1,
   "z69ad4bb7": 1,
   "ze889f964": 2,
-  "zab669851": 1,
   "zb2647035": 1,
   "z6a08a877": 1,
   "z5da0c42f": 1,
