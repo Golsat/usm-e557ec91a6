@@ -1864,7 +1864,7 @@ window.EDIZIONI["2026-12-20"] = {
   },
   {
    "id": "zca609519",
-   "sez": "mondo",
+   "sez": "sport",
    "titolo": "Calcio, l'attaccante marocchino Noureddine sfiderà il Real Madrid in Coppa del Re",
    "orig": "The Moroccan striker leading Spain's Copa del Rey scoring charts will face Real Madrid next",
    "lead": "L'attaccante marocchino Khalid Noureddine, capocannoniere della Coppa del Re con sei gol in tre partite con il CE Europa, affronterà il Real Madrid. Il club, con sede a Barcellona e militante in terza serie spagnola, è stato sorteggiato contro i madrileni negli ottavi, con gara al Nou Sardenya. Lo riferisce Hespress English.",
