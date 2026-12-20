@@ -3,6 +3,750 @@ window.EDIZIONI["2026-12-20-sera"] = {
  "tipo": "sera",
  "news": [
   {
+   "id": "zdaf25838",
+   "sez": "italia",
+   "titolo": "Maltempo in Italia, allerta arancione in Campania e scuole chiuse nel Casertano",
+   "orig": "Allerta meteo arancione in Campania: scuole chiuse lunedì 21 dicembre nel Casertano",
+   "lead": "Una vasta perturbazione atlantica sta colpendo l'Italia, spingendo la Protezione Civile a diramare un'allerta meteo arancione in Campania, Emilia-Romagna e Friuli Venezia Giulia, con avvisi gialli in altre quattordici regioni. Di fronte al rischio di piogge intense e frane, diversi sindaci del Casertano hanno ordinato la chiusura precauzionale di tutte le scuole.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Orizzonte Scuola",
+     "p": "IT",
+     "c": "Italia",
+     "u": "https://www.orizzontescuola.it/allerta-meteo-arancione-in-campania-scuole-chiuse-lunedi-21-dicembre-nel-casertano/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-20T18:28+00:00"
+    },
+    {
+     "n": "Il Messaggero",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ilmessaggero.it/schede/allerta_meteo_domani_21_dicembre_14_regioni_dove_quanto_dura_previsioni-9963316.html",
+     "angolo": "",
+     "atlas": "Italy"
+    },
+    {
+     "n": "Sky TG24",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://tg24.sky.it/cronaca/2026/12/20/maltempo-meteo-allerte-previsioni-ultime-notizie",
+     "angolo": "",
+     "atlas": "Italy"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "20:24",
+   "uscita": "sera"
+  },
+  {
+   "id": "za3aabe21",
+   "sez": "mondo",
+   "titolo": "Libano, attesa visita di Macron al contingente francese della missione Unifil",
+   "orig": "Emmanuel Macron est attendu lundi au Liban auprès des troupes françaises de la Finul",
+   "lead": "Il presidente francese Emmanuel Macron è atteso in Libano per una visita ai militari transalpini impegnati nella missione di pace della Finul. Il viaggio, non confermato ufficialmente, giunge dopo il via libera delle Nazioni Unite al prolungamento della missione dei Caschi blu fino a marzo. Lo riferisce France 24.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/moyen-orient/20261220-emmanuel-macron-est-attendu-lundi-au-liban-aupr%C3%A8s-des-troupes-fran%C3%A7aises-de-la-finul-onu-casques-bleus",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-20T18:17+00:00"
+    },
+    {
+     "n": "Le Monde",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lemonde.fr/politique/video/2026/12/20/l-exercice-du-pouvoir-selon-emmanuel-macron-le-documentaire-du-monde-dans-les-coulisses-de-l-elysee_6823683_823448.html",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-20T06:00+01:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "20:24",
+   "uscita": "sera"
+  },
+  {
+   "id": "z3c8c8e7f",
+   "sez": "mondo",
+   "titolo": "Senegal, l'ex ministro Abdou Latif Coulibaly annuncia il ritiro dalla politica",
+   "orig": "Abdou Latif Coulibaly se retire de la politique",
+   "lead": "In Senegal, il sindaco di Sokone ed ex ministro Abdou Latif Coulibaly ha annunciato ufficialmente il proprio ritiro dalla vita politica attiva all'età di settantuno anni. La decisione, maturata dopo una lunga carriera nel giornalismo e nelle istituzioni sotto la presidenza di Macky Sall, è stata resa nota durante un forum locale.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Le Soleil",
+     "p": "XX",
+     "c": "Dakar",
+     "u": "https://lesoleil.sn/actualites/abdou-latif-coulibaly-se-retire-de-la-politique/",
+     "angolo": "",
+     "atlas": "Senegal",
+     "t": "2026-12-20T16:01+00:00"
+    },
+    {
+     "n": "Seneweb",
+     "p": "XX",
+     "c": "Dakar",
+     "u": "https://www.seneweb.com/fr/news/Politique/sokone-abdou-latif-coulibaly-annonce-son-retrait-de-la-vie-politique-active_n_999006963.html",
+     "angolo": "",
+     "atlas": "Senegal",
+     "t": "2026-12-20T16:59+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "20:24",
+   "uscita": "sera"
+  },
+  {
+   "id": "z5c271b00",
+   "sez": "mondo",
+   "titolo": "Francia, crescono le tensioni al centrodestra attorno alla candidatura di David Lisnard",
+   "orig": "Transformer une start-up en machine de guerre électorale : les défis de David Lisnard",
+   "lead": "In Francia, la rapida crescita del movimento Nouvelle Énergie del sindaco di Cannes David Lisnard accende lo scontro nel centrodestra in vista della corsa all'Eliseo. Dopo le dure critiche del leader centrista François Bayrou, che rifiuta di cedere terreno, la campagna di Lisnard affronta la sfida di strutturarsi contro l'ostilità dell'apparato tradizionale.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Le Figaro",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lefigaro.fr/elections/presidentielles/transformer-une-start-up-en-machine-de-guerre-electorale-les-defis-de-david-lisnard-20261220",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-20T19:12+01:00"
+    },
+    {
+     "n": "Le Figaro",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lefigaro.fr/elections/presidentielles/etes-vous-favorable-a-un-rapprochement-rapide-entre-david-lisnard-et-bruno-retailleau-20261220",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-20T10:45+01:00"
+    },
+    {
+     "n": "Le Figaro",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lefigaro.fr/vox/politique/l-editorial-d-yves-threard-david-lisnard-victime-du-reflexe-de-caste-20261220",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-20T19:50+01:00"
+    },
+    {
+     "n": "Libération",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.liberation.fr/politique/elections/francois-bayrou-refuse-dabandonner-le-terrain-a-david-lisnard-20261220_5EDYQDXMHVHMTO77DTB7BNO2PM/",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-20T13:32+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "20:24",
+   "uscita": "sera"
+  },
+  {
+   "id": "zfbd43a51",
+   "sez": "mondo",
+   "titolo": "Cuba si dice pronta al dialogo mentre crescono le tensioni con Washington",
+   "orig": "Cuba ‘ready for dialogue’, ambassador to UN says",
+   "lead": "L'ambasciatore di Cuba presso le Nazioni Unite ha dichiarato che L'Avana è pronta ad avviare un dialogo con gli Stati Uniti. L'apertura diplomatica giunge in un momento di crescente allarme internazionale, alimentato da speculazioni su presunti piani militari di Washington volti a rovesciare il governo dell'isola caraibica. Lo riferisce Al Jazeera.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-20T17:46+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "20:24",
+   "uscita": "sera"
+  },
+  {
+   "id": "z5e9ce353",
+   "sez": "mondo",
+   "titolo": "L'Ucraina sigla un accordo per quattro velivoli Skyfox di fabbricazione ceca",
+   "orig": "Ambassador: Ukraine has signed deal for four Czech Skyfox aircraft",
+   "lead": "L'Ucraina ha concluso un accordo per l'acquisizione di quattro velivoli di fabbricazione ceca modello Skyfox, rafforzando così la cooperazione militare e industriale con Praga. La firma dell'intesa strategica è stata confermata dall'ambasciatore nell'ambito delle forniture destinate a sostenere le capacità operative delle forze aeree ucraine. Lo riferisce Radio Prague International.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Radio Prague International",
+     "p": "XX",
+     "c": "Praga",
+     "u": "https://english.radio.cz/ambassador-ukraine-has-signed-deal-four-czech-skyfox-aircraft-8905756",
+     "angolo": "",
+     "atlas": "Czechia",
+     "t": "2026-12-20T17:22+01:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "20:24",
+   "uscita": "sera"
+  },
+  {
+   "id": "zbaca760b",
+   "sez": "mondo",
+   "titolo": "Stati Uniti, il Senato approva una norma che vieta relazioni sessuali tra senatori e staff",
+   "orig": "A new rule bans sexual relations between U.S. senators and staff",
+   "lead": "Il Senato degli Stati Uniti ha approvato all'unanimità una nuova norma etica che vieta formalmente le relazioni sessuali tra senatori e membri del loro personale. La modifica regolamentare, proposta dalla repubblicana Katie Britt e dal democratico Adam Schiff, è passata durante una sessione notturna conclusiva dei lavori annuali. Lo riferisce PBS NewsHour.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "PBS NewsHour",
+     "p": "US",
+     "c": "Arlington",
+     "u": "https://www.pbs.org/newshour/politics/a-new-rule-bans-sexual-relations-between-u-s-senators-and-staff",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-20T12:35-05:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "20:24",
+   "uscita": "sera"
+  },
+  {
+   "id": "z71a92b24",
+   "sez": "mondo",
+   "titolo": "Congresso USA, approvata l'estensione dei poteri di sorveglianza per la sicurezza nazionale",
+   "orig": "U.S. spy powers set for temporary extension as Congress gives final approval",
+   "lead": "Il Congresso degli Stati Uniti ha concesso l'approvazione definitiva all'estensione temporanea dei poteri di sorveglianza dell'intelligence. Mentre i sostenitori considerano lo strumento indispensabile per la sicurezza nazionale, i parlamentari critici hanno tentato invano di ottenere maggiori tutele legali per garantire la riservatezza e i diritti civili dei cittadini. Lo riferisce PBS NewsHour.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "PBS NewsHour",
+     "p": "US",
+     "c": "Arlington",
+     "u": "https://www.pbs.org/newshour/politics/u-s-spy-powers-set-for-temporary-extension-as-congress-gives-final-approval",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-20T11:41-05:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "20:24",
+   "uscita": "sera"
+  },
+  {
+   "id": "zbf37f32e",
+   "sez": "mondo",
+   "titolo": "Stati Uniti, rinnovato il programma di spionaggio verso cittadini stranieri all'estero",
+   "orig": "US Congress renews key intelligence surveillance tool",
+   "lead": "Il Congresso degli Stati Uniti ha rinnovato il fondamentale strumento legislativo che autorizza la sorveglianza senza mandato per cittadini non americani residenti all'estero. Il provvedimento, sostenuto con forza dalle agenzie d'intelligence per prevenire minacce esterne, ha superato le divergenze politiche ottenendo la riconferma delle proprie prerogative operative. Lo riferisce CNA.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "CNA",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.channelnewsasia.com/world/us-congress-renew-intelligence-surveillance-tool-6728221",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-21T01:21+08:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-20T17:55+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "20:24",
+   "uscita": "sera"
+  },
+  {
+   "id": "zbd32bf4a",
+   "sez": "ambiente",
+   "titolo": "Ondata di gelo record in Turchia: termometro a -31,2 gradi a Göle",
+   "orig": "Τουρκία: Ρεκόρ πολικού ψύχους στους -31,2 βαθμούς Κελσίου",
+   "lead": "Un'ondata di freddo polare ha investito la Turchia nord-orientale, facendo precipitare le temperature fino a -31,2 gradi Celsius nella città di Göle, nella provincia di Ardahan al confine con la Georgia. Misure estreme sono state registrate anche a Erzurum, scesa a -24 gradi sotto lo zero. Lo riferisce ERT News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "ERT News",
+     "p": "XX",
+     "c": "Atene",
+     "u": "https://www.ertnews.gr/eidiseis/diethni/tourkia-rekor-polikou-psyxous-stous-31-2-vathmous-kelsiou/",
+     "angolo": "",
+     "atlas": "Greece",
+     "t": "2026-12-20T18:53+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "20:24",
+   "uscita": "sera"
+  },
+  {
+   "id": "zdd05aaf3",
+   "sez": "tech",
+   "titolo": "Il Senato Usa approva nuove restrizioni sull'export di chip dopo il caso Nvidia",
+   "orig": "ΗΠΑ: Η αμερικανική Γερουσία εγκρίνει περιορισμούς στις εξαγωγές τσιπ μετά το σκάνδαλο της Nvidia",
+   "lead": "Il Senato degli Stati Uniti ha approvato tre disegni di legge per inasprire i controlli sulle esportazioni di semiconduttori, sulla scia delle recenti polemiche legate a Nvidia. I provvedimenti aumentano il rischio di ritorsioni commerciali da parte di Pechino e sollevano forti preoccupazioni anche tra gli alleati di Washington. Lo riferisce ERT News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "ERT News",
+     "p": "XX",
+     "c": "Atene",
+     "u": "https://www.ertnews.gr/eidiseis/diethni/ipa-i-amerikaniki-gerousia-egkrinei-periorismous-stis-eksagoges-tsip-meta-to-skandalo-tis-nvidia/",
+     "angolo": "",
+     "atlas": "Greece",
+     "t": "2026-12-20T18:36+00:00"
+    },
+    {
+     "n": "Telex English",
+     "p": "XX",
+     "c": "Budapest",
+     "u": "https://telex.hu/gazdasag/2026/12/20/nvidia-kinai-csipeladas-szigoritas-kongresszus-usa",
+     "angolo": "",
+     "atlas": "Hungary",
+     "t": "2026-12-20T19:23+01:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "20:24",
+   "uscita": "sera"
+  },
+  {
+   "id": "zb28c11c4",
+   "sez": "mondo",
+   "titolo": "Sudan, la Francia invia 700 tonnellate di aiuti umanitari",
+   "orig": "Maкрон: Франција испрати 700 тони хуманитарна помош во Судан",
+   "lead": "Il presidente francese Emmanuel Macron ha annunciato l'invio di 700 tonnellate di aiuti umanitari destinati al Sudan, per far fronte alla gravissima crisi scatenata dalla guerra civile tra l'esercito regolare e le forze paramilitari. La misura intende fornire sostegno diretto e immediato alle popolazioni colpite dalle ostilità. Lo riferisce MIA (inglese).",
+   "more": [],
+   "fonti": [
+    {
+     "n": "MIA (inglese)",
+     "p": "XX",
+     "c": "Skopje",
+     "u": "https://mia.mk/story/ma%D0%BA%D1%80%D0%BE%D0%BD-%D1%84%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%98%D0%B0-%D0%B8%D1%81%D0%BF%D1%80%D0%B0%D1%82%D0%B8-700-%D1%82%D0%BE%D0%BD%D0%B8-%D1%85%D1%83%D0%BC%D0%B0%D0%BD%D0%B8%D1%82%D0%B0%D1%80%D0%BD%D0%B0-%D0%BF%D0%BE%D0%BC%D0%BE%D1%88-%D0%B2%D0%BE-%D1%81%D1%83%D0%B4%D0%B0%D0%BD",
+     "angolo": "",
+     "atlas": "Macedonia",
+     "t": "2026-12-20T19:25+01:00"
+    },
+    {
+     "n": "ERT News",
+     "p": "XX",
+     "c": "Atene",
+     "u": "https://www.ertnews.gr/eidiseis/diethni/i-kypros-stelnei-neo-fortio-700-tonon-anthropistikis-voitheias-sti-gaza/",
+     "angolo": "",
+     "atlas": "Greece",
+     "t": "2026-12-20T17:36+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "20:24",
+   "uscita": "sera"
+  },
+  {
+   "id": "zf34ee98b",
+   "sez": "mondo",
+   "titolo": "Blackout totale in Crimea per un guasto alle reti energetiche",
+   "orig": "Ղրիմն ամբողջությամբ հոսանքազրկվել է",
+   "lead": "La Crimea è rimasta completamente priva di energia elettrica a causa di un guasto al sistema energetico, secondo quanto dichiarato dalle autorità locali filorusse. L'operatore Krymenergo ha avviato riparazioni urgenti sulle linee esterne alla penisola, mentre a Eupatoria e a Kerč la circolazione dei trasporti pubblici è stata sospesa. Lo riferisce Azatutyun.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Azatutyun (inglese)",
+     "p": "XX",
+     "c": "Erevan",
+     "u": "https://www.azatutyun.am/a/ghrimn-amboghjoutyamb-hosankazrkvel-e/33924546.html",
+     "angolo": "",
+     "atlas": "Armenia",
+     "t": "2026-12-20T21:18+04:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "20:24",
+   "uscita": "sera"
+  },
+  {
+   "id": "z06914f62",
+   "sez": "mondo",
+   "titolo": "Papa Leone XIV esorta le parrocchie di Roma al servizio dei più fragili",
+   "orig": "Pope Leo XIV urges Rome parish to serve the most vulnerable",
+   "lead": "Nel corso della sua ultima visita d'Avvento presso la parrocchia romana di San Roberto Bellarmino, Papa Leone XIV ha rivolto un appello alle comunità cristiane affinché rimangano salde nell'unità, nella carità e nella cura degli emarginati. Il pontefice ha sottolineato la centralità del servizio verso i più vulnerabili. Lo riferisce Vatican News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Vatican News (inglese)",
+     "p": "XX",
+     "c": "Città del Vaticano",
+     "u": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-parish-visit-rome-advent-charity-st-robert-bellarmi.html",
+     "angolo": "",
+     "atlas": "Vatican",
+     "t": "2026-12-20T18:01+01:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "20:24",
+   "uscita": "sera"
+  },
+  {
+   "id": "z2f258da0",
+   "sez": "mondo",
+   "titolo": "Isole Figi, solo il 22% dei bambini accede all'istruzione prescolare",
+   "orig": "Research finds low levels of ECE access",
+   "lead": "Secondo il rapporto Early Childhood Development Cost of Inaction, appena il 22% dei bambini tra i 36 e i 59 mesi accede all'istruzione prescolare nelle Isole Figi. UNICEF avverte che la limitata scolarizzazione infantile rappresenta una criticità primaria per lo sviluppo dei minori, sollecitando interventi urgenti per ampliare l'accesso. Lo riferisce FBC News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "FBC News",
+     "p": "XX",
+     "c": "Suva",
+     "u": "https://www.fbcnews.com.fj/news/research-finds-low-levels-of-ece-access/",
+     "angolo": "",
+     "atlas": "Fiji",
+     "t": "2026-12-20T19:00+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "20:24",
+   "uscita": "sera"
+  },
+  {
+   "id": "zd539c5d1",
+   "sez": "economia",
+   "titolo": "Isole Figi, allerta per sconti ingannevoli durante gli acquisti natalizi",
+   "orig": "Christmas shoppers warned over misleading discounts",
+   "lead": "Il Consiglio dei consumatori delle Fiji ha intensificato la vigilanza sul commercio dopo aver scoperto numerosi negozianti che applicavano alla cassa prezzi superiori rispetto a quelli scontati reclamizzati. L'autorità ha avviato controlli a livello nazionale per reprimere pratiche commerciali sleali e discrepanze di prezzo durante le festività natalizie. Lo riferisce FBC News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "FBC News",
+     "p": "XX",
+     "c": "Suva",
+     "u": "https://www.fbcnews.com.fj/news/christmas-shoppers-warned-over-misleading-discounts/",
+     "angolo": "",
+     "atlas": "Fiji",
+     "t": "2026-12-20T18:00+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "20:24",
+   "uscita": "sera"
+  },
+  {
+   "id": "z932b9c1b",
+   "sez": "mondo",
+   "titolo": "Ucraina, consegnato il nuovo sistema di difesa aerea tedesco Iris-T",
+   "orig": "New German IRIS-T air defense system arrives in Ukraine, Zelensky says",
+   "lead": "Un nuovo sistema missilistico di difesa aerea Iris-T fornito dalla Germania è arrivato in Ucraina, come confermato dal presidente Volodymyr Zelensky. La fornitura era stata accelerata dal ministro della Difesa tedesco Boris Pistorius dopo che un attacco con droni russi a Kiev aveva danneggiato l'ambasciata di Berlino. Lo riferisce The Kyiv Independent.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "The Kyiv Independent",
+     "p": "XX",
+     "c": "Kyiv",
+     "u": "https://kyivindependent.com/additional-german-iris-t-air-defense-system-arrive-in-ukraine-zelensky-says/",
+     "angolo": "",
+     "atlas": "Ukraine",
+     "t": "2026-12-20T17:31+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "20:24",
+   "uscita": "sera"
+  },
+  {
+   "id": "z83d064b0",
+   "sez": "mondo",
+   "titolo": "Lagos difende l'efficacia dei numeri di emergenza: quasi 100 milioni di chiamate",
+   "orig": "Lagos govt dismisses ineffectiveness concerns about 112, 767 emergency lines",
+   "lead": "Il governo dello stato di Lagos ha respinto le critiche sull'inefficacia delle linee telefoniche di emergenza 112 e 767. Secondo i dati diffusi dal centro operativo, i due centralini hanno gestito oltre 99 milioni di chiamate tra il 2022 e l'agosto del 2026, a dimostrazione della loro piena operatività. Lo riferisce Premium Times.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Premium Times",
+     "p": "XX",
+     "c": "Abuja",
+     "u": "https://www.premiumtimesng.com/regional/ssouth-west/933785-lagos-govt-dismisses-ineffectiveness-concerns-about-112-767-emergency-lines.html",
+     "angolo": "",
+     "atlas": "Nigeria",
+     "t": "2026-12-20T17:55+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "20:24",
+   "uscita": "sera"
+  },
+  {
+   "id": "z0a1c7bd5",
+   "sez": "salute",
+   "titolo": "Nigeria, dopo 18 anni al via la revisione del codice deontologico medico",
+   "orig": "MDCN begins review of Nigeria’s medical ethics code after 18 years",
+   "lead": "Il Medical and Dental Council of Nigeria ha avviato la revisione del codice di etica medica del Paese, fermo da diciotto anni. L'organismo regolatore ha comunicato che l'aggiornamento è divenuto indispensabile per adeguare le regole ai cambiamenti del settore sanitario e all'evoluzione del quadro normativo nazionale. Lo riferisce Premium Times.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Premium Times",
+     "p": "XX",
+     "c": "Abuja",
+     "u": "https://www.premiumtimesng.com/health/health-news/933780-mdcn-begins-review-of-nigerias-medical-ethics-code-after-18-years.html",
+     "angolo": "",
+     "atlas": "Nigeria",
+     "t": "2026-12-20T17:36+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "20:24",
+   "uscita": "sera"
+  },
+  {
+   "id": "z928098cf",
+   "sez": "mondo",
+   "titolo": "Crisi al Fountain of Life, scontro tra gli eredi per la leadership",
+   "orig": "Fountain of Life crisis rooted in Jimmy, Tolu’s disagreement, board secretary alleges",
+   "lead": "La disputa legale ai vertici della chiesa evangelica nigeriana Fountain of Life trae origine da un disaccordo tra i figli del defunto fondatore, Jimmy e Tolu. Secondo il segretario del consiglio, i membri anziani non sono intervenuti tempestivamente per comporre le tensioni prima che degenerassero in tribunale. Lo riferisce Premium Times.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Premium Times",
+     "p": "XX",
+     "c": "Abuja",
+     "u": "https://www.premiumtimesng.com/entertainment/naija-fashion/933770-fountain-of-life-crisis-rooted-in-jimmy-tolus-disagreement-board-secretary-alleges.html",
+     "angolo": "",
+     "atlas": "Nigeria",
+     "t": "2026-12-20T17:08+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "20:24",
+   "uscita": "sera"
+  },
+  {
+   "id": "z4bdd9f17",
+   "sez": "mondo",
+   "titolo": "Brasile-Sudafrica, sequestrata cocaina nascosta in carichi di pollo congelato",
+   "orig": "Illicit side dish: ‘Cocaine chicken’ flies back into focus as Brazil traffickers try sending stash to SA",
+   "lead": "Le autorità brasiliane hanno intercettato una partita di cocaina occultata all'interno di confezioni di pollo congelato e destinata al Sudafrica. Il sequestro del 14 dicembre conferma l'uso persistente di questa rotta e di specifici metodi di camuffamento da parte dei cartelli del narcotraffico tra America Latina e Africa australe. Lo riferisce Daily Maverick.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Daily Maverick",
+     "p": "XX",
+     "c": "Città del Capo",
+     "u": "https://www.dailymaverick.co.za/article/2026-12-20-cocaine-chicken-flies-back-into-focus-as-brazil-traffickers-try-sending-stash-to-sa/",
+     "angolo": "",
+     "atlas": "South Africa"
+    }
+   ],
+   "data": "",
+   "ora": "20:24",
+   "uscita": "sera"
+  },
+  {
+   "id": "z6b40afb1",
+   "sez": "mondo",
+   "titolo": "Sudafrica, incertezza sul piano di nutrizione infantile nell'Eastern Cape",
+   "orig": "FOOD FOR THOUGHT: Empty plates and unspent millions — Eastern Cape’s ECD stalled nutrition pilot",
+   "lead": "Il Dipartimento dell'Istruzione sudafricano ha smentito le voci sui tagli ai fondi del programma nutrizionale scolastico per il 2027, ma restano incertezze sull'avvio del progetto pilota nell'Eastern Cape. Milioni di fondi restano non spesi mentre i centri per l'infanzia lamentano la mancanza di pasti per i minori. Lo riferisce Daily Maverick.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Daily Maverick",
+     "p": "XX",
+     "c": "Città del Capo",
+     "u": "https://www.dailymaverick.co.za/article/2026-12-20-empty-plates-and-unspent-millions-eastern-capes-ecd-stalled-nutrition-pilot/",
+     "angolo": "",
+     "atlas": "South Africa"
+    }
+   ],
+   "data": "",
+   "ora": "20:24",
+   "uscita": "sera"
+  },
+  {
+   "id": "z4a947bd7",
+   "sez": "mondo",
+   "titolo": "Sudafrica, spese di lusso e massaggi con i fondi della Lotteria nazionale",
+   "orig": "Lap of luxury: Pampered lottery staff score massages, smoothies and R1,800 T-shirts",
+   "lead": "Un audit forense sulla Commissione nazionale delle lotterie del Sudafrica ha svelato milioni di rand spesi irregolarmente in massaggi, trattamenti benessere, frullati e magliette griffate per il personale. L'indagine ha accertato pagamenti eccedenti l'appalto per oltre cinque milioni e ha raccomandato sanzioni disciplinari contro i dirigenti responsabili. Lo riferisce Daily Maverick.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Daily Maverick",
+     "p": "XX",
+     "c": "Città del Capo",
+     "u": "https://www.dailymaverick.co.za/article/2026-12-20-pampered-lottery-staff-score-massages-smoothies-and-r1800-t-shirts/",
+     "angolo": "",
+     "atlas": "South Africa"
+    }
+   ],
+   "data": "",
+   "ora": "20:24",
+   "uscita": "sera"
+  },
+  {
+   "id": "zc123a34b",
+   "sez": "mondo",
+   "titolo": "Johannesburg, proteste contro lo sgombero forzato delle venditrici ambulanti",
+   "orig": "City of Joburg’s crackdown on women traders highlights structural violence behind urban ‘clean-ups’",
+   "lead": "Le operazioni di sgombero forzato condotte dalle autorità di Johannesburg contro il commercio informale stanno colpendo duramente le donne lavoratrici, privandole della propria autonomia economica e dei mezzi di sussistenza. Attivisti chiedono l'apertura immediata di canali di consultazione con le commercianti, respingendo l'approccio puramente punitivo delle bonifiche urbane. Lo riferisce Daily Maverick.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Daily Maverick",
+     "p": "XX",
+     "c": "Città del Capo",
+     "u": "https://www.dailymaverick.co.za/opinionista/2026-12-20-city-of-joburgs-crackdown-on-women-traders-highlights-structural-violence-behind-urban-clean-ups/",
+     "angolo": "",
+     "atlas": "South Africa"
+    }
+   ],
+   "data": "",
+   "ora": "20:24",
+   "uscita": "sera"
+  },
+  {
+   "id": "z5d5dc46b",
+   "sez": "economia",
+   "titolo": "Sudafrica, il settore finanziario si interroga sui rischi del credito privato",
+   "orig": "RISK & REWARD: From shadow banking to microlending — is SA ready for private credit?",
+   "lead": "Il comparto bancario sudafricano valuta l'espansione del credito privato, un canale di prestito alternativo spesso assimilato allo shadow banking. Nonostante l'attesa per la crescita del comparto, gli operatori guardano con cautela a questo strumento opaco, anche alla luce delle recenti controversie e delle difficoltà reputazionali registrate all'estero. Lo riferisce Daily Maverick.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Daily Maverick",
+     "p": "XX",
+     "c": "Città del Capo",
+     "u": "https://www.dailymaverick.co.za/article/2026-12-20-from-shadow-banking-to-microlending-is-sa-ready-for-private-credit/",
+     "angolo": "",
+     "atlas": "South Africa",
+     "t": "2026-12-20T19:05+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "20:24",
+   "uscita": "sera"
+  },
+  {
+   "id": "za4e45c42",
+   "sez": "mondo",
+   "titolo": "Ungheria, promesso un percorso militare più attraente per i soldati a Sarajevo",
+   "orig": "Könnyebb és vonzóbb katonai pályát ígért Magyar Péter Szarajevóban",
+   "lead": "In visita a Sarajevo ai peacekeeper ungheresi, il primo ministro ha annunciato che il ministro della Difesa presenterà presto un nuovo pacchetto di riforme legislative. L'obiettivo dell'esecutivo è rendere la carriera militare più accessibile e attrattiva per i cittadini ungheresi. Lo riferisce Telex English.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Telex English",
+     "p": "XX",
+     "c": "Budapest",
+     "u": "https://telex.hu/kulfold/2026/12/20/konnyebb-es-vonzobb-katonai-palyat-igert-magyar-peter-szarajevoban",
+     "angolo": "",
+     "atlas": "Hungary",
+     "t": "2026-12-20T19:13+01:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "20:24",
+   "uscita": "sera"
+  },
+  {
+   "id": "z85cd4db4",
+   "sez": "tech",
+   "titolo": "Intelligenza artificiale, il ritardo europeo potrebbe rivelarsi un vantaggio",
+   "orig": "Európának még előnye is lehet abból, ahogy lemaradt az MI-versenyben",
+   "lead": "Secondo esperti ungheresi e internazionali, il ritardo dell'Europa nello sviluppo dell'intelligenza artificiale potrebbe limitare i danni in caso di crisi di mercato. Tuttavia, resta incerto se l'Unione Europea potrà godere liberamente dei futuri benefici tecnologici se dipenderà da sviluppi esterni. Lo riferisce Telex English.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Telex English",
+     "p": "XX",
+     "c": "Budapest",
+     "u": "https://telex.hu/gazdasag/2026/12/20/mi-europa-amazon-google-nvidia-meta-tozsde",
+     "angolo": "",
+     "atlas": "Hungary",
+     "t": "2026-12-20T19:00+01:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "20:24",
+   "uscita": "sera"
+  },
+  {
+   "id": "z5b678db1",
+   "sez": "mondo",
+   "titolo": "Putin accusa i servizi segreti stranieri di minacce ibride",
+   "orig": "Putin acuză „amenințările hibride” ale serviciilor secrete străine. „Dar Rusia dispune de un mare potențial”",
+   "lead": "Il presidente russo Vladimir Putin ha avvertito che Mosca risponderà a qualsiasi tentativo dei servizi segreti stranieri di minare la sovranità nazionale attraverso attacchi ibridi. In un messaggio agli organi di sicurezza, Putin ha assicurato che ogni provocazione riceverà una reazione adeguata. Lo riferisce HotNews.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "HotNews",
+     "p": "XX",
+     "c": "Bucarest",
+     "u": "https://hotnews.ro/putin-acuza-amenintarile-hibrideale-serviciilor-secrete-straine-dar-rusia-dispune-de-un-mare-potential-2438144",
+     "angolo": "",
+     "atlas": "Romania",
+     "t": "2026-12-20T18:32+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "20:24",
+   "uscita": "sera"
+  },
+  {
+   "id": "z8df681cc",
+   "sez": "economia",
+   "titolo": "I cittadini del Montenegro fanno spesa in Serbia per contrastare i prezzi alti",
+   "orig": "Crnogorski novac završava u radnjama drugih zemalja: U marketu u...",
+   "lead": "Sempre più residenti del Montenegro si recano nei negozi della città di Prijepolje, in Serbia, per acquistare beni alimentari di prima necessità. I prezzi risultano inferiori tra il 20% e il 50%, spingendo un flusso costante di consumatori oltre confine. Lo riferisce Vijesti.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Vijesti",
+     "p": "XX",
+     "c": "Podgorica",
+     "u": "https://www.vijesti.me/tv/emisije/842437/crnogorski-novac-zavrsava-u-radnjama-drugih-zemalja-u-marketu-u-prijepolju-navode-da-su-70-odsto-kupci-iz-crne-gore",
+     "angolo": "",
+     "atlas": "Montenegro",
+     "t": "2026-12-20T19:57+01:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "20:24",
+   "uscita": "sera"
+  },
+  {
+   "id": "z12471d01",
+   "sez": "mondo",
+   "titolo": "Ponte sul fiume Yalu, traffico intenso in Cina e calma in Corea del Nord",
+   "orig": "New Yalu bridge is busy in China, quiet in North Korea",
+   "lead": "Le immagini satellitari scattate a fine novembre mostrano una netta disparità lungo il nuovo ponte sul fiume Yalu: il lato cinese è affollato di camion e container, mentre l'infrastruttura nordcoreana appare quasi deserta nonostante le sue dimensioni maggiori. Lo riferisce Daily NK.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Daily NK",
+     "p": "XX",
+     "c": "Seul",
+     "u": "https://www.dailynk.com/english/new-yalu-river-bridge-customs-satellite-images/",
+     "angolo": "",
+     "atlas": "North Korea",
+     "t": "2026-12-20T17:11+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "20:24",
+   "uscita": "sera"
+  },
+  {
    "id": "zc7b17414",
    "sez": "prima",
    "titolo": "Nuovi attacchi ucraini sul ponte di Kerch bloccano il traffico ferroviario in Crimea",
@@ -109,7 +853,7 @@ window.EDIZIONI["2026-12-20-sera"] = {
   },
   {
    "id": "z57475586",
-   "sez": "italia",
+   "sez": "prima",
    "titolo": "Legge di bilancio, breve passaggio in commissione per un ritocco tecnico",
    "orig": "La manovra tornerà in Commissione per un aggiustamento tecnico",
    "lead": "La manovra economica torna temporaneamente in commissione parlamentare per consentire un aggiustamento tecnico su un emendamento, prima di essere nuovamente trasmessa all'aula per l'approvazione definitiva. I parlamentari dispongono di uno stanziamento pari a 183 milioni di euro ripartiti nell'arco di un triennio, destinati a micro-misure e interventi specifici. La parte restante del cosiddetto fondino verrà allocata attraverso ordini del giorno, mentre Fratelli d'Italia punta a convogliare le risorse finanziarie principalmente su provvedimenti a sostegno dei giovani.",
@@ -138,7 +882,9 @@ window.EDIZIONI["2026-12-20-sera"] = {
    ],
    "data": "20 dic",
    "ora": "20:16",
-   "uscita": "sera"
+   "uscita": "sera",
+   "sez_prima": "italia",
+   "riempimento": true
   },
   {
    "id": "z3bcf0f01",
@@ -214,7 +960,7 @@ window.EDIZIONI["2026-12-20-sera"] = {
   },
   {
    "id": "z5b41ec00",
-   "sez": "mondo",
+   "sez": "prima",
    "titolo": "Israele, massicce proteste contro il nuovo premier Eisenkot e blocchi stradali",
    "orig": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
    "lead": "Migliaia di manifestanti antigovernativi sono scesi in piazza sabato sera in Israele, dando vita alla più grande mobilitazione dall'insediamento del primo ministro Gadi Eisenkot, avvenuto all'inizio di questo mese. I partecipanti alla protesta hanno bloccato una delle principali arterie autostradali del Paese e hanno appiccato falò lungo il tracciato per manifestare la loro contrarietà all'esecutivo. Nel frattempo, le autorità di pubblica sicurezza hanno intensificato gli allarmi e le misure di prevenzione contro possibili violenze rivolte ai cittadini arabi. Lo riferisce NPR.",
@@ -230,11 +976,22 @@ window.EDIZIONI["2026-12-20-sera"] = {
      "angolo": "",
      "atlas": "United States of America",
      "t": "2026-12-20T01:27-05:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-20T18:25+00:00"
     }
    ],
    "data": "20 dic",
    "ora": "20:16",
-   "uscita": "sera"
+   "uscita": "sera",
+   "sez_prima": "mondo",
+   "riempimento": true
   },
   {
    "id": "zc2b52156",
@@ -2724,7 +3481,37 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "zcc4b5194": "La stampa francese evidenzia il profilo ideologico ibrido ed estremista dei due minorenni finiti sotto custodia cautelare.",
   "zcc32226c": "Der Spiegel approfondisce il meccanismo psicologico del negozio virtuale progettato per contrastare la dipendenza da acquisti.",
   "zd2ff0fac": "G1 illustra il commiato del cancelliere Vieira e il bilancio rivendicato sulla proiezione estera brasiliana.",
-  "z7c3614aa": "I media sudamericani descrivono l'ampiezza dell'alluvione e la mobilitazione per assistere la popolazione senza tetto."
+  "z7c3614aa": "I media sudamericani descrivono l'ampiezza dell'alluvione e la mobilitazione per assistere la popolazione senza tetto.",
+  "zdaf25838": "Attenzione concentrata sull'impatto del maltempo sui servizi educativi locali e sulle allerte regionali.",
+  "za3aabe21": "Riflettori sul ruolo diplomatico e militare della Francia nel quadro della missione di pace ONU in Libano.",
+  "z3c8c8e7f": "Riflessione sul cambio generazionale e l'addio alle cariche pubbliche di una figura storica della politica senegalese.",
+  "z5c271b00": "Analisi della crescente polarizzazione nel centrodestra francese e delle resistenze istituzionali contro la candidatura emergente.",
+  "zfbd43a51": "Accento posto sulla disponibilità diplomatica cubana a fronte dell'ipotesi di una pressione militare statunitense.",
+  "z5e9ce353": "Attenzione rivolta al supporto dell'industria bellica ceca alle esigenze di difesa dell'Ucraina.",
+  "zbaca760b": "Sottolineatura dell'intesa bipartisan su nuove regole di condotta etica all'interno del Congresso.",
+  "z71a92b24": "Evidenziato il contrasto tra le esigenze dell'intelligence e le preoccupazioni per le libertà civili.",
+  "zbf37f32e": "Prospettiva internazionale incentrata sulla portata extraterritoriale dello strumento di intelligence statunitense.",
+  "zbd32bf4a": "La testata greca documenta le temperature estreme che stanno colpendo le province nord-orientali della vicina Turchia.",
+  "zdd05aaf3": "L'emittente ellenica sottolinea i rischi di ritorsioni da parte di Pechino e l'inquietudine degli alleati statunitensi.",
+  "zb28c11c4": "L'agenzia macedone riporta la dichiarazione ufficiale del capo di Stato francese in merito alla crisi sudanese.",
+  "zf34ee98b": "La testata armena segue i gravi disservizi e le misure d'emergenza imposte dalle autorità russe nella penisola occupata.",
+  "z06914f62": "L'organo vaticano riporta il messaggio pastorale del pontefice incentrato sull'attenzione ai margini della società.",
+  "z2f258da0": "L'emittente figiana focalizza l'attenzione sui dati allarmanti dell'UNICEF relativi all'educazione della prima infanzia nel Paese.",
+  "zd539c5d1": "L'emittente locale mette in guardia i cittadini dalle irregolarità commerciali riscontrate negli esercizi del Paese.",
+  "z932b9c1b": "Il quotidiano ucraino evidenzia il rafforzamento della cooperazione militare tra Berlino e Kiev contro i raid aerei russi.",
+  "z83d064b0": "Il quotidiano nigeriano dà conto della difesa d'ufficio del governo locale contro i dubbi sulla tempestività dei soccorsi.",
+  "z0a1c7bd5": "Il giornale nigeriano pone l'accento sulla necessità di ammodernare gli standard professionali ed etici dei medici.",
+  "z928098cf": "La testata nigeriana riferisce le rivelazioni interne sulla contesa legale che scuote una nota istituzione religiosa.",
+  "z4bdd9f17": "Il quotidiano sudafricano analizza la continuità operativa dei trafficanti internazionali nel rifornire le rotte verso il Sudafrica.",
+  "z6b40afb1": "Il media sudafricano denuncia le inefficienze burocratiche che lasciano privi di assistenza alimentare migliaia di bambini.",
+  "z4a947bd7": "La testata evidenzia gli abusi finanziari e la mala gestione interna all'ente statale incaricato della lotteria.",
+  "zc123a34b": "L'analisi del quotidiano sudafricano critica l'impatto sociale ed economico delle retate municipali sulle fasce deboli.",
+  "z5d5dc46b": "La testata finanziaria esamina l'evoluzione e i potenziali rischi dei prestiti non regolamentati sul mercato interno.",
+  "za4e45c42": "La testata ungherese si concentra sugli annunci governativi riguardanti la modernizzazione delle forze armate e le missioni di pace all'estero.",
+  "z85cd4db4": "Il quotidiano analizza i rischi e le opportunità geopolitiche legate al divario tecnologico europeo nell'intelligenza artificiale.",
+  "z5b678db1": "La testata rumena rilancia con toni di allerta le dichiarazioni del Cremlino sulle tensioni con le agenzie d'intelligence estere.",
+  "z8df681cc": "La testata montenegrina osserva con attenzione l'impatto del caro vita e la fuga di liquidità verso i commercianti dei Paesi limitrofi.",
+  "z12471d01": "La testata di Seul evidenzia l'asimmetria delle attività commerciali ed economiche lungo la frontiera tra Cina e Corea del Nord."
  },
  "contesti": {
   "z18121c4d": "In Spagna la situazione politica resta fluida a seguito delle elezioni generali, vinte dal Partito Popolare che tuttavia non ha raggiunto la maggioranza assoluta in parlamento. Il leader della formazione conservatrice ha avviato colloqui e trattative con Vox per tentare di costruire una maggioranza di governo, avviando contemporaneamente i primi incontri con l'esecutivo uscente di Pedro Sánchez per organizzare la complessa transizione amministrativa dei ministeri.",
@@ -2732,7 +3519,9 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "zc7b17414": "Nelle ultime settimane le forze armate ucraine hanno intensificato le incursioni contro le infrastrutture strategiche e le linee di rifornimento russe nella penisola di Crimea. Il ponte di Kerch, snodo cruciale per la logistica militare di Mosca già colpito in passato, era stato bersagliato pochi giorni prima da una prima ondata di attacchi. Il raid ha spinto le autorità di occupazione a rafforzare la contraerea e a limitare i transiti stradali e ferroviari.",
   "z89edc3cc": "I rapporti tra le massime istituzioni della Repubblica italiana e la Santa Sede hanno visto negli ultimi mesi un costante confronto sui temi della coesione sociale e della lotta alle crescenti disuguaglianze economiche. In vista delle celebrazioni e delle visite pastorali nelle parrocchie romane, sia il Quirinale sia il Vaticano avevano più volte ribadito la necessità di sostenere le fasce deboli, richiamando l'attenzione della classe dirigente e dei cittadini alla solidarietà collettiva.",
   "zb1089bce": "Il governo italiano ha promosso negli ultimi mesi diversi accordi e intese bilaterali con Paesi terzi per la gestione dei flussi migratori e il contenimento degli sbarchi. Sulla scia del modello sperimentato con l'Albania e dei precedenti tentativi internazionali con Kigali, il Viminale ha avviato contatti diplomatici preliminari con il governo ruandese. L'ipotesi di delocalizzare le procedure e i centri di rimpatrio ha subito innescato un acceso dibattito politico e istituzionale in Italia.",
-  "z5fbdeceb": "La nascita del nuovo esecutivo guidato da Gadi Eisenkot ha aperto una fase di forte instabilità e tensione politica in Israele. L'esclusione dal potere dell'ex premier Benjamin Netanyahu ha scatenato la reazione dei movimenti della destra nazionalista, che hanno organizzato mobilitazioni e cortei di protesta permanenti nelle principali città. Nei giorni scorsi i comitati pro-Netanyahu avevano proclamato manifestazioni a oltranza per paralizzare le vie di comunicazione e contestare la legittimità del governo appena insediato."
+  "z5fbdeceb": "La nascita del nuovo esecutivo guidato da Gadi Eisenkot ha aperto una fase di forte instabilità e tensione politica in Israele. L'esclusione dal potere dell'ex premier Benjamin Netanyahu ha scatenato la reazione dei movimenti della destra nazionalista, che hanno organizzato mobilitazioni e cortei di protesta permanenti nelle principali città. Nei giorni scorsi i comitati pro-Netanyahu avevano proclamato manifestazioni a oltranza per paralizzare le vie di comunicazione e contestare la legittimità del governo appena insediato.",
+  "z57475586": "Secondo ANSA e Rai News, l'iter della legge di bilancio è entrato nella fase conclusiva dopo l'approvazione del disegno di legge da parte del Consiglio dei ministri e l'esame nelle commissioni parlamentari. Nelle scorse settimane le forze politiche hanno negoziato la gestione del fondo per le modifiche parlamentari e i relativi emendamenti. L'aggiustamento tecnico si è reso necessario per correggere i profili finanziari prima dell'avvio della discussione generale e del voto finale in aula.",
+  "z5b41ec00": "Secondo quanto riferito da NPR e Al Jazeera, le tensioni politiche in Israele sono cresciute progressivamente dopo l'insediamento del nuovo esecutivo guidato da Gadi Eisenkot. Nelle settimane precedenti, il Paese era già attraversato da forti contestazioni e frizioni istituzionali. La composizione del nuovo governo e i timori per possibili violenze interetniche hanno infine riacceso la protesta di piazza, culminata in estesi cortei, blocchi stradali e roghi lungo le principali arterie del traffico."
  },
  "cronologie": {
   "z18121c4d": [
@@ -2813,6 +3602,34 @@ window.EDIZIONI["2026-12-20-sera"] = {
    [
     "Ieri sera",
     "Blocco dell'autostrada Ayalon a Tel Aviv, cariche della polizia e 45 arresti"
+   ]
+  ],
+  "z57475586": [
+   [
+    "Metà ottobre",
+    "Il Consiglio dei ministri approva il disegno di legge di bilancio"
+   ],
+   [
+    "Novembre",
+    "Avvio dell'esame parlamentare e deposito degli emendamenti"
+   ],
+   [
+    "Dicembre",
+    "Accordo tra maggioranza e governo sulla ripartizione delle risorse residue"
+   ]
+  ],
+  "z5b41ec00": [
+   [
+    "Inizio mese",
+    "Insediamento del nuovo esecutivo guidato da Gadi Eisenkot"
+   ],
+   [
+    "Giorni scorsi",
+    "Allarmi di sicurezza per possibili violenze contro i cittadini arabi"
+   ],
+   [
+    "Sabato sera",
+    "Migliaia di manifestanti bloccano un'autostrada e accendono falò"
    ]
   ]
  },
@@ -3492,6 +4309,222 @@ window.EDIZIONI["2026-12-20-sera"] = {
     "Paraguay"
    ],
    "pt": []
+  },
+  "zdaf25838": {
+   "n": "Campania",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "za3aabe21": {
+   "n": "Beirut",
+   "p": [
+    "Lebanon"
+   ],
+   "pt": []
+  },
+  "z3c8c8e7f": {
+   "n": "Sokone",
+   "p": [
+    "Senegal"
+   ],
+   "pt": []
+  },
+  "z5c271b00": {
+   "n": "Parigi",
+   "p": [
+    "France"
+   ],
+   "pt": []
+  },
+  "zfbd43a51": {
+   "n": "New York",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z5e9ce353": {
+   "n": "Praga",
+   "p": [
+    "Czechia"
+   ],
+   "pt": []
+  },
+  "zbaca760b": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z71a92b24": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "zbf37f32e": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "zbd32bf4a": {
+   "n": "Göle",
+   "p": [
+    "Turkey"
+   ],
+   "pt": []
+  },
+  "zdd05aaf3": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "zb28c11c4": {
+   "n": "Parigi",
+   "p": [
+    "France",
+    "Sudan"
+   ],
+   "pt": []
+  },
+  "zf34ee98b": {
+   "n": "Crimea",
+   "p": [
+    "Ukraine",
+    "Russia"
+   ],
+   "pt": []
+  },
+  "z06914f62": {
+   "n": "Roma",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z2f258da0": {
+   "n": "Suva",
+   "p": [
+    "Fiji"
+   ],
+   "pt": []
+  },
+  "zd539c5d1": {
+   "n": "Suva",
+   "p": [
+    "Fiji"
+   ],
+   "pt": []
+  },
+  "z932b9c1b": {
+   "n": "Kyiv",
+   "p": [
+    "Ukraine",
+    "Germany"
+   ],
+   "pt": []
+  },
+  "z83d064b0": {
+   "n": "Lagos",
+   "p": [
+    "Nigeria"
+   ],
+   "pt": []
+  },
+  "z0a1c7bd5": {
+   "n": "Abuja",
+   "p": [
+    "Nigeria"
+   ],
+   "pt": []
+  },
+  "z928098cf": {
+   "n": "Abuja",
+   "p": [
+    "Nigeria"
+   ],
+   "pt": []
+  },
+  "z4bdd9f17": {
+   "n": "Città del Capo",
+   "p": [
+    "Brazil",
+    "South Africa"
+   ],
+   "pt": []
+  },
+  "z6b40afb1": {
+   "n": "Provincia del Capo Orientale",
+   "p": [
+    "South Africa"
+   ],
+   "pt": []
+  },
+  "z4a947bd7": {
+   "n": "Pretoria",
+   "p": [
+    "South Africa"
+   ],
+   "pt": []
+  },
+  "zc123a34b": {
+   "n": "Johannesburg",
+   "p": [
+    "South Africa"
+   ],
+   "pt": []
+  },
+  "z5d5dc46b": {
+   "n": "Città del Capo",
+   "p": [
+    "South Africa"
+   ],
+   "pt": []
+  },
+  "za4e45c42": {
+   "n": "Sarajevo",
+   "p": [
+    "Bosnia and Herz."
+   ],
+   "pt": []
+  },
+  "z85cd4db4": {
+   "n": "Budapest",
+   "p": [
+    "Hungary"
+   ],
+   "pt": []
+  },
+  "z5b678db1": {
+   "n": "Mosca",
+   "p": [
+    "Russia"
+   ],
+   "pt": []
+  },
+  "z8df681cc": {
+   "n": "Prijepolje",
+   "p": [
+    "Serbia",
+    "Montenegro"
+   ],
+   "pt": []
+  },
+  "z12471d01": {
+   "n": "Fiume Yalu",
+   "p": [
+    "China",
+    "North Korea"
+   ],
+   "pt": []
   }
  },
  "rilievo": {
@@ -3502,7 +4535,7 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "z3bcf0f01": 1,
   "z3cb47732": 1,
   "z1c771b25": 1,
-  "z5b41ec00": 1,
+  "z5b41ec00": 2,
   "zc2b52156": 2,
   "z9a239b0f": 2,
   "z5fbdeceb": 2,
@@ -3585,7 +4618,37 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "zcc4b5194": 2,
   "zcc32226c": 1,
   "zd2ff0fac": 1,
-  "z7c3614aa": 2
+  "z7c3614aa": 2,
+  "zdaf25838": 1,
+  "za3aabe21": 1,
+  "z3c8c8e7f": 1,
+  "z5c271b00": 1,
+  "zfbd43a51": 1,
+  "z5e9ce353": 1,
+  "zbaca760b": 1,
+  "z71a92b24": 1,
+  "zbf37f32e": 2,
+  "zbd32bf4a": 1,
+  "zdd05aaf3": 2,
+  "zb28c11c4": 2,
+  "zf34ee98b": 1,
+  "z06914f62": 1,
+  "z2f258da0": 1,
+  "zd539c5d1": 1,
+  "z932b9c1b": 1,
+  "z83d064b0": 1,
+  "z0a1c7bd5": 1,
+  "z928098cf": 1,
+  "z4bdd9f17": 1,
+  "z6b40afb1": 1,
+  "z4a947bd7": 1,
+  "zc123a34b": 1,
+  "z5d5dc46b": 1,
+  "za4e45c42": 1,
+  "z85cd4db4": 1,
+  "z5b678db1": 1,
+  "z8df681cc": 1,
+  "z12471d01": 1
  },
  "video": {},
  "pillole": []
