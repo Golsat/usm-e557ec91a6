@@ -3,37 +3,2191 @@ window.EDIZIONI["2026-12-20-sera"] = {
  "tipo": "sera",
  "news": [
   {
-   "id": "zc7ba1f12",
-   "sez": "mondo",
-   "titolo": "Hezbollah in piazza vicino alla sede del governo mentre in Libano cresce lo scontro di potere",
-   "orig": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
-   "lead": "Sostenitori di Hezbollah si sono radunati a Beirut, in piazza Riad al-Solh, vicino alla sede del governo libanese, prima di un discorso televisivo del segretario generale Naim Qassem. La manifestazione si inserisce in una fase di crescente lotta di potere in Libano. Al Jazeera ricorda anche il dibattito sul futuro del movimento, indebolito ma non finito: i sostenitori sostengono che abbia colmato il vuoto lasciato dallo Stato, mentre i critici ritengono che abbia ostacolato gli sforzi delle istituzioni statali. Lo riferisce Al Jazeera.",
+   "id": "zc7b17414",
+   "sez": "prima",
+   "titolo": "Nuovi attacchi al ponte di Kerch, sospeso il traffico ferroviario",
+   "orig": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "lead": "Secondo l'Ucraina, nuovi attacchi hanno colpito il ponte di Kerch, che collega la Crimea alla Russia, e il traffico ferroviario è stato fermato. La BBC riferisce che i servizi sul ponte sono sospesi mentre i funzionari ispezionano la struttura per verificare i danni. Il Guardian precisa che l'Ucraina ha attaccato il ponte per la seconda volta in tre giorni, domenica, mentre una serie di incidenti in Europa segnala un'apparente forte escalation della guerra di Mosca contro l'Ucraina oltre la linea del fronte, con crescenti tensioni tra Russia ed Europa.",
    "more": [
-    "Hezbollah è un movimento politico e armato sciita del Libano, presente anche in Parlamento e nelle istituzioni. Piazza Riad al-Solh si trova nel centro di Beirut, non lontano dagli edifici del governo. Il ruolo del movimento rispetto allo Stato libanese e alle sue forze armate è da anni uno dei temi centrali della politica del Paese."
+    "Il ponte di Kerch, inaugurato nel 2018, unisce la Russia alla Crimea, penisola che Mosca ha annesso nel 2014 in violazione del diritto internazionale. Ha una parte stradale e una ferroviaria ed è un collegamento logistico importante per la Russia. Era già stato colpito in passato nel corso della guerra iniziata con l'invasione russa del 2022."
    ],
+   "fonti": [
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-20T15:50+00:00"
+    },
+    {
+     "n": "The Guardian",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-20T15:28+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17",
+   "sez_prima": "mondo",
+   "riempimento": true
+  },
+  {
+   "id": "z22d1de6e",
+   "sez": "sport",
+   "titolo": "Cricket, l'Inghilterra batte il Sudafrica per 218 run nel primo Test",
+   "orig": "England beat South Africa by 218 runs in first Test to take 1-0 series lead",
+   "lead": "L'Inghilterra ha battuto il Sudafrica per 218 run nel primo Test e si porta in vantaggio per 1-0 nella serie. Secondo Al Jazeera, la vittoria è stata convincente ed è arrivata nella quarta giornata di gioco. Tra i protagonisti Gus Atkinson, autore di 4 eliminazioni a fronte di 51 run concessi (4-51). Il successo dà agli inglesi il primo vantaggio nella serie, che prosegue con le prossime partite. Il testo disponibile non indica dove si sia giocato né i punteggi delle squadre. Lo riferisce Al Jazeera.",
+   "more": [],
    "fonti": [
     {
      "n": "Al Jazeera",
      "p": "QA",
      "c": "Doha",
-     "u": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies",
+     "u": "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson",
      "angolo": "",
      "atlas": "Qatar",
-     "t": "2026-12-20T11:22+00:00"
+     "t": "2026-12-20T15:38+00:00"
     },
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/serie-a-torino-cagliari-in-campo-domenica-alle-15-diretta_a391c17f-edc3-409c-8b05-20ba85d7c932.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-20T17:07+01:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "zd924d6f1",
+   "sez": "italia",
+   "titolo": "Mattarella a sorpresa alla messa del Papa",
+   "orig": "Mattarella a sorpresa alla messa del Papa",
+   "lead": "Il presidente della Repubblica Sergio Mattarella ha partecipato a sorpresa alla messa celebrata dal Papa. Il capo dello Stato è stato accolto da un lungo applauso dei fedeli presenti alla celebrazione. La sua presenza non era stata annunciata, come suggerisce l'espressione «a sorpresa» usata nel titolo dell'agenzia. Il testo disponibile non precisa il luogo della funzione, l'occasione, né altri dettagli sulla cerimonia o su eventuali incontri tra il presidente e il Pontefice. Lo riferisce ANSA.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/sito/notizie/politica/2026/12/20/mattarella-a-sorpresa-alla-messa-del-papa-_5fcec0f2-fe34-4e95-a1fa-7447b5f37657.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-20T16:54+01:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z57475586",
+   "sez": "italia",
+   "titolo": "Manovra, il testo torna in Commissione per un aggiustamento tecnico",
+   "orig": "La manovra tornerà in Commissione per un aggiustamento tecnico",
+   "lead": "La manovra tornerà in Commissione per un aggiustamento tecnico. A disposizione dei parlamentari ci sono 183 milioni in tre anni, utilizzabili anche per micro-misure, cioè interventi di piccola entità. Il «resto» del cosiddetto fondino è stato assegnato con ordini del giorno, gli atti con cui un ramo del Parlamento impegna il governo a seguire un indirizzo. Fratelli d'Italia punta su misure per i giovani. Il testo disponibile non precisa i tempi del nuovo passaggio né quali interventi verranno finanziati. Lo riferisce ANSA.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/sito/notizie/politica/2026/12/20/manovra-183-milioni-in-3-anni-a-disposizione-dei-parlamentari-anche-per-micro_c83b9b90-4d46-4904-8399-15730866616c.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-20T16:29+01:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z484aafaf",
+   "sez": "italia",
+   "titolo": "Al Senato il concerto di Natale con Mattarella, ospiti Iapichino e Antonelli",
+   "orig": "Al Senato il concerto di Natale con Mattarella. Ospiti speciali Larissa Iapichino e Kimi Antonelli",
+   "lead": "Al Senato è in programma il concerto di Natale, a cui partecipa il presidente della Repubblica Sergio Mattarella. Ospiti speciali dell'appuntamento sono Larissa Iapichino e Kimi Antonelli, due giovani sportivi italiani. Dopo il concerto è prevista una lezione-concerto con il maestro Muti. L'agenzia mette così in sequenza due momenti musicali: il concerto, con il capo dello Stato e i due ospiti, e la lezione-concerto con il direttore d'orchestra. Il testo disponibile non precisa data e orario, né il programma musicale. Lo riferisce ANSA.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/sito/notizie/politica/2026/12/20/al-senato-il-concerto-di-natale-con-mattarella.-ospiti-speciali-larissa-iapichino-e-kimi_1990796d-8dfc-4148-aad6-0f9e8e74b767.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-20T15:20+01:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z3dca8e9c",
+   "sez": "prima",
+   "titolo": "Cricket, il consiglio indiano: recuperati i fondi dopo l'attacco informatico alla banca",
+   "orig": "India cricket board says funds recovered after bank cyberattack",
+   "lead": "Il consiglio indiano del cricket afferma di aver recuperato i fondi dopo un attacco informatico a una banca. Secondo Al Jazeera, la Bank of Maharashtra ha annullato l'addebito di 39,2 milioni di rupie effettuato durante l'attacco. Nel testo disponibile non sono indicati la data dell'attacco, gli autori né le modalità con cui il denaro era stato prelevato. Il caso riguarda dunque un'operazione bancaria contestata e poi stornata, senza ulteriori dettagli sulle conseguenze per l'organizzazione. Lo riferisce Al Jazeera.",
+   "more": [],
+   "fonti": [
     {
      "n": "Al Jazeera",
      "p": "QA",
      "c": "Doha",
-     "u": "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future",
+     "u": "https://www.aljazeera.com/sports/2026/12/20/india-cricket-board-says-funds-recovered-after-bank-cyberattack",
      "angolo": "",
      "atlas": "Qatar",
-     "t": "2026-12-20T11:22+00:00"
+     "t": "2026-12-20T13:01+00:00"
+    },
+    {
+     "n": "Dawn",
+     "p": "XX",
+     "c": "Karachi",
+     "u": "https://www.dawn.com/news/2052585/india-womens-cricket-team-refuses-u-19-asia-cup-trophy-from-acc-chief-naqvi",
+     "angolo": "",
+     "atlas": "Pakistan",
+     "t": "2026-12-20T19:49+05:00"
     }
    ],
    "data": "20 dic",
-   "ora": "12:35",
-   "uscita": "13"
+   "ora": "17:18",
+   "uscita": "17",
+   "sez_prima": "economia",
+   "riempimento": true
+  },
+  {
+   "id": "zb939bd59",
+   "sez": "cultura",
+   "titolo": "Ramos-Horta inaugura a Dili la quinta edizione del Festival Ai-horis",
+   "orig": "PR Horta Abertura Festivál Ai-horis no Ligadu Dala-Lima Iha Largo",
+   "lead": "Il presidente della Repubblica di Timor Est, José Ramos-Horta, ha inaugurato ufficialmente la quinta edizione del Festival Ai-horis nel giardino Largo Lesidere, a Dili, venerdì 18 dicembre 2026. La manifestazione dura tre giorni, dal 18 al 20 dicembre, e celebra la creatività, la resilienza e il contributo economico delle donne timoresi. Secondo Timor Post, il festival è diventato un'attività annuale durante il mandato del presidente. Il testo disponibile non indica chi lo organizzi. Lo riferisce Timor Post.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Timor Post",
+     "p": "XX",
+     "c": "Dili",
+     "u": "https://timorpost.com/nasional/tp-70663/pr-horta-abertura-festival-ai-horis-no-ligadu-dala-lima-iha-largo/",
+     "angolo": "",
+     "atlas": "Timor-Leste",
+     "t": "2026-12-20T09:55+00:00"
+    },
+    {
+     "n": "G1",
+     "p": "XX",
+     "c": "Rio de Janeiro",
+     "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/20/simone-mendes-gusttavo-lima-conversam-camarins-festival-universo-alegria-porto-alegre.ghtml",
+     "angolo": "",
+     "atlas": "Brazil",
+     "t": "2026-12-20T16:06+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "zb5b4b281",
+   "sez": "ingegneria",
+   "titolo": "A The Grove un nuovo centro TaylorMade progettato da IF_DO Architecture",
+   "orig": "An above-par golf facility at The Grove brings sustainability to the well-known sports club",
+   "lead": "A The Grove, noto club sportivo di Watford, nell'Hertfordshire, è stato realizzato il nuovo centro di allenamento e di fitting di TaylorMade Golf. La struttura è stata progettata da IF_DO Architecture. Wallpaper* la presenta come un impianto golfistico di livello superiore che porta la sostenibilità in un circolo già molto conosciuto, e propone un tour degli spazi. Il testo disponibile non fornisce dati su dimensioni, materiali o data di apertura. Lo riferisce Wallpaper*.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Wallpaper*",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.wallpaper.com/architecture/golf-facility-the-grove-ifdo-uk",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-20T08:00+00:00"
+    },
+    {
+     "n": "MyJoyOnline",
+     "p": "XX",
+     "c": "Accra",
+     "u": "https://www.myjoyonline.com/celebrity-golf-club-honours-late-fiifi-brandful-with-leukaemia-fundraising-tournament/",
+     "angolo": "",
+     "atlas": "Ghana",
+     "t": "2026-12-20T15:57+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z7f826ea2",
+   "sez": "ambiente",
+   "titolo": "Natale bianco: le probabilità negli Stati Uniti e a Bratislava",
+   "orig": "Dreaming of a white Christmas? What are the odds? Plus white Christmas history",
+   "lead": "Quante possibilità ci sono di un Natale con la neve? Se lo chiede EarthSky per gli Stati Uniti, dove finora quest'anno la neve al suolo è stata inferiore al solito: la testata propone le probabilità per i lettori e un po' di storia del «Natale bianco». The Slovak Spectator guarda invece a Bratislava, dove la capitale slovacca ha registrato almeno un centimetro di neve solo in due delle ultime dieci mattine della vigilia di Natale. Secondo il giornale, le probabilità sono migliori più a nord.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "EarthSky",
+     "p": "US",
+     "c": "Austin",
+     "u": "https://earthsky.org/earth/dreaming-of-a-white-christmas-heres-the-likelihood-your-holiday-will-be-snowy/",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-20T12:55+00:00"
+    },
+    {
+     "n": "The Slovak Spectator",
+     "p": "XX",
+     "c": "Bratislava",
+     "u": "https://spectator.sme.sk/politics-and-society/c/will-bratislava-see-a-white-christmas-the-odds-are-better-in-the-north?utm_source=rss&utm_medium=feed&utm_campaign=spectator-rss",
+     "angolo": "",
+     "atlas": "Slovakia",
+     "t": "2026-12-18T21:25+01:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z68c839df",
+   "sez": "prima",
+   "titolo": "Iran, tredicenne senza velo entra in campo per abbracciare il suo idolo",
+   "orig": "Tifosa di calcio 13enne sfida il regime iraniano e invade il campo",
+   "lead": "Una tifosa tredicenne di calcio, Arefeh Azimi secondo la Repubblica, è scesa dagli spalti riservati alle donne di uno stadio iraniano ed è entrata sul terreno di gioco a capo scoperto per abbracciare il suo idolo. Le addette alla sicurezza hanno cercato di portarla via; l'ANSA scrive che lo stadio si è schierato con lei e che la sicurezza l'ha poi lasciata libera. L'agenzia titola che la ragazza ha sfidato il regime iraniano. Il testo disponibile non indica la partita, la città né l'identità del calciatore.",
+   "more": [
+    "In Iran la legge impone alle donne di coprire il capo in pubblico. Per decenni alle donne è stato in gran parte vietato l'ingresso negli stadi di calcio maschile; negli ultimi anni l'accesso è stato consentito in parte, spesso in settori separati. Il quadro spiega perché un gesto come quello descritto attiri attenzione."
+   ],
+   "fonti": [
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/sito/notizie/mondo/2026/12/20/iran-a-13-anni-sfida-il-regime-e-invade-il-campo-a-volto-scoperto_e42476fd-35cb-476d-b465-bb1736920c0f.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-20T16:21+01:00"
+    },
+    {
+     "n": "la Repubblica – Esteri",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/esteri/2026/12/20/news/tredicenne_senza_velo_campo_calcio-425812876/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-20T15:41+01:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17",
+   "sez_prima": "mondo",
+   "riempimento": true
+  },
+  {
+   "id": "ze3ac2eb2",
+   "sez": "salute",
+   "titolo": "Ebola, il direttore dell'Oms visita l'est del Congo e chiede tregue umanitarie",
+   "orig": "WHO chief visits Ebola-stricken eastern Congo as he calls for humanitarian truces",
+   "lead": "Il direttore generale dell'Organizzazione mondiale della sanità, Tedros Adhanom Ghebreyesus, ha visitato domenica Mabalako, nel Nord Kivu, nell'est della Repubblica Democratica del Congo, colpito dall'Ebola. Secondo Euronews, Tedros ha detto che i casi sono «raddoppiati» e i decessi «triplicati» dopo due attacchi avvenuti a novembre. Ha chiesto tregue umanitarie; Breaking Belize News precisa che l'appello è rivolto ai gruppi armati, perché fermino i combattimenti e consentano l'accesso umanitario, dato che la violenza minaccia la risposta all'epidemia.",
+   "more": [
+    "L'Ebola è una grave malattia virale che si trasmette per contatto con i fluidi corporei di persone infette e può avere un'alta letalità. Il controllo delle epidemie richiede tracciamento dei contatti, isolamento dei malati, cure e, quando disponibili, vaccinazioni: attività difficili da svolgere nelle zone in cui operano gruppi armati."
+   ],
+   "fonti": [
+    {
+     "n": "Euronews",
+     "p": "XX",
+     "c": "Lione",
+     "u": "https://www.euronews.com/2026/12/20/who-chief-visits-ebola-stricken-eastern-congo-as-he-calls-for-humanitarian-truces",
+     "angolo": "",
+     "atlas": "",
+     "t": "2026-12-20T15:20+01:00"
+    },
+    {
+     "n": "Breaking Belize News",
+     "p": "XX",
+     "c": "Belmopan",
+     "u": "https://www.breakingbelizenews.com/2026/12/20/international-news-who-chief-calls-for-truce-in-congo-as-violence-threatens-ebola-response/",
+     "angolo": "",
+     "atlas": "Belize",
+     "t": "2026-12-20T14:42+00:00"
+    },
+    {
+     "n": "Radio Okapi",
+     "p": "XX",
+     "c": "Kinshasa",
+     "u": "https://www.radiookapi.net/2026/12/20/actualite/sante/loms-inaugure-un-nouveau-site-de-vaccination-contre-ebola-rwampara-0",
+     "angolo": "",
+     "atlas": "Dem. Rep. Congo",
+     "t": "2026-12-20T12:15+01:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "za2c795f0",
+   "sez": "ambiente",
+   "titolo": "Singapore, meno macachi avvistati: residenti divisi e dubbi sugli abbattimenti",
+   "orig": "'Where did they go?’: Fewer macaque sightings ease some residents’ concerns, but wildlife groups query culling",
+   "lead": "A Singapore gli avvistamenti di macachi sono diminuiti nelle zone più frequentate dagli animali, Punggol e Clementi, e questo attenua in parte le preoccupazioni di alcuni residenti. Secondo CNA, però, alcuni abitanti restano diffidenti per le intrusioni dei macachi nelle case, mentre altri preferiscono la convivenza e temono la perdita dell'habitat naturale degli animali. I gruppi per la tutela della fauna selvatica mettono in discussione gli abbattimenti. Lo riferisce CNA.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "CNA",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.channelnewsasia.com/singapore/macaques-hotspots-residents-monkeys-culling-sterilisation-6727931",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-20T21:48+08:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z935cf72a",
+   "sez": "viaggi",
+   "titolo": "Giappone, l'«inferno» dove i visitatori vengono a rilassarsi",
+   "orig": "The Japanese 'hell' where visitors come to unwind",
+   "lead": "Una tradizione antica legata alle sorgenti termali viene reinventata per la vita moderna in un luogo del Giappone indicato come «inferno», dove i visitatori vanno per rilassarsi, secondo BBC Travel. Il titolo gioca sul contrasto tra il nome e l'esperienza di distensione offerta ai turisti, mentre l'occhiello parla di una pratica antica che si adatta alle esigenze di oggi. Il testo disponibile non precisa il nome del luogo né le attività proposte. Lo riferisce BBC Travel.",
+   "more": [
+    "In Giappone i bagni termali, detti onsen, fanno parte della vita quotidiana da secoli. In alcune località le sorgenti più calde e vistose sono chiamate «jigoku», cioè «inferni», un nome legato all'aspetto del vapore e dell'acqua bollente."
+   ],
+   "fonti": [
+    {
+     "n": "BBC Travel",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.com/travel/article/20261216-the-japanese-hell-where-visitors-come-to-unwind",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-20T14:00+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z27de18ea",
+   "sez": "musica",
+   "titolo": "Slowdive e Dinosaur Jr. insieme a Bologna: unica data italiana nel 2027",
+   "orig": "Slowdive e Dinosaur Jr. insieme in concerto: unica data in Italia nel 2027",
+   "lead": "Slowdive e Dinosaur Jr., due formazioni simbolo del rock alternativo a cavallo tra gli anni Ottanta e Novanta, suoneranno sullo stesso palco lunedì 14 giugno 2027 al Sequoie Music Park, nel Parco delle Caserme Rosse di Bologna. Secondo OndaRock, sarà l'unica tappa italiana degli Slowdive, che avranno uno special guest il cui nome nel testo disponibile risulta interrotto. Il concerto è annunciato con largo anticipo: la data è fissata a giugno 2027. Lo riferisce OndaRock.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "OndaRock",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ondarock.it/news/slowdive-dinosaur-jr-insieme-concerto-italia-2027-biglietti-bologna/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-20T15:10+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z577578c7",
+   "sez": "dibattito",
+   "titolo": "Francia, 70mila agenti per 73mila manifestanti: cortei vietati e oltre 650 fermi",
+   "orig": "In Francia la polizia ha fortemente limitato le manifestazioni",
+   "lead": "In Francia la polizia ha limitato le manifestazioni: secondo Il Post sono stati impiegati 70mila agenti per 73mila manifestanti. I cortei sono stati vietati, i controlli sono stati continui e i fermi sono stati oltre 650. Secondo il giornale, l'obiettivo era evitare disordini come quelli di ottobre. Il testo disponibile non riporta che cosa chiedessero i manifestanti, né la posizione delle autorità o degli organizzatori sulle limitazioni, né la data delle proteste. Il tema riguarda il rapporto tra il diritto di manifestare e il mantenimento dell'ordine pubblico. Lo riferisce Il Post.",
+   "more": [
+    "In Francia la libertà di manifestare è tutelata, ma i prefetti, rappresentanti dello Stato nei dipartimenti, possono vietare un corteo quando ritengono che l'ordine pubblico sia a rischio. I divieti possono essere contestati davanti ai tribunali amministrativi. Il fermo è una misura con cui la polizia trattiene una persona per un periodo limitato, senza che ciò implichi una condanna."
+   ],
+   "fonti": [
+    {
+     "n": "Il Post",
+     "p": "IT",
+     "c": "Milano",
+     "u": "https://www.ilpost.it/2026/12/20/francia-manifestazioni-polizia-divieti/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-20T14:32+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z9924f1c5",
+   "sez": "salute",
+   "titolo": "Un fegato diviso per due: salvati un uomo e un bambino di tre anni a Torino",
+   "orig": "Un fegato diviso per due, salvati un uomo e un bimbo di tre anni",
+   "lead": "All'ospedale Molinette di Torino un solo fegato è stato diviso tra due pazienti, un uomo e un bambino di tre anni, che sono stati salvati. L'organo, in questo caso, è stato condiviso tra due persone di età molto diverse. L'ANSA definisce l'operazione un record e riporta la definizione «mai tentata, prima in Italia», senza attribuirla nell'occhiello a una persona precisa. Il testo disponibile non indica la data dell'intervento, i nomi dei pazienti o la loro condizione attuale. Lo riferisce ANSA.",
+   "more": [
+    "Il fegato è un organo capace di rigenerarsi in parte. Per questo nei trapianti da donatore si può impiantare una porzione dell'organo, e quando un bambino ha bisogno di un fegato più piccolo si usa spesso una parte. Il caso descritto, secondo l'ANSA, riguarda una divisione per due riceventi mai tentata prima in Italia."
+   ],
+   "fonti": [
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/20/ansa-un-fegato-diviso-per-due-salvati-un-uomo-e-un-bimbo-di-tre-anni_127ed7fe-606c-46d2-ac1f-d67ddd8e9663.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-20T17:01+01:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "zdb643292",
+   "sez": "adolescenti",
+   "titolo": "IA generativa e studio: la usa il 44% dei giovani italiani tra 16 e 19 anni",
+   "orig": "IA generativa e studio, il 44% dei ragazzi italiani tra 16 e 19 anni la usa per la scuola o la formazione. In Europa il 53,8%",
+   "lead": "Secondo l'indagine europea sull'uso delle tecnologie digitali, riportata da Orizzonte Scuola, il 44% dei ragazzi italiani tra 16 e 19 anni usa l'intelligenza artificiale generativa per la scuola o la formazione, contro il 53,8% in Europa. Nel 2026 quasi una persona su due nell'Unione europea, il 47,9% di chi ha tra 16 e 74 anni, ha usato almeno uno di questi strumenti negli ultimi tre mesi; un anno prima la quota era del 32,7%. Lo riferisce Orizzonte Scuola.",
+   "more": [
+    "L'IA generativa è un tipo di intelligenza artificiale che produce testi, immagini o altri contenuti a partire da una richiesta scritta dell'utente. I chatbot oggi molto diffusi ne sono un esempio. L'indagine europea citata misura quante persone abbiano usato almeno uno di questi strumenti negli ultimi tre mesi."
+   ],
+   "fonti": [
+    {
+     "n": "Orizzonte Scuola",
+     "p": "IT",
+     "c": "Italia",
+     "u": "https://www.orizzontescuola.it/ia-generativa-e-studio-il-44-dei-ragazzi-italiani-tra-16-e-19-anni-la-usa-per-la-scuola-o-la-formazione-in-europa-il-538/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-20T15:10+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17",
+   "sub": "scuola"
+  },
+  {
+   "id": "z59f0970d",
+   "sez": "economia",
+   "titolo": "Libia, la National Investment Holding Company verso un impianto per pannelli solari",
+   "orig": "National Investment Holding Company starts construction of solar panel manufacturing plant",
+   "lead": "La National Investment Holding Company ha annunciato ieri, secondo il Libya Herald, di essere vicina al lancio di uno stabilimento per la produzione di pannelli solari. Il titolo parla dell'avvio della costruzione dell'impianto. Il progetto punta a localizzare, cioè a portare sul territorio, un'attività il cui nome è troncato nel testo disponibile. Non sono indicati investimento, capacità produttiva o data di apertura. Lo riferisce Libya Herald.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Libya Herald",
+     "p": "XX",
+     "c": "Tripoli",
+     "u": "https://libyaherald.com/2026/12/national-investment-holding-company-starts-construction-of-solar-panel-manufacturing-plant/",
+     "angolo": "",
+     "atlas": "Libya",
+     "t": "2026-12-20T15:30+00:00"
+    },
+    {
+     "n": "AKIpress",
+     "p": "XX",
+     "c": "Bishkek",
+     "u": "https://akipress.com/news:937685",
+     "angolo": "",
+     "atlas": "Kyrgyzstan",
+     "t": "2026-12-20T13:37+06:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z69cc87cc",
+   "sez": "sport",
+   "titolo": "Serie A, Fiorentina-Bologna 1-3",
+   "orig": "Serie A, Fiorentina-Bologna 1-3",
+   "lead": "Il Bologna ha battuto 3-1 la Fiorentina allo stadio Franchi nel lunch match della sedicesima giornata di Serie A, ultima partita dell'anno per la squadra di Palladino. Rai News parla di una rimonta dei felsinei nella ripresa. Secondo la Repubblica, la Fiorentina è rimasta in dieci per il rosso a Oulai, e il Bologna ne ha approfittato con il rigore di Piccoli e il gol di Odgaard dopo il pareggio di Darmian. Sky TG24 sottolinea che il Bologna chiude il 2026 con un sorriso. I tifosi viola hanno contestato la squadra.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Rai News",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.rainews.it/articoli/ultimora/serie-a-fiorentina-bologna-1-3--e53eda40-1f8c-4274-9d6c-f67aeb5d5215.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-20T13:29+00:00"
+    },
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/sport/calcio/serie-a/2026/12/20/news/fiorentina_bologna_gol-425812786/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-20T13:50+00:00"
+    },
+    {
+     "n": "Sky TG24",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://tg24.sky.it/sport/video/2026/12/20/serie-a-fiorentina-bologna-1-3-video-gol-e-highlights-1148724",
+     "angolo": "",
+     "atlas": "Italy"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z57201b22",
+   "sez": "sport",
+   "titolo": "Seconda Bundesliga, guasto al VAR in Hannover 96-Kaiserslautern",
+   "orig": "Zweite Fußball-Bundesliga: Videobeweis-Panne bei Hannover 96 gegen 1. FC Kaiserslautern",
+   "lead": "Nella seconda Bundesliga tedesca, durante la partita tra Hannover 96 e 1. FC Kaiserslautern, il sistema di assistenza video all'arbitro ha avuto un guasto. Il caso riguarda il gol di Maurice Neubauer per l'Hannover, su cui si doveva stabilire se ci fosse stato un fuorigioco. Secondo Der Spiegel, il video avrebbe dovuto chiarire la situazione, ma il sistema ha avuto un'interruzione improvvisa. I tifosi presenti nello stadio hanno reagito con fischi e cori. Il testo disponibile non indica il risultato finale né la decisione presa. Lo riferisce Der Spiegel.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Der Spiegel",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.spiegel.de/sport/fussball/2-fussball-bundesliga-videobeweis-panne-bei-hannover-96-gegen-1-fc-kaiserslautern-a-6f7badf6-2d7d-417b-b23c-8aafdbbe30b4#ref=rss",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-20T15:23+01:00"
+    },
+    {
+     "n": "Süddeutsche Zeitung",
+     "p": "DE",
+     "c": "Monaco",
+     "u": "https://www.sueddeutsche.de/sport/leverkusen-tabellenfuehrer-kommentar-bayer-li.3599063",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-20T14:55+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z259db76c",
+   "sez": "sport",
+   "titolo": "Cricket, Perry diventa la maggiore realizzatrice di run australiana con un secolo imbattuto",
+   "orig": "Perry bats her way to greatest Australian run-scorer with unbeaten century",
+   "lead": "Ellyse Perry è diventata la più prolifica realizzatrice di run dell'Australia grazie a un secolo rimasto imbattuto nella vittoria dell'Australia sullo Sri Lanka in una partita ODI, cioè One Day International. Secondo ABC News Australia, Perry è entrata nel libro dei record due volte nella stessa partita. Il testo disponibile non specifica il secondo primato, né il punteggio, il luogo o la data dell'incontro. Lo riferisce ABC News Australia.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "ABC News Australia",
+     "p": "XX",
+     "c": "Sydney",
+     "u": "https://www.abc.net.au/news/2026-12-21/ellyse-perry-australia-greatest-run-scorer-sri-lanka-odi/107522130",
+     "angolo": "",
+     "atlas": "Australia",
+     "t": "2026-12-20T14:03+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z4440262f",
+   "sez": "mondo",
+   "titolo": "Indonesia, i capi di quartiere chiave per la raccolta dei dati sulla protezione sociale",
+   "orig": "RT, RW heads key to Social Protection data collection: Minister",
+   "lead": "In Indonesia il ministro degli Affari sociali, Saifullah Yusuf, ha sottolineato che i responsabili delle unità di quartiere e di comunità, chiamati RT e RW, sono in prima linea nella raccolta dei dati per la protezione sociale. Il titolo li indica come figure chiave del processo. Il testo disponibile si interrompe prima di spiegare quale compito specifico abbiano, e non indica quando e dove sia stata fatta la dichiarazione. Lo riferisce Antara News.",
+   "more": [
+    "In Indonesia RT (rukun tetangga) e RW (rukun warga) sono le unità più piccole dell'amministrazione locale, a livello di vicinato e di gruppo di vicinati. I loro responsabili fanno da collegamento tra residenti e autorità. Per questo sono spesso coinvolti nelle pratiche amministrative che riguardano le famiglie."
+   ],
+   "fonti": [
+    {
+     "n": "Antara News",
+     "p": "XX",
+     "c": "Giacarta",
+     "u": "https://en.antaranews.com/news/450839/rt-rw-heads-key-to-social-protection-data-collection-minister",
+     "angolo": "",
+     "atlas": "Indonesia",
+     "t": "2026-12-20T19:14+07:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "za19706e2",
+   "sez": "salute",
+   "titolo": "Nigeria, perché Tinubu ha messo gli Stati al centro della riforma sanitaria",
+   "orig": "Why President Tinubu put the states at the centre of health reform, By Muhammad Ali Pate",
+   "lead": "In un articolo di opinione pubblicato da Premium Times, Muhammad Ali Pate spiega perché il presidente nigeriano Tinubu ha messo gli Stati al centro della riforma della sanità. Secondo l'autore, con l'approccio a livello di intero settore ogni Stato fissa le priorità in un piano sanitario annuale, mentre agenzie federali e partner per lo sviluppo indicano che cosa finanzieranno. Così il governatore può vedere quali servizi restano da finanziare prima di presentare il bilancio all'Assemblea statale. Pate cita anche la revisione annuale congiunta di novembre; il testo disponibile si interrompe. Lo riferisce Premium Times.",
+   "more": [
+    "La Nigeria è uno Stato federale composto da 36 Stati più il Territorio della capitale federale, Abuja. La sanità è una competenza condivisa tra governo federale, Stati e amministrazioni locali, e molti servizi dipendono dalle risorse statali, integrate dai partner internazionali per lo sviluppo."
+   ],
+   "fonti": [
+    {
+     "n": "Premium Times",
+     "p": "XX",
+     "c": "Abuja",
+     "u": "https://www.premiumtimesng.com/opinion/933714-why-president-tinubu-put-the-states-at-the-centre-of-health-reform-by-muhammad-ali-pate.html",
+     "angolo": "",
+     "atlas": "Nigeria",
+     "t": "2026-12-20T13:10+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "zef2080ba",
+   "sez": "italia",
+   "titolo": "Muti al Senato: «La Francia restituisca le spoglie di Cherubini»",
+   "orig": "Muti al Senato: “La Francia restituisca all’Italia le spoglie di Luigi Cherubini”",
+   "lead": "Il maestro Riccardo Muti ha chiesto che la Francia restituisca all'Italia le spoglie del compositore Luigi Cherubini. La richiesta è arrivata a Roma, in Senato, durante la tradizionale Prova d'orchestra natalizia che si svolge in aula. Alla presenza del presidente della Repubblica Sergio Mattarella e delle più alte cariche dello Stato, il direttore d'orchestra ha rivolto l'appello alle autorità francesi. Le fonti disponibili riportano soltanto le sue dichiarazioni e non indicano se da Parigi sia arrivata una risposta. Lo riferisce la Repubblica.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/cultura/2026/12/20/news/muti_al_senato_la_francia_restituisca_all_italia_le_spoglie_di_luigi_cherubini-425812929/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-20T15:25+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z96a26e44",
+   "sez": "cultura",
+   "titolo": "Marie Chemorin e l'arte effimera di gelatina e rituali del cibo",
+   "orig": "marie chemorin on gelatin, food rituals and the beauty of the ephemeral",
+   "lead": "L'artista francese Marie Chemorin, che lavora tra Parigi e la Normandia, è raccontata da Designboom per il suo modo di fare arte con materiali destinati a durare poco. Nelle sue installazioni e nelle sue performance culinarie usa gelatina, fiori, oggetti trovati e ingredienti commestibili. Il suo lavoro si ispira all'archeologia, alla storia e ai rituali legati al mangiare. Al centro del racconto ci sono la gelatina, i rituali del cibo e la bellezza di ciò che è effimero. Lo riferisce Designboom.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Designboom",
+     "p": "XX",
+     "c": "Internazionale",
+     "u": "https://www.designboom.com/art/marie-chemorin-gelatin-food-rituals-beauty-ephemeral-interview/",
+     "angolo": "",
+     "atlas": "",
+     "t": "2026-12-20T15:15+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "zbb7907f9",
+   "sez": "adolescenti",
+   "titolo": "Pavia è la città con più laureati in Italia",
+   "orig": "Città con più laureati in Italia, Pavia batte Bologna e Milano con il 51% tra i 25-49enni. I dati",
+   "lead": "Secondo i dati ripresi da Orizzonte Scuola, Pavia è la città italiana con la quota più alta di laureati: tra i residenti di 25-49 anni ha una laurea il 51%, cioè più di una persona su due. La città lombarda supera così Bologna e Milano. All'estremo opposto c'è Andria, in Puglia, dove ha un titolo di laurea meno di un residente su cinque nella stessa fascia d'età. Il confronto riguarda le città italiane e la popolazione adulta in età centrale. Lo riferisce Orizzonte Scuola.",
+   "more": [
+    "Il numero di laureati in una città dipende da molti fattori, tra cui la presenza di università, le opportunità di lavoro e la capacità di trattenere o attrarre giovani qualificati. Per questo i confronti tra città, come quello sui residenti di 25-49 anni, mostrano differenze territoriali nel livello di istruzione della popolazione adulta."
+   ],
+   "fonti": [
+    {
+     "n": "Orizzonte Scuola",
+     "p": "IT",
+     "c": "Italia",
+     "u": "https://www.orizzontescuola.it/citta-con-piu-laureati-in-italia-pavia-batte-bologna-e-milano-con-il-51-tra-i-25-49enni-i-dati/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-20T14:34+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17",
+   "sub": "scuola"
+  },
+  {
+   "id": "z8bf53289",
+   "sez": "musica",
+   "titolo": "Charli XCX all'ultimo SNL dell'anno, con Dev Hynes al violoncello",
+   "orig": "Watch Charli XCX Play the Last SNL of the Year",
+   "lead": "Charli XCX si è esibita nell'ultima puntata dell'anno del programma televisivo statunitense Saturday Night Live, noto come SNL, andato in onda da New York. Sul palco la cantante britannica è stata accompagnata al violoncello da Dev Hynes. Pitchfork, rivista musicale specializzata, ha pubblicato il video dell'esibizione invitando i lettori a guardarla. Le informazioni disponibili non dicono quali brani siano stati eseguiti né i dettagli della scaletta. Lo riferisce Pitchfork.",
+   "more": [
+    "Saturday Night Live è un programma comico e di varietà della televisione americana, in onda da decenni, che ospita ogni settimana un artista musicale. Le esibizioni dal vivo nel programma sono un appuntamento molto seguito dagli appassionati di musica."
+   ],
+   "fonti": [
+    {
+     "n": "Pitchfork",
+     "p": "US",
+     "c": "New York",
+     "u": "https://pitchfork.com/story/watch-charli-xcx-play-the-last-snl-of-the-year/",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-20T14:40+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "ze3661aed",
+   "sez": "economia",
+   "titolo": "Alphabet: 362 milioni di tasse Ue fuori dall'Irlanda su 100 miliardi di ricavi",
+   "orig": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
+   "lead": "Alphabet, la società madre di Google, ha dichiarato di aver pagato nel 2025 appena 362 milioni di dollari di imposte sul reddito nell'Unione europea al di fuori dell'Irlanda, a fronte di circa 100 miliardi di dollari di vendite in Europa. Il dato emerge dai pagamenti riportati dal gruppo nella sua prima comunicazione di questo tipo, secondo quanto scrivono CNA e Cyprus Mail. Il confronto tra imposte versate e ricavi europei mette in evidenza la distanza tra le due cifre.",
+   "more": [
+    "Molte multinazionali del digitale hanno la sede europea in Irlanda, dove l'imposta sulle società è più bassa rispetto a molti altri Paesi dell'Unione. Per questo le imposte pagate nei singoli Stati membri possono risultare molto inferiori ai ricavi realizzati lì, tema da tempo al centro del dibattito sulla tassazione dei grandi gruppi tecnologici."
+   ],
+   "fonti": [
+    {
+     "n": "CNA",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.channelnewsasia.com/business/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales-6728046",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-20T22:15+08:00"
+    },
+    {
+     "n": "Cyprus Mail",
+     "p": "XX",
+     "c": "Nicosia",
+     "u": "https://cyprus-mail.com/2026/12/20/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales",
+     "angolo": "",
+     "atlas": "Cyprus",
+     "t": "2026-12-20T16:21+02:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "zf5982d6f",
+   "sez": "tech",
+   "titolo": "Posso parlare con un operatore? L'assistenza clienti con l'intelligenza artificiale",
+   "orig": "Posso parlare con un operatore?",
+   "lead": "L'assistenza clienti gestita con l'intelligenza artificiale può risultare snervante per chi la usa, osserva Il Post. Sempre più aziende affidano a sistemi automatici le richieste degli utenti, e chi chiama o scrive spesso vorrebbe invece parlare con una persona. Per questo si comincia a discutere di un possibile diritto all'assistenza umana, cioè della possibilità di ottenere un operatore in carne e ossa quando lo si desidera. Il titolo riprende proprio la domanda tipica dei clienti: «Posso parlare con un operatore?». Lo riferisce Il Post.",
+   "more": [
+    "I servizi clienti automatici, come chatbot e assistenti vocali, vengono adottati dalle aziende per rispondere in fretta a molte richieste e ridurre i costi. Gli utenti però incontrano talvolta risposte standardizzate e difficoltà a raggiungere una persona, da cui nasce l'idea di tutelare per legge la possibilità di un contatto umano."
+   ],
+   "fonti": [
+    {
+     "n": "Il Post",
+     "p": "IT",
+     "c": "Milano",
+     "u": "https://www.ilpost.it/2026/12/20/assistenza-clienti-ai-umani/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-20T15:21+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z00e54649",
+   "sez": "cultura",
+   "titolo": "Tunisi, si chiudono le Giornate cinematografiche di Cartagine",
+   "orig": "Tunisie : les Journées cinématographiques de Carthage célèbrent le cinéma africain et arabe",
+   "lead": "A Tunisi si concludono questa sera le Giornate cinematografiche di Cartagine, festival nato nel 1966 e uno dei più antichi appuntamenti del cinema in Africa. Ogni anno la manifestazione offre una vetrina ai registi africani e arabi. France 24 sottolinea il contrasto tra il successo di pubblico dell'evento e il numero ridotto di sale cinematografiche ancora aperte in Tunisia. Il servizio è firmato da Lilia Blaise, corrispondente da Tunisi. Lo riferisce France 24.",
+   "more": [
+    "Le Giornate cinematografiche di Cartagine, create nel 1966, sono tra i festival più longevi del continente africano e puntano a far conoscere le opere di autori africani e arabi. La scarsità di sale in Tunisia, ricordata nel servizio, limita però le occasioni di vedere film al di fuori degli eventi come questo."
+   ],
+   "fonti": [
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/vid%C3%A9o/20261220-tunisie-les-journ%C3%A9es-cin%C3%A9matographiques-de-carthage-c%C3%A9l%C3%A8brent-le-cin%C3%A9ma-africain-et-arabe",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-20T14:39+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "zde213fdf",
+   "sez": "musica",
+   "titolo": "Mauro Repetto lascia la Disney e torna a cantare",
+   "orig": "Mauro Repetto, l’annuncio dell’ex 883: “Mi sono licenziato dalla Disney. Torno (anche) a cantare”",
+   "lead": "Mauro Repetto, coautore con Max Pezzali dei successi degli 883 negli anni Novanta, ha annunciato di essersi licenziato dalla Disney. Il suo percorso, racconta la Repubblica, lo ha portato dai palchi di tutta Italia agli studios di Hollywood, fino al costume da cowboy nel parco parigino. Ora dice di voler tornare, tra le altre cose, anche a cantare. Repetto rivela inoltre di essersi dimesso senza che la madre lo sapesse e commenta che «il tempo è galantuomo». Lo riferisce la Repubblica.",
+   "more": [
+    "Gli 883 sono stati un duo pop italiano formato da Max Pezzali e Mauro Repetto, protagonista della scena musicale dei primi anni Novanta. Repetto lasciò poi il gruppo e si trasferì negli Stati Uniti, dove ha lavorato in ambito intrattenimento, mentre Pezzali ha proseguito la carriera musicale da solista."
+   ],
+   "fonti": [
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/cronaca/2026/12/20/news/mauro_repetto_883_licenziato_disney_cantare-425812632/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-20T11:49+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z6d835557",
+   "sez": "adolescenti",
+   "titolo": "Concorso scuola 2027: 13.868 posti, le scelte su inPA prima della scadenza",
+   "orig": "Concorso scuola 2027, posti e domanda su inPA: le scelte prima della scadenza. QUESTION TIME con Quattrocchi. LIVE Lunedì 21 dicembre alle 14:30",
+   "lead": "I bandi del concorso scuola 2027 sono stati pubblicati su inPA l'11 dicembre, aprendo la fase delle scelte per migliaia di aspiranti docenti. Il decreto n. 2864 riguarda infanzia e primaria, con 7.668 posti, mentre il n. 2865 riguarda la secondaria, con 6.200 posti. In totale i posti sono 13.868, divisi tra 10.013 posti comuni e 3.855 di sostegno. Orizzonte Scuola annuncia un appuntamento in diretta, con il «question time» insieme a Quattrocchi, lunedì 21 dicembre alle 14:30. Lo riferisce Orizzonte Scuola.",
+   "more": [
+    "inPA è il portale del reclutamento della pubblica amministrazione italiana, attraverso cui si presentano le domande ai concorsi pubblici, compresi quelli della scuola. I posti comuni sono destinati all'insegnamento generale, mentre quelli di sostegno riguardano l'insegnamento agli alunni con disabilità."
+   ],
+   "fonti": [
+    {
+     "n": "Orizzonte Scuola",
+     "p": "IT",
+     "c": "Italia",
+     "u": "https://www.orizzontescuola.it/concorso-scuola-2027-posti-e-domanda-su-inpa-le-scelte-prima-della-scadenza-question-time-con-quattrocchi-live-lunedi-21-dicembre-alle-1430/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-20T14:06+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17",
+   "sub": "musica"
+  },
+  {
+   "id": "z3b6801f4",
+   "sez": "economia",
+   "titolo": "Zelensky: quasi 10 miliardi di euro di aiuti Ue entro fine 2026",
+   "orig": "Zelensky announces almost 10 billion euros in EU aid to come by end of 2026",
+   "lead": "Il presidente ucraino Volodymyr Zelensky ha annunciato che l'Ucraina si aspetta di ricevere dall'Unione europea quasi 10 miliardi di euro di aiuti entro la fine del 2026, per la precisione 9,85 miliardi. Secondo Ukrinform, nuove tranche di sostegno finanziario per la difesa e per il bilancio dovrebbero arrivare già questa settimana. Zelensky ha spiegato che grazie a questi fondi Kyiv finanzierà per intero il proprio bilancio della difesa per quest'anno, come concordato con l'Unione europea. Lo riportano The Kyiv Independent e Ukrinform.",
+   "more": [
+    "Dall'inizio dell'invasione russa su larga scala nel 2022 l'Ucraina dipende in misura rilevante dal sostegno finanziario esterno per coprire le spese statali e quelle militari. L'Unione europea è tra i principali donatori e eroga i fondi a tranche, cioè in rate successive legate a accordi specifici."
+   ],
+   "fonti": [
+    {
+     "n": "The Kyiv Independent",
+     "p": "XX",
+     "c": "Kyiv",
+     "u": "https://kyivindependent.com/zelensky-announces-almost-10-billion-euros-in-eu-aid-to-come-by-end-of-2026/",
+     "angolo": "",
+     "atlas": "Ukraine",
+     "t": "2026-12-20T15:09+00:00"
+    },
+    {
+     "n": "Ukrinform",
+     "p": "XX",
+     "c": "Kyiv",
+     "u": "https://www.ukrinform.net/rubric-polytics/4197263-zelensky-we-expect-to-receive-nearly-10-billion-in-aid-from-the-european-union.html",
+     "angolo": "",
+     "atlas": "Ukraine",
+     "t": "2026-12-20T17:29+02:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z8264ab13",
+   "sez": "tech",
+   "titolo": "Che cosa riesce davvero a vedere Astra 6.3",
+   "orig": "Che cosa riesce davvero a vedere Astra 6.3",
+   "lead": "Il Post analizza le capacità di Astra 6.3, il nuovo modello di intelligenza artificiale di OpenAI, a partire dai video circolati sui social. Nei filmati, scrive il giornale, il sistema sembra riuscire a cose sorprendenti, come leggere documenti distrutti o individuare password. Non tutte queste capacità, tuttavia, sono confermate dai test. L'articolo distingue quindi ciò che i video mostrano da ciò che è stato effettivamente verificato, in un momento in cui il nuovo modello è molto discusso. Lo riferisce Il Post.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Il Post",
+     "p": "IT",
+     "c": "Milano",
+     "u": "https://www.ilpost.it/2026/12/20/capacita-astra-openai-esagerate/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-20T14:22+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z4d8349ee",
+   "sez": "dibattito",
+   "titolo": "Tredicesima dei docenti fuori sede: l'appello del CNDDU a Valditara",
+   "orig": "Caro affitti e inflazione: la tredicesima dei docenti fuori sede azzerata dalle spese. Appello del CNDDU al ministro Valditara",
+   "lead": "Il CNDDU ha rivolto un appello al ministro dell'Istruzione Giuseppe Valditara sulla condizione dei docenti fuori sede. Secondo l'organizzazione, per migliaia di insegnanti che lavorano lontano da casa la tredicesima mensilità non svolge più la funzione di sostegno al risparmio e alla programmazione familiare. Sostiene che sia diventata soltanto un aiuto per coprire le spese quotidiane, assorbita dal caro affitti e dall'inflazione. Le fonti disponibili riportano la posizione del CNDDU e non una risposta del ministero. Lo riferisce Orizzonte Scuola.",
+   "more": [
+    "La tredicesima è una mensilità aggiuntiva che i lavoratori dipendenti ricevono in genere a dicembre. I docenti fuori sede lavorano in una città diversa da quella in cui risiedono e devono quindi sostenere costi aggiuntivi, per esempio per l'affitto. Il tema riguarda il rapporto tra stipendi, costo della vita e prezzi delle case nelle città italiane."
+   ],
+   "fonti": [
+    {
+     "n": "Orizzonte Scuola",
+     "p": "IT",
+     "c": "Italia",
+     "u": "https://www.orizzontescuola.it/caro-affitti-e-inflazione-la-tredicesima-dei-docenti-fuori-sede-azzerata-dalle-spese-appello-del-cnddu-al-ministro-valditara/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-20T15:35+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "zde3f457d",
+   "sez": "adolescenti",
+   "titolo": "«Prof, tanto io sono quello che disturba»: che cosa c'è dietro la battuta",
+   "orig": "“Prof, tanto io sono quello che disturba”: cosa si nasconde davvero dietro le battute in classe secondo Stefania Unida ed Enrico Galiano",
+   "lead": "«Prof, tanto io sono quello che disturba» è una frase che si sente spesso nelle aule scolastiche. Secondo Orizzonte Scuola, dietro una battuta all'apparenza strafottente può nascondersi molto più di una semplice mancanza di attenzione. A rifletterci partendo da una scena quotidiana di classe sono Stefania Unida, scienziata, docente di materie STEM, divulgatrice e autrice, ed Enrico Galiano. Insieme provano a interpretare che cosa vogliano comunicare gli studenti quando si descrivono così davanti ai docenti. Lo riferisce Orizzonte Scuola.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Orizzonte Scuola",
+     "p": "IT",
+     "c": "Italia",
+     "u": "https://www.orizzontescuola.it/__trashed-2/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-20T14:00+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17",
+   "sub": "scuola"
+  },
+  {
+   "id": "zafe38a51",
+   "sez": "economia",
+   "titolo": "Iran, il Parlamento approva Hamid Bovard come ministro del Petrolio",
+   "orig": "Iran's parliament approves Hamid Bovard as oil minister",
+   "lead": "Il Parlamento iraniano ha approvato domenica Hamid Bovard come nuovo ministro del Petrolio, con 246 voti, secondo i media statali citati da Middle East Eye. Bovard guidava il ministero ad interim dopo le dimissioni del predecessore Mohsen Paknejad, a ottobre, e prima ancora era amministratore delegato della compagnia petrolifera nazionale NIOC. Come scrive Kurdistan24, la nomina arriva mentre Teheran affronta un blocco statunitense dei suoi porti, i danni dei raid e una grave carenza di gas, che pesano sulle esportazioni energetiche.",
+   "more": [
+    "Il petrolio è una delle principali fonti di entrate dell'Iran, che dispone di grandi riserve di idrocarburi. Il ministro del Petrolio supervisiona un settore centrale per l'economia del Paese, che dipende molto dalla possibilità di esportare greggio e dalle condizioni della rete di produzione e trasporto."
+   ],
+   "fonti": [
+    {
+     "n": "Middle East Eye",
+     "p": "XX",
+     "c": "Londra",
+     "u": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-parliament-approves-hamid-bovard-oil-minister",
+     "angolo": "",
+     "atlas": "",
+     "t": "2026-12-20T10:08+00:00"
+    },
+    {
+     "n": "Kurdistan24",
+     "p": "XX",
+     "c": "Baghdad",
+     "u": "https://www.kurdistan24.net/en/story/961534/iran-names-new-oil-minister-as-us-blockade-squeezes-energy-exports",
+     "angolo": "",
+     "atlas": "Iraq",
+     "t": "2026-12-20T14:42+03:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z0eba705d",
+   "sez": "salute",
+   "titolo": "Irlanda, calo del 9% nei consumi di alcol secondo un'indagine",
+   "orig": "9% decrease in rates of alcohol consumption - survey",
+   "lead": "Secondo l'ultima indagine Healthy Ireland, in Irlanda sono diminuiti sia i livelli complessivi di consumo di alcol sia quelli del consumo eccessivo in singole occasioni, il cosiddetto binge drinking. Il titolo di RTÉ News indica una riduzione del 9% nei tassi di consumo di alcol. Le informazioni disponibili non precisano il periodo di confronto né i dati per fasce d'età o per genere. Il risultato arriva da un'indagine periodica sulla salute della popolazione irlandese. Lo riferisce RTÉ News.",
+   "more": [
+    "Con binge drinking si intende il consumo di molte bevande alcoliche in un breve lasso di tempo, comportamento associato a rischi per la salute. Le indagini periodiche sulla popolazione, come Healthy Ireland, servono a misurare le abitudini e a orientare le politiche di prevenzione."
+   ],
+   "fonti": [
+    {
+     "n": "RTÉ News",
+     "p": "XX",
+     "c": "Dublino",
+     "u": "https://www.rte.ie/news/health/2026/1220/1603563-healthy-ireland-survey/",
+     "angolo": "",
+     "atlas": "Ireland",
+     "t": "2026-12-20T15:05+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "zbce35920",
+   "sez": "economia",
+   "titolo": "La Tanzania invita le imprese algerine a investire nei suoi mercati regionali",
+   "orig": "Tanzania invites Algerian businesses to tap its vast regional markets",
+   "lead": "La Tanzania ha invitato le imprese algerine a rafforzare gli scambi commerciali e a valutare opportunità di investimento in diversi settori. Il Paese si presenta come porta d'accesso a un mercato di oltre 500 milioni di persone in Africa orientale, centrale e meridionale. L'invito è stato rivolto dall'ambasciatore tanzaniano in Algeria, Mobhare Matinyi, durante l'Arab-African Economic Forum ad Algeri. Secondo la fonte, l'obiettivo è approfondire i legami economici tra i due Paesi. Lo riferisce Daily News (Tanzania).",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Daily News (Tanzania)",
+     "p": "XX",
+     "c": "Dar es Salaam",
+     "u": "https://dailynews.co.tz/tanzania-invites-algerian-businesses-to-tap-its-vast-regional-markets/",
+     "angolo": "",
+     "atlas": "Tanzania",
+     "t": "2026-12-20T11:38+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z27a08165",
+   "sez": "mondo",
+   "titolo": "Le Pen: non taglierei tutti gli aiuti all'Ucraina, ma niente nuovi impegni finanziari",
+   "orig": "Le Pen says she wouldn't cut all Ukraine aid if elected, but rules out new financial commitments",
+   "lead": "Marine Le Pen, candidata alla presidenza francese del Rassemblement National, partito di estrema destra, ha dichiarato che se eletta non taglierebbe tutti gli aiuti all'Ucraina. Ha però escluso nuovi impegni finanziari. A motivare la posizione è la situazione del bilancio della Francia, che secondo Le Pen è molto più grave di quanto molti pensino. La notizia, riportata da The Kyiv Independent, riguarda quindi il futuro del sostegno francese a Kyiv in caso di vittoria della candidata. Lo riferisce The Kyiv Independent.",
+   "more": [
+    "Il Rassemblement National è un partito francese di destra radicale guidato da anni da Marine Le Pen, che si è già candidata alla presidenza della Repubblica. La Francia è uno dei Paesi europei che sostengono l'Ucraina, e le scelte di bilancio di Parigi influiscono sul quadro degli aiuti europei."
+   ],
+   "fonti": [
+    {
+     "n": "The Kyiv Independent",
+     "p": "XX",
+     "c": "Kyiv",
+     "u": "https://kyivindependent.com/le-pen-says-she-wouldnt-cut-all-ukraine-aid-if-elected-but-rules-out-new-financial-commitments/",
+     "angolo": "",
+     "atlas": "Ukraine",
+     "t": "2026-12-20T15:52+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "zcb5e37a7",
+   "sez": "mondo",
+   "titolo": "Nigeria, l'EFCC porta alla Corte suprema il caso dei conti congelati di Achimugu",
+   "orig": "EFCC takes Achimugu’s frozen bank accounts dispute to Supreme Court",
+   "lead": "L'agenzia anticorruzione nigeriana EFCC ha portato davanti alla Corte suprema la disputa sui conti bancari congelati di Achimugu. Il caso riguarda un'ordinanza provvisoria dell'Alta corte federale di Port Harcourt, che ha congelato 124 conti bancari appartenenti alla donna e ad alcune società collegate a lei. Le informazioni disponibili non precisano i motivi dell'indagine né l'esito dei precedenti gradi di giudizio. Lo riferisce Premium Times.",
+   "more": [
+    "L'EFCC, Economic and Financial Crimes Commission, è l'agenzia nigeriana che indaga su corruzione e reati finanziari. Il congelamento dei conti è una misura che impedisce di usare il denaro mentre le autorità svolgono accertamenti, e può essere impugnata davanti ai tribunali."
+   ],
+   "fonti": [
+    {
+     "n": "Premium Times",
+     "p": "XX",
+     "c": "Abuja",
+     "u": "https://www.premiumtimesng.com/news/top-news/933744-efcc-takes-achimugus-frozen-bank-accounts-dispute-to-supreme-court.html",
+     "angolo": "",
+     "atlas": "Nigeria",
+     "t": "2026-12-20T14:39+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z736fc9aa",
+   "sez": "mondo",
+   "titolo": "Dall'Iran all'Italia, le storie di due tredicenni coraggiose",
+   "orig": "Dall’Iran all’Italia, le storie di due 13enni coraggiose",
+   "lead": "Il Sole 24 Ore racconta le storie di due ragazze di 13 anni, una in Iran e una in Italia. Una tifosa iraniana, mentre assisteva a una partita di calcio della sua squadra del cuore, è stata travolta dall'entusiasmo e ha sfidato le regole imposte dal regime iraniano correndo. Le informazioni disponibili non chiariscono i dettagli dell'episodio né che cosa sia accaduto dopo, e non descrivono l'altra storia citata nel titolo, quella ambientata in Italia. Lo riferisce Il Sole 24 Ore.",
+   "more": [
+    "In Iran l'accesso delle donne agli stadi di calcio maschili è stato per decenni vietato o fortemente limitato, e solo negli ultimi anni sono state introdotte aperture parziali. Per questo il comportamento di una tifosa allo stadio può diventare un caso, perché mette in discussione le regole imposte dalle autorità."
+   ],
+   "fonti": [
+    {
+     "n": "Il Sole 24 Ore",
+     "p": "IT",
+     "c": "Milano",
+     "u": "https://www.ilsole24ore.com/art/ragazzi-13enne-bangladesh-si-ribella-nozze-combinate-ora-e-comunita-protetta-AJDfFRsC",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-20T15:08+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z5889ee1a",
+   "sez": "economia",
+   "titolo": "Aste di capre a Kimalel: anni di offerte e milioni per gli allevatori",
+   "orig": "Years of bids, millions for farmers: Kimalel goat auction success story",
+   "lead": "Daily Nation racconta il successo dell'asta di capre di Kimalel, in Kenya, che permette agli allevatori di ottenere buoni guadagni dopo mesi di fatica nella cura del bestiame. Il titolo parla di anni di offerte e di milioni incassati dagli agricoltori. Le informazioni disponibili non precisano le cifre esatte, il numero di capi venduti né il periodo considerato. L'articolo presenta l'asta come una storia di successo per chi vive di allevamento. Lo riferisce Daily Nation.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Daily Nation",
+     "p": "XX",
+     "c": "Nairobi",
+     "u": "https://nation.africa/kenya/news/years-of-bids-millions-for-farmers-kimalel-goat-auction-success-story-11256012",
+     "angolo": "",
+     "atlas": "Kenya",
+     "t": "2026-12-20T13:49+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z6ccfa077",
+   "sez": "economia",
+   "titolo": "Libia, Sirte Oil completa il pozzo A10-LP3D: 2.466 barili al giorno",
+   "orig": "Sirte Oil Co. completes development of Al-Khair field’s well A10-LP3D - producing 2,466 barrels of oil per day",
+   "lead": "La compagnia libica Sirte Oil and Gas Production and Manufacturing Company ha completato con successo la perforazione del pozzo di sviluppo A10-LP3D nel giacimento di Al-Khair. Secondo Libya Herald, il pozzo produce 2.466 barili di petrolio al giorno. La notizia riguarda quindi l'aumento della produzione in un campo petrolifero del Paese. Le informazioni disponibili non indicano la data esatta del completamento né il costo dell'intervento. Lo riferisce Libya Herald.",
+   "more": [
+    "La Libia dispone di grandi riserve di petrolio e il settore degli idrocarburi è la principale fonte di entrate del Paese. Un pozzo di sviluppo viene perforato in un giacimento già individuato per estrarre il greggio, a differenza dei pozzi esplorativi che servono a cercare nuovi giacimenti."
+   ],
+   "fonti": [
+    {
+     "n": "Libya Herald",
+     "p": "XX",
+     "c": "Tripoli",
+     "u": "https://libyaherald.com/2026/12/sirte-oil-co-completes-development-of-al-khair-fields-well-a10-lp3d-producing-2466-barrels-of-oil-per-day/",
+     "angolo": "",
+     "atlas": "Libya",
+     "t": "2026-12-20T15:47+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "zeb5afb39",
+   "sez": "mondo",
+   "titolo": "Il Giappone ha bisogno di una voce più forte in un mondo frammentato",
+   "orig": "Japan needs a stronger voice in a fractured world",
+   "lead": "Il Japan Times sostiene in un articolo di opinione che il Giappone dovrebbe avere una voce più forte in un mondo frammentato. Secondo il giornale, l'importanza economica e strategica del Paese giustifica una presenza diplomatica più assertiva. Il testo non è quindi una cronaca di fatti, ma una posizione editoriale sul ruolo internazionale di Tokyo. Le informazioni disponibili non specificano quali iniziative concrete siano proposte né in quali sedi il Giappone dovrebbe farsi sentire. Lo riferisce The Japan Times.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "The Japan Times",
+     "p": "XX",
+     "c": "Tokyo",
+     "u": "https://www.japantimes.co.jp/commentary/2026/12/20/world/japan-needs-stronger-voice/",
+     "angolo": "",
+     "atlas": "Japan",
+     "t": "2026-12-20T20:36+09:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "ze4b385a4",
+   "sez": "prima",
+   "titolo": "Ecuador, ricerche dei dispersi dopo le inondazioni mortali legate a El Niño",
+   "orig": "Ecuador searches for the missing after heavy rains turbocharged by El Ni&ntilde;o unleash deadly flooding",
+   "lead": "In Ecuador i soccorritori cercano i dispersi dopo inondazioni improvvise provocate da piogge intense, alimentate da un El Niño particolarmente forte, sulla costa occidentale del Paese. PBS riferisce che almeno nove persone sono morte a San Vicente, nella provincia di Manabí, e tre nella vicina Manta. Sky News parla di almeno 12 morti e decine di dispersi, mentre il Guardian ne indica 11 in Ecuador. Nello stesso quadro il Guardian segnala una frana che ha ucciso 21 persone in Perù e oltre 30.000 famiglie sfollate in Paraguay.",
+   "more": [
+    "El Niño è un fenomeno climatico legato al riscaldamento delle acque superficiali dell'Oceano Pacifico centrale e orientale. Lungo la costa occidentale dell'America del Sud tende a portare piogge molto più intense del normale, con il rischio di inondazioni improvvise e frane."
+   ],
+   "fonti": [
+    {
+     "n": "PBS NewsHour",
+     "p": "US",
+     "c": "Arlington",
+     "u": "https://www.pbs.org/newshour/world/ecuador-searches-for-the-missing-after-heavy-rains-turbocharged-by-el-nino-unleash-deadly-flooding",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-19T17:12-05:00"
+    },
+    {
+     "n": "The Guardian",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-19T06:49+00:00"
+    },
+    {
+     "n": "Sky News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://news.sky.com/story/flash-flooding-fuelled-by-powerful-el-nino-kills-12-along-ecuadors-coast-13626015",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-20T10:18+00:00"
+    },
+    {
+     "n": "Daily News (Tanzania)",
+     "p": "XX",
+     "c": "Dar es Salaam",
+     "u": "https://dailynews.co.tz/heavy-rains-heighten-disease-risks-as-health-experts-urge-preventive-action/",
+     "angolo": "",
+     "atlas": "Tanzania",
+     "t": "2026-12-20T15:46+00:00"
+    },
+    {
+     "n": "El Comercio",
+     "p": "XX",
+     "c": "Lima",
+     "u": "https://elcomercio.pe/mundo/latinoamerica/paraguay-inundaciones-por-fenomeno-el-nino-dejan-25-muertos-y-mas-de-34000-familias-desplazadas-noticia/",
+     "angolo": "",
+     "atlas": "Peru",
+     "t": "2026-12-20T16:09+00:00"
+    },
+    {
+     "n": "ABC Color",
+     "p": "XX",
+     "c": "Asunción",
+     "u": "https://www.abc.com.py/nacionales/2026/12/20/teleton-entrego-10-mil-kilos-de-viveres-a-familias-afectadas-por-inundaciones/",
+     "angolo": "",
+     "atlas": "Paraguay",
+     "t": "2026-12-20T16:06+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z882a5fc9",
+   "sez": "mondo",
+   "titolo": "Kirghizistan si piega alle pressioni Ue sulle sanzioni crypto, dice Kiev",
+   "orig": "Kyrgyzstan bows to EU's crypto sanctions pressure, Ukraine says",
+   "lead": "Il Kirghizistan si adegua alle sanzioni Ue sulle criptovalute, secondo quanto riferisce l'Ucraina. Il provvedimento è un primo banco di prova della nuova strategia dell'Unione per fermare l'elusione delle sanzioni alla Russia e spingere i Paesi terzi ad agire. Sulla vicenda interviene anche una società uzbeka, che contesta le misure europee.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "The Kyiv Independent",
+     "p": "XX",
+     "c": "Kyiv",
+     "u": "https://kyivindependent.com/kyrgyzstan-bows-to-eus-crypto-sanctions-pressure-ukraine-says/",
+     "angolo": "",
+     "atlas": "Ukraine",
+     "t": "2026-12-20T12:20+00:00"
+    },
+    {
+     "n": "Gazeta.uz (inglese)",
+     "p": "XX",
+     "c": "Tashkent",
+     "u": "https://www.gazeta.uz/en/2026/12/19/asterium/",
+     "angolo": "",
+     "atlas": "Uzbekistan",
+     "t": "2026-12-19T05:46+00:00"
+    },
+    {
+     "n": "KT Press",
+     "p": "XX",
+     "c": "Kigali",
+     "u": "https://www.ktpress.rw/2026/12/rwanda-to-challenge-eu-sanctions-against-new-mines-minister-in-european-court/",
+     "angolo": "",
+     "atlas": "Rwanda",
+     "t": "2026-12-19T20:20+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "zc5ce38e7",
+   "sez": "mondo",
+   "titolo": "Rischio razionamento dell'acqua a Santiago per la contaminazione da manganese dei fiumi",
+   "orig": "Riesgo de racionamiento de agua potable en Santiago ante grave contaminación por manganeso en ríos",
+   "lead": "Il governo cileno ha decretato l'allerta sanitaria per la contaminazione da metalli, tra cui il manganese, dei fiumi causata dalla miniera Los Bronces. Il fenomeno fa temere il razionamento dell'acqua potabile a Santiago. Il Colegio Médico chiede la costituzione di una mesa regional di lavoro con autorità, enti, accademici e società civile.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Brújula Digital",
+     "p": "XX",
+     "c": "La Paz",
+     "u": "https://brujuladigital.net/mundo/riesgo-de-racionamiento-de-agua-potable-en-santiago-ante-grave-contaminacion-por-manganeso-en-rios",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-20T09:49-04:00"
+    },
+    {
+     "n": "La Tercera",
+     "p": "XX",
+     "c": "Santiago",
+     "u": "https://www.latercera.com/nacional/noticia/colmed-y-contaminacion-por-los-bronces-puede-tener-consecuencias-que-van-mucho-mas-alla-de-los-cursos-de-agua-afectados/",
+     "angolo": "",
+     "atlas": "Chile",
+     "t": "2026-12-20T15:33+00:00"
+    },
+    {
+     "n": "ABC Color",
+     "p": "XX",
+     "c": "Asunción",
+     "u": "https://www.abc.com.py/nacionales/2026/12/20/piquete-cue-vecinos-se-manifiestan-ante-tres-meses-sin-agua-potable/",
+     "angolo": "",
+     "atlas": "Paraguay",
+     "t": "2026-12-20T14:57+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "zd0a68f03",
+   "sez": "mondo",
+   "titolo": "Trump annuncia la desecretazione di un rapporto su presunta frode elettorale",
+   "orig": "Trump desclasificará un informe sobre \"fraude electoral\" en los comicios de medio mandato",
+   "lead": "Donald Trump ha annunciato la futura desecretazione di un rapporto sul presunto fraude e sull'interferenza nelle elezioni di metà mandato negli Stati Uniti. La valutazione, redatta dall'ufficio di intelligence, sarà condivisa con il presidente e con il Congresso al momento opportuno. Il contenuto non è ancora noto.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Clarín",
+     "p": "XX",
+     "c": "Buenos Aires",
+     "u": "https://www.clarin.com/estados-unidos/trump-desclasificara-un-informe-sobre-fraude-electoral-en-los-comicios-de-medio-mandato_0_GBgnOx70RV.html",
+     "angolo": "",
+     "atlas": "Argentina",
+     "t": "2026-12-20T14:50+00:00"
+    },
+    {
+     "n": "El Tiempo",
+     "p": "XX",
+     "c": "Bogotá",
+     "u": "https://www.eltiempo.com/mundo/eeuu-y-canada/senado-de-estados-unidos-rechaza-nombramiento-de-nate-morris-como-embajador-en-colombia-en-duro-reves-para-donald-trump-3610730",
+     "angolo": "",
+     "atlas": "Colombia",
+     "t": "2026-12-20T07:35-05:00"
+    },
+    {
+     "n": "La Nación CR",
+     "p": "XX",
+     "c": "San José",
+     "u": "https://www.nacion.com/el-mundo/senado-de-estados-unidos-renueva-programa-que/IYUMIF5RRRBTBPMLJBB2QDUO6E/story/",
+     "angolo": "",
+     "atlas": "Costa Rica",
+     "t": "2026-12-20T16:08+00:00"
+    },
+    {
+     "n": "La Nación CR",
+     "p": "XX",
+     "c": "San José",
+     "u": "https://www.nacion.com/blogs/mexico-exige-investigacion-imparcial-por-muerte-de/IXGVZGC3LJD4DPCB3LAOED5RGE/story/",
+     "angolo": "",
+     "atlas": "Costa Rica",
+     "t": "2026-12-20T15:56+00:00"
+    },
+    {
+     "n": "La Nación CR",
+     "p": "XX",
+     "c": "San José",
+     "u": "https://www.nacion.com/el-mundo/trump-presenta-informe-sobre-presunto-fraude/PJGGO7GSYZEQLIUBM3KB3JOSCE/story/",
+     "angolo": "",
+     "atlas": "Costa Rica",
+     "t": "2026-12-20T15:36+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z48325e38",
+   "sez": "mondo",
+   "titolo": "Ruto deride l'opposizione sui colloqui di unità per il 2027 e replica ai critici dell'Iebc",
+   "orig": "Ruto mocks opposition over 2027 unity talks, tells off IEBC critics",
+   "lead": "Il presidente keniano Ruto ha deriso l'opposizione sui colloqui di unità in vista del 2027 e ha replicato ai critici della commissione elettorale Iebc. Lo ha fatto partecipando all'annuale Piny Luo Festival, sulla spiaggia di Paga, a Kisumu. Le sue parole arrivano mentre si discute di alleanze in vista del voto.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Daily Nation",
+     "p": "XX",
+     "c": "Nairobi",
+     "u": "https://nation.africa/kenya/counties/kisumu/ruto-mocks-opposition-over-2027-unity-talks-tells-off-iebc-critics-11256174",
+     "angolo": "",
+     "atlas": "Kenya",
+     "t": "2026-12-20T16:05+00:00"
+    },
+    {
+     "n": "Citizen Digital",
+     "p": "XX",
+     "c": "Nairobi",
+     "u": "https://citizen.digital/article/you-are-the-reason-ruto-will-lose-sifuna-tells-murkomen-n395913",
+     "angolo": "",
+     "atlas": "Kenya",
+     "t": "2026-12-20T10:05+00:00"
+    },
+    {
+     "n": "3News",
+     "p": "XX",
+     "c": "Accra",
+     "u": "https://3news.com/news/politics/votes-counted-now-must-make-unity-count-julius",
+     "angolo": "",
+     "atlas": "Ghana",
+     "t": "2026-12-20T14:20+00:00"
+    },
+    {
+     "n": "MyJoyOnline",
+     "p": "XX",
+     "c": "Accra",
+     "u": "https://www.myjoyonline.com/make-unity-count-after-ndc-congress-julius-debrah-tells-new-executives/",
+     "angolo": "",
+     "atlas": "Ghana",
+     "t": "2026-12-20T13:41+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "za7ff4b6f",
+   "sez": "mondo",
+   "titolo": "Pizzaballa a Gaza: «Voi non siete abbandonati»",
+   "orig": "Pizzaballa a Gaza: \"Voi non siete abbandonati\"",
+   "lead": "Il patriarca latino di Gerusalemme, Pierbattista Pizzaballa, ha presieduto la Messa di Natale nella chiesa della Sacra Famiglia a Gaza City, con prime comunioni e cresime di alcuni bambini. Ha espresso la speranza di immaginare qualcosa di diverso per il futuro. Il cardinale ha definito catastrofica la situazione umanitaria nella Striscia.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Vatican News (italiano)",
+     "p": "XX",
+     "c": "Città del Vaticano",
+     "u": "https://www.vaticannews.va/it/chiesa/news/2026-12/pizzaballa-a-gaza-voi-non-siete-abbandonati.html",
+     "angolo": "",
+     "atlas": "Vatican",
+     "t": "2026-12-20T12:23+01:00"
+    },
+    {
+     "n": "la Repubblica – Esteri",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/esteri/2026/12/20/news/pizzaballa_gaza_messa_natale-425812704/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-20T14:33+01:00"
+    },
+    {
+     "n": "Sky TG24",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://tg24.sky.it/mondo/video/2026/12/20/il-cardinale-pizzaballa-celebra-la-messa-domenicale-a-gaza-1148749",
+     "angolo": "",
+     "atlas": "Italy"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "zbe751403",
+   "sez": "mondo",
+   "titolo": "Barrot incontra Lapid in Israele per rilanciare i rapporti tra Parigi e Tel Aviv",
+   "orig": "Replay - Jean-Noël Barrot rencontre Yaïr Lapid en Israël",
+   "lead": "Il ministro degli Esteri francese Jean-Noël Barrot ha incontrato in Israele Yaïr Lapid, in un momento di relazioni deteriorate con il precedente governo israeliano. Parigi spera di ristabilire un dialogo più stretto e rilanciare la cooperazione su diversi dossier diplomatici e regionali. Lapid ha detto di non condividere il riconoscimento unilaterale dello Stato di Palestina.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/vid%C3%A9o/20261220-replay-en-isra%C3%ABl-jean-no%C3%ABl-barrot-veut-relancer-le-dialogue-avec-la-france",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-20T14:42+00:00"
+    },
+    {
+     "n": "Le Monde",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lemonde.fr/international/article/2026/12/20/en-israel-le-chef-de-la-diplomatie-francaise-jean-noel-barrot-et-yair-lapid-son-homologue-amorcent-le-rapprochement-des-deux-pays_6823759_3210.html",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-20T16:08+01:00"
+    },
+    {
+     "n": "Haaretz",
+     "p": "XX",
+     "c": "Tel Aviv",
+     "u": "https://www.haaretz.com/israel-news/2026-12-20/ty-article/.premium/french-foreign-minister-meets-lapid-in-israel-seeking-to-mend-strained-relations/000001a2-93b5-d11b-a5eb-bbf74a3e0000",
+     "angolo": "",
+     "atlas": "Israel",
+     "t": "2026-12-20T17:31+02:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z06b1e39f",
+   "sez": "mondo",
+   "titolo": "Il Kenya proroga di otto giorni la revisione delle assegnazioni al Grade 10",
+   "orig": "Ministry extends Grade 10 placement review window by eight days",
+   "lead": "Il ministero dell'Istruzione keniano ha prorogato di otto giorni la finestra per la revisione delle assegnazioni degli studenti al Grade 10. Il ministro Ogamba ha annunciato che il collocamento dei candidati KJSEA è completo. Gli studenti sono stati assegnati a 9.711 scuole superiori pubbliche in tutto il Paese.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Daily Nation",
+     "p": "XX",
+     "c": "Nairobi",
+     "u": "https://nation.africa/kenya/news/education/ministry-extends-grade-10-placement-review-window-by-eight-days-11256078",
+     "angolo": "",
+     "atlas": "Kenya",
+     "t": "2026-12-20T14:22+00:00"
+    },
+    {
+     "n": "Citizen Digital",
+     "p": "XX",
+     "c": "Nairobi",
+     "u": "https://citizen.digital/article/grade-10-placement-results-out-revision-window-opens-for-a-week-n395914",
+     "angolo": "",
+     "atlas": "Kenya",
+     "t": "2026-12-20T11:37+00:00"
+    },
+    {
+     "n": "Iraqi News",
+     "p": "XX",
+     "c": "Baghdad",
+     "u": "https://www.iraqinews.com/iraq/iraqi-housing-fund-opens-seven-day-electronic-housing-loan-applications-december-20-2026/",
+     "angolo": "",
+     "atlas": "Iraq",
+     "t": "2026-12-20T07:59+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z69ad4bb7",
+   "sez": "mondo",
+   "titolo": "Elezioni parziali, scarsa affluenza nel 3° arrondissement di Bangui",
+   "orig": "Elections résiduelles : faible mobilisation des électeurs dans le 3ᵉ arrd. de Bangui",
+   "lead": "Domenica 20 dicembre, nella Repubblica Centrafricana, si svolgono elezioni parziali per legislative, regionali e comunali in 24 circoscrizioni. Cinque riguardano le legislative, tre le regionali e sedici le comunali. Nel 3° arrondissement di Bangui le operazioni proseguono regolarmente, con una partecipazione contenuta. Lo riferisce Radio Ndeke Luka.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Radio Ndeke Luka",
+     "p": "XX",
+     "c": "Bangui",
+     "u": "https://www.radiondekeluka.org/110077-elections-residuelles-faible-mobilisation-des-electeurs-dans-le-3%e1%b5%89-arrd-de-bangui",
+     "angolo": "",
+     "atlas": "Central African Rep.",
+     "t": "2026-12-20T13:13+00:00"
+    },
+    {
+     "n": "Guinée News",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://guineenews.org/2026/12/20/senatoriales-2026-a-boke-les-grands-electeurs-des-37-collectivites-fortement-mobilises/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-20T13:20+00:00"
+    },
+    {
+     "n": "Guinée News",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://guineenews.org/2026/12/20/kindia-forte-mobilisation-autour-des-elections-senatoriales/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-20T12:43+00:00"
+    },
+    {
+     "n": "Africaguinee",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://www.africaguinee.com/elections-senatoriales-forte-mobilisation-des-grands-electeurs-a-kindia-et-a-boke/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-20T10:22+00:00"
+    },
+    {
+     "n": "Africaguinee",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://www.africaguinee.com/elections-senatoriales-demarrage-retarde-a-nzerekore-forte-affluence-a-kankan/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-20T10:04+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "ze889f964",
+   "sez": "prima",
+   "titolo": "L'Iran vieta la vendita di GTA 6 per violenza e nudità",
+   "orig": "Iran bans sale of GTA 6 over violence and nudity",
+   "lead": "L'Iran ha vietato la vendita di GTA 6 per violenza e nudità. Il regolatore dei videogiochi sostiene che il titolo contenga anche «relazioni non convenzionali», inadatte ai minori. Secondo quanto riportato, la Giordania starebbe valutando restrizioni simili. Il provvedimento riguarda il mercato iraniano.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/ckddd77d0769o",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-20T09:37+00:00"
+    },
+    {
+     "n": "Kurdistan24",
+     "p": "XX",
+     "c": "Baghdad",
+     "u": "https://www.kurdistan24.net/en/story/961541/iran-bans-gta-vi-sales",
+     "angolo": "",
+     "atlas": "Iraq",
+     "t": "2026-12-20T14:59+03:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17",
+   "sez_prima": "mondo",
+   "riempimento": true
+  },
+  {
+   "id": "zab669851",
+   "sez": "mondo",
+   "titolo": "Cuba avverte gli Usa: Trump vuole rovesciare il governo comunista?",
+   "orig": "Cuba warns against US invasion: Will Trump topple its communist government?",
+   "lead": "Il presidente cubano Díaz-Canel ha avvertito che gli invasori affronteranno «l'inferno sulla terra», mentre circolano notizie su una possibile azione militare statunitense. Lo scenario solleva la domanda se Trump intenda rovesciare il governo comunista. Anche l'oppositore José Daniel Ferrer afferma che i cubani, alle prese con blackout e fame, accolgono favorevolmente un'eventuale azione militare.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-20T15:29+00:00"
+    },
+    {
+     "n": "Fox News",
+     "p": "US",
+     "c": "New York",
+     "u": "https://www.foxnews.com/world/desperate-cubans-look-trump-topple-communist-regime-us-military-pressure-grows",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-19T06:30-05:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "zb2647035",
+   "sez": "mondo",
+   "titolo": "Nove mesi di bugie: lo sfruttamento della maternità surrogata in Georgia",
+   "orig": "Nine Months of Lies",
+   "lead": "Al Jazeera denuncia lo sfruttamento di donne e le truffe ai danni dei genitori nel mercato della maternità surrogata in Georgia, che l'inchiesta definisce un far west. Il reportage riguarda le donne coinvolte e le famiglie che hanno subito i raggiri. Lo riferisce Al Jazeera.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/video/people-power/2026/12/20/nine-months-of-lies",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-20T14:51+00:00"
+    },
+    {
+     "n": "Trend",
+     "p": "XX",
+     "c": "Baku",
+     "u": "https://www.trend.az/casia/kyrgyzstan/4259762.html",
+     "angolo": "",
+     "atlas": "Azerbaijan",
+     "t": "2026-12-20T20:04+04:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z6a08a877",
+   "sez": "mondo",
+   "titolo": "Indonesia, programma per il 2027 a favore della classe media",
+   "orig": "Indonesia plans 2027 program to benefit middle-class households",
+   "lead": "Il governo indonesiano sta elaborando un programma per il 2027 che mira a garantire che gli indonesiani di classe media ne traggano beneficio. Il piano è ancora in fase di formulazione. Sono in corso di definizione i dettagli del programma. Lo riferisce Antara News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Antara News",
+     "p": "XX",
+     "c": "Giacarta",
+     "u": "https://en.antaranews.com/news/450836/indonesia-plans-2027-program-to-benefit-middle-class-households",
+     "angolo": "",
+     "atlas": "Indonesia",
+     "t": "2026-12-20T18:54+07:00"
+    },
+    {
+     "n": "Bhutan Broadcasting Service",
+     "p": "XX",
+     "c": "Thimphu",
+     "u": "https://www.bbs.bt/250171/",
+     "angolo": "",
+     "atlas": "Bhutan",
+     "t": "2026-12-20T08:57+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z5da0c42f",
+   "sez": "mondo",
+   "titolo": "Leone XIV spera in un cessate il fuoco definitivo tra Ucraina e Russia",
+   "orig": "Papa Lav XIV izrazio nadu u konačni prekid vatre između Ukrajine i...",
+   "lead": "Papa Leone XIV ha espresso la speranza in un cessate il fuoco definitivo tra Ucraina e Russia, dopo la tregua annunciata per le festività natalizie. Il pontefice auspica che gli impegni presi siano rispettati e che la tregua apra la strada a un dialogo verso una pace giusta e duratura.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Vijesti",
+     "p": "XX",
+     "c": "Podgorica",
+     "u": "https://www.vijesti.me/svijet/evropa/842405/papa-lav-xiv-izrazio-nadu-u-konacni-prekid-vatre-izmedju-ukrajine-i-rusije-poslije-primirja",
+     "angolo": "",
+     "atlas": "Montenegro",
+     "t": "2026-12-20T16:29+01:00"
+    },
+    {
+     "n": "N1 Serbia",
+     "p": "XX",
+     "c": "Belgrado",
+     "u": "https://n1info.rs/svet/papa-se-nada-potpunom-prekidu-vatre-u-ukrajini-posle-praznicnog-primirja/",
+     "angolo": "",
+     "atlas": "Serbia",
+     "t": "2026-12-20T16:28+01:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z13c7c946",
+   "sez": "mondo",
+   "titolo": "Tassista di 75 anni scarcerato su cauzione per un post sul voto a Hong Kong",
+   "orig": "Elderly taxi driver granted bail over Facebook repost allegedly urging public to boycott election",
+   "lead": "Un tassista di 75 anni, Sar Siu-hung, ha ottenuto la libertà su cauzione dopo essere stato accusato di aver istigato il pubblico a non votare alle elezioni del Consiglio legislativo dell'anno scorso. Secondo un documento del tribunale, avrebbe ripubblicato su Facebook un contenuto. L'accusa è della commissione anticorruzione Icac. Lo riferisce Hong Kong Free Press.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Hong Kong Free Press",
+     "p": "XX",
+     "c": "Hong Kong",
+     "u": "https://hongkongfp.com/2026/12/18/elderly-taxi-driver-granted-bail-over-facebook-repost-allegedly-urging-public-to-boycott-election/",
+     "angolo": "",
+     "atlas": "China",
+     "t": "2026-12-18T10:27+00:00"
+    },
+    {
+     "n": "Nyasa Times",
+     "p": "XX",
+     "c": "Lilongwe",
+     "u": "https://www.nyasatimes.com/chinese-businessman-stranded-as-driver-allegedly-speeds-off-with-k100-million/?utm_source=rss&utm_medium=rss&utm_campaign=chinese-businessman-stranded-as-driver-allegedly-speeds-off-with-k100-million",
+     "angolo": "",
+     "atlas": "Malawi",
+     "t": "2026-12-20T11:47+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z8de3fa84",
+   "sez": "mondo",
+   "titolo": "Iraq e Kurdistan concordano il coordinamento della sicurezza di frontiera",
+   "orig": "Iraqi, Kurdish authorities agree to coordinate international border security",
+   "lead": "Le autorità irachene e curde hanno concordato di coordinare le operazioni di sicurezza lungo i confini internazionali, compresa la regione semiautonoma del Kurdistan. Lo ha comunicato domenica l'ufficio del primo ministro. L'intesa prevede una sala operativa congiunta tra i ministeri dell'Interno e le guardie di frontiera. Baghdad estende così la propria autorità sul Paese.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "The Straits Times",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.straitstimes.com/world/middle-east/iraqi-kurdish-authorities-agree-to-coordinate-international-border-security",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-20T22:30+08:00"
+    },
+    {
+     "n": "Kurdistan24",
+     "p": "XX",
+     "c": "Baghdad",
+     "u": "https://www.kurdistan24.net/en/story/961562/kurdistan-region-and-iraq-agree-to-establish-joint-operations-room-for-border-security",
+     "angolo": "",
+     "atlas": "Iraq",
+     "t": "2026-12-20T16:45+03:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z59c906f8",
+   "sez": "mondo",
+   "titolo": "Croazia, nuove regole sui bancomat: prelievi gratuiti presso altre banche",
+   "orig": "New ATM rules in Croatia will allow free cash withdrawals from other banks",
+   "lead": "In Croazia i clienti che usano i servizi bancari gratuiti potranno prelevare contanti due volte al mese dagli sportelli automatici gestiti da altre banche. Le nuove regole sui bancomat riguardano i conti con servizi gratuiti. La novità riguarda i prelievi presso istituti diversi dal proprio. Lo riferisce Croatia Week.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Croatia Week",
+     "p": "XX",
+     "c": "Zagabria",
+     "u": "https://www.croatiaweek.com/croatia-free-atm-withdrawals-january-2027/",
+     "angolo": "",
+     "atlas": "Croatia",
+     "t": "2026-12-19T15:12+00:00"
+    },
+    {
+     "n": "Trend",
+     "p": "XX",
+     "c": "Baku",
+     "u": "https://www.trend.az/casia/turkmenistan/4259761.html",
+     "angolo": "",
+     "atlas": "Azerbaijan",
+     "t": "2026-12-20T17:04+04:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "zf9d17b31",
+   "sez": "mondo",
+   "titolo": "Il Consiglio di sicurezza Onu rinnova il mandato della Monusco",
+   "orig": "MONUSCO Given Mandate to Protect FDLR Against FRN-M23 Operations",
+   "lead": "Il Consiglio di sicurezza Onu ha rinnovato il mandato della Monusco nella Repubblica Democratica del Congo, dando maggiore rilievo al monitoraggio del cessate il fuoco. Secondo la risoluzione 2845, la missione accompagnerà il processo di disarmo dei ribelli ruandesi delle FDLR, con un'attuazione rapida e concreta. Il rinnovo riguarda le operazioni nell'est del Paese.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "KT Press",
+     "p": "XX",
+     "c": "Kigali",
+     "u": "https://www.ktpress.rw/2026/12/monusco-given-mandate-to-protect-fdlr-against-frn-m23-operations/",
+     "angolo": "",
+     "atlas": "Rwanda",
+     "t": "2026-12-20T13:10+00:00"
+    },
+    {
+     "n": "Actualite.cd",
+     "p": "XX",
+     "c": "Kinshasa",
+     "u": "https://actualite.cd/2026/12/20/monusco-la-resolution-2845-prevoit-un-accompagnement-du-processus-de-desarmement-des",
+     "angolo": "",
+     "atlas": "Dem. Rep. Congo",
+     "t": "2026-12-20T09:50+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z69c16298",
+   "sez": "mondo",
+   "titolo": "Presidente Paz: «Sto mettendo in carcere tutti»",
+   "orig": "Presidente Paz: “Estoy metiendo a la cárcel a todo el mundo”",
+   "lead": "Il presidente boliviano Paz ha dichiarato in un'intervista con la giornalista Maggy Talavera: «Sto mettendo in carcere tutti». Ha poi chiarito che la sua posizione è di sostenere il sistema giudiziario, affinché assuma le proprie decisioni. Lo riferisce Brújula Digital.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Brújula Digital",
+     "p": "XX",
+     "c": "La Paz",
+     "u": "https://brujuladigital.net/politica/presidente-paz-estoy-metiendo-a-la-carcel-a-todo-el-mundo",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-20T09:39-04:00"
+    },
+    {
+     "n": "El Tiempo",
+     "p": "XX",
+     "c": "Bogotá",
+     "u": "https://www.eltiempo.com/mundo/mas-regiones/el-tierno-gesto-de-la-hija-de-la-primera-ministra-de-italia-con-el-presidente-de-corea-del-sur-amo-a-su-pais-una-vuelta-al-mundo-3610719",
+     "angolo": "",
+     "atlas": "Colombia",
+     "t": "2026-12-20T01:05-05:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z9eab19c4",
+   "sez": "mondo",
+   "titolo": "Il River Plate vince il Trofeo de Campeones con un 4-0 al Belgrano",
+   "orig": "River conquistó el Trofeo de Campeones con una goleada ante Belgrano",
+   "lead": "Il River Plate ha battuto 4-0 il Belgrano e si è aggiudicato il Trofeo de Campeones, il terzo della sua storia nella competizione. La squadra allenata da Leonardo Ponzio ha chiuso il 2026 con due titoli in una settimana. Il successo è arrivato in Argentina.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "El Deber",
+     "p": "XX",
+     "c": "Santa Cruz",
+     "u": "https://eldeber.com.bo/deportes/river-conquisto-trofeo-campeones-goleada-belgrano_1797772445",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-20T13:14+00:00"
+    },
+    {
+     "n": "El Universo",
+     "p": "XX",
+     "c": "Guayaquil",
+     "u": "https://eluniverso.com/deportes/futbol/river-plate-goleo-4-0-a-belgrano-y-conquisto-el-trofeo-de-campeones-de-argentina-nota/",
+     "angolo": "",
+     "atlas": "Ecuador",
+     "t": "2026-12-20T15:43+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "zcb62762a",
+   "sez": "mondo",
+   "titolo": "Inamhi prevede piogge moderate nel sud di Quito domenica 20 dicembre",
+   "orig": "Inamhi prevé lluvias moderadas en el sur de Quito y otros sectores de Pichincha este domingo 20 de diciembre",
+   "lead": "L'Inamhi, l'istituto meteorologico ecuadoriano, prevede piogge moderate nel sud di Quito e in altri settori della provincia di Pichincha per domenica 20 dicembre. Il pronostico fissa due livelli di intensità delle precipitazioni, a seconda delle zone. Lo riferisce El Universo.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "El Universo",
+     "p": "XX",
+     "c": "Guayaquil",
+     "u": "https://eluniverso.com/comunidad/quito/inamhi-preve-lluvias-moderadas-en-el-sur-de-quito-y-otros-sectores-de-pichincha-este-domingo-20-de-diciembre-nota/",
+     "angolo": "",
+     "atlas": "Ecuador",
+     "t": "2026-12-20T15:39+00:00"
+    },
+    {
+     "n": "Opinión (Bolivia)",
+     "p": "XX",
+     "c": "La Paz",
+     "u": "https://www.opinion.com.bo/pais/inspeccion-tecnica-vehicular-vence-domingo-policia-aun-evalua-posible-ampliacion/202612192145381000755.html",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-19T21:45-04:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z53197168",
+   "sez": "mondo",
+   "titolo": "Port-Gentil, Natale per oltre 600 bambini con l'iniziativa «Noël Pour Tous»",
+   "orig": "L’Avenir Prospère offre un Noël de bonheur à plus de 600 enfants de Port-Gentil",
+   "lead": "A Port-Gentil, in Gabon, l'associazione L'Avenir Prospère ha offerto un Natale a oltre 600 bambini nell'ambito della quarta edizione dell'iniziativa «Noël Pour Tous». L'evento si è svolto sabato 19 dicembre 2026. I piccoli hanno ricevuto regali nel corso della festa. Lo riferisce Gabonactu.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Gabonactu",
+     "p": "XX",
+     "c": "Libreville",
+     "u": "https://gabonactu.com/blog/2026/12/20/lavenir-prospere-offre-un-noel-de-bonheur-a-plus-de-600-enfants-de-port-gentil/",
+     "angolo": "",
+     "atlas": "Gabon",
+     "t": "2026-12-20T15:50+00:00"
+    },
+    {
+     "n": "Gabonactu",
+     "p": "XX",
+     "c": "Libreville",
+     "u": "https://gabonactu.com/blog/2026/12/20/laninf-celebre-la-magie-de-noel-avec-plus-de-500-enfants-de-ses-collaborateurs/",
+     "angolo": "",
+     "atlas": "Gabon",
+     "t": "2026-12-20T15:25+00:00"
+    },
+    {
+     "n": "Gabonactu",
+     "p": "XX",
+     "c": "Libreville",
+     "u": "https://gabonactu.com/blog/2026/12/19/noel-au-sein-du-pdg-les-enfants-combles-des-cadeaux/",
+     "angolo": "",
+     "atlas": "Gabon",
+     "t": "2026-12-19T20:16+00:00"
+    },
+    {
+     "n": "Gabonactu",
+     "p": "XX",
+     "c": "Libreville",
+     "u": "https://gabonactu.com/blog/2026/12/19/noel-ensemble-2026-a-la-pointe-denis-des-dizaines-denfants-combles-de-cadeaux-et-de-bonheur/",
+     "angolo": "",
+     "atlas": "Gabon",
+     "t": "2026-12-19T18:55+00:00"
+    },
+    {
+     "n": "Haïti Libre",
+     "p": "XX",
+     "c": "Port-au-Prince",
+     "u": "https://www.haitilibre.com/article-49156-haiti-social-plus-de-5-000-enfants-des-milliers-de-sourires-et-des-cadeaux-video.html",
+     "angolo": "",
+     "atlas": "Haiti",
+     "t": "2026-12-20T08:16-05:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z34a53a17",
+   "sez": "mondo",
+   "titolo": "Madagascar, vigilanza rossa per piogge in dieci distretti",
+   "orig": "INTEMPÉRIES – Dix districts de la partie orientale des Hautes Terres et du Moyen-Est placés en vigilance rouge fortes pluies ce dimanche",
+   "lead": "Dieci distretti dell'est degli Altopiani e del Medio Est malgascio sono in vigilanza rossa per forti piogge, secondo il bollettino di Météo Madagascar diffuso domenica. Nelle località interessate le precipitazioni potrebbero raggiungere 50-80 millimetri. Tra i distretti figurano Ambatondrazaka, Moramanga e Manjakandriana. Lo riferisce 2424.mg.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "2424.mg",
+     "p": "XX",
+     "c": "Antananarivo",
+     "u": "https://www.2424.mg/intemperies-dix-districts-de-la-partie-orientale-des-hautes-terres-et-du-moyen-est-places-en-vigilance-rouge-fortes-pluies-ce-dimanche",
+     "angolo": "",
+     "atlas": "Madagascar",
+     "t": "2026-12-20T11:46+00:00"
+    },
+    {
+     "n": "Defimedia",
+     "p": "XX",
+     "c": "Port Louis",
+     "u": "https://defimedia.info/fortes-chaleurs-le-ministere-de-la-sante-appelle-la-vigilance-face-aux-36-degc-attendus",
+     "angolo": "",
+     "atlas": "Mauritius",
+     "t": "2026-12-20T18:02+04:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "zfdf5d006",
+   "sez": "mondo",
+   "titolo": "Guinea, prime elezioni sénatoriales: il presidente dell'HAC promuove l'organizzazione del voto",
+   "orig": "Scrutin sénatorial en Guinée : le président de la HAC salue l’organisation et le professionnalisme de la presse",
+   "lead": "In Guinea si vota domenica 20 dicembre 2026 per le prime elezioni sénatoriales della storia del Paese: a scegliere i senatori sono consiglieri comunali e regionali. Il presidente dell'HAC Boubacar Yacine Diallo, in visita ai seggi di Conakry, ha elogiato organizzazione e professionalismo della stampa. Iniziano ad arrivare i risultati parziali.",
+   "more": [
+    "La Guinea elegge per la prima volta i senatori, che compongono la seconda camera del parlamento. Il voto è indiretto: a esprimersi sono i consiglieri comunali e regionali, che votano nei capoluoghi delle regioni amministrative del Paese."
+   ],
+   "fonti": [
+    {
+     "n": "Mosaïque Guinée",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://mosaiqueguinee.com/2026/12/scrutin-senatorial-en-guinee-le-president-de-la-hac-salue-lorganisation-et-le-professionnalisme-de-la-presse/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-20T12:55+00:00"
+    },
+    {
+     "n": "Mosaïque Guinée",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://mosaiqueguinee.com/2026/12/elections-senatoriales-a-conakry-le-maire-de-lambanyi-salue-la-qualite-de-lorganisation/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-20T10:32+00:00"
+    },
+    {
+     "n": "Guinée News",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://guineenews.org/2026/12/20/senatoriales-2026-le-president-de-la-hac-salue-une-premiere-historique-pour-la-guinee/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-20T13:30+00:00"
+    },
+    {
+     "n": "Guinée News",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://guineenews.org/2026/12/20/kankan-pres-de-conseillers-communaux-mobilises-pour-les-elections-senatoriales/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-20T13:20+00:00"
+    },
+    {
+     "n": "Africaguinee",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://www.africaguinee.com/senatoriales-2026-kaloum-lambanyi-kassa-dixinn-voici-les-resultats-partiels-provisoires-dans-les-13-communes-de-conakry/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-20T15:30+00:00"
+    },
+    {
+     "n": "Africaguinee",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://www.africaguinee.com/elections-senatoriales-2026-boubacar-yacine-diallo-exprime-sa-fierte-et-salue-le-role-de-la-presse/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-20T11:56+00:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
+  },
+  {
+   "id": "z512b42c0",
+   "sez": "mondo",
+   "titolo": "Repubblica Ceca, Babiš presenta lunedì il piano di riforma dei media pubblici",
+   "orig": "PM to present plan for public broadcasters overhaul to partners Monday",
+   "lead": "Il premier ceco Babiš presenterà lunedì ai partner un piano di riforma dei media pubblici. La nuova proposta arriva dopo la forte reazione dell'opinione pubblica al progetto governativo di cambiare il finanziamento di Czech TV e Czech Radio, la tv e la radio pubbliche del Paese.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Radio Prague International",
+     "p": "XX",
+     "c": "Praga",
+     "u": "https://english.radio.cz/pm-present-plan-public-broadcasters-overhaul-partners-monday-8905744",
+     "angolo": "",
+     "atlas": "Czechia",
+     "t": "2026-12-20T11:33+01:00"
+    },
+    {
+     "n": "Expats.cz",
+     "p": "XX",
+     "c": "Praga",
+     "u": "https://www.expats.cz/czech-news/article/pm-babis-to-present-revised-public-media-funding-proposal",
+     "angolo": "",
+     "atlas": "Czechia",
+     "t": "2026-12-20T15:38+01:00"
+    }
+   ],
+   "data": "20 dic",
+   "ora": "17:18",
+   "uscita": "17"
   },
   {
    "id": "zccda125a",
@@ -169,6 +2323,15 @@ window.EDIZIONI["2026-12-20-sera"] = {
      "angolo": "",
      "atlas": "United States of America",
      "t": "2026-12-20T03:27-05:00"
+    },
+    {
+     "n": "NPR",
+     "p": "US",
+     "c": "Washington",
+     "u": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-20T10:23-05:00"
     }
    ],
    "data": "20 dic",
@@ -796,6 +2959,14 @@ window.EDIZIONI["2026-12-20-sera"] = {
      "u": "http://www.iaea.org/newscenter/pressreleases/sudan-national-cancer-institute-restarts-radiotherapy-services-with-support-of-iaea-rays-of-hope-initiative",
      "angolo": "",
      "atlas": ""
+    },
+    {
+     "n": "Agenzia internazionale per l'energia atomica (Aiea)",
+     "p": "XX",
+     "c": "Vienna",
+     "u": "http://www.iaea.org/newscenter/pressreleases/sudan-restores-cancer-treatment-with-iaea-support",
+     "angolo": "",
+     "atlas": ""
     }
    ],
    "data": "",
@@ -999,30 +3170,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
      "angolo": "",
      "atlas": "South Africa",
      "t": "2026-12-20T09:59+00:00"
-    }
-   ],
-   "data": "20 dic",
-   "ora": "12:35",
-   "uscita": "13"
-  },
-  {
-   "id": "zfd9344d8",
-   "sez": "salute",
-   "titolo": "L'Oms inaugura a Rwampara un nuovo sito di vaccinazione contro Ebola",
-   "orig": "L’OMS inaugure un nouveau site de vaccination contre Ebola à Rwampara",
-   "lead": "Il direttore generale dell'Organizzazione mondiale della sanità, Tedros Adhanom Ghebreyesus, ha inaugurato sabato 19 dicembre un nuovo sito di vaccinazione contro Ebola a Rwampara, alla periferia sud-occidentale di Bunia, nella provincia dell'Ituri, nella Repubblica democratica del Congo. L'iniziativa rientra nello studio TUMAINI, che valuta candidati vaccini contro il ceppo Bundibugyo del virus. Lo riferisce Radio Okapi.",
-   "more": [
-    "Ebola è una malattia grave causata da virus di diversi ceppi, tra cui il Bundibugyo. I vaccini più noti sono sviluppati per altri ceppi, quindi servono studi specifici per verificare la protezione contro questo. L'Ituri è una provincia nell'est del Paese."
-   ],
-   "fonti": [
-    {
-     "n": "Radio Okapi",
-     "p": "XX",
-     "c": "Kinshasa",
-     "u": "https://www.radiookapi.net/2026/12/20/actualite/sante/loms-inaugure-un-nouveau-site-de-vaccination-contre-ebola-rwampara-0",
-     "angolo": "",
-     "atlas": "Dem. Rep. Congo",
-     "t": "2026-12-20T12:15+01:00"
     }
    ],
    "data": "20 dic",
@@ -1723,6 +3870,60 @@ window.EDIZIONI["2026-12-20-sera"] = {
      "angolo": "",
      "atlas": "Austria",
      "t": "2026-12-20T08:31+01:00"
+    },
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-20T15:59+00:00"
+    },
+    {
+     "n": "NPR",
+     "p": "US",
+     "c": "Washington",
+     "u": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-20T08:41-05:00"
+    },
+    {
+     "n": "Naharnet",
+     "p": "XX",
+     "c": "Beirut",
+     "u": "https://www.naharnet.com/stories/en/324570-more-than-150-000-protesters-at-hezbollah-rally-in-central-beirut",
+     "angolo": "",
+     "atlas": "Lebanon",
+     "t": "2026-12-20T14:58+02:00"
+    },
+    {
+     "n": "CGTN",
+     "p": "XX",
+     "c": "Pechino",
+     "u": "https://news.cgtn.com/news/2026-12-19/Protesters-rally-in-Tokyo-against-revised-security-documents-1T0uMu39zzi/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+     "angolo": "",
+     "atlas": "China",
+     "t": "2026-12-19T13:50+00:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-20T11:22+00:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-20T11:22+00:00"
     }
    ],
    "data": "20 dic",
@@ -1816,6 +4017,23 @@ window.EDIZIONI["2026-12-20-sera"] = {
      "angolo": "",
      "atlas": "Austria",
      "t": "2026-12-20T08:15+00:00"
+    },
+    {
+     "n": "Il Fatto Quotidiano",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ilfattoquotidiano.it/2026/12/20/ponte-kerch-attacco-ucraino-oggi/8608712/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-20T15:03+00:00"
+    },
+    {
+     "n": "Sky TG24",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://tg24.sky.it/mondo/2026/12/20/guerra-ucraina-russia-ultime-notizie-diretta",
+     "angolo": "",
+     "atlas": "Italy"
     }
    ],
    "data": "20 dic",
@@ -2542,7 +4760,7 @@ window.EDIZIONI["2026-12-20-sera"] = {
   },
   {
    "id": "zba743098",
-   "sez": "mondo",
+   "sez": "prima",
    "titolo": "Thailandia, scoperti oltre 120 migranti su un'isola disabitata",
    "orig": "Plus de 120 migrants découverts sur une île inhabitée en Thaïlande",
    "lead": "Oltre 120 migranti originari del Bangladesh e della Birmania, tra cui membri della minoranza rohingya, sono stati scoperti nel fine settimana su un'isola al largo di Krabi, nel sud della Thailandia. La polizia ha annunciato domenica l'apertura di un'inchiesta per tratta di esseri umani.",
@@ -2565,11 +4783,22 @@ window.EDIZIONI["2026-12-20-sera"] = {
      "angolo": "",
      "atlas": "France",
      "t": "2026-12-20T11:43+01:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-20T15:03+00:00"
     }
    ],
    "data": "20 dic",
    "ora": "12:35",
-   "uscita": "13"
+   "uscita": "13",
+   "sez_prima": "mondo",
+   "riempimento": true
   },
   {
    "id": "za5cd0283",
@@ -2604,7 +4833,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
  ],
  "quiz": [],
  "sguardi": {
-  "zc7ba1f12": "Al Jazeera mette in evidenza la mobilitazione dei sostenitori di Hezbollah e le opinioni opposte sul ruolo del movimento rispetto allo Stato libanese.",
   "zccda125a": "Al Jazeera evidenzia il legame tra conflitto, difficoltà economiche e mancato accesso alle cure prenatali.",
   "zad52e3c7": "La Repubblica sottolinea che lo stop lungo di Gila obbliga il Milan a rivedere la strategia di mercato di gennaio.",
   "zf0224339": "L'ANSA evidenzia che i tecnici del Viminale andranno in Ruanda a inizio anno per verificare la fattibilità dell'hub.",
@@ -2636,7 +4864,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "zd5b2df32": "BBC News riporta la motivazione del Kent Wildlife Trust: lasciare alla natura più spazio per riprendersi.",
   "z6daac6a4": "Al Jazeera evidenzia il rischio di interruzioni dei viaggi durante le festività a causa del maltempo.",
   "zc1b8ba27": "Il Daily Maverick mette in dubbio che il gas sia un combustibile di transizione accettabile, ponendo la questione dei suoi impatti climatici.",
-  "zfd9344d8": "Radio Okapi sottolinea l'inaugurazione del sito da parte del direttore generale dell'Oms nell'ambito dello studio TUMAINI.",
   "z34f2662d": "la Repubblica contrappone l'assenza di servizi essenziali alla percezione degli abitanti di una vita più semplice.",
   "zdfd944b4": "Dezeen presenta una raccolta delle case più notevoli pubblicate durante l'anno.",
   "z4b95603f": "Orizzonte Scuola indica la scadenza del 1° gennaio 2027 e la platea di milioni di persone coinvolte.",
@@ -2681,13 +4908,89 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "zad74ead5": "La Nación CR adotta un taglio storico-artistico, verificando il rumore attraverso immagini inedite dell'opera.",
   "z50ac9a6e": "Tchadinfos riporta l'annuncio con taglio istituzionale, dando spazio alla linea di dialogo del governo ciadiano.",
   "zba743098": "France 24 inquadra la notizia come cronaca internazionale, concentrandosi sul sospetto di tratta di esseri umani.",
-  "za5cd0283": "ANSA riprende la segnalazione del Messaggero e privilegia il taglio della verifica tecnica sull'opera."
+  "za5cd0283": "ANSA riprende la segnalazione del Messaggero e privilegia il taglio della verifica tecnica sull'opera.",
+  "zc7b17414": "La BBC mette l'accento sulla sospensione dei treni e sulle ispezioni, il Guardian sul quadro più ampio di escalation e di tensioni tra Russia ed Europa.",
+  "z22d1de6e": "Al Jazeera evidenzia il carattere convincente della vittoria inglese e il contributo di Gus Atkinson.",
+  "zd924d6f1": "L'ANSA evidenzia il carattere inatteso della presenza di Mattarella e il lungo applauso con cui è stato accolto.",
+  "z57475586": "L'ANSA evidenzia le risorse a disposizione dei parlamentari e l'orientamento di Fratelli d'Italia verso misure per i giovani.",
+  "z484aafaf": "L'ANSA evidenzia la presenza di Mattarella, i due ospiti sportivi e la lezione-concerto con il maestro Muti.",
+  "z3dca8e9c": "Al Jazeera evidenzia che la banca ha stornato l'importo di 39,2 milioni di rupie addebitato durante l'attacco.",
+  "zb939bd59": "Timor Post evidenzia il ruolo del festival nel celebrare creatività, resilienza e contributo economico delle donne timoresi.",
+  "zb5b4b281": "Wallpaper* evidenzia la qualità del progetto di IF_DO Architecture e l'attenzione alla sostenibilità.",
+  "z7f826ea2": "EarthSky evidenzia la scarsità di neve finora negli Stati Uniti, The Slovak Spectator le poche vigilie bianche degli ultimi dieci anni a Bratislava.",
+  "z68c839df": "L'ANSA legge il gesto come una sfida al regime iraniano, la Repubblica si concentra sulla scena in campo e sui tentativi della sicurezza di allontanare la ragazza.",
+  "ze3ac2eb2": "Euronews evidenzia l'aumento di casi e decessi dopo gli attacchi di novembre, Breaking Belize News l'appello ai gruppi armati per garantire l'accesso umanitario.",
+  "za2c795f0": "CNA evidenzia le posizioni diverse dei residenti e i dubbi delle associazioni per la fauna sugli abbattimenti.",
+  "z935cf72a": "BBC Travel evidenzia il contrasto tra il nome «inferno» e l'esperienza di relax, e il rinnovamento di una tradizione termale antica.",
+  "z27de18ea": "OndaRock evidenzia che l'appuntamento è l'unica data italiana degli Slowdive e che unisce due band simbolo del rock alternativo.",
+  "z577578c7": "Il Post evidenzia il rapporto numerico tra agenti e manifestanti, i divieti dei cortei e i fermi effettuati per evitare disordini.",
+  "z9924f1c5": "L'ANSA evidenzia il carattere di record e di prima assoluta in Italia dell'operazione alle Molinette.",
+  "zdb643292": "Orizzonte Scuola evidenzia il divario tra l'uso scolastico dell'IA tra i giovani italiani e quello europeo e la forte crescita nell'ultimo anno.",
+  "z59f0970d": "Il Libya Herald evidenzia l'avvio dei lavori e l'obiettivo di localizzare la produzione di pannelli solari.",
+  "z69cc87cc": "Rai News evidenzia la rimonta del Bologna, la Repubblica l'espulsione di Oulai, Sky TG24 la chiusura d'anno dei rossoblù.",
+  "z57201b22": "Der Spiegel evidenzia il guasto del sistema video proprio nel momento in cui doveva chiarire un possibile fuorigioco, e la reazione dei tifosi.",
+  "z259db76c": "ABC News Australia evidenzia i due record stabiliti da Perry nella vittoria sullo Sri Lanka.",
+  "z4440262f": "Antara News evidenzia il ruolo dei responsabili di quartiere indicato dal ministro nella raccolta dei dati sulla protezione sociale.",
+  "za19706e2": "Premium Times ospita la spiegazione dell'autore, che descrive il piano sanitario annuale di ciascuno Stato come strumento per vedere quali servizi restano da finanziare.",
+  "zef2080ba": "la Repubblica evidenzia la richiesta di Muti alla Francia e la presenza di Mattarella e delle alte cariche dello Stato alla cerimonia.",
+  "z96a26e44": "Designboom mette in evidenza il legame tra materiali commestibili, archeologia e rituali del mangiare nelle opere dell'artista.",
+  "zbb7907f9": "Orizzonte Scuola sottolinea il divario tra Pavia, con il 51% di laureati tra i 25 e i 49 anni, e Andria, dove sono meno di uno su cinque.",
+  "z8bf53289": "Pitchfork evidenzia la presenza di Dev Hynes al violoncello nell'esibizione di Charli XCX.",
+  "ze3661aed": "CNA e Cyprus Mail mettono a confronto i 362 milioni di dollari di imposte fuori dall'Irlanda con i circa 100 miliardi di vendite europee.",
+  "zf5982d6f": "Il Post evidenzia la frustrazione di chi usa l'assistenza automatica e l'emergere del tema di un diritto all'assistenza umana.",
+  "z00e54649": "France 24 mette in contrasto il successo popolare del festival con il basso numero di sale ancora aperte in Tunisia.",
+  "zde213fdf": "la Repubblica ripercorre il passaggio di Repetto dai palchi italiani a Hollywood e al parco Disney di Parigi, fino all'annuncio del ritorno alla musica.",
+  "z6d835557": "Orizzonte Scuola riporta il totale di 13.868 posti e invita i candidati a valutare le scelte prima della scadenza.",
+  "z3b6801f4": "The Kyiv Independent e Ukrinform evidenziano che gli aiuti coprirebbero per intero il bilancio ucraino della difesa per l'anno.",
+  "z8264ab13": "Il Post sottolinea che le capacità mostrate nei video sui social non sono tutte confermate dai test.",
+  "z4d8349ee": "Orizzonte Scuola riporta la tesi del CNDDU secondo cui la tredicesima serve ormai a coprire le spese vive dei docenti fuori sede.",
+  "zde3f457d": "Orizzonte Scuola mette in evidenza che una battuta in classe può nascondere qualcosa di più di una semplice disattenzione.",
+  "zafe38a51": "Middle East Eye e Kurdistan24 collegano la nomina al blocco statunitense dei porti e alle difficoltà dell'export energetico iraniano.",
+  "z0eba705d": "RTÉ News evidenzia il calo del 9% e la diminuzione sia del consumo complessivo sia del binge drinking.",
+  "zbce35920": "Daily News presenta la Tanzania come porta d'accesso a un mercato di oltre 500 milioni di persone.",
+  "z27a08165": "The Kyiv Independent evidenzia che Le Pen ammette di continuare alcuni aiuti all'Ucraina, citando la gravità del bilancio francese.",
+  "zcb5e37a7": "Premium Times evidenzia il numero dei conti congelati, 124, e il passaggio del caso alla Corte suprema.",
+  "z736fc9aa": "Il Sole 24 Ore accosta due tredicenni, una iraniana e una italiana, presentandole come coraggiose.",
+  "z5889ee1a": "Daily Nation evidenzia i guadagni degli allevatori dopo mesi di lavoro e la buona riuscita dell'asta di capre di Kimalel.",
+  "z6ccfa077": "Libya Herald evidenzia la produzione di 2.466 barili al giorno del nuovo pozzo nel giacimento di Al-Khair.",
+  "zeb5afb39": "The Japan Times sostiene che il peso economico e strategico del Giappone giustifichi una diplomazia più assertiva.",
+  "ze4b385a4": "PBS, Guardian e Sky News collegano le piogge e le inondazioni a El Niño, con bilanci di vittime che variano a seconda delle fonti.",
+  "z882a5fc9": "Il Kyiv Independent riporta la posizione di Kiev e inquadra la vicenda come test dell'approccio Ue contro l'elusione russa.",
+  "zc5ce38e7": "Brújula Digital dà rilievo al rischio per l'approvvigionamento idrico della capitale cilena.",
+  "zd0a68f03": "Clarín riferisce l'annuncio del presidente, mentre il contenuto del rapporto resta ancora da conoscere.",
+  "z48325e38": "Daily Nation riporta le parole del presidente dal festival di Kisumu con un taglio di cronaca politica.",
+  "za7ff4b6f": "Vatican News privilegia il messaggio di speranza del patriarca rivolto ai fedeli della parrocchia.",
+  "zbe751403": "France 24 inquadra l'incontro come ripresa del dialogo dopo una fase di tensioni tra Parigi e Israele.",
+  "z06b1e39f": "Daily Nation dà conto del rinvio dei termini e dell'annuncio del ministro sulle assegnazioni.",
+  "z69ad4bb7": "Radio Ndeke Luka segnala la scarsa partecipazione al voto nella capitale centrafricana.",
+  "ze889f964": "La BBC riporta la motivazione ufficiale del regolatore iraniano, che invoca la tutela dei minori.",
+  "zab669851": "Al Jazeera inquadra la minaccia cubana nel contesto delle voci su un intervento americano.",
+  "zb2647035": "Al Jazeera presenta un'inchiesta che collega lo sfruttamento delle donne alle truffe ai genitori.",
+  "z6a08a877": "Antara News presenta il piano come iniziativa in fase di elaborazione da parte dell'esecutivo.",
+  "z5da0c42f": "Vijesti riporta le parole del pontefice, sottolineando l'auspicio di un passaggio dalla tregua alla pace.",
+  "z13c7c946": "Hong Kong Free Press segue il caso giudiziario con i dettagli dei capi d'accusa.",
+  "z8de3fa84": "The Straits Times riporta l'intesa come parte dell'estensione dell'autorità di Baghdad sul territorio.",
+  "z59c906f8": "Croatia Week illustra la misura dal punto di vista del cliente dei servizi bancari gratuiti.",
+  "zf9d17b31": "KT Press privilegia l'aspetto del cessate il fuoco e del disarmo dei gruppi armati nel mandato Onu.",
+  "z69c16298": "Brújula Digital riporta le dichiarazioni del presidente, senza ulteriori commenti sul merito delle indagini.",
+  "z9eab19c4": "El Deber sottolinea il bilancio stagionale della squadra allenata da Ponzio, con due titoli in sette giorni.",
+  "zcb62762a": "El Universo riporta il pronostico di Inamhi con il dettaglio delle diverse intensità per zona.",
+  "z53197168": "Gabonactu racconta l'iniziativa solidale di fine anno con taglio di cronaca locale.",
+  "z34a53a17": "2424.mg diffonde il bollettino d'allerta con l'elenco dei distretti interessati dalla vigilanza rossa.",
+  "zfdf5d006": "Le testate guineane danno rilievo al ruolo istituzionale della HAC e seguono il voto dalla capitale e dalle regioni.",
+  "z512b42c0": "Le fonti sottolineano la risposta del governo alle proteste popolari contro il cambio di finanziamento delle emittenti pubbliche."
  },
  "contesti": {
   "z5b41ec00": "Gadi Eisenkot è diventato primo ministro all'inizio di questo mese. Sabato sera migliaia di manifestanti antigovernativi hanno bloccato un'importante autostrada e acceso falò, nella più grande protesta da quando è in carica. Le autorità hanno intensificato gli avvertimenti contro la violenza rivolta ai cittadini arabi. Benjamin Netanyahu si è rivolto alla piazza in diretta streaming, invitando a tornare a manifestare sabato prossimo.",
   "zccce338b": "Giovedì sera un gommone si è schiantato sugli scogli di Lampedusa: nel naufragio ci sono dei dispersi. Le ricerche sono state sospese per il maltempo, mentre i superstiti restano nell'hotspot. Gli arrivi però proseguono: è sbarcato un gruppo di quarantotto migranti partiti da Zuwara, in Libia. Secondo JLProject, due aerei sorvolavano la zona e la rotta era monitorata da Frontex.",
   "z25b3cef7": "Le due giovani, Arianna Giorgio e Ornella Niro, di 24 e 25 anni, erano appena rientrate a Vallerotonda per le feste di Natale: una lavorava nella radiologia a Roma, l'altra nella moda a Parigi. Nella notte un costone di un terreno privato è crollato sull'auto parcheggiata in cui si trovavano. Le testate parlano di crollo di un muro o di frana, forse per il maltempo; è stata aperta un'inchiesta.",
-  "z7d76fd2b": "Le informazioni disponibili sono limitate: Al Jazeera riferisce di una protesta di studenti in Belgio contro la brutalità della polizia e le tasse universitarie, ma non indica città, partecipanti, data, episodi specifici, importo delle rette né reazione delle autorità. Le rivendicazioni toccano due temi: il comportamento delle forze dell'ordine e il costo degli studi. Ulteriori dettagli attendono conferma."
+  "z7d76fd2b": "Le informazioni disponibili sono limitate: Al Jazeera riferisce di una protesta di studenti in Belgio contro la brutalità della polizia e le tasse universitarie, ma non indica città, partecipanti, data, episodi specifici, importo delle rette né reazione delle autorità. Le rivendicazioni toccano due temi: il comportamento delle forze dell'ordine e il costo degli studi. Ulteriori dettagli attendono conferma.",
+  "zc7b17414": "Il ponte di Kerch, aperto al traffico stradale nel 2018 e a quello ferroviario nel 2019, collega la Crimea annessa dalla Russia nel 2014 alla Russia continentale. Era già stato colpito nell'ottobre 2022 e nel giugno 2025. Ora l'Ucraina lo ha attaccato per la seconda volta in tre giorni, mentre in Europa una serie di incidenti segnala un'escalation oltre il fronte.",
+  "z3dca8e9c": "Il consiglio indiano del cricket è stato toccato da un attacco informatico alla Bank of Maharashtra, durante il quale è stato effettuato un addebito di 39,2 milioni di rupie. Secondo Al Jazeera, la banca ha annullato l'addebito e il consiglio afferma di aver recuperato i fondi. Nel testo disponibile mancano data dell'attacco, autori e modalità del prelievo.",
+  "z68c839df": "In Iran le donne incontrano restrizioni nell'accesso agli stadi e, quando ammesse, siedono in settori a loro riservati. Dopo la morte di Mahsa Amini nel settembre 2022, l'obbligo del velo è al centro di proteste e tensioni. In questo contesto una tredicenne è entrata in campo a capo scoperto per abbracciare il suo idolo; la sicurezza ha tentato di portarla via, poi l'ha lasciata libera.",
+  "ze4b385a4": "Piogge intense, alimentate da un El Niño particolarmente forte, hanno causato inondazioni improvvise sulla costa occidentale dell'Ecuador. Il bilancio è ancora provvisorio: PBS riferisce almeno nove morti a San Vicente, nella provincia di Manabí, e tre a Manta; Sky News parla di almeno 12 morti e decine di dispersi. Il maltempo ha colpito anche Perù e Paraguay.",
+  "ze889f964": "GTA 6, nuovo capitolo della serie di Rockstar Games, è stato presentato con un primo trailer nel dicembre 2023 ed è tra i videogiochi più attesi. L'Iran ne ha ora vietato la vendita: il regolatore dei videogiochi cita violenza, nudità e «relazioni non convenzionali», ritenute inadatte ai minori. Secondo quanto riportato, anche la Giordania starebbe valutando restrizioni simili.",
+  "zba743098": "Nel fine settimana oltre 120 migranti originari di Bangladesh e Birmania, tra cui membri della minoranza rohingya, sono stati trovati su un'isola disabitata al largo di Krabi, nel sud della Thailandia. Domenica la polizia ha annunciato un'inchiesta per tratta di esseri umani. L'area è da anni toccata dalle rotte marittime dei migranti nel Sud-Est asiatico."
  },
  "cronologie": {
   "z5b41ec00": [
@@ -2740,6 +5043,98 @@ window.EDIZIONI["2026-12-20-sera"] = {
    [
     "Dati non disponibili",
     "Nessuna risposta delle autorità riportata dalle fonti"
+   ]
+  ],
+  "zc7b17414": [
+   [
+    "Ottobre 2022",
+    "Esplosione sul ponte, con danni alla struttura"
+   ],
+   [
+    "Giugno 2025",
+    "Nuovo attacco al ponte, rivendicato dai servizi ucraini"
+   ],
+   [
+    "Tre giorni prima di domenica",
+    "Primo dei due attacchi ucraini recenti al ponte"
+   ],
+   [
+    "Domenica",
+    "Secondo attacco: traffico ferroviario sospeso e ispezioni in corso"
+   ]
+  ],
+  "z3dca8e9c": [
+   [
+    "Data non indicata",
+    "Attacco informatico alla Bank of Maharashtra, con addebito di 39,2 milioni di rupie"
+   ],
+   [
+    "Dopo l'attacco",
+    "La banca annulla l'addebito"
+   ],
+   [
+    "Oggi",
+    "Il consiglio indiano del cricket dichiara di aver recuperato i fondi"
+   ]
+  ],
+  "z68c839df": [
+   [
+    "Ottobre 2019",
+    "Un gruppo di donne torna a seguire una partita della nazionale allo stadio Azadi di Teheran"
+   ],
+   [
+    "Settembre 2022",
+    "La morte di Mahsa Amini innesca proteste contro l'obbligo del velo"
+   ],
+   [
+    "Oggi",
+    "La tredicenne scende dagli spalti riservati alle donne ed entra in campo senza velo"
+   ],
+   [
+    "Subito dopo",
+    "Le addette alla sicurezza cercano di portarla via, poi la lasciano libera"
+   ]
+  ],
+  "ze4b385a4": [
+   [
+    "Giorni scorsi",
+    "Piogge intense legate a un El Niño forte sulla costa occidentale ecuadoriana"
+   ],
+   [
+    "Poi",
+    "Inondazioni improvvise a San Vicente (Manabí) e a Manta"
+   ],
+   [
+    "Oggi",
+    "I soccorritori cercano i dispersi; i bilanci delle fonti variano"
+   ],
+   [
+    "Nella regione",
+    "Una frana in Perù causa 21 morti; in Paraguay oltre 30.000 famiglie sono sfollate"
+   ]
+  ],
+  "ze889f964": [
+   [
+    "Dicembre 2023",
+    "Rockstar Games pubblica il primo trailer di GTA 6"
+   ],
+   [
+    "Oggi",
+    "L'Iran vieta la vendita del gioco per violenza e nudità"
+   ],
+   [
+    "Secondo quanto riportato",
+    "La Giordania valuta restrizioni simili"
+   ]
+  ],
+  "zba743098": [
+   [
+    "Fine settimana",
+    "Oltre 120 migranti scoperti su un'isola disabitata al largo di Krabi"
+   ],
+   [
+    "Domenica",
+    "La polizia annuncia l'apertura di un'inchiesta per tratta di esseri umani"
    ]
   ]
  },
@@ -2809,16 +5204,75 @@ window.EDIZIONI["2026-12-20-sera"] = {
     }
    ],
    "divergono": "Rai News e ANSA, nel pezzo sul naufragio, attribuiscono la sospensione delle ricerche al maltempo. Repubblica, di cui si ha solo l'occhiello, mette invece al centro la sorveglianza della rotta da parte di Frontex, basata sui dati di JLProject; questo aspetto non compare nei testi ANSA disponibili. ANSA, a differenza delle altre, riporta superstiti, inchiesta della procura e veglia della comunità locale. Il confronto con Rai News e Repubblica è limitato, perché di entrambe si hanno solo titolo e occhiello."
+  },
+  "ze4b385a4": {
+   "voci": [
+    {
+     "n": "PBS NewsHour",
+     "c": "Arlington",
+     "p": "US",
+     "t": "Articolo dell'agenzia AP centrato sull'Ecuador: almeno nove morti a San Vicente e tre a Manta, ricerche dei dispersi, 74 morti dall'agosto scorso secondo l'agenzia nazionale di gestione dei rischi. Cita il presidente Noboa e il sindaco di Asunción; tono informativo, con cenni agli altri Paesi della regione.",
+     "b": "a"
+    },
+    {
+     "n": "The Guardian",
+     "c": "Londra",
+     "p": "UK",
+     "t": "Giudizio parziale (solo titolo e occhiello): mette al centro la frana in Perù, con 21 morti, e l'inondazione in Paraguay, con oltre 30.000 nuclei familiari sfollati. Riporta anche 11 morti in Ecuador, con una cornice regionale: l'America Latina «in balìa» di El Niño.",
+     "b": "t"
+    },
+    {
+     "n": "Daily News (Tanzania)",
+     "c": "Dar es Salaam",
+     "p": "XX",
+     "t": "Giudizio parziale (solo titolo e occhiello): tratta il tema sanitario, non le vittime. Parla di acqua stagnante, canali di scolo ostruiti e servizi igienici straripanti che espongono le famiglie a infezioni evitabili durante le piogge legate a El Niño in Tanzania. La voce è quella della Tanzania.",
+     "b": "t"
+    },
+    {
+     "n": "El Comercio",
+     "c": "Lima",
+     "p": "XX",
+     "t": "Si concentra sul Paraguay: 25 morti e oltre 34.000 famiglie sfollate. Riporta il fiume Paraguay a 9,04 metri a Concepción, oltre il record del 1992, e cita il coordinatore dell'emergenza locale e il presidente Alliana. Tono informativo, con dati numerosi.",
+     "b": "a"
+    },
+    {
+     "n": "ABC Color",
+     "c": "Asunción",
+     "p": "XX",
+     "t": "Racconta un aspetto solidale: la Fundación Teletón ha distribuito 10.831 chili di viveri e organizzato una «olla popular» per le famiglie del Bajo Chaco colpite dalla piena del fiume Paraguay. Fonte: comunicato della fondazione; tono descrittivo.",
+     "b": "a"
+    }
+   ],
+   "divergono": "Le testate raccontano aspetti diversi di una stessa crisi. Per l'Ecuador, PBS NewsHour riporta almeno 12 morti nell'ultimo evento (9 a San Vicente e 3 a Manta), mentre The Guardian, dal solo occhiello, ne indica 11. Per il Perù, PBS NewsHour parla di almeno 21 morti e 13 dispersi nella frana. Sul Paraguay, El Comercio indica 25 morti e 34.000 famiglie sfollate, The Guardian oltre 30.000 nuclei. Daily News (Tanzania) e ABC Color trattano rispettivamente rischi sanitari e aiuti alimentari."
+  },
+  "z25b3cef7": {
+   "voci": [
+    {
+     "n": "Rai News",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Giudizio parziale (solo titolo e occhiello): parla del cedimento di un muro che ha schiacciato un'auto con due amiche di 24 e 25 anni morte, nel Frusinate. Formulazione sobria e informativa.",
+     "b": "t"
+    },
+    {
+     "n": "la Repubblica",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Giudizio parziale (solo titoli e occhielli). Un pezzo dà i nomi e profili delle due giovani: Arianna Giorgio, radiologia a Roma, e Ornella Niro, moda a Parigi. L'altro parla di «frana» da un costone di terreno privato, «forse» per il maltempo, con inchiesta aperta.",
+     "b": "t"
+    },
+    {
+     "n": "Il Messaggero",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Ricostruisce la serata delle due amiche, il parcheggio abituale e il crollo di un muro di contenimento di circa sessant'anni fa. Cita sindaco, carabinieri, vigili del fuoco e procura di Cassino, che ha disposto sequestri e indagine. Il maltempo è solo un'ipotesi; resta da accertare se l'evento fosse prevedibile.",
+     "b": "a"
+    }
+   ],
+   "divergono": "Rai News e Il Messaggero parlano di crollo o cedimento di un muro (di contenimento, per Il Messaggero), mentre la Repubblica, nei due titoli, parla di «frana» da un costone di un terreno privato. Il Messaggero e la Repubblica citano il maltempo come possibile causa, con cautela. Su Rai News non è possibile dire altro, perché è leggibile solo l'occhiello."
   }
  },
  "luoghi": {
-  "zc7ba1f12": {
-   "n": "Beirut",
-   "p": [
-    "Lebanon"
-   ],
-   "pt": []
-  },
   "zccda125a": {
    "n": "Yemen",
    "p": [
@@ -3033,13 +5487,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
    "n": "Sudafrica",
    "p": [
     "South Africa"
-   ],
-   "pt": []
-  },
-  "zfd9344d8": {
-   "n": "Bunia, Ituri",
-   "p": [
-    "Dem. Rep. Congo"
    ],
    "pt": []
   },
@@ -3359,10 +5806,488 @@ window.EDIZIONI["2026-12-20-sera"] = {
    "n": "Città del Vaticano",
    "p": [],
    "pt": []
+  },
+  "zc7b17414": {
+   "n": "Ponte di Kerch (Crimea)",
+   "p": [
+    "Ukraine",
+    "Russia"
+   ],
+   "pt": []
+  },
+  "zd924d6f1": {
+   "n": "Italia",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z57475586": {
+   "n": "Roma",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z484aafaf": {
+   "n": "Roma",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z3dca8e9c": {
+   "n": "India",
+   "p": [
+    "India"
+   ],
+   "pt": []
+  },
+  "zb939bd59": {
+   "n": "Dili",
+   "p": [
+    "Timor-Leste"
+   ],
+   "pt": []
+  },
+  "zb5b4b281": {
+   "n": "Watford",
+   "p": [
+    "United Kingdom"
+   ],
+   "pt": []
+  },
+  "z7f826ea2": {
+   "n": "Stati Uniti e Slovacchia",
+   "p": [
+    "United States of America",
+    "Slovakia"
+   ],
+   "pt": []
+  },
+  "z68c839df": {
+   "n": "Iran",
+   "p": [
+    "Iran"
+   ],
+   "pt": []
+  },
+  "ze3ac2eb2": {
+   "n": "Mabalako, Nord Kivu",
+   "p": [
+    "Dem. Rep. Congo"
+   ],
+   "pt": []
+  },
+  "za2c795f0": {
+   "n": "Punggol e Clementi, Singapore",
+   "p": [
+    "Singapore"
+   ],
+   "pt": []
+  },
+  "z935cf72a": {
+   "n": "Giappone",
+   "p": [
+    "Japan"
+   ],
+   "pt": []
+  },
+  "z27de18ea": {
+   "n": "Bologna",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z577578c7": {
+   "n": "Francia",
+   "p": [
+    "France"
+   ],
+   "pt": []
+  },
+  "z9924f1c5": {
+   "n": "Torino",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "zdb643292": {
+   "n": "Italia",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z59f0970d": {
+   "n": "Libia",
+   "p": [
+    "Libya"
+   ],
+   "pt": []
+  },
+  "z69cc87cc": {
+   "n": "Firenze",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z57201b22": {
+   "n": "Hannover",
+   "p": [
+    "Germany"
+   ],
+   "pt": []
+  },
+  "z4440262f": {
+   "n": "Indonesia",
+   "p": [
+    "Indonesia"
+   ],
+   "pt": []
+  },
+  "za19706e2": {
+   "n": "Nigeria",
+   "p": [
+    "Nigeria"
+   ],
+   "pt": []
+  },
+  "zef2080ba": {
+   "n": "Roma",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z96a26e44": {
+   "n": "Francia",
+   "p": [
+    "France"
+   ],
+   "pt": []
+  },
+  "zbb7907f9": {
+   "n": "Italia",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z8bf53289": {
+   "n": "New York",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "ze3661aed": {
+   "n": "Unione europea",
+   "p": [
+    "Ireland"
+   ],
+   "pt": []
+  },
+  "zf5982d6f": {
+   "n": "Italia",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z00e54649": {
+   "n": "Tunisi",
+   "p": [
+    "Tunisia"
+   ],
+   "pt": []
+  },
+  "zde213fdf": {
+   "n": "Parigi",
+   "p": [
+    "France"
+   ],
+   "pt": []
+  },
+  "z6d835557": {
+   "n": "Italia",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z3b6801f4": {
+   "n": "Ucraina",
+   "p": [
+    "Ukraine"
+   ],
+   "pt": []
+  },
+  "z8264ab13": {
+   "n": "Stati Uniti",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z4d8349ee": {
+   "n": "Italia",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "zde3f457d": {
+   "n": "Italia",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "zafe38a51": {
+   "n": "Iran",
+   "p": [
+    "Iran"
+   ],
+   "pt": []
+  },
+  "z0eba705d": {
+   "n": "Irlanda",
+   "p": [
+    "Ireland"
+   ],
+   "pt": []
+  },
+  "zbce35920": {
+   "n": "Algeri",
+   "p": [
+    "Algeria"
+   ],
+   "pt": []
+  },
+  "z27a08165": {
+   "n": "Francia",
+   "p": [
+    "France"
+   ],
+   "pt": []
+  },
+  "zcb5e37a7": {
+   "n": "Nigeria",
+   "p": [
+    "Nigeria"
+   ],
+   "pt": []
+  },
+  "z736fc9aa": {
+   "n": "Iran",
+   "p": [
+    "Iran"
+   ],
+   "pt": []
+  },
+  "z5889ee1a": {
+   "n": "Kimalel",
+   "p": [
+    "Kenya"
+   ],
+   "pt": []
+  },
+  "z6ccfa077": {
+   "n": "Al-Khair",
+   "p": [
+    "Libya"
+   ],
+   "pt": []
+  },
+  "zeb5afb39": {
+   "n": "Giappone",
+   "p": [
+    "Japan"
+   ],
+   "pt": []
+  },
+  "ze4b385a4": {
+   "n": "Manabí",
+   "p": [
+    "Ecuador"
+   ],
+   "pt": []
+  },
+  "z882a5fc9": {
+   "n": "Kirghizistan",
+   "p": [
+    "Kyrgyzstan"
+   ],
+   "pt": []
+  },
+  "zc5ce38e7": {
+   "n": "Santiago del Cile, Cile",
+   "p": [
+    "Chile"
+   ],
+   "pt": []
+  },
+  "zd0a68f03": {
+   "n": "Stati Uniti",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z48325e38": {
+   "n": "Kisumu, Kenya",
+   "p": [
+    "Kenya"
+   ],
+   "pt": []
+  },
+  "za7ff4b6f": {
+   "n": "Striscia di Gaza",
+   "p": [
+    "Palestine"
+   ],
+   "pt": []
+  },
+  "zbe751403": {
+   "n": "Israele",
+   "p": [
+    "Israel"
+   ],
+   "pt": []
+  },
+  "z06b1e39f": {
+   "n": "Nairobi, Kenya",
+   "p": [
+    "Kenya"
+   ],
+   "pt": []
+  },
+  "z69ad4bb7": {
+   "n": "Bangui, Repubblica Centrafricana",
+   "p": [
+    "Central African Rep."
+   ],
+   "pt": []
+  },
+  "ze889f964": {
+   "n": "Iran",
+   "p": [
+    "Iran"
+   ],
+   "pt": []
+  },
+  "zab669851": {
+   "n": "Cuba",
+   "p": [
+    "Cuba"
+   ],
+   "pt": []
+  },
+  "zb2647035": {
+   "n": "Georgia",
+   "p": [
+    "Georgia"
+   ],
+   "pt": []
+  },
+  "z6a08a877": {
+   "n": "Giacarta, Indonesia",
+   "p": [
+    "Indonesia"
+   ],
+   "pt": []
+  },
+  "z5da0c42f": {
+   "n": "Ucraina e Russia",
+   "p": [
+    "Ukraine",
+    "Russia"
+   ],
+   "pt": []
+  },
+  "z13c7c946": {
+   "n": "Hong Kong",
+   "p": [
+    "Hong Kong"
+   ],
+   "pt": []
+  },
+  "z8de3fa84": {
+   "n": "Baghdad, Iraq",
+   "p": [
+    "Iraq"
+   ],
+   "pt": []
+  },
+  "z59c906f8": {
+   "n": "Zagabria, Croazia",
+   "p": [
+    "Croatia"
+   ],
+   "pt": []
+  },
+  "zf9d17b31": {
+   "n": "Kinshasa, Repubblica Democratica del Congo",
+   "p": [
+    "Dem. Rep. Congo"
+   ],
+   "pt": []
+  },
+  "z69c16298": {
+   "n": "La Paz, Bolivia",
+   "p": [
+    "Bolivia"
+   ],
+   "pt": []
+  },
+  "z9eab19c4": {
+   "n": "Argentina",
+   "p": [
+    "Argentina"
+   ],
+   "pt": []
+  },
+  "zcb62762a": {
+   "n": "Quito, Ecuador",
+   "p": [
+    "Ecuador"
+   ],
+   "pt": []
+  },
+  "z53197168": {
+   "n": "Port-Gentil, Gabon",
+   "p": [
+    "Gabon"
+   ],
+   "pt": []
+  },
+  "z34a53a17": {
+   "n": "Antananarivo, Madagascar",
+   "p": [
+    "Madagascar"
+   ],
+   "pt": []
+  },
+  "zfdf5d006": {
+   "n": "Conakry",
+   "p": [
+    "Guinea"
+   ],
+   "pt": []
+  },
+  "z512b42c0": {
+   "n": "Praga",
+   "p": [
+    "Czechia"
+   ],
+   "pt": []
   }
  },
  "rilievo": {
-  "zc7ba1f12": 2,
   "zccda125a": 1,
   "zad52e3c7": 1,
   "zf0224339": 2,
@@ -3394,7 +6319,6 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "zd5b2df32": 1,
   "z6daac6a4": 1,
   "zc1b8ba27": 1,
-  "zfd9344d8": 2,
   "z34f2662d": 1,
   "zdfd944b4": 1,
   "z4b95603f": 1,
@@ -3438,8 +6362,78 @@ window.EDIZIONI["2026-12-20-sera"] = {
   "z15d98f5a": 1,
   "zad74ead5": 1,
   "z50ac9a6e": 1,
-  "zba743098": 1,
-  "za5cd0283": 1
+  "zba743098": 2,
+  "za5cd0283": 1,
+  "zc7b17414": 2,
+  "z22d1de6e": 1,
+  "zd924d6f1": 1,
+  "z57475586": 1,
+  "z484aafaf": 1,
+  "z3dca8e9c": 2,
+  "zb939bd59": 1,
+  "zb5b4b281": 1,
+  "z7f826ea2": 1,
+  "z68c839df": 2,
+  "ze3ac2eb2": 2,
+  "za2c795f0": 1,
+  "z935cf72a": 1,
+  "z27de18ea": 1,
+  "z577578c7": 2,
+  "z9924f1c5": 2,
+  "zdb643292": 1,
+  "z59f0970d": 1,
+  "z69cc87cc": 2,
+  "z57201b22": 1,
+  "z259db76c": 1,
+  "z4440262f": 1,
+  "za19706e2": 1,
+  "zef2080ba": 1,
+  "z96a26e44": 1,
+  "zbb7907f9": 1,
+  "z8bf53289": 1,
+  "ze3661aed": 2,
+  "zf5982d6f": 1,
+  "z00e54649": 1,
+  "zde213fdf": 1,
+  "z6d835557": 1,
+  "z3b6801f4": 2,
+  "z8264ab13": 1,
+  "z4d8349ee": 1,
+  "zde3f457d": 1,
+  "zafe38a51": 2,
+  "z0eba705d": 1,
+  "zbce35920": 1,
+  "z27a08165": 1,
+  "zcb5e37a7": 1,
+  "z736fc9aa": 1,
+  "z5889ee1a": 1,
+  "z6ccfa077": 1,
+  "zeb5afb39": 1,
+  "ze4b385a4": 2,
+  "z882a5fc9": 1,
+  "zc5ce38e7": 1,
+  "zd0a68f03": 1,
+  "z48325e38": 1,
+  "za7ff4b6f": 1,
+  "zbe751403": 1,
+  "z06b1e39f": 1,
+  "z69ad4bb7": 1,
+  "ze889f964": 2,
+  "zab669851": 1,
+  "zb2647035": 1,
+  "z6a08a877": 1,
+  "z5da0c42f": 1,
+  "z13c7c946": 1,
+  "z8de3fa84": 1,
+  "z59c906f8": 1,
+  "zf9d17b31": 1,
+  "z69c16298": 1,
+  "z9eab19c4": 1,
+  "zcb62762a": 1,
+  "z53197168": 1,
+  "z34a53a17": 1,
+  "zfdf5d006": 1,
+  "z512b42c0": 1
  },
  "video": {},
  "pillole": []
