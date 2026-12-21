@@ -3,6 +3,55 @@ window.EDIZIONI["2026-12-21-sera"] = {
  "tipo": "sera",
  "news": [
   {
+   "id": "z53d3265e",
+   "sez": "mondo",
+   "titolo": "Il Congresso a guida repubblicana affronta le ultime priorità mentre le proteste in Israele diventano violente",
+   "orig": "GOP-led Congress tackles its last priorities. And, Israel's protests turn violent",
+   "lead": "Questo fine settimana a Washington, i senatori hanno lavorato intensamente fino a tarda notte per completare una serie di priorità legislative prima che i democratici assumano il controllo del Congresso. Nel frattempo, alcune manifestazioni contro il nuovo governo di Israele sono degenerate in episodi di violenza. L'emittente non specifica ulteriori dettagli sui provvedimenti approvati né sulla dinamica degli scontri avvenuti all'estero. Lo riferisce NPR.",
+   "more": [
+    "Il passaggio di consegne al Congresso degli Stati Uniti avviene solitamente al termine delle sessioni legislative, quando i partiti cercano di approvare i provvedimenti rimasti in sospeso. In Israele, la formazione di nuovi esecutivi e le relative politiche governative generano spesso forti tensioni sociali, sfociate in passato in manifestazioni pubbliche di dissenso."
+   ],
+   "fonti": [
+    {
+     "n": "NPR",
+     "p": "US",
+     "c": "Washington",
+     "u": "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-21T07:10-05:00"
+    }
+   ],
+   "data": "21 dic",
+   "ora": "20:10",
+   "uscita": "sera"
+  },
+  {
+   "id": "z8265d995",
+   "sez": "mondo",
+   "titolo": "Autista Amazon che canta riceve oltre 5.000 dollari dopo un video virale",
+   "orig": "Singing Amazon Driver Receives More than $5,000 After Viral Video",
+   "lead": "Un corriere di Amazon in Georgia ha ricevuto più di 5.170 dollari da una famiglia locale e da altri utenti commossi dopo che un video della sua esibizione natalizia è diventato virale. Il fatto è accaduto a Canton, dove i coniugi Richard e Natasha Dunn e la figlia Bailey avevano lasciato degli snack sul portico di casa accompagnati da un cartello per i corrieri. La scena è stata ripresa dalla telecamera del campanello. Lo riferisce Good News Network.",
+   "more": [
+    "I sistemi di sicurezza domestica dotati di telecamere integrate nei campanelli consentono di registrare video e audio direttamente dai porticcioli delle abitazioni. Negli ultimi anni, le riprese che immortalano gesti gentili o insoliti tra residenti e lavoratori dei servizi di consegna vengono frequentemente condivise online, ottenendo grande visibilità e generando raccolte di fondi spontanee."
+   ],
+   "fonti": [
+    {
+     "n": "Good News Network",
+     "p": "US",
+     "c": "Stati Uniti",
+     "u": "https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-21T16:40+00:00"
+    }
+   ],
+   "data": "21 dic",
+   "good": true,
+   "ora": "20:10",
+   "uscita": "sera"
+  },
+  {
    "id": "za58d02a4",
    "sez": "economia",
    "titolo": "Banca condannata a risarcire un pensionato in Brasile per prestiti irregolari",
@@ -482,48 +531,6 @@ window.EDIZIONI["2026-12-21-sera"] = {
      "angolo": "",
      "atlas": "Hungary",
      "t": "2026-12-21T18:41+01:00"
-    }
-   ],
-   "data": "21 dic",
-   "ora": "20:06",
-   "uscita": "sera"
-  },
-  {
-   "id": "zdb18ca26",
-   "sez": "mondo",
-   "titolo": "Eisenkot discute il piano di pace per Gaza prima del viaggio negli Stati Uniti per incontrare Trump",
-   "orig": "Eisenkot discusses Gaza peace plan before U.S. trip to meet with Trump",
-   "lead": "Il primo ministro israeliano Gadi Eisenkot ha discusso i dettagli del piano di pace per Gaza e ha ribadito la necessità di smantellare Hamas, puntando a ripristinare il sostegno bipartisan statunitense a Israele in vista della sua imminente visita in Florida per incontrare il presidente degli Stati Uniti Donald Trump. I colloqui preliminari hanno coinvolto i membri del consiglio di supervisione del cessate il fuoco e la presidenza egiziana. Lo riferisce PBS NewsHour.",
-   "more": [
-    "I negoziati diplomatici per la gestione della Striscia di Gaza e il futuro assetto della sicurezza regionale coinvolgono attori internazionali e regionali nel tentativo di consolidare la tregua e avviare la ricostruzione."
-   ],
-   "fonti": [
-    {
-     "n": "PBS NewsHour",
-     "p": "US",
-     "c": "Arlington",
-     "u": "https://www.pbs.org/newshour/world/eisenkot-discusses-gaza-peace-plan-before-u-s-trip-to-meet-with-trump",
-     "angolo": "",
-     "atlas": "United States of America",
-     "t": "2026-12-21T13:52-05:00"
-    },
-    {
-     "n": "Stuff NZ",
-     "p": "XX",
-     "c": "Wellington",
-     "u": "https://www.stuff.co.nz/world-news/361073661/israels-new-prime-minister-discusses-gaza-peace-plan",
-     "angolo": "",
-     "atlas": "New Zealand",
-     "t": "2026-12-21T18:25+00:00"
-    },
-    {
-     "n": "LRT",
-     "p": "XX",
-     "c": "Vilnius",
-     "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3151444/izraelio-premjeras-derybose-su-trumpu-pagrindinis-darbotvarkes-klausimas-bus-iranas",
-     "angolo": "",
-     "atlas": "Lithuania",
-     "t": "2026-12-21T19:24+02:00"
     }
    ],
    "data": "21 dic",
@@ -1115,37 +1122,6 @@ window.EDIZIONI["2026-12-21-sera"] = {
      "angolo": "",
      "atlas": "Costa Rica",
      "t": "2026-12-21T17:35+00:00"
-    }
-   ],
-   "data": "21 dic",
-   "ora": "20:06",
-   "uscita": "sera"
-  },
-  {
-   "id": "z149119b8",
-   "sez": "mondo",
-   "titolo": "Libano: il presidente francese Emmanuel Macron in visita ai soldati della FINUL per Natale",
-   "orig": "Liban : Emmanuel Macron va fêter Noël avec des soldats de la Finul",
-   "lead": "Il presidente francese Emmanuel Macron si è recato in Libano per celebrare le festività di fine anno insieme ai Caschi blu della missione FINUL, in quella che sarà la sua ultima visita alle truppe nell'attuale mandato presidenziale. Lo riferisce France 24.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "France 24",
-     "p": "XX",
-     "c": "Parigi",
-     "u": "https://www.france24.com/fr/vid%C3%A9o/20261221-liban-emmanuel-macron-va-f%C3%AAter-no%C3%ABl-avec-des-soldats-de-la-finul",
-     "angolo": "",
-     "atlas": "France",
-     "t": "2026-12-21T17:46+00:00"
-    },
-    {
-     "n": "Libération",
-     "p": "XX",
-     "c": "Parigi",
-     "u": "https://www.liberation.fr/international/moyen-orient/au-liban-la-faillite-du-en-meme-temps-diplomatique-demmanuel-macron-20261221_OCKMBB5L4ZC5ZMKCTJVPZBHXDU/",
-     "angolo": "",
-     "atlas": "France",
-     "t": "2026-12-21T16:53+00:00"
     }
    ],
    "data": "21 dic",
@@ -2256,7 +2232,7 @@ window.EDIZIONI["2026-12-21-sera"] = {
   },
   {
    "id": "zdd826d98",
-   "sez": "prima",
+   "sez": "italia",
    "titolo": "Terzo scossone al Ministero della Cultura: rimosso il capo di gabinetto",
    "orig": "Altro scossone al Mic, Giuli rimuove il terzo capo di gabinetto per uso improprio dell’auto blu",
    "lead": "Il ministro della Cultura Alessandro Giuli ha sollevato dall'incarico Valentina Gemignani, ponendo fine al rapporto fiduciario con il capo di gabinetto dopo soli pochi mesi. La decisione è scaturita da segnalazioni riguardanti un presunto uso improprio dell'auto blu, caso che ha spinto la Procura di Roma ad aprire un'inchiesta per peculato. Gemignani è il terzo dirigente a lasciare questo ruolo dopo i casi precedenti di Gilioli e Spano, confermando un periodo di forte instabilità ai vertici amministrativi del ministero.",
@@ -2285,9 +2261,7 @@ window.EDIZIONI["2026-12-21-sera"] = {
    ],
    "data": "21 dic",
    "ora": "20:03",
-   "uscita": "sera",
-   "sez_prima": "italia",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "z7225a6af",
@@ -6552,7 +6526,7 @@ window.EDIZIONI["2026-12-21-sera"] = {
   },
   {
    "id": "z3d5c4eb7",
-   "sez": "mondo",
+   "sez": "prima",
    "titolo": "Israele, il premier Eisenkot promette lo smantellamento di Hamas",
    "orig": "Eisenkot promete desmantelar a Hamás en la reunión con la Junta de Paz antes de ver a Trump",
    "lead": "Il primo ministro israeliano Gadi Eisenkot ha ribadito il suo impegno per lo smantellamento delle capacità militari e di governo di Hamas a Gaza, definendola una missione urgente che richiederà decisioni drastiche nei prossimi mesi. Durante un incontro con la Giunta di Pace e in vista di un colloquio con il presidente americano Trump, Eisenkot ha assicurato di voler applicare rapidamente il piano degli Stati Uniti per la regione. Il premier ha inoltre discusso con il presidente egiziano Al Sisi riguardo alla completa demilitarizzazione della Striscia per garantire la sicurezza del confine.",
@@ -6586,6 +6560,33 @@ window.EDIZIONI["2026-12-21-sera"] = {
      "angolo": "",
      "atlas": "Cabo Verde",
      "t": "2026-12-21T15:41+00:00"
+    },
+    {
+     "n": "PBS NewsHour",
+     "p": "US",
+     "c": "Arlington",
+     "u": "https://www.pbs.org/newshour/world/eisenkot-discusses-gaza-peace-plan-before-u-s-trip-to-meet-with-trump",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-21T13:52-05:00"
+    },
+    {
+     "n": "Stuff NZ",
+     "p": "XX",
+     "c": "Wellington",
+     "u": "https://www.stuff.co.nz/world-news/361073661/israels-new-prime-minister-discusses-gaza-peace-plan",
+     "angolo": "",
+     "atlas": "New Zealand",
+     "t": "2026-12-21T18:25+00:00"
+    },
+    {
+     "n": "LRT",
+     "p": "XX",
+     "c": "Vilnius",
+     "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3151444/izraelio-premjeras-derybose-su-trumpu-pagrindinis-darbotvarkes-klausimas-bus-iranas",
+     "angolo": "",
+     "atlas": "Lithuania",
+     "t": "2026-12-21T19:24+02:00"
     }
    ],
    "data": "21 dic",
@@ -6712,6 +6713,24 @@ window.EDIZIONI["2026-12-21-sera"] = {
      "angolo": "",
      "atlas": "France",
      "t": "2026-12-21T13:58+00:00"
+    },
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/vid%C3%A9o/20261221-liban-emmanuel-macron-va-f%C3%AAter-no%C3%ABl-avec-des-soldats-de-la-finul",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-21T17:46+00:00"
+    },
+    {
+     "n": "Libération",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.liberation.fr/international/moyen-orient/au-liban-la-faillite-du-en-meme-temps-diplomatique-demmanuel-macron-20261221_OCKMBB5L4ZC5ZMKCTJVPZBHXDU/",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-21T16:53+00:00"
     }
    ],
    "data": "21 dic",
@@ -8810,7 +8829,6 @@ window.EDIZIONI["2026-12-21-sera"] = {
   "z8c8d46b3": "CNA riporta l'iniziativa di aggiornamento delle regole di sicurezza adottata dal produttore di intelligenza artificiale.",
   "z10ea0bd1": "Premium Times evidenzia la reazione polemica del rappresentante politico locale contro le ingerenze ecclesiastiche nella politica.",
   "z7b1716d4": "BBC News evidenzia le dichiarazioni del premier groenlandese sulle contromisure pianificate per tutelare l'isola da interferenze esterne.",
-  "zdb18ca26": "PBS NewsHour sottolinea i preparativi diplomatici del premier israeliano in vista dei colloqui di alto livello negli Stati Uniti.",
   "z22980349": "Premium Times riporta l'invito istituzionale rivolto alla cittadinanza per la cura e l'estetica urbana durante il Natale.",
   "z9de44d58": "Agência Brasil riporta l'annuncio ufficiale del rinvio parlamentare della legge sull'intelligenza artificiale.",
   "z31819242": "Le Soleil documenta i danni provocati dal rogo e l'assenza di vittime registrate sul posto.",
@@ -8827,7 +8845,6 @@ window.EDIZIONI["2026-12-21-sera"] = {
   "z2abeb10a": "Il rapporto internazionale sottolinea l'aggravarsi della crisi alimentare e la necessità di interventi urgenti.",
   "ze308cf86": "Il servizio politico segue i negoziati parlamentari interni alla coalizione di opposizione italiana.",
   "zdb1e95c6": "L'articolo approfondisce la sentenza e il clamore mediatico suscitato dal grave episodio di violenza domestica.",
-  "z149119b8": "Il reportage evidenzia l'impegno diplomatico e militare della Francia nella regione mediorientale.",
   "z5b53ccc5": "La notizia giudiziaria segue gli sviluppi legali relativi ai procedimenti contro i sostenitori dell'ex presidente Bolsonaro.",
   "zf8109712": "L'analisi economica approfondisce la fluttuazione del mercato del lusso e le strategie dei grandi gruppi internazionali.",
   "zec8527dd": "L'articolo riflette sulla situazione politica interna pakistana e sulla ricerca di stabilità attraverso il confronto tra partiti.",
@@ -8869,7 +8886,9 @@ window.EDIZIONI["2026-12-21-sera"] = {
   "zde26ad2d": "La testata riporta una notizia di cronaca istituzionale e universitaria locale legata alla riorganizzazione accademica.",
   "z4c06bdc4": "La testata esamina criticamente l'esito di un'indagine parlamentare su presunti scandali politici e giudiziari.",
   "zdad4df4d": "La testata analizza le dinamiche economiche e concorrenziali dei grandi appalti pubblici nel Paese.",
-  "z0a4e7084": "La testata fornisce un avviso di servizio pubblico utile a contribuenti e operatori economici."
+  "z0a4e7084": "La testata fornisce un avviso di servizio pubblico utile a contribuenti e operatori economici.",
+  "z53d3265e": "La testata evidenzia l'attività frenetica del Congresso statunitense unita agli sviluppi critici delle proteste contro il governo israeliano.",
+  "z8265d995": "La testata sottolinea la generosità della famiglia e degli estranei nei confronti del corriere dopo la diffusione del filmato online."
  },
  "contesti": {
   "zeb196fe0": "La notizia della scomparsa di Frankie Valli è stata comunicata dalle principali testate internazionali, che ripercorrono la lunghissima carriera dell'artista italoamericano dagli esordi negli anni Sessanta fino al successo dei suoi brani immortali.",
@@ -9691,6 +9710,72 @@ window.EDIZIONI["2026-12-21-sera"] = {
     }
    ],
    "divergono": "Le testate concordano sui fatti principali relativi alla ripresa del tavolo dei capigruppo e sui contenuti filtrati della bozza (sostegno all'Ucraina e contributo per gli ultra-ricchi). *la Repubblica* (in forma parziale) inserisce nel dibattito il tema aggiuntivo della legalizzazione della cannabis, non menzionato negli articoli completi di ANSA e Sky TG24, che invece danno risalto ai retroscena dell'incontro istituzionale al Quirinale tra i leader."
+  },
+  "z3d5c4eb7": {
+   "voci": [
+    {
+     "n": "14ymedio",
+     "c": "Madrid (in esilio)",
+     "p": "XX",
+     "t": "L'articolo è neutro e puramente informativo. Riporta la promessa di Eisenkot di smantellare Hamas e colloca la notizia accanto ad altri aggiornamenti internazionali e cubani. (Giudizio parziale per articolo non interamente leggibile).",
+     "b": "a"
+    },
+    {
+     "n": "Expresso das Ilhas",
+     "c": "Praia",
+     "p": "XX",
+     "t": "L'articolo è neutro e puramente informativo. Cita il piano di Trump e il comunicato del governo israeliano, indicando un ultimatum di \"quattro mesi\" per il disarmamento di Hamas. Riporta le dichiarazioni di Eisenkot e del ministro Lieberman.",
+     "b": "a"
+    },
+    {
+     "n": "PBS NewsHour",
+     "c": "Arlington",
+     "p": "US",
+     "t": "L'articolo è neutro e puramente informativo. Riporta gli incontri del premier Eisenkot con la Junta di Paz e il presidente egiziano, citando anche le vittime dei raid aerei a Gaza. Usa fonti come funzionari sanitari e comunicati ufficiali.",
+     "b": "a"
+    },
+    {
+     "n": "Stuff NZ",
+     "c": "Wellington",
+     "p": "XX",
+     "t": "L'articolo è neutro e puramente informativo. Accenna al viaggio del premier israeliano per incontrare Donald Trump e ai suoi colloqui con la Junta di Paz. (Giudizio parziale per testo articolo null).",
+     "b": "t"
+    },
+    {
+     "n": "LRT",
+     "c": "Vilnius",
+     "p": "XX",
+     "t": "La voce della Lituania è neutra e puramente informativa. Riporta le dichiarazioni di Gadi Eisenkot secondo cui il \"principale\" tema del colloquio con Trump sarà l'Iran, evidenziando l'impegno a bloccare il programma nucleare.",
+     "b": "a"
+    }
+   ],
+   "divergono": "Le testate divergono sul fuoco principale dell'incontro con Donald Trump. Expresso das Ilhas e PBS NewsHour mettono al centro il piano di pace per Gaza, la transizione e il disarmamento di Hamas entro scadenze precise (quattro mesi o 90 giorni). Al contrario, LRT (Lituania) focalizza l'attenzione sulla questione dell'Iran e sul programma nucleare come tema centrale dell'agenda. 14ymedio e Stuff NZ offrono resoconti parziali o inseriscono la notizia in flussi di cronaca più ampi."
+  },
+  "zcb32da46": {
+   "voci": [
+    {
+     "n": "BBC News",
+     "c": "Londra",
+     "p": "UK",
+     "t": "La voce del Regno Unito è neutra e puramente informativa. Riporta la scarcerazione di Ruslan Obiang Nsue dopo il risarcimento per la vendita di un aereo. Cita come fonte Hilario Mitogo e menziona la contemporanea liberazione di Baltasar Ebang Engonga.",
+     "b": "a"
+    },
+    {
+     "n": "Club of Mozambique",
+     "c": "Maputo",
+     "p": "XX",
+     "t": "L'articolo è neutro e puramente informativo. Riferisce che il figlio del presidente è stato rilasciato dopo aver restituito i fondi per la vendita illegale di un aereo. Riporta le dichiarazioni del portavoce della Corte Hilario Mitogo.",
+     "b": "a"
+    },
+    {
+     "n": "The Guardian",
+     "c": "Londra",
+     "p": "UK",
+     "t": "L'articolo è neutro e puramente informativo. Si concentra sul rischio di rimpatrio in Eritrea per Filimon Ghirmay dopo la deportazione dagli Stati Uniti in Guinea Equatoriale. Cita gli esperti dell'ONU e l'avvocata Bella Mosselmans.",
+     "b": "a"
+    }
+   ],
+   "divergono": "BBC News e Club of Mozambique si concentrano sulla vicenda giudiziaria interna della Guinea Equatoriale, raccontando la liberazione del figlio del presidente Ruslan Obiang Nsue e i dettagli sul risarcimento per la vendita dell'aereo. Al contrario, The Guardian sposta totalmente l'attenzione sul piano internazionale dei migranti deportati dagli Stati Uniti, denunciando il rischio di espulsione verso l'Eritrea per Filimon Ghirmay e le violazioni delle disposizioni dell'Unione Africana."
   }
  },
  "luoghi": {
@@ -11246,13 +11331,6 @@ window.EDIZIONI["2026-12-21-sera"] = {
    ],
    "pt": []
   },
-  "zdb18ca26": {
-   "n": "Arlington",
-   "p": [
-    "United States of America"
-   ],
-   "pt": []
-  },
   "z22980349": {
    "n": "Abuja",
    "p": [
@@ -11366,14 +11444,6 @@ window.EDIZIONI["2026-12-21-sera"] = {
    "p": [
     "Italy",
     "United Kingdom"
-   ],
-   "pt": []
-  },
-  "z149119b8": {
-   "n": "Parigi",
-   "p": [
-    "France",
-    "Lebanon"
    ],
    "pt": []
   },
@@ -11693,6 +11763,21 @@ window.EDIZIONI["2026-12-21-sera"] = {
     "Greece"
    ],
    "pt": []
+  },
+  "z53d3265e": {
+   "n": "Washington",
+   "p": [
+    "United States of America",
+    "Israel"
+   ],
+   "pt": []
+  },
+  "z8265d995": {
+   "n": "Canton",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
   }
  },
  "rilievo": {
@@ -11765,10 +11850,10 @@ window.EDIZIONI["2026-12-21-sera"] = {
   "zfe760d8d": 1,
   "z64e39535": 1,
   "zb01aa21a": 2,
-  "z3d5c4eb7": 1,
+  "z3d5c4eb7": 2,
   "z4c4cbff6": 2,
   "z87f5a7db": 1,
-  "z826fa95f": 1,
+  "z826fa95f": 2,
   "zcb32da46": 2,
   "z34d379e6": 2,
   "z3810f21e": 1,
@@ -11916,7 +12001,6 @@ window.EDIZIONI["2026-12-21-sera"] = {
   "z8c8d46b3": 1,
   "z10ea0bd1": 1,
   "z7b1716d4": 2,
-  "zdb18ca26": 2,
   "z22980349": 1,
   "z9de44d58": 2,
   "z31819242": 1,
@@ -11933,7 +12017,6 @@ window.EDIZIONI["2026-12-21-sera"] = {
   "z2abeb10a": 1,
   "ze308cf86": 2,
   "zdb1e95c6": 2,
-  "z149119b8": 1,
   "z5b53ccc5": 1,
   "zf8109712": 1,
   "zec8527dd": 1,
@@ -11975,7 +12058,9 @@ window.EDIZIONI["2026-12-21-sera"] = {
   "zde26ad2d": 1,
   "z4c06bdc4": 1,
   "zdad4df4d": 1,
-  "z0a4e7084": 1
+  "z0a4e7084": 1,
+  "z53d3265e": 1,
+  "z8265d995": 1
  },
  "video": {},
  "pillole": []
