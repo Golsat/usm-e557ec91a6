@@ -1291,50 +1291,6 @@ window.EDIZIONI["2026-12-21-sera"] = {
    "uscita": "17"
   },
   {
-   "id": "z4e9a8c25",
-   "sez": "prima",
-   "titolo": "Filippine, l'ex comico Vicente Sotto nominato vicepresidente",
-   "orig": "Philippine’s president picks ex-comedian Vicente ‌Sotto as VP",
-   "lead": "Il presidente delle Filippine, Ferdinand Marcos Jr., ha nominato Vicente 'Tito' Sotto III per la carica di vicepresidente del Paese. Sotto, veterano del Senato ed ex attore comico, è stato scelto per succedere alla dimissionaria Sara Duterte. Il nuovo nominato ha dichiarato di voler assumere un ruolo operativo a tutto campo e si è detto pronto a collaborare per una transizione fluida. La sua nomina dovrà essere ratificata da un voto parlamentare. La scelta mira a stabilizzare l'amministrazione in un momento di rimpasti istituzionali ai vertici dello Stato.",
-   "more": [
-    "Vicente Sotto III è una figura molto popolare nelle Filippine, avendo costruito la sua fama sia nel mondo dello spettacolo che in quello politico come Presidente del Senato. Nelle Filippine, il ruolo del Vicepresidente è eletto separatamente, ma in caso di vacanza il Presidente ha il potere di nomina previa conferma del Congresso."
-   ],
-   "fonti": [
-    {
-     "n": "Al Jazeera",
-     "p": "QA",
-     "c": "Doha",
-     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/philippines-president-picks-ex-comedian-vicente-sotto-as-vp",
-     "angolo": "",
-     "atlas": "Qatar",
-     "t": "2026-12-21T12:13+00:00"
-    },
-    {
-     "n": "Rappler",
-     "p": "XX",
-     "c": "Manila",
-     "u": "https://www.rappler.com/philippines/vice-president-nominee-tito-sotto-plans-all-around/",
-     "angolo": "",
-     "atlas": "Philippines",
-     "t": "2026-12-21T19:02+08:00"
-    },
-    {
-     "n": "IPN (inglese)",
-     "p": "XX",
-     "c": "Chisinau",
-     "u": "https://ipn.md/en/vicente-sotto-iii-nominated-for-vice-president-of-the-philippines/",
-     "angolo": "",
-     "atlas": "Moldova",
-     "t": "2026-12-21T15:49+00:00"
-    }
-   ],
-   "data": "21 dic",
-   "ora": "17:16",
-   "uscita": "17",
-   "sez_prima": "mondo",
-   "riempimento": true
-  },
-  {
    "id": "zfe760d8d",
    "sez": "mondo",
    "titolo": "Serbia, arrestato per corruzione l'ex primo ministro Miloš Vučević",
@@ -2178,7 +2134,7 @@ window.EDIZIONI["2026-12-21-sera"] = {
   },
   {
    "id": "ze7fda5a8",
-   "sez": "ambiente",
+   "sez": "mondo",
    "titolo": "La tempesta Diane colpisce Spagna e Portogallo",
    "orig": "Storm Diane batters Spain with 20-metre waves",
    "lead": "La tempesta Diane ha sferzato le coste occidentali di Spagna e Portogallo con venti a 160 km/h e onde record che hanno raggiunto i 21 metri in Galizia. Il maltempo ha causato gravi disagi ai collegamenti marittimi, costringendo alla cancellazione di numerosi traghetti tra il Marocco e lo stretto di Gibilterra.",
@@ -3590,7 +3546,6 @@ window.EDIZIONI["2026-12-21-sera"] = {
   "z087ba921": "La testata sottolinea l'intervento senza precedenti del governo federale in un settore tradizionalmente autonomo.",
   "z5467fdd9": "Le testate internazionali evidenziano il legame diretto tra il ritrovamento e la figura storica del figlio di Ramesse II.",
   "z744c06a2": "La stampa spagnola e internazionale osserva come questo accordo possa preludere a un nuovo governo nazionale.",
-  "z4e9a8c25": "La nomina viene vista come un tentativo di consolidare l'alleanza politica al governo dopo l'uscita dei Duterte.",
   "zfe760d8d": "La stampa europea sottolinea l'importanza simbolica e politica dell'arresto di un fedelissimo di Vučić.",
   "z64e39535": "Viene messa in risalto la profonda spaccatura interna a Israele sulla strategia militare anti-Iran.",
   "zb01aa21a": "La pubblicazione dei documenti mira a interferire con l'accordo già avviato tra Londra e Port Louis.",
@@ -3644,7 +3599,6 @@ window.EDIZIONI["2026-12-21-sera"] = {
   "z87f5a7db": "Dalla loro uscita dall'ECOWAS, i tre Paesi a guida militare hanno formato un blocco compatto per mutuo soccorso difensivo e cooperazione economica, sfidando le sanzioni internazionali e cercando nuovi partner globali oltre alla Francia e ai blocchi occidentali.",
   "z826fa95f": "La FINUL ha subito diverse pressioni negli ultimi mesi, con incidenti al confine e richieste di ritiro da parte di vari attori regionali. Il mandato della missione è stato progressivamente ridotto mentre l'esercito regolare libanese ha cercato di assumere più controllo territoriale nel sud.",
   "zf62819b7": "Carlo Scognamiglio Pasini, economista e accademico, ha rappresentato una figura centrale della politica italiana degli anni Novanta. Dopo una brillante carriera universitaria, fu eletto Presidente del Senato nel 1994, all'inizio dell'era Berlusconi. Successivamente, ha ricoperto il ruolo di Ministro della Difesa nel governo D'Alema, distinguendosi per il suo approccio istituzionale e la competenza in ambito economico e strategico, lasciando un segno profondo nelle istituzioni repubblicane e nel mondo accademico internazionale.",
-  "z4e9a8c25": "La politica filippina ha vissuto mesi di crescenti tensioni tra il presidente Ferdinand Marcos Jr. e la sua vice Sara Duterte. Il conflitto, nato da divergenze sulla gestione della sicurezza e dei rapporti internazionali, è culminato nelle recenti dimissioni di Duterte. Per colmare il vuoto istituzionale e stabilizzare la coalizione di governo, Marcos ha individuato in Vicente Sotto III, ex presidente del Senato con una lunga esperienza politica, la figura ideale per garantire continuità amministrativa.",
   "zcb32da46": "Ruslan Obiang Nsue era finito al centro di uno scandalo internazionale dopo essere stato accusato di aver venduto illegalmente un velivolo della compagnia di bandiera Ceiba Intercontinental. La vicenda, che ha scosso i vertici della Guinea Equatoriale, ha portato alla sua condanna a sei anni di reclusione nel 2024. Recentemente, le trattative legali si sono concentrate sulla restituzione dei proventi illeciti come condizione necessaria per ottenere una riduzione della pena e la scarcerazione."
  },
  "cronologie": {
@@ -3894,20 +3848,6 @@ window.EDIZIONI["2026-12-21-sera"] = {
    [
     "Febbraio 2025",
     "Scomparsa a Milano all'età di 82 anni"
-   ]
-  ],
-  "z4e9a8c25": [
-   [
-    "Giugno 2024",
-    "Sara Duterte si dimette dal Ministero dell'Istruzione"
-   ],
-   [
-    "Gennaio 2025",
-    "Dimissioni definitive dalla vicepresidenza"
-   ],
-   [
-    "Febbraio 2025",
-    "Marcos nomina Vicente Sotto come successore"
    ]
   ],
   "zcb32da46": [
@@ -4628,13 +4568,6 @@ window.EDIZIONI["2026-12-21-sera"] = {
    ],
    "pt": []
   },
-  "z4e9a8c25": {
-   "n": "Manila",
-   "p": [
-    "Philippines"
-   ],
-   "pt": []
-  },
   "zfe760d8d": {
    "n": "Belgrado",
    "p": [
@@ -4932,7 +4865,6 @@ window.EDIZIONI["2026-12-21-sera"] = {
   "z087ba921": 1,
   "z5467fdd9": 1,
   "z744c06a2": 2,
-  "z4e9a8c25": 2,
   "zfe760d8d": 1,
   "z64e39535": 1,
   "zb01aa21a": 2,
