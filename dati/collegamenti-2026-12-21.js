@@ -1,0 +1,1 @@
+window.COLLEGAMENTI = Object.assign(window.COLLEGAMENTI||{}, {"z22d2e367":[["2026-12-02-sera","z1213bb2b","2 dic","Carlos Tevez spera nella presenza di Messi e Ronaldo per la sua partita d'addio"]]});
