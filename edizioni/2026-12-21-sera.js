@@ -5063,30 +5063,6 @@ window.EDIZIONI["2026-12-21-sera"] = {
    "uscita": "sera"
   },
   {
-   "id": "zd078912e",
-   "sez": "economia",
-   "titolo": "Bilancio 2027 in Francia, presentati nove ricorsi costituzionali sulla retroattività delle misure",
-   "orig": "Budget 2027 : neuf recours constitutionnels déposés pour vérifier que l’Etat ne renie pas sa parole",
-   "lead": "I progetti di bilancio dello Stato e della Sicurezza sociale in Francia sono stati oggetto di nove ricorsi di incostituzionalità depositati da membri dell'opposizione, esponenti della maggioranza macronista e dallo stesso primo ministro Sébastien Lecornu. Al centro del dibattito vi è la natura retroattiva di diverse misure fiscali e di spesa inserite nei testi legislativi. Lo riferisce Le Monde.",
-   "more": [
-    "Il controllo di costituzionalità sulle leggi finanziarie rappresenta un passaggio cruciale nei sistemi democratici per verificare il rispetto dei diritti dei contribuenti e dei principi di certezza del diritto e non retroattività delle norme impositive."
-   ],
-   "fonti": [
-    {
-     "n": "Le Monde",
-     "p": "XX",
-     "c": "Parigi",
-     "u": "https://www.lemonde.fr/politique/article/2026/12/21/budget-2027-neuf-recours-constitutionnels-deposes-pour-verifier-que-l-etat-ne-renie-pas-sa-parole_6824124_823448.html",
-     "angolo": "",
-     "atlas": "France",
-     "t": "2026-12-21T19:00+01:00"
-    }
-   ],
-   "data": "21 dic",
-   "ora": "20:03",
-   "uscita": "sera"
-  },
-  {
    "id": "zed8a2090",
    "sez": "economia",
    "titolo": "In Portogallo l'inflazione pesa di più sui prodotti a marchio del distributore e colpisce le fasce più povere",
@@ -5715,6 +5691,15 @@ window.EDIZIONI["2026-12-21-sera"] = {
      "angolo": "",
      "atlas": "Cameroon",
      "t": "2026-12-21T11:53+00:00"
+    },
+    {
+     "n": "Le Monde",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lemonde.fr/politique/article/2026/12/21/budget-2027-neuf-recours-constitutionnels-deposes-pour-verifier-que-l-etat-ne-renie-pas-sa-parole_6824124_823448.html",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-21T19:00+01:00"
     }
    ],
    "data": "21 dic",
@@ -8814,7 +8799,6 @@ window.EDIZIONI["2026-12-21-sera"] = {
   "zb825c9e8": "La testata pone l'accento sul fallimento dell'intesa tra i Paesi dell'UE e sul rinvio del dossier alla futura presidenza di turno.",
   "za8ceeeb8": "La testata sottolinea l'impegno dell'ORC nel promuovere la conformità aziendale e la conoscenza delle norme sull'insolvenza.",
   "zd1f53ecf": "La testata evidenzia la resilienza dimostrata dalla società di sicurezza informatica di fronte alle difficoltà di mercato dell'anno passato.",
-  "zd078912e": "La testata mette in luce la pluralità dei soggetti politici che hanno sollevato eccezioni costituzionali contro le norme di bilancio.",
   "zed8a2090": "La testata evidenzia le conclusioni della Banca di Portogallo sull'impatto differenziato dell'inflazione alimentare a svantaggio dei consumatori meno abbienti.",
   "za58d02a4": "G1 sottolinea la conferma unanime della condanna da parte del tribunale statale a favore del consumatore danneggiato.",
   "z7bb2a222": "El Deber evidenzia l'ammissione ufficiale sulla carenza di dati statistici aggiornati e l'annuncio di riforme digitali per la trasparenza.",
@@ -11226,13 +11210,6 @@ window.EDIZIONI["2026-12-21-sera"] = {
    ],
    "pt": []
   },
-  "zd078912e": {
-   "n": "Parigi",
-   "p": [
-    "France"
-   ],
-   "pt": []
-  },
   "zed8a2090": {
    "n": "Lisbona",
    "p": [
@@ -11986,7 +11963,6 @@ window.EDIZIONI["2026-12-21-sera"] = {
   "zb825c9e8": 1,
   "za8ceeeb8": 1,
   "zd1f53ecf": 1,
-  "zd078912e": 1,
   "zed8a2090": 1,
   "za58d02a4": 1,
   "z7bb2a222": 1,
