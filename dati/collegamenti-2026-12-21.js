@@ -1,1 +1,1 @@
-window.COLLEGAMENTI = Object.assign(window.COLLEGAMENTI||{}, {"z22d2e367":[["2026-12-02-sera","z1213bb2b","2 dic","Carlos Tevez spera nella presenza di Messi e Ronaldo per la sua partita d'addio"]]});
+window.COLLEGAMENTI = Object.assign(window.COLLEGAMENTI||{}, {"z8ca4d16a":[["2026-12-20-sera","ze3ac2eb2","20 dic","Ebola, il direttore dell'Oms visita l'est del Congo e chiede tregue umanitarie"]],"z22d2e367":[["2026-12-02-sera","z1213bb2b","2 dic","Carlos Tevez spera nella presenza di Messi e Ronaldo per la sua partita d'addio"]]});
