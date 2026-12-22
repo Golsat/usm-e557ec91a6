@@ -3,6 +3,1156 @@ window.EDIZIONI["2026-12-22-sera"] = {
  "tipo": "sera",
  "news": [
   {
+   "id": "zef05a584",
+   "sez": "mondo",
+   "titolo": "Perù, nuova frana nel sud del Paese: almeno 23 vittime",
+   "orig": "At least 23 killed in second deadly mudslide in Peru",
+   "lead": "Almeno 23 persone sono morte a causa di una frana avvenuta lunedì notte nel dipartimento di Puno, nel sud del Perù. Si tratta del secondo disastro naturale in meno di due settimane legato alle forti piogge del fenomeno El Niño, portando il bilancio totale delle vittime recenti a quasi cinquanta morti.",
+   "more": [
+    "Il Perù affronta ciclicamente gravi emergenze idrogeologiche causate da El Niño, un fenomeno atmosferico che provoca il riscaldamento delle acque del Pacifico e piogge torrenziali responsabili di inondazioni e smottamenti devastanti nelle regioni andine e costiere del Paese."
+   ],
+   "fonti": [
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/c8755641ylxeo",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-22T18:26+00:00"
+    },
+    {
+     "n": "Times of India",
+     "p": "XX",
+     "c": "Mumbai",
+     "u": "https://timesofindia.indiatimes.com/world/rest-of-world/peru-landslide-kills-at-least-23-in-puno-second-major-disaster-in-two-weeks/articleshow/136959704.cms",
+     "angolo": "",
+     "atlas": "India",
+     "t": "2026-12-22T23:13+05:30"
+    },
+    {
+     "n": "The Straits Times",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.straitstimes.com/world/landslide-in-southern-peru-kills-at-least-23-people",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-23T01:29+08:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z23e32fe9",
+   "sez": "prima",
+   "titolo": "Serbia, arrestato l'ex primo ministro Miloš Vučević",
+   "orig": "Milošu Vučeviću određen pritvor do 30 dana",
+   "lead": "L'ex primo ministro serbo e attuale vicepresidente del Partito Progressista Serbo (SNS), Miloš Vučević, è stato posto in custodia cautelare per trenta giorni. Il tribunale di Novi Sad ha giustificato la misura con il rischio di inquinamento delle prove e di possibile influenza sui testimoni nell'ambito di un'indagine giudiziaria.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Vijesti",
+     "p": "XX",
+     "c": "Podgorica",
+     "u": "https://www.vijesti.me/svijet/balkan/842782/milosu-vucevicu-odredjen-pritvor-do-30-dana",
+     "angolo": "",
+     "atlas": "Montenegro",
+     "t": "2026-12-22T19:18+01:00"
+    },
+    {
+     "n": "N1 Bosnia",
+     "p": "XX",
+     "c": "Sarajevo",
+     "u": "https://n1info.ba/regija/bivsem-premijeru-srbije-milosu-vucevicu-odredjen-jednomjesecni-pritvor/",
+     "angolo": "",
+     "atlas": "Bosnia and Herz.",
+     "t": "2026-12-22T19:27+01:00"
+    },
+    {
+     "n": "MIA (inglese)",
+     "p": "XX",
+     "c": "Skopje",
+     "u": "https://mia.mk/story/%D1%81%D1%83%D0%B4-%D0%B2%D0%BE-%D0%BD%D0%BE%D0%B2%D0%B8-%D1%81%D0%B0%D0%B4-%D0%BE%D0%B4%D1%80%D0%B5%D0%B4%D0%B8-%D0%BF%D1%80%D0%B8%D1%82%D0%B2%D0%BE%D1%80-%D0%B7%D0%B0-%D0%BF%D0%BE%D1%80%D0%B0%D0%BD%D0%B5%D1%88%D0%BD%D0%B8%D0%BE%D1%82-%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%B8-%D0%BF%D1%80%D0%B5%D0%BC%D0%B8%D0%B5%D1%80-%D0%BC%D0%B8%D0%BB%D0%BE%D1%88-%D0%B2%D1%83%D1%87%D0%B5%D0%B2%D0%B8%D1%9C",
+     "angolo": "",
+     "atlas": "Macedonia",
+     "t": "2026-12-22T19:12+01:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-22T18:38+00:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera",
+   "sez_prima": "mondo",
+   "riempimento": true
+  },
+  {
+   "id": "z3e575b8d",
+   "sez": "mondo",
+   "titolo": "Guerra con l'Iran, il Senato USA convoca il capo del Pentagono",
+   "orig": "Pentagon chief summoned to testify before US Senate on Iran war",
+   "lead": "Il Senato degli Stati Uniti ha convocato il capo del Pentagono, Pete Hegseth, per testimoniare il prossimo 12 gennaio riguardo alle operazioni militari in corso contro l'Iran.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "The Straits Times",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.straitstimes.com/world/united-states/pentagon-chief-summoned-to-testify-before-us-senate-on-iran-war",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-23T01:48+08:00"
+    },
+    {
+     "n": "TASS",
+     "p": "XX",
+     "c": "Mosca",
+     "u": "https://tass.com/world/2239643",
+     "angolo": "",
+     "atlas": "Russia",
+     "t": "2026-12-22T21:58+03:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z2f13a5cc",
+   "sez": "tech",
+   "titolo": "Chip, l'Europa si oppone alle strette degli Stati Uniti",
+   "orig": "«Die USA überschreiten eine rote Linie»: Europäer empören sich über amerikanische Chipkontrollen – mit Gegenmassnahmen will die EU aber noch zuwarten",
+   "lead": "L'Unione Europea esprime forte preoccupazione per le nuove restrizioni statunitensi sulle esportazioni di chip verso la Cina, definite dal governo olandese una violazione della sovranità alleata. Bruxelles sta valutando l'uso di strumenti di dissuasione commerciale, pur preferendo, al momento, la via del negoziato diretto con Washington.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "NZZ",
+     "p": "XX",
+     "c": "Zurigo",
+     "u": "https://www.nzz.ch/wirtschaft/die-usa-ueberschreiten-eine-rote-linie-europaeer-empoeren-sich-ueber-amerikanische-chipkontrollen-mit-gegenmassnahmen-will-die-eu-aber-noch-zuwarten-ld.10099713",
+     "angolo": "",
+     "atlas": "Switzerland",
+     "t": "2026-12-22T18:31+00:00"
+    },
+    {
+     "n": "Der Standard",
+     "p": "XX",
+     "c": "Vienna",
+     "u": "https://www.derstandard.at/story/3000000355493/wo-sich-normalverdiener-noch-170-quadratmeter-wohnung-leisten-koennen?ref=rss",
+     "angolo": "",
+     "atlas": "Austria",
+     "t": "2026-12-22T15:53+00:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "zcb6078b6",
+   "sez": "salute",
+   "titolo": "USA, il CDC presenta il piano contro l'epidemia di morbillo",
+   "orig": "CDC releases a measles-response plan, but it's short on specifics",
+   "lead": "I Centri per la prevenzione e il controllo delle malattie (CDC) hanno pubblicato un piano nazionale di risposta al morbillo per riconquistare lo status di nazione libera dalla malattia. Il documento si concentra sulla prontezza vaccinale, sebbene gli esperti critichino la mancanza di dettagli specifici su costi e attuazione.",
+   "more": [
+    "Gli Stati Uniti hanno recentemente perso il riconoscimento ufficiale di Paese che ha eliminato la trasmissione del morbillo, a causa di una serie di focolai legati al calo delle vaccinazioni e ai viaggi internazionali."
+   ],
+   "fonti": [
+    {
+     "n": "NPR",
+     "p": "US",
+     "c": "Washington",
+     "u": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-22T12:51-05:00"
+    },
+    {
+     "n": "PBS NewsHour",
+     "p": "US",
+     "c": "Arlington",
+     "u": "https://www.pbs.org/newshour/health/cdc-releases-a-measles-response-plan-short-on-specifics",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-22T13:16-05:00"
+    },
+    {
+     "n": "STAT",
+     "p": "US",
+     "c": "Boston",
+     "u": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/?utm_campaign=rss",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-22T17:01+00:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z48204a2c",
+   "sez": "mondo",
+   "titolo": "Macron in Libano: «Nessun vuoto di sicurezza al Sud»",
+   "orig": "Macron au micro de France 24 : \"Il ne peut pas y avoir de vide sécuritaire au Sud-Liban",
+   "lead": "Il presidente francese Emmanuel Macron, al termine di una visita di due giorni in Libano, ha dichiarato a Beirut che non deve esserci un vuoto di sicurezza nel sud del Paese. Macron ha annunciato l'intenzione di avviare un dialogo con il premier israeliano Gadi Eisenkot sulla stabilità regionale.",
+   "more": [
+    "Macron si è recato in Libano per incontrare i Caschi Blu francesi e il capo dell'esercito Joseph Aoun. La missione avviene in un contesto di tensioni crescenti lungo il confine tra Israele e Libano, dove la missione UNIFIL opera per mantenere la pace."
+   ],
+   "fonti": [
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/vid%C3%A9o/20261222-macron-au-micro-de-france-24-il-ne-peut-pas-y-avoir-de-vide-s%C3%A9curitaire-au-sud-liban",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-22T18:16+00:00"
+    },
+    {
+     "n": "Le Figaro",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lefigaro.fr/international/au-liban-le-drole-de-panachage-d-emmanuel-macron-arborant-en-meme-temps-costume-de-ville-et-veste-de-treillis-militaire-20261222",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-22T14:46+01:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z06671c94",
+   "sez": "mondo",
+   "titolo": "Libia: Saddam Haftar nominato capo dell'esercito dell'Est",
+   "orig": "Libye — en remplacement de son père: Saddam Haftar nommé commandant en chef de l’armée de l’Est",
+   "lead": "La Camera dei rappresentanti della Libia orientale ha nominato Saddam Haftar comandante in capo dell'Esercito nazionale libico. Il figlio del maresciallo Khalifa Haftar succede ufficialmente al padre, consolidando il controllo della famiglia sulle forze militari della Cirenaica. La nomina è stata confermata da fonti parlamentari citate dall'agenzia AFP.",
+   "more": [
+    "La Libia rimane divisa tra il governo di Tripoli a ovest e l'amministrazione di Tobruk a est. Khalifa Haftar ha dominato la scena militare orientale per un decennio, e l'ascesa del figlio Saddam segna un passaggio di potere dinastico cruciale."
+   ],
+   "fonti": [
+    {
+     "n": "La Presse de Tunisie",
+     "p": "XX",
+     "c": "Tunisi",
+     "u": "https://www.lapresse.tn/2026/12/22/libye-en-remplacement-de-son-pere-saddam-haftar-nomme-commandant-en-chef-de-larmee-de-lest/",
+     "angolo": "",
+     "atlas": "Tunisia",
+     "t": "2026-12-22T18:06+00:00"
+    },
+    {
+     "n": "Kapitalis",
+     "p": "XX",
+     "c": "Tunisi",
+     "u": "https://kapitalis.com/tunisie/2026/12/22/saddam-haftar-remplace-son-pere-a-la-tete-des-forces-armees-libyennes/",
+     "angolo": "",
+     "atlas": "Tunisia",
+     "t": "2026-12-22T09:04+00:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z1a9704e0",
+   "sez": "economia",
+   "titolo": "Senegal: il ministro Diba promette riforme senza austerità",
+   "orig": "Cheikh Diba : « Un programme d’austérité coupe dans l’investissement, le nôtre le préserve »",
+   "lead": "Il ministro dell'Economia del Senegal, Cheikh Diba, ha presentato un piano di riforme per il rilancio economico, assicurando che gli investimenti pubblici e le spese sociali saranno preservati nonostante le pressioni del FMI. Il governo punta a ristrutturare il debito pubblico e a riformare gradualmente i sussidi energetici.",
+   "more": [
+    "Con un debito pubblico che tocca il 110% del PIL, il Senegal cerca un difficile equilibrio tra rigore fiscale e sostegno alla popolazione. Le riforme riguardano in particolare i prezzi di carburante ed elettricità, in un momento di forte pressione inflazionistica globale."
+   ],
+   "fonti": [
+    {
+     "n": "Le Soleil",
+     "p": "XX",
+     "c": "Dakar",
+     "u": "https://lesoleil.sn/actualites/economie/cheikh-diba-un-programme-dausterite-coupe-dans-linvestissement-le-notre-le-preserve/",
+     "angolo": "",
+     "atlas": "Senegal",
+     "t": "2026-12-22T18:11+00:00"
+    },
+    {
+     "n": "Seneweb",
+     "p": "XX",
+     "c": "Dakar",
+     "u": "https://www.seneweb.com/fr/news/Energie/carburants-electricite-gaz-butane-ce-que-prepare-cheikh-diba-pour-reformer-les-subventions-a-lenergie_n_999007163.html",
+     "angolo": "",
+     "atlas": "Senegal",
+     "t": "2026-12-22T18:13+00:00"
+    },
+    {
+     "n": "Seneweb",
+     "p": "XX",
+     "c": "Dakar",
+     "u": "https://www.seneweb.com/fr/news/Economie/le-statu-quo-netait-pas-une-option-neutre-cheikh-diba-defend-la-strategie-de-redressement-de-la-dette_n_999007161.html",
+     "angolo": "",
+     "atlas": "Senegal",
+     "t": "2026-12-22T17:52+00:00"
+    },
+    {
+     "n": "Seneweb",
+     "p": "XX",
+     "c": "Dakar",
+     "u": "https://www.seneweb.com/fr/news/Actualites/bourses-familiales-salaires-investissements-les-garanties-de-cheikh-diba-face-aux-craintes-dun-plan-dausterite_n_999007159.html",
+     "angolo": "",
+     "atlas": "Senegal",
+     "t": "2026-12-22T17:31+00:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z12bb4d3f",
+   "sez": "prima",
+   "titolo": "UniSalento nega la laurea honoris causa a Bebe Vio",
+   "orig": "Niente laurea honoris causa a Bebe Vio. Rappresentanti degli studenti: \"Pornografia del dolore\"",
+   "lead": "Il Senato accademico dell'Università del Salento ha negato il conferimento della laurea honoris causa all'atleta paralimpica Bebe Vio. La decisione è scaturita dall'opposizione dei rappresentanti degli studenti, che hanno parlato di \"pornografia del dolore\" e uso strumentale della sofferenza, scatenando aspre polemiche politiche a livello nazionale.",
+   "more": [
+    "L'atleta italiana, plurimedagliata olimpica, è un simbolo globale di resilienza. Il rifiuto accademico ha provocato la reazione del ministro dell'Università Bernini, mentre la rettrice ha espresso rammarico per la bocciatura di una proposta che mirava a valorizzare l'impegno civile della sportiva."
+   ],
+   "fonti": [
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/niente-laurea-honoris-causa-a-bebe-vio.-studenti-pornografia-del-dolore_481341fc-b292-4686-8a4a-753c31071ef9.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-22T19:45+01:00"
+    },
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://bari.repubblica.it/cronaca/2026/12/22/news/unisalento_senato_accademico_boccia_la_laurea_honoris_causa_a_bebe_vio_pornografia_del_dolore-425817192/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-22T08:33+00:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera",
+   "sez_prima": "italia",
+   "riempimento": true
+  },
+  {
+   "id": "z5d758b46",
+   "sez": "mondo",
+   "titolo": "Grecia: scoperto mosaico nel ginnasio di Aristotele",
+   "orig": "Scoperto il più grande mosaico dell’era classica nella scuola di Aristotele e Alessandro Magno",
+   "lead": "Un mosaico di 150 metri quadrati risalente al IV secolo a.C. è stato scoperto nel nord della Grecia, presso l'antico ginnasio reale di Mieza. Il reperto, composto da migliaia di ciottoli, si trova nel luogo in cui Aristotele insegnò ad Alessandro Magno, come confermato dalle autorità locali. Lo riferisce la Repubblica.",
+   "more": [
+    "Mieza era un centro culturale cruciale della Macedonia antica. La scoperta di questo mosaico nel ginnasio reale aggiunge dettagli fondamentali alla comprensione dell'ambiente educativo dove si formò Alessandro Magno sotto la guida di uno dei più grandi filosofi della storia."
+   ],
+   "fonti": [
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/cultura/2026/12/22/news/scoperta_grecia_mosaico_scuola_aristotele_alessandro_magno_archeologia-425817335/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-22T09:06+00:00"
+    },
+    {
+     "n": "Orizzonte Scuola",
+     "p": "IT",
+     "c": "Italia",
+     "u": "https://www.orizzontescuola.it/mosaico-di-150-metri-quadrati-nel-ginnasio-dove-si-ritiene-insegnasse-aristotele-la-ministra-fu-la-prima-universita-del-mondo/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-22T18:13+00:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "zcd3a201c",
+   "sez": "mondo",
+   "titolo": "Sierra Leone: inaugurata la passerella sospesa più lunga d'Africa",
+   "orig": "Eight years of promises, political manipulation and a nation still waiting for change: The case for a new Political Direction in Sierra Leone – 2028",
+   "lead": "Il presidente della Sierra Leone, Julius Maada Bio, ha inaugurato la passerella sospesa più lunga d'Africa presso il santuario degli scimpanzé di Tacugama. L'iniziativa mira a promuovere l'ecoturismo, mentre l'opposizione critica la gestione economica del governo a otto anni dall'insediamento del Sierra Leone People's Party.",
+   "more": [
+    "La Sierra Leone sta puntando sul turismo sostenibile per diversificare un'economia ancora fragile. Tuttavia, il Paese affronta tensioni politiche legate al costo della vita e alle promesse elettorali non mantenute, in vista delle prossime scadenze elettorali previste per il 2028."
+   ],
+   "fonti": [
+    {
+     "n": "The Sierra Leone Telegraph",
+     "p": "XX",
+     "c": "Freetown",
+     "u": "https://www.thesierraleonetelegraph.com/eight-years-of-promises-political-manipulation-and-a-nation-still-waiting-for-change-the-case-for-a-new-political-direction-in-sierra-leone-2028/",
+     "angolo": "",
+     "atlas": "Sierra Leone",
+     "t": "2026-12-21T20:59+00:00"
+    },
+    {
+     "n": "Sierraloaded",
+     "p": "XX",
+     "c": "Freetown",
+     "u": "https://sierraloaded.sl/news/maada-bio-africa-longest-canopy-walk-tacugama/",
+     "angolo": "",
+     "atlas": "Sierra Leone",
+     "t": "2026-12-22T17:11+00:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z44e1b2f0",
+   "sez": "mondo",
+   "titolo": "Bolivia: inondazioni a Mapiri e Tipuani, un morto e sfollati",
+   "orig": "Mapiri y Tipuani bajo emergencia por inundaciones: hay 450 familias afectadas y comunidades aisladas",
+   "lead": "Le forti piogge nel nord della Bolivia hanno causato gravi inondazioni nei comuni di Mapiri e Tipuani, provocando almeno un morto e centinaia di famiglie sfollate. Il crollo di un ponte ha isolato diverse comunità, mentre la Protezione Civile coordina le operazioni di evacuazione e assistenza nelle aree colpite.",
+   "more": [
+    "La regione di La Paz è storicamente soggetta a fenomeni meteorologici estremi durante la stagione delle piogge. La fragilità delle infrastrutture rurali aggrava regolarmente l'impatto delle piene dei fiumi locali sulla popolazione e sull'economia agricola."
+   ],
+   "fonti": [
+    {
+     "n": "El Deber",
+     "p": "XX",
+     "c": "Santa Cruz",
+     "u": "https://eldeber.com.bo/la-paz/mapiri-tipuani-emergencia-inundaciones-hay-450-familias-afectadas-comunidades-aisladas_1797961396",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-22T17:43+00:00"
+    },
+    {
+     "n": "Opinión (Bolivia)",
+     "p": "XX",
+     "c": "La Paz",
+     "u": "https://www.opinion.com.bo/pais/inundaciones-norte-paz-dejan-fallecido-desaparecidos-familias-evacuadas/202612221201321000853.html",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-22T12:01-04:00"
+    },
+    {
+     "n": "Opinión (Bolivia)",
+     "p": "XX",
+     "c": "La Paz",
+     "u": "https://www.opinion.com.bo/pais/turbion-golpea-mapiri-destruye-puente-merke-deja-municipio-aislado-afecta-10-familias/202612221148571000851.html",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-22T11:48-04:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "zdd4eaa36",
+   "sez": "mondo",
+   "titolo": "Guinea: Doumbouya alla guida dell'OMVS",
+   "orig": "OMVS : Bah Oury salue la prise de fonction du président et appelle à la préservation du massif du Fouta Djallon",
+   "lead": "Il primo ministro della Guinea, Amadou Oury Bah, ha celebrato la nomina del presidente Mamadi Doumbouya alla guida dell'Organizzazione per la valorizzazione del fiume Senegal. Bah ha sottolineato l'importanza strategica della preservazione del massiccio del Fouta Djallon per garantire la sicurezza idrica regionale. Lo riferisce Mosaïque Guinée.",
+   "more": [
+    "L'OMVS è un'organizzazione intergovernativa che gestisce le risorse idriche del fiume Senegal tra Guinea, Mali, Mauritania e Senegal. La Guinea riveste un ruolo fondamentale per l'equilibrio ambientale dell'intera Africa occidentale."
+   ],
+   "fonti": [
+    {
+     "n": "Mosaïque Guinée",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://mosaiqueguinee.com/2026/12/omvs-bah-oury-salue-la-prise-de-fonction-du-president-et-appelle-a-la-preservation-du-massif-du-fouta-djallon/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-22T18:55+00:00"
+    },
+    {
+     "n": "Africaguinee",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://www.africaguinee.com/omvs-bah-oury-salue-lelection-du-president-doumbouya-et-lance-un-appel-autour-du-fouta-djalon/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-22T17:15+00:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "zbe49be29",
+   "sez": "mondo",
+   "titolo": "Lituania: appello per una riforma radicale della scuola",
+   "orig": "Nerijus Pačėsa. Ugdymo programas reikia iš esmės keisti",
+   "lead": "L'esperto Nerijus Pačėsa ha chiesto una riforma radicale dei programmi scolastici lituani, criticando l'eccessiva enfasi degli esami sulla memorizzazione. Secondo Pačėsa, l'obiettivo del sistema educativo dovrebbe invece spostarsi sullo sviluppo del pensiero critico, della libertà individuale e della capacità creativa degli studenti. Lo riferisce LRT.",
+   "more": [
+    "Il dibattito sulla modernizzazione dell'istruzione è vivo in molti Paesi dell'Est Europa, che cercano di superare modelli didattici tradizionali per allineare le competenze dei giovani alle richieste di un mercato del lavoro dinamico."
+   ],
+   "fonti": [
+    {
+     "n": "LRT",
+     "p": "XX",
+     "c": "Vilnius",
+     "u": "https://www.lrt.lt/naujienos/svietimas/45/3148342/nerijus-pacesa-ugdymo-programas-reikia-is-esmes-keisti",
+     "angolo": "",
+     "atlas": "Lithuania",
+     "t": "2026-12-22T20:59+02:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "zc69210dd",
+   "sez": "economia",
+   "titolo": "Lituania: nuovo pedaggio elettronico, rincari in vista",
+   "orig": "Dėl naujo kelių mokesčio – prastos žinios keleiviams: už bilietus teks atseikėti daugiau",
+   "lead": "Dal prossimo gennaio la Lituania introdurrà un nuovo sistema di pedaggio elettronico basato sui chilometri effettivamente percorsi, sostituendo le attuali vignette. La riforma colpirà duramente le aziende di trasporto e logistica, con costi previsti fino a cinque volte superiori, provocando rincari per passeggeri e spedizioni. Lo riferisce LRT.",
+   "more": [
+    "La transizione verso sistemi di pagamento elettronici è parte di una tendenza europea per rendere la tassazione stradale più equa ed efficiente. Tuttavia, l'impatto economico immediato sulle imprese di trasporto rischia di alimentare l'inflazione dei servizi."
+   ],
+   "fonti": [
+    {
+     "n": "LRT",
+     "p": "XX",
+     "c": "Vilnius",
+     "u": "https://www.lrt.lt/naujienos/eismas/7/3151481/del-naujo-keliu-mokescio-prastos-zinios-keleiviams-uz-bilietus-teks-atseiketi-daugiau",
+     "angolo": "",
+     "atlas": "Lithuania",
+     "t": "2026-12-22T20:45+02:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z3ce36356",
+   "sez": "economia",
+   "titolo": "Lituania: raddoppiata la tassa sulle bevande zuccherate",
+   "orig": "LRT trumpai. Seimas padidino mokesčius limonadams: kiek jie pabrangs?",
+   "lead": "Il Parlamento lituano ha approvato un quasi raddoppio delle tasse sulle bevande zuccherate, puntando a raccogliere circa 50 milioni di euro complessivi per il bilancio dello Stato. La misura mira a ridurre il consumo di bibite gassate del 10%, promuovendo abitudini alimentari più sane tra la popolazione. Lo riferisce LRT.",
+   "more": [
+    "Le \"sugar taxes\" sono raccomandate dall'OMS per contrastare l'obesità e le malattie croniche. In Lituania, l'aumento del gettito fiscale è accompagnato da un obiettivo di salute pubblica, seguendo l'esempio di altri Paesi europei."
+   ],
+   "fonti": [
+    {
+     "n": "LRT",
+     "p": "XX",
+     "c": "Vilnius",
+     "u": "https://www.lrt.lt/naujienos/verslas/4/3152378/lrt-trumpai-seimas-padidino-mokescius-limonadams-kiek-jie-pabrangs",
+     "angolo": "",
+     "atlas": "Lithuania",
+     "t": "2026-12-22T20:32+02:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z7ff05380",
+   "sez": "mondo",
+   "titolo": "Ucraina: Zelensky nomina il nuovo ambasciatore negli Stati Uniti",
+   "orig": "Volodymyras Zelenskis paskyrė naują Ukrainos ambasadorių JAV",
+   "lead": "Il presidente ucraino Volodymyr Zelensky ha nominato un nuovo ambasciatore negli Stati Uniti, coprendo un ruolo vacante dalla scorsa estate. La mossa arriva in un momento di forte tensione diplomatica, mentre Kyjiv cerca di consolidare il sostegno di Washington in vista dell'insediamento della nuova amministrazione Trump. Lo riferisce LRT.",
+   "more": [
+    "La diplomazia tra Kyjiv e Washington è fondamentale per la fornitura di aiuti militari. La nomina di un ambasciatore esperto è considerata vitale per gestire le incertezze della politica estera statunitense e garantire la continuità dei rifornimenti bellici."
+   ],
+   "fonti": [
+    {
+     "n": "LRT",
+     "p": "XX",
+     "c": "Vilnius",
+     "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3152510/volodymyras-zelenskis-paskyre-nauja-ukrainos-ambasadoriu-jav",
+     "angolo": "",
+     "atlas": "Lithuania",
+     "t": "2026-12-22T20:12+02:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z3599ed17",
+   "sez": "mondo",
+   "titolo": "USA: confermata la vittoria di Mary Peltola in Alaska",
+   "orig": "Court dismisses Trump administration's attempt to block Mary Peltola's win in Alaska Senate race",
+   "lead": "Una corte d'appello federale ha respinto il tentativo dell'amministrazione Trump di bloccare la vittoria della democratica Mary Peltola nelle elezioni per il Senato in Alaska. La sentenza conferma il risultato elettorale, garantendo il seggio alla rappresentante democratica nonostante le contestazioni legali presentate dai repubblicani. Lo riferisce PBS NewsHour.",
+   "more": [
+    "Mary Peltola è stata la prima nativa dell'Alaska a essere eletta al Congresso degli Stati Uniti. La vittoria in uno Stato tradizionalmente repubblicano rappresenta un caso politico significativo, ora blindato dalla decisione giudiziaria definitiva."
+   ],
+   "fonti": [
+    {
+     "n": "PBS NewsHour",
+     "p": "US",
+     "c": "Arlington",
+     "u": "https://www.pbs.org/newshour/politics/court-dismisses-trump-administrations-attempt-to-block-mary-peltolas-win-in-alaska-senate-race",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-22T13:36-05:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z3bd5135e",
+   "sez": "mondo",
+   "titolo": "Europa: analisi sulla rinascita dell'estrema destra",
+   "orig": "In the lands of Hitler, Mussolini and Franco, the far right is rising again",
+   "lead": "Uno studio analizza la rinascita dell'estrema destra in Germania, Italia e Spagna, Paesi storicamente segnati dai regimi di Hitler, Mussolini e Franco. Il rapporto esamina se questi partiti si stiano avvicinando ai valori moderati o se, al contrario, le posizioni mainstream si stiano radicalizzando. Lo riferisce PBS NewsHour.",
+   "more": [
+    "Il panorama politico europeo ha visto negli ultimi anni una crescita costante di movimenti nazionalisti e populisti. La discussione si concentra sulla \"normalizzazione\" di retoriche precedentemente marginali e sul loro impatto sulla tenuta democratica dell'Unione Europea."
+   ],
+   "fonti": [
+    {
+     "n": "PBS NewsHour",
+     "p": "US",
+     "c": "Arlington",
+     "u": "https://www.pbs.org/newshour/world/in-the-lands-of-hitler-mussolini-and-franco-the-far-right-is-rising-again",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-22T13:21-05:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z5d6a8246",
+   "sez": "tech",
+   "titolo": "USA: task force Trump promette tutele contro l'IA",
+   "orig": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans",
+   "lead": "Una task force di Donald Trump ha diffuso un memorandum promettendo di applicare le leggi esistenti per proteggere i cittadini dai rischi dell'intelligenza artificiale. Il documento risponde ai timori che l'IA possa evolversi fuori dal controllo umano, proprio mentre i leader tecnologici chiedono maggiore supervisione etica. Lo riferisce PBS NewsHour.",
+   "more": [
+    "La regolamentazione dell'IA è una sfida globale. Il memo segnala la volontà della prossima amministrazione di non lasciare il settore privo di controlli, cercando un equilibrio tra innovazione tecnologica e sicurezza nazionale."
+   ],
+   "fonti": [
+    {
+     "n": "PBS NewsHour",
+     "p": "US",
+     "c": "Arlington",
+     "u": "https://www.pbs.org/newshour/politics/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-22T11:38-05:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z8f394fe5",
+   "sez": "economia",
+   "titolo": "Indonesia: Prabowo punta alla sovranità alimentare",
+   "orig": "Prabowo pledges to help farmers raise productivity, cut imports",
+   "lead": "Il presidente indonesiano Prabowo Subianto ha ribadito l'impegno del governo nel sostenere gli agricoltori locali per aumentare la produttività e ridurre la dipendenza dalle importazioni alimentari. Il piano prevede incentivi tecnici e infrastrutturali per raggiungere la sovranità alimentare del Paese nel breve periodo. Lo riferisce Antara News.",
+   "more": [
+    "L'Indonesia, quarto Paese più popoloso al mondo, considera la sicurezza alimentare una priorità di sicurezza nazionale. Prabowo punta sull'autosufficienza agricola per contrastare la volatilità dei prezzi globali delle materie prime."
+   ],
+   "fonti": [
+    {
+     "n": "Antara News",
+     "p": "XX",
+     "c": "Giacarta",
+     "u": "https://en.antaranews.com/news/451133/prabowo-pledges-to-help-farmers-raise-productivity-cut-imports",
+     "angolo": "",
+     "atlas": "Indonesia",
+     "t": "2026-12-23T00:07+07:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "za065a008",
+   "sez": "mondo",
+   "titolo": "Grecia, il portavoce del governo Marinakis su intercettazioni ed elezioni",
+   "orig": "Mαρινάκης: Οι πολίτες με άξονα τις εκλογές, θα κρίνουν και θα συγκρίνουν πολιτικούς και πολιτικές",
+   "lead": "Atene, Grecia. Il portavoce del governo Pavlos Marinakis ha affrontato il caso delle intercettazioni e le speculazioni sulla data delle prossime elezioni in un'intervista ad Alpha. Marinakis ha dichiarato che i cittadini giudicheranno i politici basandosi sul confronto tra le diverse proposte e la legge elettorale. Lo riferisce ERT News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "ERT News",
+     "p": "XX",
+     "c": "Atene",
+     "u": "https://www.ertnews.gr/eidiseis/ellada/politiki/marinakis-oi-polites-me-aksona-tis-ekloges-tha-krinoun-kai-tha-sygkrinoun-politikous-kai-politikes/",
+     "angolo": "",
+     "atlas": "Greece",
+     "t": "2026-12-22T18:22+00:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z7f44a541",
+   "sez": "mondo",
+   "titolo": "Creta, soccorsi 55 migranti a sud dell'isola",
+   "orig": "Ασταμάτητες οι μεταναστευτικές ροές νότια της Κρήτης – Νέο περιστατικό με περίπου 55 αλλοδαπούς",
+   "lead": "A circa 10 miglia nautiche a sud di Creta, un'imbarcazione con circa 55 migranti è stata individuata da una nave mercantile portoghese. I migranti sono stati successivamente recuperati da un'unità di Frontex in un'operazione coordinata dal centro di ricerca e soccorso ellenico, confermando l'intensità dei flussi nell'area. Lo riferisce ERT News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "ERT News",
+     "p": "XX",
+     "c": "Atene",
+     "u": "https://www.ertnews.gr/roi-idiseon/astamatites-oi-metanasteytikes-roes-notia-tis-kritis-neo-peristatiko-me-peripou-55-allodapous/",
+     "angolo": "",
+     "atlas": "Greece",
+     "t": "2026-12-22T18:14+00:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z4548a374",
+   "sez": "tech",
+   "titolo": "Regno Unito, ipotesi di divieto degli smartphone per i minori di 11 anni",
+   "orig": "Бернам разгледува опции да им се забранат смартфоните на децата под 11-годишна возраст",
+   "lead": "Londra, Regno Unito. Il 22 dicembre 2026, il primo ministro Andy Burnham ha considerato la possibilità di raccomandare ai genitori di non fornire smartphone ai bambini di età inferiore agli 11 anni. L'iniziativa mira a proteggere i minori dai potenziali rischi legati all'uso precoce dei dispositivi digitali. Lo riferisce MIA (inglese).",
+   "more": [],
+   "fonti": [
+    {
+     "n": "MIA (inglese)",
+     "p": "XX",
+     "c": "Skopje",
+     "u": "https://mia.mk/story/%D0%B1%D0%B5%D1%80%D0%BD%D0%B0%D0%BC-%D1%80%D0%B0%D0%B7%D0%B3%D0%BB%D0%B5%D0%B4%D1%83%D0%B2%D0%B0-%D0%BE%D0%BF%D1%86%D0%B8%D0%B8-%D0%B4%D0%B0-%D0%B8%D0%BC-%D1%81%D0%B5-%D0%B7%D0%B0%D0%B1%D1%80%D0%B0%D0%BD%D0%B0%D1%82-%D1%81%D0%BC%D0%B0%D1%80%D1%82%D1%84%D0%BE%D0%BD%D0%B8%D1%82%D0%B5-%D0%BD%D0%B0-%D0%B4%D0%B5%D1%86%D0%B0%D1%82%D0%B0-%D0%BF%D0%BE%D0%B4-11-%D0%B3%D0%BE%D0%B4%D0%B8%D0%BD%D0%B8",
+     "angolo": "",
+     "atlas": "Macedonia",
+     "t": "2026-12-22T19:18+01:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "za04d9c3c",
+   "sez": "mondo",
+   "titolo": "Macedonia del Nord, nuova legge per regolarizzare 7.000 lavoratori",
+   "orig": "Стојаноска: Со новиот закон се решава статусот на 7.000 семејства, опфатени и општините, јавните претпријатија и градинките",
+   "lead": "Skopje, Macedonia del Nord. La deputata Dafina Stojanoska ha presentato una proposta di legge per stabilizzare il rapporto di lavoro di 7.000 famiglie. Il provvedimento riguarda dipendenti comunali, delle imprese pubbliche e degli asili, con l'obiettivo di trasformare i contratti precari in rapporti di lavoro regolari. Lo riferisce MIA (inglese).",
+   "more": [],
+   "fonti": [
+    {
+     "n": "MIA (inglese)",
+     "p": "XX",
+     "c": "Skopje",
+     "u": "https://mia.mk/story/%D1%81%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BE%D1%81%D0%BA%D0%B0-%D1%81%D0%BE-%D0%BD%D0%BE%D0%B2%D0%B8%D0%BE%D1%82-%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD-%D1%81%D0%B5-%D1%80%D0%B5%D1%88%D0%B0%D0%B2%D0%B0-%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81%D0%BE%D1%82-%D0%BD%D0%B0-7.000-%D1%81%D0%B5%D0%BC%D0%B5%D1%98%D1%81%D1%82%D0%B2%D0%B0-%D0%BE%D0%BF%D1%84%D0%B0%D1%82%D0%B5%D0%BD%D0%B8-%D0%B8-%D0%BE%D0%BF%D1%88%D1%82%D0%B8%D0%BD%D0%B8%D1%82%D0%B5-%D1%98%D0%B0%D0%B2%D0%BD%D0%B8%D1%82%D0%B5-%D0%BF%D1%80%D0%B5%D1%82%D0%BF%D1%80%D0%B8%D1%98%D0%B0%D1%82%D0%B8%D1%98%D0%B0-%D0%B8-%D0%B3%D1%80%D0%B0%D0%B4%D0%B8%D0%BD%D0%BA%D0%B8%D1%82%D0%B5",
+     "angolo": "",
+     "atlas": "Macedonia",
+     "t": "2026-12-22T19:15+01:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z77074ac1",
+   "sez": "mondo",
+   "titolo": "Armenia, Pashinian promette un referendum per l'adesione all'UE",
+   "orig": "Pashinian Vows Referendum On Armenia’s EU Entry",
+   "lead": "Erevan, Armenia. Il primo ministro Nikol Pashinian ha annunciato che nel 2027 si terrà un referendum sull'adesione dell'Armenia all'Unione Europea. La decisione risponde alle crescenti pressioni della Russia e degli altri membri del blocco commerciale euroasiatico a guida russa, segnalando una possibile svolta diplomatica. Lo riferisce Azatutyun (inglese).",
+   "more": [
+    "L'Armenia sta progressivamente cercando di allontanarsi dall'influenza russa per avvicinarsi ai partner occidentali, specialmente dopo la perdita del controllo sul Nagorno-Karabakh e l'insoddisfazione per il supporto militare ricevuto da Mosca nel quadro del CSTO."
+   ],
+   "fonti": [
+    {
+     "n": "Azatutyun (inglese)",
+     "p": "XX",
+     "c": "Erevan",
+     "u": "https://www.azatutyun.am/a/33925928.html",
+     "angolo": "",
+     "atlas": "Armenia",
+     "t": "2026-12-22T21:07+04:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "za4651133",
+   "sez": "mondo",
+   "titolo": "Fiji, preoccupazione per l'informazione pubblica sul referendum",
+   "orig": "Public education remains a key concern ahead of constitution vote",
+   "lead": "Suva, Fiji. In vista del voto sugli emendamenti costituzionali, l'avvocato Jon Apted ha denunciato la mancanza di un'adeguata informazione per i cittadini. Secondo Apted, il processo di consultazione pubblica è stato limitato dal tempo ridotto, mettendo a rischio la consapevolezza degli elettori prima del referendum del 2027. Lo riferisce FBC News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "FBC News",
+     "p": "XX",
+     "c": "Suva",
+     "u": "https://www.fbcnews.com.fj/news/public-education-remains-a-key-concern-ahead-of-constitution-vote/",
+     "angolo": "",
+     "atlas": "Fiji",
+     "t": "2026-12-22T18:55+00:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z4f38ed21",
+   "sez": "mondo",
+   "titolo": "Referendum Fiji, obbligo di registrazione per i comitati elettorali",
+   "orig": "Referendum promoters must comply with registration requirements",
+   "lead": "Suva, Fiji. La Commissione Elettorale ha chiarito che i promotori delle campagne per il \"SÌ\" e per il \"NO\" nel prossimo referendum nazionale dovranno conformarsi ai requisiti di registrazione. Il presidente Usaia Ratuvili ha spiegato che verranno applicate regole distinte rispetto a quelle delle elezioni generali. Lo riferisce FBC News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "FBC News",
+     "p": "XX",
+     "c": "Suva",
+     "u": "https://www.fbcnews.com.fj/news/referendum-promoters-must-comply-with-registration-requirements/",
+     "angolo": "",
+     "atlas": "Fiji",
+     "t": "2026-12-22T18:45+00:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z84a1a0d4",
+   "sez": "mondo",
+   "titolo": "Fiji, elezioni e referendum si svolgeranno lo stesso giorno",
+   "orig": "Election and referendum campaigns to run concurrently",
+   "lead": "Suva, Fiji. Le campagne per le elezioni generali e per il referendum costituzionale del 2027 si svolgeranno contemporaneamente fino al voto del 3 febbraio. La Commissione Elettorale ha confermato che la sovrapposizione non rappresenterà un problema, poiché entrambi gli eventi elettorali sono programmati per la medesima data. Lo riferisce FBC News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "FBC News",
+     "p": "XX",
+     "c": "Suva",
+     "u": "https://www.fbcnews.com.fj/news/election-and-referendum-campaigns-to-run-concurrently/",
+     "angolo": "",
+     "atlas": "Fiji",
+     "t": "2026-12-22T18:40+00:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z50a6dc10",
+   "sez": "mondo",
+   "titolo": "Sayed-Khaiyum annuncia il ritorno in politica nelle Fiji",
+   "orig": "Political comeback is about service, not power",
+   "lead": "Suva, Fiji. L'ex procuratore generale Aiyaz Sayed-Khaiyum ha annunciato il proprio ritorno in politica con il movimento One Nation. Sayed-Khaiyum ha dichiarato che la sua scelta è mossa dal desiderio di servire il Paese e offrire soluzioni alle sfide attuali, rivendicando i successi economici della sua precedente amministrazione. Lo riferisce FBC News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "FBC News",
+     "p": "XX",
+     "c": "Suva",
+     "u": "https://www.fbcnews.com.fj/news/political-comeback-is-about-service-not-power/",
+     "angolo": "",
+     "atlas": "Fiji",
+     "t": "2026-12-22T18:35+00:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z39d3b7d0",
+   "sez": "mondo",
+   "titolo": "Fiji, al via la campagna per il referendum sulla Costituzione",
+   "orig": "Constitution referendum campaign kicks off",
+   "lead": "Suva, Fiji. Il periodo ufficiale di campagna elettorale per il referendum sulle modifiche alla Costituzione del 2013 è iniziato il 22 dicembre. La Commissione Elettorale ha fissato il termine della propaganda a 48 ore prima del voto del 3 febbraio 2027, dopo il decreto emesso dal presidente Lalabalavu. Lo riferisce FBC News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "FBC News",
+     "p": "XX",
+     "c": "Suva",
+     "u": "https://www.fbcnews.com.fj/news/constitution-referendum-campaign-kicks-off/",
+     "angolo": "",
+     "atlas": "Fiji",
+     "t": "2026-12-22T18:01+00:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z61cf6729",
+   "sez": "tech",
+   "titolo": "Russia, la regione di Tomsk impone il parental control sui telefoni",
+   "orig": "Siberian region to require parental controls on children’s phones, fine parents who fail to comply",
+   "lead": "Tomsk, Russia. I legislatori della regione di Tomsk hanno approvato in prima lettura un disegno di legge che obbliga i genitori a installare sistemi di controllo parentale sugli smartphone dei figli. La normativa prevede multe per le famiglie che non rispetteranno l'obbligo di monitoraggio digitale dei minori. Lo riferisce Meduza.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Meduza",
+     "p": "XX",
+     "c": "Riga (in esilio)",
+     "u": "https://meduza.io/en/news/2026/12/22/siberian-region-to-require-parental-controls-on-children-s-phones-fine-parents-who-fail-to-comply",
+     "angolo": "",
+     "atlas": "Russia",
+     "t": "2026-12-22T19:46+03:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z1ef9273e",
+   "sez": "mondo",
+   "titolo": "Ucraina, le pressioni di Putin sulle riforme giudiziarie di Kyiv",
+   "orig": "Ukraine must finish the judicial reforms Putin wants to derail",
+   "lead": "Kyiv, Ucraina. Durante il vertice del G20, Vladimir Putin ha chiesto il ripristino dei poteri della Corte Costituzionale ucraina, mossa vista come un tentativo di sabotare le riforme in corso. Kyiv insiste sulla necessità di completare i cambiamenti giudiziari per garantire l'indipendenza del sistema dalle interferenze russe. Lo riferisce The Kyiv Independent.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "The Kyiv Independent",
+     "p": "XX",
+     "c": "Kyiv",
+     "u": "https://kyivindependent.com/ukraine-must-finish-the-judicial-reforms-putin-wants-to-derail/",
+     "angolo": "",
+     "atlas": "Ukraine",
+     "t": "2026-12-22T17:33+00:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "zad434f93",
+   "sez": "mondo",
+   "titolo": "Ucraina, sito falso clona il Kyiv Independent per diffondere fake news",
+   "orig": "Fake website impersonating Kyiv Independent publishes fabricated interview accusing Zelensky of corruption",
+   "lead": "Kyiv, Ucraina. Un portale contraffatto ha clonato l'identità del Kyiv Independent pubblicando una falsa intervista all'ex ministro della Difesa Mykhailo Fedorov. Il testo fabbricato accusava ingiustamente il presidente Zelensky di corruzione, nell'ambito di un'operazione di disinformazione mirata a destabilizzare la leadership ucraina. Lo riferisce The Kyiv Independent.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "The Kyiv Independent",
+     "p": "XX",
+     "c": "Kyiv",
+     "u": "https://kyivindependent.com/fake-website-impersonating-kyiv-independent-publishes-fabricated-interview-accusing-zelensky-of-corruption/",
+     "angolo": "",
+     "atlas": "Ukraine",
+     "t": "2026-12-22T17:30+00:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z55bfeb88",
+   "sez": "economia",
+   "titolo": "Nigeria, investimento da 2,5 miliardi per il primo impianto GNL galleggiante",
+   "orig": "NNPC, UTM reach $2.5bn FID on Nigeria’s first floating LNG project",
+   "lead": "Abuja, Nigeria. NNPC e UTM hanno siglato una decisione finale d'investimento da 2,5 miliardi di dollari per realizzare il primo progetto di GNL galleggiante del Paese. L'accordo è garantito da un piano di vendita di gas della durata di 15 anni tra UTM FLNG e la joint venture NNPC/SEPNU. Lo riferisce Premium Times.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Premium Times",
+     "p": "XX",
+     "c": "Abuja",
+     "u": "https://www.premiumtimesng.com/business/business-news/934220-nnpc-utm-reach-2-5bn-fid-on-nigerias-first-floating-lng-project.html",
+     "angolo": "",
+     "atlas": "Nigeria",
+     "t": "2026-12-22T18:04+00:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z62b3f9a0",
+   "sez": "mondo",
+   "titolo": "Nigeria, il ministro Wike elogia Tinubu per le infrastrutture di Abuja",
+   "orig": "Wike credits Tinubu with FCT transformation, cites 88 completed projects",
+   "lead": "Abuja, Nigeria. Il ministro del Territorio della Capitale, Nyesom Wike, ha accreditato al presidente Tinubu il merito della trasformazione della città, citando il completamento di 88 progetti. Secondo Wike, l'eliminazione dei sussidi sul carburante ha permesso di convogliare maggiori fondi per lo sviluppo infrastrutturale del territorio. Lo riferisce Premium Times.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Premium Times",
+     "p": "XX",
+     "c": "Abuja",
+     "u": "https://www.premiumtimesng.com/news/top-news/934213-wike-credits-tinubu-with-fct-transformation-cites-88-completed-projects.html",
+     "angolo": "",
+     "atlas": "Nigeria",
+     "t": "2026-12-22T17:55+00:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z9aca58af",
+   "sez": "mondo",
+   "titolo": "USA, Trump frena sul cambio di regime in Iran",
+   "orig": "ترامپ در آستانه دیدار با آیزنکوت: تغییر رژیم در ایران دشوار است",
+   "lead": "Washington, United States of America. Donald Trump, in vista dell'incontro con il premier israeliano Gadi Eisenkot, ha definito difficile un cambio di regime in Iran. Il presidente statunitense si aspetta comunque che Eisenkot mantenga una linea dura contro Teheran, nonostante le differenze di approccio rispetto a Netanyahu. Lo riferisce Iran International.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Iran International",
+     "p": "XX",
+     "c": "Londra (in esilio)",
+     "u": "https://www.iranintl.com/202612221227",
+     "angolo": "",
+     "atlas": "Iran",
+     "t": "2026-12-22T18:43+00:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z35dd1f7e",
+   "sez": "mondo",
+   "titolo": "Georgia, condannato a un mese per un commento su Facebook",
+   "orig": "Man Jailed For Month Over ‘Courtois Stole Your Wife’ Facebook Comment at Ivanishvili’s Son",
+   "lead": "Tbilisi, Georgia. Giorgi Gogia è stato condannato a 30 giorni di detenzione per un commento ironico pubblicato su Facebook contro Bera Ivanishvili, figlio del fondatore del partito di governo. Il caso è stato inquadrato come incitamento all'odio in un contesto di crescente repressione delle critiche online. Lo riferisce Civil.ge.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Civil.ge",
+     "p": "XX",
+     "c": "Tbilisi",
+     "u": "https://civil.ge/archives/765036",
+     "angolo": "",
+     "atlas": "Georgia",
+     "t": "2026-12-22T17:20+00:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "zb5ab3aa6",
+   "sez": "mondo",
+   "titolo": "Orbán in missione diplomatica nei Balcani tra tensioni e maltempo",
+   "orig": "Turbulencia és balkán trip Magyar Péterrel",
+   "lead": "Pristina, Kosovo. Il primo ministro ungherese Viktor Orbán ha visitato il Kosovo e Sarajevo, affrontando temi legati alla guerra in Ucraina e al futuro della NATO. Nonostante le difficoltà di atterraggio dovute al forte vento, il premier ha discusso anche delle posizioni di Trump e delle commissioni parlamentari. Lo riferisce Telex English.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Telex English",
+     "p": "XX",
+     "c": "Budapest",
+     "u": "https://telex.hu/video/2026/12/22/magyar-peter-koszovo-szarajevo-nato-honvedseg-turbulencia-riport",
+     "angolo": "",
+     "atlas": "Hungary",
+     "t": "2026-12-22T19:05+01:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "za47ec3d5",
+   "sez": "mondo",
+   "titolo": "Riparte la ferrovia Budapest-Belgrado: viaggi gratis fino a metà gennaio",
+   "orig": "Január elején újraindul a személyszállítás a Budapest–Belgrád vasútvonal magyarországi szakaszán",
+   "lead": "Il trasporto passeggeri sulla tratta ungherese della ferrovia Budapest-Belgrado riprenderà all'inizio di gennaio, con i primi nove giorni di servizio gratuito fino al 17 del mese. L'iniziativa mira a ripristinare i collegamenti ferroviari tra le due capitali dopo i lavori di ammodernamento della linea. Lo riferisce Telex English.",
+   "more": [
+    "La linea ferroviaria Budapest-Belgrado è un progetto infrastrutturale chiave nell'Europa centrale, volto a migliorare i collegamenti tra i Balcani e il cuore del continente. I lavori sulla sezione ungherese rientrano in un più ampio piano di modernizzazione delle reti di trasporto transfrontaliere nella regione."
+   ],
+   "fonti": [
+    {
+     "n": "Telex English",
+     "p": "XX",
+     "c": "Budapest",
+     "u": "https://telex.hu/belfold/2026/12/22/negy-es-fel-ev-utan-ujraindul-a-szemelyszallitas-a-budapest-belgrad-vasutvonal-magyarorszagi-szakaszan",
+     "angolo": "",
+     "atlas": "Hungary",
+     "t": "2026-12-22T18:36+01:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "z8549f586",
+   "sez": "mondo",
+   "titolo": "Scherma, Budapest perde due tornei mondiali a causa delle sanzioni alla Russia",
+   "orig": "Két budapesti vívóversenyt is más földrészre visznek az oroszok elleni EU-s szankciók miatt",
+   "lead": "Due competizioni internazionali di scherma previste a Budapest sono state spostate in Asia a causa delle sanzioni dell'Unione Europea contro la Russia. La Coppa del Mondo di sciabola maschile, inizialmente programmata per marzo nella capitale ungherese, si terrà invece a Xi'an, in Cina. Lo riferisce Telex English.",
+   "more": [
+    "Le sanzioni internazionali hanno avuto un impatto significativo sull'organizzazione di eventi sportivi globali in Europa, portando a frequenti rilocazioni verso nazioni esterne al blocco comunitario. Questo spostamento evidenzia le crescenti tensioni tra le federazioni sportive internazionali e le politiche diplomatiche dell'UE."
+   ],
+   "fonti": [
+    {
+     "n": "Telex English",
+     "p": "XX",
+     "c": "Budapest",
+     "u": "https://telex.hu/sport/2026/12/22/ket-budapesti-vivoversenyt-is-mas-foldreszre-visznek-az-oroszok-elleni-eu-s-szankciok-miatt",
+     "angolo": "",
+     "atlas": "Hungary",
+     "t": "2026-12-22T18:35+01:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
+   "id": "zb499c3ad",
+   "sez": "tech",
+   "titolo": "Attacco hacker a IKEA: a rischio i dati di chi ha lasciato recensioni",
+   "orig": "Ha 2024 előtt bármit értékelt az IKEA honlapján, kiszivároghattak az adatai",
+   "lead": "I dati degli utenti che hanno recensito prodotti sul sito di IKEA prima del 2024 potrebbero essere stati compromessi a seguito di un attacco hacker. L'intrusione ha colpito a dicembre il servizio Yotpo, utilizzato da oltre trentacinquemila siti web per gestire le valutazioni online dei clienti. Lo riferisce Telex English.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Telex English",
+     "p": "XX",
+     "c": "Budapest",
+     "u": "https://telex.hu/techtud/2026/12/22/ikea-yotpo-hekkertamadas",
+     "angolo": "",
+     "atlas": "Hungary",
+     "t": "2026-12-22T18:20+01:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:09",
+   "uscita": "sera"
+  },
+  {
    "id": "z59a814cb",
    "sez": "prima",
    "titolo": "Trump conferma l'accordo per la vendita della sede della Croce Rossa alla sua fondazione",
@@ -29,13 +1179,29 @@ window.EDIZIONI["2026-12-22-sera"] = {
      "angolo": "",
      "atlas": "United States of America",
      "t": "2026-12-22T10:48-05:00"
+    },
+    {
+     "n": "South China Morning Post",
+     "p": "XX",
+     "c": "Hong Kong",
+     "u": "https://www.scmp.com/news/world/united-states-canada/article/3379042/trump-says-red-cross-building-become-part-white-house-complex",
+     "angolo": "",
+     "atlas": "China",
+     "t": "2026-12-22T17:42+00:00"
+    },
+    {
+     "n": "Gulf News",
+     "p": "XX",
+     "c": "Dubai",
+     "u": "https://gulfnews.com/world/americas/trump-says-red-cross-building-to-become-part-of-white-house-complex-1.500793102",
+     "angolo": "",
+     "atlas": "United Arab Emirates",
+     "t": "2026-12-22T22:40+04:00"
     }
    ],
    "data": "22 dic",
    "ora": "20:06",
-   "uscita": "sera",
-   "sez_prima": "mondo",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "zb8757b3e",
@@ -159,7 +1325,7 @@ window.EDIZIONI["2026-12-22-sera"] = {
   },
   {
    "id": "z22c6cb7e",
-   "sez": "mondo",
+   "sez": "prima",
    "titolo": "Merz respinge la commissione per la messa al bando di AfD, scoppia la polemica",
    "orig": "No alla commissione per mettere al bando Afd, bufera su Merz",
    "lead": "Friedrich Merz ha bocciato formalmente la proposta avanzata dal Senato per istituire una commissione speciale volta a valutare la messa al bando del partito di estrema destra Alternative für Deutschland. La decisione di respingere l'iniziativa ha scatenato un'accesa polemica politica in Germania, provocando forte irritazione tra gli alleati di coalizione e diversi governatori regionali appartenenti al suo stesso partito, la CDU. Lo riferisce ANSA.",
@@ -175,11 +1341,31 @@ window.EDIZIONI["2026-12-22-sera"] = {
      "angolo": "",
      "atlas": "Italy",
      "t": "2026-12-22T19:40+01:00"
+    },
+    {
+     "n": "Rai News",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.rainews.it/articoli/ultimora/-germania-merz-no-a-commissione-su-afd-cf1af956-0bf9-4eff-a56d-c9aade14a380.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-22T07:17+00:00"
+    },
+    {
+     "n": "la Repubblica – Esteri",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/esteri/2026/12/22/news/germania_no_di_merz_a_commissione_per_messa_al_bando_afd-425817261/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-22T19:25+01:00"
     }
    ],
    "data": "22 dic",
    "ora": "20:06",
-   "uscita": "sera"
+   "uscita": "sera",
+   "sez_prima": "mondo",
+   "riempimento": true
   },
   {
    "id": "z4a31c073",
@@ -368,7 +1554,7 @@ window.EDIZIONI["2026-12-22-sera"] = {
   },
   {
    "id": "z9028a2dc",
-   "sez": "prima",
+   "sez": "economia",
    "titolo": "Il forte interesse per Grand Theft Auto VI sostiene le vendite al dettaglio",
    "orig": "Huge demand for Grand Theft Auto VI drives up shop sales",
    "lead": "La grande richiesta per il videogioco Grand Theft Auto VI ha spinto al rialzo i volumi delle vendite al dettaglio nel Regno Unito nel mese di novembre. A sostenere i consumi hanno contribuito anche gli sconti legati al Black Friday, permettendo un incremento delle vendite dello 0,3% rispetto al mese precedente. Il titolo ha attirato una vasta platea di nuovi giocatori, in particolare un pubblico femminile incuriosito dalla presenza della prima protagonista donna della serie.",
@@ -406,9 +1592,7 @@ window.EDIZIONI["2026-12-22-sera"] = {
    ],
    "data": "22 dic",
    "ora": "20:06",
-   "uscita": "sera",
-   "sez_prima": "economia",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "za0986f4b",
@@ -2599,6 +3783,15 @@ window.EDIZIONI["2026-12-22-sera"] = {
      "angolo": "",
      "atlas": "Italy",
      "t": "2026-12-22T17:56+01:00"
+    },
+    {
+     "n": "MIA (inglese)",
+     "p": "XX",
+     "c": "Skopje",
+     "u": "https://mia.mk/story/37-%D0%B3%D0%BE%D0%B4%D0%B8%D0%BD%D0%B8-%D0%B7%D0%B0%D1%82%D0%B2%D0%BE%D1%80-%D0%B7%D0%B0-%D0%BB%D0%B5%D0%BA%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D0%BE%D1%82-%D1%82%D0%B8%D0%BC-%E2%80%93-%D0%B7%D0%B0-%D1%81%D0%BC%D1%80%D1%82%D1%82%D0%B0-%D0%BD%D0%B0-%D0%BC%D0%B0%D1%80%D0%B0%D0%B4%D0%BE%D0%BD%D0%B0",
+     "angolo": "",
+     "atlas": "Macedonia",
+     "t": "2026-12-22T18:09+01:00"
     }
    ],
    "data": "22 dic",
@@ -2705,14 +3898,59 @@ window.EDIZIONI["2026-12-22-sera"] = {
   "z3a90becc": "La testata descrive la crisi di liquidità che colpisce il settore energetico nazionale.",
   "zbd211ce0": "La testata segue la mobilitazione locale contro i piani di sviluppo industriale costiero.",
   "zf77c42b4": "La testata sottolinea il successo del governo nel completare i traguardi europei.",
-  "z9d6dddba": "La testata evidenzia le condanne inflitte ai sanitari per la morte di Maradona."
+  "z9d6dddba": "La testata evidenzia le condanne inflitte ai sanitari per la morte di Maradona.",
+  "zef05a584": "Monitoraggio costante della tragica conta delle vittime del disastro naturale.",
+  "z23e32fe9": "Focus sulle motivazioni giuridiche e procedurali alla base della detenzione dell'ex premier serbo.",
+  "z3e575b8d": "Attenzione agli sviluppi istituzionali e alle audizioni parlamentari sulla conduzione del conflitto in Medio Oriente.",
+  "z2f13a5cc": "Analisi dell'indignazione europea per l'unilateralismo tecnologico degli Stati Uniti.",
+  "zcb6078b6": "Approfondimento sulle critiche degli esperti alla vaghezza operativa del piano governativo.",
+  "z48204a2c": "L'emittente francese si concentra sulle dichiarazioni strategiche di Macron e sul suo ruolo diplomatico in Medio Oriente.",
+  "z06671c94": "La testata tunisina segue con attenzione le dinamiche di potere nel Paese confinante, evidenziando il cambio generazionale ai vertici militari.",
+  "z1a9704e0": "I media locali enfatizzano le rassicurazioni del governo contro lo spettro dell'austerità imposta dall'esterno.",
+  "z12bb4d3f": "L'ANSA riporta la notizia con un taglio asciutto, evidenziando la motivazione controversa fornita dagli studenti.",
+  "z5d758b46": "Il quotidiano italiano sottolinea il valore storico e archeologico della scoperta in un sito legato a figure leggendarie.",
+  "zcd3a201c": "La testata riporta un mix tra l'inaugurazione ufficiale e il dibattito politico critico sulla gestione del presidente Bio.",
+  "z44e1b2f0": "I media boliviani monitorano l'emergenza in tempo reale, focalizzandosi sul numero dei dispersi e sui danni infrastrutturali.",
+  "zdd4eaa36": "La stampa locale evidenzia il prestigio internazionale derivante dalla presidenza dell'organizzazione regionale e l'attenzione all'ambiente.",
+  "zbe49be29": "L'emittente pubblica lituana dà voce a una critica costruttiva verso le istituzioni scolastiche nazionali.",
+  "zc69210dd": "L'attenzione è rivolta alle conseguenze economiche per i consumatori e alla giustificazione della riforma da parte delle autorità stradali.",
+  "z3ce36356": "LRT analizza l'impatto della decisione sia sulle entrate statali che sulle abitudini di consumo dei cittadini.",
+  "z7ff05380": "La testata baltica riporta la notizia sottolineando l'urgenza diplomatica di Zelensky nel contesto del cambio di leadership negli USA.",
+  "z3599ed17": "PBS si focalizza sulla risoluzione legale di una disputa elettorale che coinvolgeva direttamente l'ex presidente Trump.",
+  "z3bd5135e": "La testata statunitense propone un'analisi comparativa storica e sociologica sulla deriva politica del Vecchio Continente.",
+  "z5d6a8246": "PBS evidenzia il contrasto tra l'entusiasmo dei tech leader e la necessità di garanzie legali per la popolazione.",
+  "z8f394fe5": "L'agenzia nazionale indonesiana sottolinea la determinazione del presidente nel proteggere e potenziare il settore primario.",
+  "za065a008": "L'emittente pubblica greca riporta le dichiarazioni ufficiali del governo sulla stabilità politica e i processi elettorali.",
+  "z7f44a541": "Cronaca dei soccorsi marittimi nel Mediterraneo condotti dalle autorità greche e dalle forze europee.",
+  "z4548a374": "L'agenzia macedone riporta una proposta di politica sociale britannica focalizzata sulla sicurezza dei minori online.",
+  "za04d9c3c": "L'agenzia nazionale segue l'iter legislativo relativo alla riforma del lavoro e alla sicurezza sociale.",
+  "z77074ac1": "Testata focalizzata sulle dinamiche di politica estera armena e sull'allontanamento dalla sfera russa.",
+  "za4651133": "L'emittente fijiana riporta critiche legali sulla trasparenza del processo di riforma costituzionale.",
+  "z4f38ed21": "Focus sulle normative amministrative ed elettorali necessarie per la regolarità del voto referendario.",
+  "z84a1a0d4": "Chiarimenti tecnici sulle tempistiche elettorali che coinvolgeranno l'intero Paese nel 2027.",
+  "z50a6dc10": "Copertura del rientro sulla scena di una figura centrale della politica nazionale fijiana.",
+  "z39d3b7d0": "Aggiornamento sull'inizio formale della mobilitazione politica per la riforma costituzionale.",
+  "z61cf6729": "Testata indipendente russa riporta nuove misure di controllo sociale e digitale a livello regionale.",
+  "z1ef9273e": "Analisi ucraina sulle interferenze del Cremlino nel processo di riforma interna.",
+  "zad434f93": "Segnalazione di un caso di guerra informativa e furto d'identità digitale ai danni della testata.",
+  "z55bfeb88": "Testata nigeriana focalizzata sugli investimenti strategici nel settore energetico nazionale.",
+  "z62b3f9a0": "Resoconto di dichiarazioni politiche riguardanti lo sviluppo urbano e l'impatto delle riforme economiche.",
+  "z9aca58af": "Media di opposizione iraniana analizza le dichiarazioni statunitensi sulla politica verso la Repubblica Islamica.",
+  "z35dd1f7e": "Portatale indipendente georgiano segnala restrizioni alla libertà d'espressione tramite provvedimenti detentivi.",
+  "zb5ab3aa6": "Testata indipendente ungherese segue le attività diplomatiche del premier e le sue posizioni internazionali.",
+  "za47ec3d5": "La testata ungherese si concentra sulla ripresa dei servizi infrastrutturali nazionali e sui vantaggi economici immediati per i pendolari.",
+  "z8549f586": "L'articolo evidenzia le ripercussioni pratiche delle sanzioni geopolitiche europee sull'organizzazione di prestigiosi eventi sportivi in territorio ungherese.",
+  "zb499c3ad": "Il media riporta un allarme per la sicurezza informatica che coinvolge un noto marchio internazionale e migliaia di piattaforme e-commerce."
  },
  "contesti": {
   "z2f59dedb": "Nelle scorse settimane le case di produzione hanno gradualmente diffuso i primi dettagli sui progetti in cantiere per la stagione televisiva e cinematografica. Durante il Jump Festa sono state allestite presentazioni dedicate alle principali proprietà intellettuali di Shueisha, anticipando dettagli sulla programmazione delle serie e sui lungometraggi in lavorazione.",
   "z9d6dddba": "Nei quattro anni dalla morte di Maradona, le indagini hanno esaminato le chat e le cartelle cliniche dello staff per capire se il decesso fosse evitabile. La famiglia ha denunciato una gestione negligente della convalescenza post-operatoria, trasformando il dolore privato in una battaglia giudiziaria pubblica per l'accertamento delle responsabilità mediche.",
   "z59a814cb": "Nelle scorse settimane l'amministrazione ha promosso la vendita dello storico edificio della Croce Rossa a Washington, situato vicino alla Casa Bianca, a favore della fondazione per la biblioteca presidenziale di Donald Trump. L'accordo da 25 milioni di dollari ha subito sollevato critiche da Democratici e gruppi di vigilanza, che considerano il prezzo sottostimato e l'operazione illegale, mentre l'amministrazione ne difende la piena legalità.",
   "z4a31c073": "In vista della scadenza delle norme di fine anno, il governo ha lavorato alla stesura del decreto legge Milleproroghe. Durante la preparazione del testo, l'esecutivo ha concordato di aprire un tavolo di confronto specifico sulla disciplina del settore idroelettrico. Con il via libera del Consiglio dei ministri, il provvedimento passa ora all'esame della Camera dei Deputati per il voto trasmesso in diretta televisiva, in attesa della definitiva conversione al Senato.",
-  "z9028a2dc": "Nel mese di novembre il settore delle vendite al dettaglio nel Regno Unito ha registrato un incremento dello 0,3% rispetto al mese precedente. A trainare i consumi sono stati gli sconti del Black Friday e la forte richiesta per il videogioco Grand Theft Auto VI, che ha attirato una numerosa platea di nuovi clienti, compreso un pubblico femminile incuriosito dalla presenza della prima storica protagonista donna nella celebre serie videoludica."
+  "z9028a2dc": "Nel mese di novembre il settore delle vendite al dettaglio nel Regno Unito ha registrato un incremento dello 0,3% rispetto al mese precedente. A trainare i consumi sono stati gli sconti del Black Friday e la forte richiesta per il videogioco Grand Theft Auto VI, che ha attirato una numerosa platea di nuovi clienti, compreso un pubblico femminile incuriosito dalla presenza della prima storica protagonista donna nella celebre serie videoludica.",
+  "z23e32fe9": "La vicenda si inserisce nell'indagine sul tragico crollo della tettoia alla stazione ferroviaria di Novi Sad, avvenuto il primo novembre 2024, che ha causato quindici vittime e scatenato imponenti proteste di piazza in tutta la Serbia. I manifestanti e le opposizioni hanno denunciato corruzione e gravi negligenze negli appalti pubblici, chiedendo conto agli amministratori locali e nazionali. La procura ha intensificato gli accertamenti, procedendo a interrogatori e misure cautelari verso figure apicali.",
+  "z12bb4d3f": "La proposta di conferire la laurea honoris causa in Scienze della comunicazione a Bebe Vio era stata avanzata dal Dipartimento di Storia, Società e Studi sull'Uomo dell'ateneo leccese per premiare il suo impegno sportivo e sociale. Nelle settimane successive, il dossier è approdato al Senato accademico, dove i rappresentanti degli studenti hanno sollevato forti perplessità metodologiche e ideologiche sul valore del messaggio comunicativo dell'atleta, portando infine alla bocciatura del riconoscimento e innescando una vasta bufera mediatica.",
+  "z22c6cb7e": "Nelle ultime settimane il dibattito sulla messa al bando di Alternative für Deutschland si era intensificato in Germania, alimentato dalle relazioni dei servizi di intelligence interni sull'estremismo di destra e dalla pressione di Verdi, socialdemocratici e governi regionali. Diverse componenti istituzionali chiedevano di avviare l'iter dinanzi alla Corte costituzionale o creare commissioni istruttorie per valutare le prove. Il leader della Cdu Merz ha frenato, paventando che il procedimento possa vittimizzare il partito e rafforzarlo elettoralmente."
  },
  "cronologie": {
   "z2f59dedb": [
@@ -2788,6 +4026,48 @@ window.EDIZIONI["2026-12-22-sera"] = {
     "Oggi",
     "Pubblicazione dei dati che attestano l'aumento dello 0,3% delle vendite al dettaglio britanniche"
    ]
+  ],
+  "z23e32fe9": [
+   [
+    "1° novembre 2024",
+    "Crollo della pensilina alla stazione di Novi Sad con 15 vittime"
+   ],
+   [
+    "Novembre 2024",
+    "Manifestazioni di massa a Belgrado e Novi Sad contro la corruzione"
+   ],
+   [
+    "Inizio 2025",
+    "La magistratura allarga l'inchiesta penale e dispone arresti cautelari"
+   ]
+  ],
+  "z12bb4d3f": [
+   [
+    "Autunno 2024",
+    "Il dipartimento universitario approva la proposta del titolo per Bebe Vio"
+   ],
+   [
+    "Gennaio 2025",
+    "Esame della delibera in Senato accademico e opposizione studentesca"
+   ],
+   [
+    "Febbraio 2025",
+    "Bocciatura formale del conferimento e polemiche delle istituzioni nazionali"
+   ]
+  ],
+  "z22c6cb7e": [
+   [
+    "Novembre 2024",
+    "Deputati del Bundestag presentano una mozione per bandire AfD"
+   ],
+   [
+    "Gennaio 2025",
+    "I governi regionali propongono una commissione istruttoria preliminare"
+   ],
+   [
+    "Febbraio 2025",
+    "Friedrich Merz respinge formalmente l'iniziativa aprendo lo scontro"
+   ]
   ]
  },
  "confronti": {
@@ -2856,6 +4136,98 @@ window.EDIZIONI["2026-12-22-sera"] = {
     }
    ],
    "divergono": "La Nación e Il Messaggero offrono una ricostruzione giudiziaria dettagliata dell'intera catena di responsabilità e delle pene dei sei imputati, mentre El Comercio privilegia una prospettiva emotiva incentrata sulla reazione di Diego Jr e sui sospetti verso l'avvocato Morla. La Nación approfondisce le motivazioni tecniche della colpevolezza e le strategie dei difensori, spiegando le ragioni giuridiche del mancato arresto immediato, elemento solo accennato da Rai News e omesso da Il Messaggero. Quest'ultimo, a differenza delle altre testate, mette in risalto il raffronto sistematico tra le condanne inflitte e le pene originariamente richieste dall'accusa."
+  },
+  "z23e32fe9": {
+   "voci": [
+    {
+     "n": "Vijesti",
+     "c": "Podgorica",
+     "p": "XX",
+     "t": "L'articolo riporta in modo neutro la custodia cautelare di 30 giorni per Vučević. Cita l'avvocato Todorović, che definisce la decisione «infondata» poiché il suo assistito non avrebbe influenzato i testimoni in 4.000 giorni. Si concentra sulla «presunzione di innocenza».",
+     "b": "a"
+    },
+    {
+     "n": "N1 Bosnia",
+     "c": "Sarajevo",
+     "p": "XX",
+     "t": "Testata informativa che dettaglia le accuse: «tratta di influenza», abuso d'ufficio e riciclaggio. Riporta che Vučević è sospettato di aver favorito un'espropriazione di terreni a prezzi gonfiati per una «strada mai costruita» quando era sindaco di Novi Sad.",
+     "b": "a"
+    },
+    {
+     "n": "MIA (inglese)",
+     "c": "Skopje",
+     "p": "XX",
+     "t": "La voce della Macedonia del Nord riporta solo il titolo sul fermo di Vučević a Novi Sad. A causa del paywall il testo non è leggibile, dunque il giudizio è parziale.",
+     "b": "a"
+    },
+    {
+     "n": "Al Jazeera",
+     "c": "Doha",
+     "p": "QA",
+     "t": "La voce del Qatar inserisce l'arresto in un contesto di «persecuzione politica» denunciata da Vucic dopo la sconfitta elettorale del SNS. Cita analisti secondo cui le istituzioni ora agiscono perché i quadri del partito non sono più «sopra la legge».",
+     "b": "a"
+    }
+   ],
+   "divergono": "Le testate balcaniche (Vijesti e N1 Bosnia) mantengono un focus tecnico-giuridico sulla detenzione e sui dettagli dell'indagine per corruzione a Novi Sad. Al Jazeera amplia invece la portata dell'evento, descrivendolo come parte di una vasta purga post-elettorale che coinvolge numerosi funzionari dell'era Vucic e collegando l'azione della magistratura al cambio di potere politico nel Paese."
+  },
+  "z59a814cb": {
+   "voci": [
+    {
+     "n": "BBC News",
+     "c": "Londra",
+     "p": "UK",
+     "t": "Riporta l'accordo di vendita per 25 milioni di dollari, definendolo un possibile caso di «auto-negoziazione corrotta». Cita la delusione della Croce Rossa e la difesa di Trump, che vuole espandere la Casa Bianca senza alterarne la «struttura fisica».",
+     "b": "a"
+    },
+    {
+     "n": "NPR",
+     "c": "Washington",
+     "p": "US",
+     "t": "Articolo dettagliato che evidenzia come il prezzo di vendita sia un quarto del valore di mercato di «111 milioni». Riporta le critiche di Public Citizen su un «progetto di vanità» e cita la legge del 1913 che vincola l'uso dell'edificio.",
+     "b": "a"
+    },
+    {
+     "n": "South China Morning Post",
+     "c": "Hong Kong",
+     "p": "XX",
+     "t": "Testata informativa che sottolinea il prezzo di favore e il mancato coinvolgimento della Croce Rossa nelle trattative. Mette al centro l'illegalità dell'operazione secondo i parlamentari Democratici, definendo il sito un «monumento alle infermiere» della Guerra Civile.",
+     "b": "a"
+    },
+    {
+     "n": "Gulf News",
+     "c": "Dubai",
+     "p": "XX",
+     "t": "Si concentra sul desiderio di Trump di lasciare un «segno a Washington». Menziona il futuro progetto della biblioteca a Miami con un «Air Force One» donato dal Qatar e descrive la vendita come un modo per eliminare un «onere per i contribuenti».",
+     "b": "a"
+    }
+   ],
+   "divergono": "NPR e South China Morning Post pongono enfasi sul valore di mercato stimato in 111 milioni di dollari per evidenziare la svendita, mentre BBC riporta la versione di un funzionario secondo cui il prezzo è del 45% superiore a una diversa perizia di 17,2 milioni. Gulf News è l'unica a citare esplicitamente il ruolo del Qatar nella donazione di un jet per la futura biblioteca di Miami."
+  },
+  "z22c6cb7e": {
+   "voci": [
+    {
+     "n": "ANSA",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Mette al centro il categorico rifiuto di Merz alla commissione sul bando di AfD, definito un «Machtwort». L'articolo riporta le critiche di opposizione, alleati della Spd e della stampa, evidenziando il rischio di uno scontro istituzionale dopo la decisione del Senato federale e citando la replica di Manuela Schwesig.",
+     "b": "a"
+    },
+    {
+     "n": "Rai News",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Con testo non leggibile, il giudizio è parziale su titolo e occhiello. La testata riferisce in modo neutro e puramente informativo la presa di posizione di Merz, indicando che la commissione avrebbe dovuto esaminare la procedura di divieto per il partito di ultradestra.",
+     "b": "t"
+    },
+    {
+     "n": "la Repubblica – Esteri",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Avendo solo titolo e occhiello, il giudizio è parziale. La testata sintetizza la decisione del cancelliere tedesco di respingere il piano del Senato, volto a istituire un gruppo di lavoro incaricato di valutare la messa al bando di AfD. Il tono è strettamente cronachistico.",
+     "b": "t"
+    }
+   ],
+   "divergono": "Non emergono contraddizioni sui fatti di base, ma una netta differenza nel livello di approfondimento dovuta alla disponibilità del testo completo per una sola testata. Rai News e la Repubblica – Esteri si limitano a registrare la decisione del cancelliere di fermare la commissione del Senato sul bando di AfD. Al contrario, ANSA sviluppa un resoconto dettagliato delle conseguenze politiche, dando ampio risalto agli attacchi della stampa tedesca contro Merz, ai dissensi interni alla Cdu e alle preoccupazioni espresse dalla candidata Spd Manuela Schwesig."
   }
  },
  "luoghi": {
@@ -3545,6 +4917,300 @@ window.EDIZIONI["2026-12-22-sera"] = {
     "Argentina"
    ],
    "pt": []
+  },
+  "zef05a584": {
+   "n": "Puno",
+   "p": [
+    "Peru"
+   ],
+   "pt": []
+  },
+  "z23e32fe9": {
+   "n": "Novi Sad",
+   "p": [
+    "Serbia"
+   ],
+   "pt": []
+  },
+  "z3e575b8d": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z2f13a5cc": {
+   "n": "Bruxelles",
+   "p": [
+    "Belgium"
+   ],
+   "pt": []
+  },
+  "zcb6078b6": {
+   "n": "Atlanta",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z48204a2c": {
+   "n": "Beirut",
+   "p": [
+    "Lebanon"
+   ],
+   "pt": []
+  },
+  "z06671c94": {
+   "n": "Tobruk",
+   "p": [
+    "Libya"
+   ],
+   "pt": []
+  },
+  "z1a9704e0": {
+   "n": "Dakar",
+   "p": [
+    "Senegal"
+   ],
+   "pt": []
+  },
+  "z12bb4d3f": {
+   "n": "Lecce",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z5d758b46": {
+   "n": "Mieza",
+   "p": [
+    "Greece"
+   ],
+   "pt": []
+  },
+  "zcd3a201c": {
+   "n": "Freetown",
+   "p": [
+    "Sierra Leone"
+   ],
+   "pt": []
+  },
+  "z44e1b2f0": {
+   "n": "Mapiri",
+   "p": [
+    "Bolivia"
+   ],
+   "pt": []
+  },
+  "zdd4eaa36": {
+   "n": "Conakry",
+   "p": [
+    "Guinea"
+   ],
+   "pt": []
+  },
+  "zbe49be29": {
+   "n": "Vilnius",
+   "p": [
+    "Lithuania"
+   ],
+   "pt": []
+  },
+  "zc69210dd": {
+   "n": "Vilnius",
+   "p": [
+    "Lithuania"
+   ],
+   "pt": []
+  },
+  "z3ce36356": {
+   "n": "Vilnius",
+   "p": [
+    "Lithuania"
+   ],
+   "pt": []
+  },
+  "z7ff05380": {
+   "n": "Kyiv",
+   "p": [
+    "Ukraine"
+   ],
+   "pt": []
+  },
+  "z3599ed17": {
+   "n": "Anchorage",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z3bd5135e": {
+   "n": "Berlino",
+   "p": [
+    "Germany"
+   ],
+   "pt": []
+  },
+  "z5d6a8246": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z8f394fe5": {
+   "n": "Giacarta",
+   "p": [
+    "Indonesia"
+   ],
+   "pt": []
+  },
+  "za065a008": {
+   "n": "Atene",
+   "p": [
+    "Greece"
+   ],
+   "pt": []
+  },
+  "z7f44a541": {
+   "n": "Creta",
+   "p": [
+    "Greece"
+   ],
+   "pt": []
+  },
+  "z4548a374": {
+   "n": "Londra",
+   "p": [
+    "United Kingdom"
+   ],
+   "pt": []
+  },
+  "za04d9c3c": {
+   "n": "Skopje",
+   "p": [
+    "Macedonia"
+   ],
+   "pt": []
+  },
+  "z77074ac1": {
+   "n": "Erevan",
+   "p": [
+    "Armenia"
+   ],
+   "pt": []
+  },
+  "za4651133": {
+   "n": "Suva",
+   "p": [
+    "Fiji"
+   ],
+   "pt": []
+  },
+  "z4f38ed21": {
+   "n": "Suva",
+   "p": [
+    "Fiji"
+   ],
+   "pt": []
+  },
+  "z84a1a0d4": {
+   "n": "Suva",
+   "p": [
+    "Fiji"
+   ],
+   "pt": []
+  },
+  "z50a6dc10": {
+   "n": "Suva",
+   "p": [
+    "Fiji"
+   ],
+   "pt": []
+  },
+  "z39d3b7d0": {
+   "n": "Suva",
+   "p": [
+    "Fiji"
+   ],
+   "pt": []
+  },
+  "z61cf6729": {
+   "n": "Tomsk",
+   "p": [
+    "Russia"
+   ],
+   "pt": []
+  },
+  "z1ef9273e": {
+   "n": "Kyiv",
+   "p": [
+    "Ukraine"
+   ],
+   "pt": []
+  },
+  "zad434f93": {
+   "n": "Kyiv",
+   "p": [
+    "Ukraine"
+   ],
+   "pt": []
+  },
+  "z55bfeb88": {
+   "n": "Abuja",
+   "p": [
+    "Nigeria"
+   ],
+   "pt": []
+  },
+  "z62b3f9a0": {
+   "n": "Abuja",
+   "p": [
+    "Nigeria"
+   ],
+   "pt": []
+  },
+  "z9aca58af": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z35dd1f7e": {
+   "n": "Tbilisi",
+   "p": [
+    "Georgia"
+   ],
+   "pt": []
+  },
+  "zb5ab3aa6": {
+   "n": "Pristina",
+   "p": [
+    "Kosovo"
+   ],
+   "pt": []
+  },
+  "za47ec3d5": {
+   "n": "Budapest",
+   "p": [
+    "Hungary"
+   ],
+   "pt": []
+  },
+  "z8549f586": {
+   "n": "Budapest",
+   "p": [
+    "Hungary"
+   ],
+   "pt": []
+  },
+  "zb499c3ad": {
+   "n": "Budapest",
+   "p": [
+    "Hungary"
+   ],
+   "pt": []
   }
  },
  "rilievo": {
@@ -3554,7 +5220,7 @@ window.EDIZIONI["2026-12-22-sera"] = {
   "z3a94dc9f": 1,
   "zee782a8a": 1,
   "z5240adf1": 1,
-  "z22c6cb7e": 1,
+  "z22c6cb7e": 2,
   "z4a31c073": 2,
   "z4bc67323": 1,
   "z67bec815": 1,
@@ -3645,7 +5311,49 @@ window.EDIZIONI["2026-12-22-sera"] = {
   "z3a90becc": 1,
   "zbd211ce0": 1,
   "zf77c42b4": 1,
-  "z9d6dddba": 2
+  "z9d6dddba": 2,
+  "zef05a584": 1,
+  "z23e32fe9": 2,
+  "z3e575b8d": 1,
+  "z2f13a5cc": 1,
+  "zcb6078b6": 1,
+  "z48204a2c": 1,
+  "z06671c94": 1,
+  "z1a9704e0": 1,
+  "z12bb4d3f": 2,
+  "z5d758b46": 1,
+  "zcd3a201c": 1,
+  "z44e1b2f0": 1,
+  "zdd4eaa36": 1,
+  "zbe49be29": 1,
+  "zc69210dd": 1,
+  "z3ce36356": 1,
+  "z7ff05380": 1,
+  "z3599ed17": 1,
+  "z3bd5135e": 1,
+  "z5d6a8246": 1,
+  "z8f394fe5": 1,
+  "za065a008": 1,
+  "z7f44a541": 1,
+  "z4548a374": 1,
+  "za04d9c3c": 1,
+  "z77074ac1": 1,
+  "za4651133": 1,
+  "z4f38ed21": 1,
+  "z84a1a0d4": 1,
+  "z50a6dc10": 1,
+  "z39d3b7d0": 1,
+  "z61cf6729": 1,
+  "z1ef9273e": 1,
+  "zad434f93": 1,
+  "z55bfeb88": 1,
+  "z62b3f9a0": 1,
+  "z9aca58af": 1,
+  "z35dd1f7e": 1,
+  "zb5ab3aa6": 1,
+  "za47ec3d5": 1,
+  "z8549f586": 1,
+  "zb499c3ad": 1
  },
  "video": {},
  "pillole": []
