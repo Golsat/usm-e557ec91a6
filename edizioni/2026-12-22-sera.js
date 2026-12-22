@@ -3,6 +3,233 @@ window.EDIZIONI["2026-12-22-sera"] = {
  "tipo": "sera",
  "news": [
   {
+   "id": "z6cd18563",
+   "sez": "economia",
+   "titolo": "Iran e Uzbekistan: flessione della produzione di gas e misure di risparmio energetico",
+   "orig": "Iran's gas production drops 0.4% to 794 million cubic meters on Dec. 21",
+   "lead": "Il 21 dicembre la produzione di gas in Iran è calata dello 0,4%, attestandosi a 794 milioni di metri cubi. Parallelamente, l’Uzbekistan prevede di risparmiare 13 milioni di metri cubi di gas naturale e 100 milioni di kWh di elettricità grazie alla chiusura invernale di scuole e università per le vacanze.",
+   "more": [
+    "Il settore energetico in Asia Centrale affronta sfide stagionali critiche; l'Iran resta uno dei maggiori produttori mondiali, mentre l'Uzbekistan attua spesso misure di razionamento e chiusure programmate per garantire la stabilità della rete elettrica nazionale durante i picchi di consumo invernali."
+   ],
+   "fonti": [
+    {
+     "n": "Trend",
+     "p": "XX",
+     "c": "Baku",
+     "u": "https://www.trend.az/iran/4260417.html",
+     "angolo": "",
+     "atlas": "Azerbaijan",
+     "t": "2026-12-22T19:09+04:00"
+    },
+    {
+     "n": "Kun.uz (inglese)",
+     "p": "XX",
+     "c": "Tashkent",
+     "u": "https://kun.uz/en/news/2026/12/22/winter-holidays-expected-to-save-uzbekistan-13-million-cubic-meters-of-natural-gas-65979",
+     "angolo": "",
+     "atlas": "Uzbekistan",
+     "t": "2026-12-22T17:55+05:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "17:38",
+   "uscita": "17"
+  },
+  {
+   "id": "z41c46d46",
+   "sez": "mondo",
+   "titolo": "Bolivia e Perù inaugurano il nuovo valico di frontiera Extrema-San Lorenzo",
+   "orig": "Cancilleres de Perú y Bolivia habilitarán el paso fronterizo Extrema-San Lorenzo",
+   "lead": "Il 22 dicembre, i ministri degli Esteri di Bolivia e Perù inaugurano il valico di frontiera Extrema-San Lorenzo nel dipartimento di Pando. L'infrastruttura punta a potenziare il commercio bilaterale e i collegamenti con la regione peruviana di Madre de Dios, facilitando il transito internazionale di merci e persone.",
+   "more": [
+    "Il progetto mira a integrare aree remote dei due Paesi, favorendo lo sviluppo economico della regione amazzonica. L'assenza della delegazione presidenziale peruviana è dovuta alle emergenze causate da disastri naturali nel dipartimento di Huancavelica, che hanno richiesto il coordinamento immediato delle autorità in patria."
+   ],
+   "fonti": [
+    {
+     "n": "Brújula Digital",
+     "p": "XX",
+     "c": "La Paz",
+     "u": "https://brujuladigital.net/politica/cancilleres-de-peru-y-bolivia-habilitaran-el-paso-fronterizo-extremasan-lorenzo",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-22T09:40-04:00"
+    },
+    {
+     "n": "El Deber",
+     "p": "XX",
+     "c": "Santa Cruz",
+     "u": "https://eldeber.com.bo/pando/bolivia-peru-inauguran-paso-fronterizo-extrema-san-lorenzo-impulsar-comercio_1797952385",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-22T15:13+00:00"
+    },
+    {
+     "n": "Opinión (Bolivia)",
+     "p": "XX",
+     "c": "La Paz",
+     "u": "https://www.opinion.com.bo/pais/frontera-bolivia-peru-habilitaran-modulo-temporal-extrema-pando/202612220954221000839.html",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-22T09:54-04:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "17:38",
+   "uscita": "17"
+  },
+  {
+   "id": "z45baf7e1",
+   "sez": "mondo",
+   "titolo": "Elezioni in Guinea: pubblicati i risultati provvisori per il Senato",
+   "orig": "Elections sénatoriales : les candidats disposent de 3 jours pour contester, la Cour suprême de 8 jours pour statuer",
+   "lead": "In Guinea, la Direzione generale delle elezioni ha pubblicato il 21 dicembre i risultati provvisori delle senatoriali, che vedono in testa il partito Generazione per la modernità e lo sviluppo. I candidati hanno ora tre giorni per presentare ricorsi alla Corte Suprema, che dovrà decidere entro otto giorni.",
+   "more": [
+    "Queste consultazioni rappresentano un passaggio cruciale per il consolidamento delle istituzioni repubblicane nel Paese africano. La Corte Suprema assume un ruolo centrale nel processo, garantendo la legalità della fase finale dopo il voto del 20 dicembre che ha portato all'elezione di cinquantaquattro nuovi senatori."
+   ],
+   "fonti": [
+    {
+     "n": "Mosaïque Guinée",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://mosaiqueguinee.com/2026/12/elections-senatoriales-les-candidats-disposent-de-3-jours-pour-contester-la-cour-supreme-de-8-jours-pour-statuer/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-22T12:26+00:00"
+    },
+    {
+     "n": "Mosaïque Guinée",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://mosaiqueguinee.com/2026/12/senatoriales-en-guinee-la-gmd-en-tete-selon-les-resultats-provisoires-publies-par-la-dge/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-22T12:01+00:00"
+    },
+    {
+     "n": "Guinée News",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://guineenews.org/2026/12/22/senatoriales-du-20-decembre-la-dge-apporte-des-precisions-sur-les-resultats-provisoires-globaux/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-22T15:05+00:00"
+    },
+    {
+     "n": "Guinée News",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://guineenews.org/2026/12/21/senatoriales-en-guinee-le-dg-de-la-dge-rappelle-aux-futurs-elus-leur-responsabilite-historique/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-21T21:43+00:00"
+    },
+    {
+     "n": "Africaguinee",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://www.africaguinee.com/senatoriales-en-guinee-la-cour-supreme-appelee-a-trancher-les-eventuels-recours/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-22T09:30+00:00"
+    },
+    {
+     "n": "Africaguinee",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://www.africaguinee.com/guinee-voici-la-liste-des-54-senateurs-elus-resultats-provisoires-globaux/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-21T21:46+00:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "17:38",
+   "uscita": "17"
+  },
+  {
+   "id": "z1893ab88",
+   "sez": "mondo",
+   "titolo": "Corea del Sud: studenti universitari contro l'impeachment del capo della Corte Suprema",
+   "orig": "(5th LD) More university student councils oppose chief justice impeachment",
+   "lead": "A Seul, un numero crescente di collettivi studenteschi universitari ha adottato risoluzioni formali per opporsi all'impeachment del capo della Corte Suprema, Jo Hee-de, votato dall'Assemblea Nazionale. Gli studenti denunciano un malcontento pubblico senza precedenti verso l'iniziativa legislativa, definendo il provvedimento come un atto istituzionale estremamente controverso.",
+   "more": [
+    "L'opposizione studentesca segnala una profonda spaccatura nella società sudcoreana riguardo all'indipendenza del potere giudiziario. La mossa del Parlamento ha scatenato un dibattito acceso sulla legittimità dei processi di impeachment e sull'equilibrio dei poteri in una democrazia asiatica in costante e complessa evoluzione politica."
+   ],
+   "fonti": [
+    {
+     "n": "Yonhap",
+     "p": "XX",
+     "c": "Seul",
+     "u": "https://en.yna.co.kr/view/AEN20261222001955315",
+     "angolo": "",
+     "atlas": "South Korea",
+     "t": "2026-12-22T21:53+09:00"
+    },
+    {
+     "n": "Yonhap",
+     "p": "XX",
+     "c": "Seul",
+     "u": "https://en.yna.co.kr/view/AEN20261222001954315",
+     "angolo": "",
+     "atlas": "South Korea",
+     "t": "2026-12-22T19:49+09:00"
+    },
+    {
+     "n": "Yonhap",
+     "p": "XX",
+     "c": "Seul",
+     "u": "https://en.yna.co.kr/view/AEN20261222001953315",
+     "angolo": "",
+     "atlas": "South Korea",
+     "t": "2026-12-22T18:11+09:00"
+    },
+    {
+     "n": "The Korea Herald",
+     "p": "XX",
+     "c": "Seul",
+     "u": "https://www.koreaherald.com/article/10977708",
+     "angolo": "",
+     "atlas": "South Korea"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "17:38",
+   "uscita": "17"
+  },
+  {
+   "id": "z7c39e611",
+   "sez": "mondo",
+   "titolo": "Cremlino: punto di non ritorno se l'Armenia sceglierà l'Unione Europea nel 2027",
+   "orig": "Armenia Faces ‘Point of No Return’ After 2027 EU Vote, Kremlin Says",
+   "lead": "Il Cremlino ha avvertito l'Armenia che la scelta di aderire all'Unione Europea rappresenterebbe un \"punto di non ritorno\" dannoso per l'Unione economica eurasiatica. Il primo ministro Pashinyan ha annunciato un referendum per il 2027 in cui i cittadini decideranno tra l'integrazione europea e la permanenza nel blocco russo.",
+   "more": [
+    "L'Armenia sta riconsiderando le sue alleanze storiche dopo le tensioni con la Russia seguite alla crisi del Nagorno-Karabakh. Il referendum del 2027 segnerebbe un cambio geopolitico radicale nel Caucaso meridionale, spostando l'asse d'influenza da Mosca verso le istituzioni occidentali di Bruxelles."
+   ],
+   "fonti": [
+    {
+     "n": "Moscow Times",
+     "p": "XX",
+     "c": "Amsterdam (in esilio)",
+     "u": "https://www.themoscowtimes.com/2026/12/22/armenia-faces-point-of-no-return-after-2027-eu-vote-kremlin-says-a812598",
+     "angolo": "",
+     "atlas": "Russia",
+     "t": "2026-12-22T15:52+00:00"
+    },
+    {
+     "n": "TASS",
+     "p": "XX",
+     "c": "Mosca",
+     "u": "https://tass.com/politics/2239479",
+     "angolo": "",
+     "atlas": "Russia",
+     "t": "2026-12-22T18:06+03:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "17:38",
+   "uscita": "17"
+  },
+  {
    "id": "z313e7b5f",
    "sez": "italia",
    "titolo": "Tensioni nel centrosinistra: Più Europa valuta l'uscita dalla coalizione",
@@ -307,7 +534,7 @@ window.EDIZIONI["2026-12-22-sera"] = {
   },
   {
    "id": "z7b9dd1ae",
-   "sez": "mondo",
+   "sez": "prima",
    "titolo": "Catherine Pollard proposta come segretaria generale interina dell'ONU",
    "orig": "La guyanesa Catherine Pollard será secretaria general interina de la ONU",
    "lead": "Di fronte al persistente stallo diplomatico tra le grandi potenze per l'elezione del successore di António Guterres, il Consiglio di Sicurezza ha proposto la diplomatica guyanese Catherine Pollard alla guida interina delle Nazioni Unite. Pollard, la cui nomina attende la ratifica formale dell'Assemblea Generale, dovrebbe guidare il Palazzo di Vetro dal primo gennaio al 28 febbraio, diventando la prima donna a ricoprire la carica, sia pure a tempo determinato. L'intesa temporanea si è resa necessaria dopo che veti incrociati di Regno Unito, Stati Uniti e Russia hanno bloccato le candidature concorrenti.",
@@ -412,7 +639,7 @@ window.EDIZIONI["2026-12-22-sera"] = {
   },
   {
    "id": "z2761549d",
-   "sez": "economia",
+   "sez": "prima",
    "titolo": "Filippine, JG Summit acquisisce il 49% di DHL Supply Chain locale",
    "orig": "Gokongwei-led JG Summit to acquire 49% stake in DHL Supply Chain Philippines",
    "lead": "Il gruppo filippino JG Summit ha raggiunto un accordo per acquisire una quota di partecipazione del quarantanove per cento nella filiale locale di DHL Supply Chain. In base alle intese contrattuali pattuite, DHL manterrà la proprietà della maggioranza con il cinquantuno per cento delle quote azionarie, conservando così la piena direzione operativa delle attività logistiche sull'intero territorio dell'arcipelago. L'operazione permetterà alla holding asiatica di consolidare la propria presenza nelle catene di fornitura merci e nei servizi commerciali strategici della regione. Lo riferisce Rappler.",
@@ -4037,7 +4264,12 @@ window.EDIZIONI["2026-12-22-sera"] = {
   "zf63afa2d": "L'emittente centrafricana mette in luce il bilancio presidenziale in chiaroscuro tra traguardi dichiarati e persistente insicurezza.",
   "zd1982260": "Il quotidiano messicano evidenzia i dati diffusi dalla marina sulla crescita a doppia cifra del turismo marittimo.",
   "z23f87613": "Il quotidiano argentino pone l'accento sulla rinnovata sfida nordcoreana verso la sicurezza internazionale.",
-  "z800aaf67": "Il giornale colombiano evidenzia i timori di un'escalation militare statunitense a ridosso dell'Avana."
+  "z800aaf67": "Il giornale colombiano evidenzia i timori di un'escalation militare statunitense a ridosso dell'Avana.",
+  "z6cd18563": "Cronaca economica regionale focalizzata sull'efficienza energetica e sui dati di produzione industriale.",
+  "z41c46d46": "Analisi delle relazioni diplomatiche e dei progetti infrastrutturali per l'integrazione economica sudamericana.",
+  "z45baf7e1": "Monitoraggio del processo elettorale e della transizione istituzionale nel Paese dell'Africa occidentale.",
+  "z1893ab88": "Resoconto del dissenso sociale e della mobilitazione accademica contro le decisioni del Parlamento coreano.",
+  "z7c39e611": "Analisi delle tensioni geopolitiche tra Mosca e i Paesi dell'ex orbita sovietica in fase di transizione diplomatica."
  },
  "contesti": {
   "z29f868c2": "Negli ultimi mesi, Meta ha accelerato l'integrazione dei propri strumenti di intelligenza artificiale all'interno dell'ecosistema di WhatsApp, sollevando forti preoccupazioni tra gli sviluppatori concorrenti. Diverse organizzazioni e fornitori terzi di servizi IA hanno denunciato limitazioni tecniche e commerciali imposte dalla piattaforma per ostacolare l'accesso ai bot rivali nel mercato indiano. Di fronte a queste segnalazioni formali, l'autorità garante della concorrenza di Nuova Delhi ha predisposto verifiche preliminari sulle condotte del gruppo statunitense.",
@@ -4051,7 +4283,8 @@ window.EDIZIONI["2026-12-22-sera"] = {
   "z44fb662c": "Nei mesi scorsi i centri meteorologici mondiali avevano rilevato un costante e anomalo aumento delle temperature delle acque oceaniche nel Pacifico equatoriale. La rapida intensificazione dell'evento ha spinto diverse agenzie multilaterali a lanciare allarmi sui pericoli per le produzioni agricole, la frequenza di eventi estremi e la sicurezza alimentare globale.",
   "zdb87b0b8": "Negli ultimi anni il sito archeologico di Mieza è stato oggetto di scavi approfonditi per comprendere l'organizzazione del ginnasio reale macedone. Il lavoro degli archeologi ellenici mirava a mappare gli edifici pubblici dedicati alla formazione dell'aristocrazia del quarto secolo avanti Cristo prima della comparsa di questo ritrovamento monumentale.",
   "zc0e47889": "Negli ultimi mesi la Banca Centrale Europea ha intensificato i controlli sulla sicurezza cibernetica, allarmata dall'escalation di attacchi informatici contro le infrastrutture finanziarie europee, acuita dal contesto geopolitico globale. Dopo aver condotto nel 2024 un approfondito stress test di resilienza cibernetica su oltre cento istituti di credito, l'Eurotower ha registrato un forte aumento dei tentativi di intrusione e ransomware, sollecitando governi e istituzioni a rafforzare i piani di emergenza operativi.",
-  "z0c7f09f1": "Dall'insediamento del ministro Alessandro Giuli al Collegio Romano, avvenuto a settembre 2024 dopo le dimissioni di Gennaro Sangiuliano, i vertici amministrativi del ministero della Cultura vivono una fase di forte instabilità. Nelle scorse settimane, attriti interni sull'organizzazione degli uffici di diretta collaborazione hanno provocato l'uscita anticipata della capo di gabinetto Valentina Gemignani, innescando una catena di tensioni che ha rapidamente coinvolto la dirigenza e paralizzato l'attività del dicastero."
+  "z0c7f09f1": "Dall'insediamento del ministro Alessandro Giuli al Collegio Romano, avvenuto a settembre 2024 dopo le dimissioni di Gennaro Sangiuliano, i vertici amministrativi del ministero della Cultura vivono una fase di forte instabilità. Nelle scorse settimane, attriti interni sull'organizzazione degli uffici di diretta collaborazione hanno provocato l'uscita anticipata della capo di gabinetto Valentina Gemignani, innescando una catena di tensioni che ha rapidamente coinvolto la dirigenza e paralizzato l'attività del dicastero.",
+  "z2761549d": "Negli ultimi mesi, il mercato logistico filippino ha registrato una crescita accelerata, spinta dall'espansione dell'e-commerce e dai massicci investimenti infrastrutturali del governo. JG Summit Holdings ha attuato una strategia di diversificazione aggressiva, mirando a settori ad alta intensità di servizi. L'accordo con DHL Supply Chain rappresenta il culmine di trattative riservate volte a integrare le competenze globali del colosso tedesco con la profonda conoscenza del mercato locale della holding di Manila."
  },
  "cronologie": {
   "z29f868c2": [
@@ -4220,6 +4453,20 @@ window.EDIZIONI["2026-12-22-sera"] = {
    [
     "Nelle ultime ore",
     "La direttrice Caterina Bova e sette collaboratori rassegnano le dimissioni in blocco"
+   ]
+  ],
+  "z2761549d": [
+   [
+    "Ultimi mesi",
+    "JG Summit annuncia l'intenzione di espandere le attività nei servizi logistici strategici"
+   ],
+   [
+    "Inizio 2024",
+    "DHL rafforza gli investimenti nel Sud-est asiatico per supportare la domanda interna"
+   ],
+   [
+    "Settimane scorse",
+    "Avvio delle trattative finali per la creazione della joint venture nell'arcipelago"
    ]
   ]
  },
@@ -4421,6 +4668,126 @@ window.EDIZIONI["2026-12-22-sera"] = {
     }
    ],
    "divergono": "Le testate presentano sfumature e dettagli differenti. Deutsche Welle e The Guardian evidenziano la citazione della ministra Mendoni che definisce Mieza la «prima università» del mondo, elemento assente in BBC News e The Globe and Mail. The Guardian amplia il racconto riportando la guida degli scavi da parte di Angeliki Kottaridi, la distruzione romana del 148 a.C. e il confronto dimensionale con Aigai, citato anche da Deutsche Welle (che aggiunge la fonte Kathimerini). The Globe and Mail si distingue nell'evidenziare dettagli iconografici specifici come le ninfe a seno nudo."
+  },
+  "z7b9dd1ae": {
+   "voci": [
+    {
+     "n": "14ymedio",
+     "c": "Madrid (in esilio)",
+     "p": "XX",
+     "t": "La testata riporta la notizia tra i titoli principali, citando la nazionalità \"guyanese\" di Pollard e l'incarico temporaneo. L’articolo è una rassegna sintetica di titoli e il tono è puramente informativo.",
+     "b": "a"
+    },
+    {
+     "n": "Público",
+     "c": "Lisbona",
+     "p": "XX",
+     "t": "Indica Pollard come la \"prima donna\" a guidare l’organizzazione, seppure in via interinale fino a febbraio 2027. Poiché il testo è assente, il giudizio è parziale.",
+     "b": "t"
+    },
+    {
+     "n": "Público",
+     "c": "Lisbona",
+     "p": "XX",
+     "t": "Attribuisce la nomina al \"blocco\" britannico sulla candidata degli Emirati e a quello di USA e Russia sulla costaricana Grynspan. Il giudizio è parziale per via del paywall.",
+     "b": "t"
+    },
+    {
+     "n": "ABC Color",
+     "c": "Asunción",
+     "p": "XX",
+     "t": "Analizza le consultazioni per garantire la \"continuità\" dell’ente ed evitare che l'interim diventi un \"precedente\". Riporta le posizioni dei gruppi regionali in un resoconto neutro e procedurale.",
+     "b": "a"
+    },
+    {
+     "n": "Expresso das Ilhas",
+     "c": "Praia",
+     "p": "XX",
+     "t": "Dettaglia la proposta avvenuta per \"acclamazione\" e Pollard come esperta di \"risorse umane\" e finanza. Fornisce i dati sulle votazioni fallite degli altri candidati e cita il sostegno della Cina.",
+     "b": "a"
+    }
+   ],
+   "divergono": "Público mette in risalto il primato di genere e i veti politici di Regno Unito, USA e Russia, dettagli assenti nelle altre testate. ABC Color si concentra sulle preoccupazioni procedurali dei gruppi regionali, mentre Expresso das Ilhas è l'unica a fornire le cifre esatte dei voti raccolti dai candidati esclusi durante le undici tornate di sondaggi."
+  },
+  "z2761549d": {
+   "voci": [
+    {
+     "n": "Rappler",
+     "c": "Manila",
+     "p": "XX",
+     "t": "Riporta l'acquisizione del 49% di DHL Supply Chain da parte di JG Summit per integrare soluzioni logistiche. Cita i vertici aziendali e focalizza l'espansione nelle regioni di \"Visayas e Mindanao\".",
+     "b": "a"
+    },
+    {
+     "n": "CGTN",
+     "c": "Pechino",
+     "p": "XX",
+     "t": "La voce della Cina enfatizza la \"fiducia strategica reciproca\" e la lotta alle \"tre forze\" del terrorismo. Descrive l'allineamento delle strategie nazionali attraverso la Belt and Road Initiative.",
+     "b": "a"
+    },
+    {
+     "n": "South China Morning Post",
+     "c": "Hong Kong",
+     "p": "XX",
+     "t": "Si concentra sulla cooperazione diplomatica per rafforzare la \"catena di approvvigionamento\" mineraria tra Cina e Asia centrale. Il giudizio è parziale, basandosi solo su titolo e occhiello.",
+     "b": "t"
+    },
+    {
+     "n": "The Astana Times",
+     "c": "Astana",
+     "p": "XX",
+     "t": "Illustra il progetto di un \"hub regionale\" per pagamenti QR transfrontalieri tra cinque paesi. Cita fonti della Banca Nazionale del Kazakistan e fissa i primi test al 2027.",
+     "b": "a"
+    },
+    {
+     "n": "CGTN – Cina",
+     "c": "Pechino",
+     "p": "XX",
+     "t": "La voce della Cina pone al centro la cooperazione tra Pechino e i paesi dell'Asia centrale. Il resoconto evidenzia la necessità di \"multilateralismo\" e sicurezza per i progetti infrastrutturali comuni.",
+     "b": "a"
+    }
+   ],
+   "divergono": "Le testate riportano fatti non correlati: Rappler documenta un accordo logistico privato nelle Filippine, mentre le altre analizzano un summit diplomatico regionale in Cina. All'interno di quest'ultimo filone, la voce della Cina (CGTN) privilegia i temi di sicurezza e fiducia politica, South China Morning Post si focalizza sui minerali e The Astana Times riporta esclusivamente l'integrazione dei sistemi di pagamento QR."
+  },
+  "z0c7f09f1": {
+   "voci": [
+    {
+     "n": "Rai News",
+     "c": "Roma",
+     "p": "IT",
+     "t": "La voce d’Italia riporta le dimissioni della direttrice e di sette funzionari. Il giudizio è parziale per l’assenza del testo; i titoli utilizzano i termini «Ministero Cultura» e «dimette» per descrivere l’uscita del personale in blocco.",
+     "b": "t"
+    },
+    {
+     "n": "ANSA",
+     "c": "Roma",
+     "p": "IT",
+     "t": "L’agenzia riporta le dimissioni di Caterina Bova e sette funzionari, citando la testata «La Repubblica». Il testo è informativo e bilanciato: contrappone le accuse di «caos» dell’opposizione alla replica del Ministero che parla di ordinario «avvicendamento» del personale fiduciario.",
+     "b": "a"
+    },
+    {
+     "n": "la Repubblica",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Il giudizio è parziale. Il titolo definisce la situazione un «terremoto» e l’occhiello pone l’accento su «otto dimissioni», lo scontro tra Giuli e i vertici, le grida udite nel dicastero e un’inchiesta giudiziaria relativa all’uso delle auto blu.",
+     "b": "t"
+    },
+    {
+     "n": "Il Sole 24 Ore",
+     "c": "Milano",
+     "p": "IT",
+     "t": "La testata fornisce un resoconto dettagliato citando undici uscite totali sotto il ministro Giuli. Riporta le critiche politiche di M5S e Avs, che parlano di «macerie» e «fuggi fuggi», ma include la smentita ufficiale del dicastero sulla situazione di crisi.",
+     "b": "a"
+    },
+    {
+     "n": "Il Messaggero",
+     "c": "Roma",
+     "p": "IT",
+     "t": "L'articolo descrive un «terremoto» al Collegio Romano, concentrandosi sulla figura di Caterina Bova. Riporta le dichiarazioni di esponenti politici che definiscono il ministero «ostaggio delle faide» e cita esplicitamente lo scontro precedente sulla gestione delle auto di servizio.",
+     "b": "a"
+    }
+   ],
+   "divergono": "Le testate presentano sfumature diverse sulla natura dell'evento. Mentre la voce d’Italia Rai News e ANSA mantengono un profilo basato sui numeri dei dimissionari, la Repubblica e Il Messaggero enfatizzano il clima di tensione citando «urla» e «faide». La Repubblica è l'unica a menzionare esplicitamente un'inchiesta della procura nell'occhiello. Il Sole 24 Ore e ANSA bilanciano il racconto riportando la tesi difensiva del Ministero sull'«avvicendamento» fiduciario, elemento invece assente o non riportato nei testi parziali delle altre testate."
   }
  },
  "luoghi": {
@@ -5215,6 +5582,41 @@ window.EDIZIONI["2026-12-22-sera"] = {
     "Cuba"
    ],
    "pt": []
+  },
+  "z6cd18563": {
+   "n": "Teheran",
+   "p": [
+    "Iran"
+   ],
+   "pt": []
+  },
+  "z41c46d46": {
+   "n": "Extrema",
+   "p": [
+    "Bolivia"
+   ],
+   "pt": []
+  },
+  "z45baf7e1": {
+   "n": "Conakry",
+   "p": [
+    "Guinea"
+   ],
+   "pt": []
+  },
+  "z1893ab88": {
+   "n": "Seul",
+   "p": [
+    "South Korea"
+   ],
+   "pt": []
+  },
+  "z7c39e611": {
+   "n": "Mosca",
+   "p": [
+    "Russia"
+   ],
+   "pt": []
   }
  },
  "rilievo": {
@@ -5258,8 +5660,8 @@ window.EDIZIONI["2026-12-22-sera"] = {
   "ze5d8c23c": 1,
   "z1aa31864": 1,
   "zf527a6e3": 1,
-  "z7b9dd1ae": 2,
-  "z2761549d": 1,
+  "z7b9dd1ae": 3,
+  "z2761549d": 2,
   "zaf6d2d42": 2,
   "zc7ff00db": 2,
   "zbad2b9c3": 1,
@@ -5329,7 +5731,12 @@ window.EDIZIONI["2026-12-22-sera"] = {
   "zf63afa2d": 1,
   "zd1982260": 1,
   "z23f87613": 1,
-  "z800aaf67": 1
+  "z800aaf67": 1,
+  "z6cd18563": 1,
+  "z41c46d46": 1,
+  "z45baf7e1": 1,
+  "z1893ab88": 1,
+  "z7c39e611": 1
  },
  "video": {},
  "pillole": []
