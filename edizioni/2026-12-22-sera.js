@@ -3,6 +3,702 @@ window.EDIZIONI["2026-12-22-sera"] = {
  "tipo": "sera",
  "news": [
   {
+   "id": "z22c6cb7e",
+   "sez": "italia",
+   "titolo": "No alla commissione per mettere al bando Afd, bufera su Merz",
+   "orig": "No alla commissione per mettere al bando Afd, bufera su Merz",
+   "lead": "Il cancelliere ha bocciato la proposta avanzata dal Senato per mettere al bando il partito AfD, scatenando una forte irritazione tra gli alleati dei governatori della Cdu. La decisione ha aperto il dibattito politico sul futuro delle alleanze e sulle contromisure da adottare nei confronti della formazione politica. Lo riferisce ANSA.",
+   "more": [
+    "Il partito Alternativa per la Germania (AfD) è una forza politica di destra radicale fondata nel 2013, finita più volte al centro del dibattito pubblico e istituzionale tedesco per le sue posizioni su immigrazione, sicurezza e assetto costituzionale dello Stato."
+   ],
+   "fonti": [
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/sito/notizie/mondo/2026/12/22/merz-respinge-la-commissione-di-verifica-del-senato-per-il-veto-su-afd_f5f86f89-5b5a-4bfb-a526-04c0e4a90758.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-22T19:40+01:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:22",
+   "uscita": "sera"
+  },
+  {
+   "id": "z9fc1612c",
+   "sez": "italia",
+   "titolo": "La «setta delle bestie», quattro condanne in Appello a Torino",
+   "orig": "La \"setta delle bestie\" quattro condanne",
+   "lead": "La Corte d'Appello di Torino ha emesso quattro condanne nell'ambito del procedimento giudiziario legato alla vicenda nota come la «setta delle bestie». La sentenza di secondo grado definisce le responsabilità penali degli imputati coinvolti nelle accuse contestate. Lo riferisce Rai News.",
+   "more": [
+    "I procedimenti giudiziari relativi a sette o gruppi chiusi si concentrano solitamente su accuse di circonvenzione, abusi o violenze psicologiche e fisiche perpetrate ai danni di adepti o soggetti vulnerabili all'interno di dinamiche relazionali manipolatorie."
+   ],
+   "fonti": [
+    {
+     "n": "Rai News",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.rainews.it/articoli/ultimora/la-setta-delle-bestie-quattro-condanne-742dbbc5-8e0e-4e04-a0ec-38ae67882bf6.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-22T16:45+00:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:22",
+   "uscita": "sera"
+  },
+  {
+   "id": "zb0c19238",
+   "sez": "prima",
+   "titolo": "Restrizioni sulle esportazioni di chip americani, Pechino minaccia contromisure",
+   "orig": "Restrictions sur l'exportation des puces américaines : Pékin menace de prendre des \"contre-mesures\"",
+   "lead": "La Cina ha accusato gli Stati Uniti di violare le regole commerciali internazionali e ha minacciato di adottare contromisure a seguito dell'approvazione, da parte del Congresso americano, di una legge per rafforzare il controllo sull'esportazione di chip elettronici fondamentali per l'intelligenza artificiale. Lo riferisce France 24.",
+   "more": [
+    "I semiconduttori e i microchip avanzati rappresentano una componente tecnologica strategica e contesa a livello globale, in particolare per lo sviluppo dei sistemi di intelligenza artificiale e per il controllo delle catene di approvvigionamento industriale tra potenze economiche."
+   ],
+   "fonti": [
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/vid%C3%A9o/20261222-restrictions-sur-l-exportation-des-puces-am%C3%A9ricaines-p%C3%A9kin-menace-de-prendre-des-contre-mesures",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-22T16:44+00:00"
+    },
+    {
+     "n": "Le Monde",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-durcissent-le-controle-des-exportations-des-puces-electroniques-pour-freiner-la-chine-dans-la-course-a-l-intelligence-artificielle_6824549_3234.html",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-22T18:38+01:00"
+    },
+    {
+     "n": "Le Figaro",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lefigaro.fr/economie/un-doigt-d-honneur-aux-allies-des-etats-unis-le-coup-de-force-americain-contre-l-europe-sur-le-marche-des-puces-electroniques-20261222",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-22T19:30+01:00"
+    },
+    {
+     "n": "2424.mg",
+     "p": "XX",
+     "c": "Antananarivo",
+     "u": "https://www.2424.mg/festivites-aina-cook-et-niu-raza-a-laffiche-dun-reveillon-malgache-organise-aux-etats-unis-par-rsm-new-york",
+     "angolo": "",
+     "atlas": "Madagascar",
+     "t": "2026-12-22T11:36+00:00"
+    },
+    {
+     "n": "Kapitalis",
+     "p": "XX",
+     "c": "Tunisi",
+     "u": "https://kapitalis.com/tunisie/2026/12/22/huile-dolive-la-tunisie-rivalise-avec-lespagne-sur-le-marche-americain/",
+     "angolo": "",
+     "atlas": "Tunisia",
+     "t": "2026-12-22T11:25+00:00"
+    },
+    {
+     "n": "14ymedio",
+     "p": "XX",
+     "c": "Madrid (in esilio)",
+     "u": "https://www.14ymedio.com/internacional/pekin-acusa-ee-uu-presionar_1_1134831.html",
+     "angolo": "",
+     "atlas": "Cuba",
+     "t": "2026-12-22T11:46+00:00"
+    },
+    {
+     "n": "14ymedio",
+     "p": "XX",
+     "c": "Madrid (in esilio)",
+     "u": "https://www.14ymedio.com/cuba/cuba-politica-visados-restrictiva-america-latina-desplome-turistico_1_1134787.html",
+     "angolo": "",
+     "atlas": "Cuba",
+     "t": "2026-12-21T19:22+00:00"
+    },
+    {
+     "n": "El Deber",
+     "p": "XX",
+     "c": "Santa Cruz",
+     "u": "https://eldeber.com.bo/economia/bolivia-crecera-apenas-0-2-2026-proyeccion-baja-america-latina_1797951945",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2026-12-22T15:05+00:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:22",
+   "uscita": "sera"
+  },
+  {
+   "id": "zd16eb176",
+   "sez": "mondo",
+   "titolo": "Sesto uomo condannato per abusi sessuali su una donna britannica",
+   "orig": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case",
+   "lead": "Un sesto uomo è stato condannato in relazione agli abusi sessuali subiti da una cittadina britannica, Joanne Young, in un caso che richiama vicende analoghe a quelle emerse in Francia. Il primo ministro britannico Andy Burnham ha dichiarato che lavorerà insieme alla vittima per rafforzare le leggi del Regno Unito sul consenso. Lo riferisce Al Jazeera.",
+   "more": [
+    "Le leggi sul consenso sessuale nei paesi occidentali definiscono le condizioni giuridiche in base alle quali un atto sessuale è considerato legalmente valido, sanzionando penalmente ogni forma di coercizione, sfruttamento o incapacità della vittima di esprimere una volontà libera."
+   ],
+   "fonti": [
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-22T18:47+00:00"
+    },
+    {
+     "n": "Luxembourg Times",
+     "p": "XX",
+     "c": "Lussemburgo",
+     "u": "https://www.luxtimes.lu/luxembourg/nesat-b.-jailed-for-five-years-over-sexual-abuse-of-seven-year-old-girl/166641431.html",
+     "angolo": "",
+     "atlas": "Luxembourg",
+     "t": "2026-12-22T15:52+00:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:22",
+   "uscita": "sera"
+  },
+  {
+   "id": "z5bc7c315",
+   "sez": "sport",
+   "titolo": "L'India batte lo Sri Lanka per 5 wicket con le prestazioni di Axar, Abhishek e Sooryavanshi",
+   "orig": "India beat Sri Lanka by 5 wickets as Axar, Abhishek and Sooryavanshi shine",
+   "lead": "La nazionale di cricket dell'India ha sconfitto lo Sri Lanka con un margine di cinque wicket, prendendo il vantaggio nella serie. Durante l'incontro, Abhishek Sharma ha realizzato il punteggio più alto con 48 punti, affiancato dall'apertura di Vaibhav Sooryavanshi, mentre Axar Patel ha ottenuto quattro wicket subendo 26 punti. Lo riferisce Al Jazeera.",
+   "more": [
+    "Il cricket è uno sport di squadra molto popolare in diversi paesi del Commonwealth, tra cui l'India e lo Sri Lanka, dove le competizioni internazionali attirano un vasto pubblico e registrano statistiche storiche di rilievo."
+   ],
+   "fonti": [
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/sports/2026/12/22/india-beat-sri-lanka-by-5-wickets-as-axar-abhishek-and-sooryavanshi-shine",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-22T17:30+00:00"
+    },
+    {
+     "n": "Times of India",
+     "p": "XX",
+     "c": "Mumbai",
+     "u": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/india-script-history-as-abhishek-sooryavanshi-firepower-seals-record-breaking-win-over-sri-lanka/articleshow/136958802.cms",
+     "angolo": "",
+     "atlas": "India",
+     "t": "2026-12-22T22:44+05:30"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:22",
+   "uscita": "sera"
+  },
+  {
+   "id": "z1d972a25",
+   "sez": "ambiente",
+   "titolo": "Caldo al Sud e più fresco al nord, le previsioni meteo",
+   "orig": "Hot in the South, cooler in the north: Wednesday's weather forecast",
+   "lead": "Le previsioni meteorologiche indicano temperature elevate nel sud, con picchi previsti fino a 36 gradi Celsius a Christchurch, mentre l'arrivo di correnti meridionali potrebbe influenzare negativamente le celebrazioni natalizie in alcune zone dell'Isola del Sud. Lo riferisce RNZ.",
+   "more": [
+    "Le variazioni climatiche stagionali nell'emisfero australe determinano spesso condizioni meteorologiche estreme durante i mesi estivi, con sbalzi termici significativi legati all'interazione tra masse d'aria calda continentale e correnti fredde oceaniche."
+   ],
+   "fonti": [
+    {
+     "n": "RNZ",
+     "p": "XX",
+     "c": "Wellington",
+     "u": "https://www.rnz.co.nz/news/weather/3315384/hot-in-the-south-cooler-in-the-north-wednesday-s-weather-forecast",
+     "angolo": "",
+     "atlas": "New Zealand",
+     "t": "2026-12-23T07:52+13:00"
+    },
+    {
+     "n": "SpaceNews",
+     "p": "US",
+     "c": "Washington",
+     "u": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-17T18:31+00:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:22",
+   "uscita": "sera"
+  },
+  {
+   "id": "zf89e7207",
+   "sez": "mondo",
+   "titolo": "L'uomo che andava a prendere i soldi e il granaio vuoto del 2050",
+   "orig": "The man who went to carry money and the empty granary of 2050, By Mohammed Dahiru Aminu",
+   "lead": "Un saggio analizza la condizione dell'élite africana attraverso i concetti sociologici formulati nel 1975 da Peter Ekeh nel suo saggio sul colonialismo e sulla divisione tra sfere pubbliche morali differenti nel continente. Lo riferisce Premium Times.",
+   "more": [
+    "La sociologia politica africana analizza spesso le strutture di potere ereditate dal periodo coloniale per comprendere i dilemmi morali, amministrativi e socio-economici affrontati dalle classi dirigenti nei paesi in via di sviluppo."
+   ],
+   "fonti": [
+    {
+     "n": "Premium Times",
+     "p": "XX",
+     "c": "Abuja",
+     "u": "https://www.premiumtimesng.com/opinion/934251-the-man-who-went-to-carry-money-and-the-empty-granary-of-2050-by-mohammed-dahiru-aminu.html",
+     "angolo": "",
+     "atlas": "Nigeria",
+     "t": "2026-12-22T18:42+00:00"
+    },
+    {
+     "n": "Sydney Morning Herald",
+     "p": "XX",
+     "c": "Sydney",
+     "u": "https://www.smh.com.au/national/victoria/the-5-3b-mental-health-levy-was-meant-to-fund-major-reforms-it-s-hard-to-trace-where-the-money-went-20261223-p61ngc.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+     "angolo": "",
+     "atlas": "Australia",
+     "t": "2026-12-23T05:30+11:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:22",
+   "uscita": "sera"
+  },
+  {
+   "id": "zc39920bb",
+   "sez": "mondo",
+   "titolo": "Il 65% dei detenuti nelle carceri di St. Vincent e Grenadines è recidivo",
+   "orig": "65% of SVG’s prison inmates are repeat offenders",
+   "lead": "Il sessantacinque percento dei detenuti presenti all'interno dell'istituto penitenziario principale di Saint Vincent e Grenadines ha già scontato almeno una precedente pena detentiva in passato, con diversi soggetti incarcerati più volte. Lo riferisce iWitness News.",
+   "more": [
+    "Il fenomeno della recidiva carceraria rappresenta un indicatore complesso dell'efficacia dei sistemi giudiziari e rieducativi, evidenziando spesso criticità legate alla reintegrazione sociale e alle condizioni economiche generali."
+   ],
+   "fonti": [
+    {
+     "n": "iWitness News",
+     "p": "XX",
+     "c": "Kingstown",
+     "u": "https://www.iwnsvg.com/2026/12/21/65-of-svgs-prison-inmates-are-repeat-offenders/",
+     "angolo": "",
+     "atlas": "St. Vin. and Gren.",
+     "t": "2026-12-21T05:51+00:00"
+    },
+    {
+     "n": "3News",
+     "p": "XX",
+     "c": "Accra",
+     "u": "https://3news.com/showbiz/music/kweku-smoke-revival-nsawam-prisons-concert",
+     "angolo": "",
+     "atlas": "Ghana",
+     "t": "2026-12-22T18:48+00:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:22",
+   "uscita": "sera"
+  },
+  {
+   "id": "z37b76b9e",
+   "sez": "mondo",
+   "titolo": "Centro nazionale di cybersecurity portoghese assicura l'accesso ai conti bancari",
+   "orig": "CGD. Coordenador do Centro Nacional de Cibersegurança assegura acesso às contas na quarta-feira",
+   "lead": "Il coordinatore del Centro Nazionale di Cibersegurança portoghese ha garantito, nel corso di un'intervista radiofonica, che i clienti della Caixa Geral de Depósitos potranno accedere regolarmente online ai propri conti correnti. Lo riferisce RTP.",
+   "more": [
+    "I servizi bancari online e la sicurezza informatica delle infrastrutture finanziarie critiche sono oggetto di monitoraggio costante da parte delle autorità statali per prevenire interruzioni dei servizi digitali e attacchi informatici."
+   ],
+   "fonti": [
+    {
+     "n": "RTP",
+     "p": "XX",
+     "c": "Lisbona",
+     "u": "https://www.rtp.pt/noticias/pais/cgd-coordenador-do-centro-nacional-de-ciberseguranca-assegura-acesso-as-contas-na-quarta-feira_n1787339",
+     "angolo": "",
+     "atlas": "Portugal",
+     "t": "2026-12-22T18:52+00:00"
+    },
+    {
+     "n": "Agência Brasil",
+     "p": "XX",
+     "c": "Brasília",
+     "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/recesso-parlamentar-comeca-nesta-quarta-feira",
+     "angolo": "",
+     "atlas": "Brazil",
+     "t": "2026-12-22T11:39-03:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:22",
+   "uscita": "sera"
+  },
+  {
+   "id": "z0e820f98",
+   "sez": "mondo",
+   "titolo": "Il re Haakon sulla regina Mette-Marit: «Avevo paura di perderla»",
+   "orig": "Kong Haakon om dronning Mette-Marit: Var redd for å miste henne",
+   "lead": "Il re Haakon ha raccontato pubblicamente le difficoltà vissute durante il periodo in cui la consorte, la regina Mette-Marit, è stata gravemente malata al punto da necessitare di un trapianto di polmoni e di successivi ricoveri ospedalieri. Lo riferisce NRK.",
+   "more": [
+    "Le famiglie reali europee intrattengono un rapporto di comunicazione con l'opinione pubblica attraverso la condivisione di vicende personali e sanitarie che riguardano i membri della casa regnante."
+   ],
+   "fonti": [
+    {
+     "n": "NRK",
+     "p": "XX",
+     "c": "Oslo",
+     "u": "https://www.nrk.no/artikkel/kong-haakon-om-dronning-mette-marit-var-redd-for-a-miste-henne-1536009",
+     "angolo": "",
+     "atlas": "Norway",
+     "t": "2026-12-22T17:59+00:00"
+    },
+    {
+     "n": "DR Nyheder",
+     "p": "XX",
+     "c": "Copenaghen",
+     "u": "https://www.dr.dk/nyheder/seneste/mette-marit-er-fravaerende-paa-den-norske-kongefamilies-julefoto",
+     "angolo": "",
+     "atlas": "Denmark",
+     "t": "2026-12-22T09:40+00:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:22",
+   "uscita": "sera"
+  },
+  {
+   "id": "z833962b6",
+   "sez": "mondo",
+   "titolo": "Infanzia e pulizia, una nuova generazione amica dell'ambiente in Tunisia",
+   "orig": "Enfance et propreté: Nouvelle génération amie de l’environnement",
+   "lead": "Il ministero della Famiglia tunisino ha promosso una manifestazione pubblica intitolata «Un'ora di pulizia» nelle vicinanze delle istituzioni per sensibilizzare l'opinione pubblica sull'importanza della cura e della pulizia degli spazi urbani e ambientali. Lo riferisce La Presse de Tunisie.",
+   "more": [
+    "Le campagne di sensibilizzazione ecologica e civica mirano a coinvolgere le nuove generazioni nella tutela dell'ambiente urbano e nella promozione di pratiche di igiene pubblica sostenibili nel tempo."
+   ],
+   "fonti": [
+    {
+     "n": "La Presse de Tunisie",
+     "p": "XX",
+     "c": "Tunisi",
+     "u": "https://www.lapresse.tn/2026/12/22/enfance-et-proprete-nouvelle-generation-amie-de-lenvironnement/",
+     "angolo": "",
+     "atlas": "Tunisia",
+     "t": "2026-12-22T18:47+00:00"
+    },
+    {
+     "n": "Mimi Mefo Info",
+     "p": "XX",
+     "c": "Yaoundé",
+     "u": "https://mimimefoinfos.com/alain-boris-tientcheu-le-pari-dune-nouvelle-generation-pour-tourner-la-page-de-lhegemonie-fampou-a-douala-ii/",
+     "angolo": "",
+     "atlas": "Cameroon",
+     "t": "2026-12-22T14:59+00:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:22",
+   "uscita": "sera"
+  },
+  {
+   "id": "z879e986a",
+   "sez": "mondo",
+   "titolo": "Economia energetica in Tunisia, si può fare di più",
+   "orig": "Pourquoi: Economie d’énergie, peut mieux faire",
+   "lead": "Nonostante le difficoltà e i disagi vissuti dai cittadini tunisi durante il picco di consumo energetico registrato in estate, la consapevolezza sul risparmio energetico stenta a consolidarsi nei comportamenti quotidiani della popolazione. Lo riferisce La Presse de Tunisie.",
+   "more": [
+    "La gestione delle risorse energetiche e la promozione dell'efficienza energetica rappresentano sfide cruciali per i paesi che dipendono da approvvigionamenti esterni e che affrontano fluttuazioni stagionali della domanda."
+   ],
+   "fonti": [
+    {
+     "n": "La Presse de Tunisie",
+     "p": "XX",
+     "c": "Tunisi",
+     "u": "https://www.lapresse.tn/2026/12/22/pourquoi-economie-denergie-peut-mieux-faire/",
+     "angolo": "",
+     "atlas": "Tunisia",
+     "t": "2026-12-22T18:47+00:00"
+    },
+    {
+     "n": "Tchadinfos",
+     "p": "XX",
+     "c": "N'Djamena",
+     "u": "https://tchadinfos.com/2026/12/22/renaissance-du-gcap-on-ne-peut-pas-faire-une-democratie-avec-des-acteurs-politiques-qui-parlent-tous-le-meme-langage-dr-yamingue-betinbaye/",
+     "angolo": "",
+     "atlas": "Chad",
+     "t": "2026-12-22T12:00+00:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:22",
+   "uscita": "sera"
+  },
+  {
+   "id": "za648ae54",
+   "sez": "mondo",
+   "titolo": "La stampa dell'eco, un dibattito sulla futura moneta dell'Africa occidentale",
+   "orig": "Impression de l’eco, un débat révélateur avant l’heure (Par Malick CISS)",
+   "lead": "Commentatori e opinionisti del settore economico hanno discusso ampiamente sulla necessità che le future banconote fisiche della moneta unica della Comunità economica degli Stati dell'Africa occidentale (Cedeao), l'eco, vengano stampate direttamente in Africa da operatori africani. Lo riferisce Le Soleil.",
+   "more": [
+    "Il progetto della moneta unica ecodesignato per i paesi dell'area della Cedeao prevede complesse valutazioni di ordine monetario, industriale e geopolitico circa la produzione e la sovranità finanziaria regionale."
+   ],
+   "fonti": [
+    {
+     "n": "Le Soleil",
+     "p": "XX",
+     "c": "Dakar",
+     "u": "https://lesoleil.sn/actualites/economie/impression-de-leco-un-debat-revelateur-avant-lheure-par-malick-ciss/",
+     "angolo": "",
+     "atlas": "Senegal",
+     "t": "2026-12-22T18:30+00:00"
+    },
+    {
+     "n": "Iwacu",
+     "p": "XX",
+     "c": "Gitega",
+     "u": "https://www.iwacu-burundi.org/avant-lheure-cest-pas-lheure-sauf-pour-le-candidat-du-parti-au-pouvoir/",
+     "angolo": "",
+     "atlas": "Burundi",
+     "t": "2026-12-21T05:18+00:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:22",
+   "uscita": "sera"
+  },
+  {
+   "id": "za62793f8",
+   "sez": "mondo",
+   "titolo": "Javier Bardem scettico sulla svolta politica in Israele con Eisenkot",
+   "orig": "Javier Bardem says he lacks faith that Eisenkot will change Israel's policies",
+   "lead": "L'attore di Hollywood e attivista pro-palestinese Javier Bardem ha dichiarato in un'intervista di non nutrire fiducia nella capacità del nuovo leader politico israeliano Gadi Eisenkot di modificare sostanzialmente le politiche del paese, auspicando tuttavia che il premier Benjamin Netanyahu possa essere processato per crimini contro l'umanità. Lo riferisce Haaretz.",
+   "more": [
+    "Il dibattito politico israeliano e le posizioni assunte da personalità del mondo dello spettacolo e della cultura riflettono le divisioni internazionali sulle vicende mediorientali e sulla gestione del governo in carica."
+   ],
+   "fonti": [
+    {
+     "n": "Haaretz",
+     "p": "XX",
+     "c": "Tel Aviv",
+     "u": "https://www.haaretz.com/israel-news/2026-12-22/ty-article/.premium/javier-bardem-says-he-lacks-faith-that-eisenkot-will-change-israels-policies/000001a2-9e29-df19-ade3-de3d691f0000",
+     "angolo": "",
+     "atlas": "Israel",
+     "t": "2026-12-22T19:16+02:00"
+    },
+    {
+     "n": "La Jornada",
+     "p": "XX",
+     "c": "Città del Messico",
+     "u": "https://www.jornada.com.mx/2026/12/22/espectaculos/a08n2esp?partner=rss",
+     "angolo": "",
+     "atlas": "Mexico",
+     "t": "2026-12-22T08:11+00:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:22",
+   "uscita": "sera"
+  },
+  {
+   "id": "ze2409aaa",
+   "sez": "mondo",
+   "titolo": "Multevo celebra la riparazione delle buche stradali con un film natalizio ispirato a Harry Potter",
+   "orig": "Multevo casts a spell on pothole backlogs with Harry Potter-inspired Christmas film",
+   "lead": "L'azienda di manutenzione stradale Multevo ha pubblicato il suo quinto cortometraggio parodistico natalizio, ispirandosi all'universo di Harry Potter per raccontare gli interventi di riparazione delle buche e celebrare la crescita aziendale dell'anno. Lo riferisce New Civil Engineer.",
+   "more": [
+    "Le campagne di comunicazione aziendale basate su parodie cinematografiche e riferimenti alla cultura pop vengono spesso utilizzate dalle imprese di servizi per promuovere la propria attività e migliorare l'immagine pubblica."
+   ],
+   "fonti": [
+    {
+     "n": "New Civil Engineer",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.newcivilengineer.com/latest/multevo-casts-a-spell-on-pothole-backlogs-with-harry-potter-inspired-christmas-film-22-12-2026/",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-22T08:57+00:00"
+    },
+    {
+     "n": "Folha de S.Paulo",
+     "p": "XX",
+     "c": "San Paolo",
+     "u": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/folhinha/2026/12/feitico-monjauros-e-macarrao-de-cabelo-de-troll-conheca-tres-lugares-em-sp-que-emulam-harry-potter.shtml",
+     "angolo": "",
+     "atlas": "Brazil",
+     "t": "2026-12-22T15:21-03:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:22",
+   "uscita": "sera"
+  },
+  {
+   "id": "za05ecd68",
+   "sez": "mondo",
+   "titolo": "Cittadino britannico condannato per minacce al fratello del re, l'ex principe Andrea",
+   "orig": "UK man convicted of threatening behaviour towards king’s brother, ex-prince Andrew",
+   "lead": "Alex Jenkinson è stato condannato per comportamento minaccioso nei confronti dell'ex principe Andrea Mountbatten-Windsor, fratello minore di re Carlo III. L'uomo aveva inseguito l'ex principe indossando un passamontagna e indumenti mimetici presso la tenuta di Sandringham, nell'Inghilterra orientale. Lo riferisce The Straits Times.",
+   "more": [
+    "La sicurezza dei membri della famiglia reale britannica è affidata a servizi di protezione dedicati che intervengono in caso di intrusioni o minacce nei pressi delle residenze ufficiali e private della monarchia."
+   ],
+   "fonti": [
+    {
+     "n": "The Straits Times",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.straitstimes.com/world/europe/man-convicted-of-threatening-king-charles-younger-brother-andrew",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-23T00:46+08:00"
+    },
+    {
+     "n": "Cyprus Mail",
+     "p": "XX",
+     "c": "Nicosia",
+     "u": "https://cyprus-mail.com/2026/12/22/man-convicted-of-threatening-king-charles-younger-brother-andrew",
+     "angolo": "",
+     "atlas": "Cyprus",
+     "t": "2026-12-22T18:42+02:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:22",
+   "uscita": "sera"
+  },
+  {
+   "id": "zd224337b",
+   "sez": "viaggi",
+   "titolo": "Studenti marocchini nel Regno Unito, ultimi giorni per estendere il visto di lavoro",
+   "orig": "Moroccan students in the UK have nine days to secure six extra months on their graduate visa",
+   "lead": "Gli studenti marocchini che completano i loro cicli di studio nel Regno Unito hanno tempo fino al 31 dicembre per richiedere il visto post-laurea biennale prima che le nuove normative sull'immigrazione riducano la durata a 18 mesi. Le domande presentate a partire dal 1° gennaio saranno soggette alla nuova regola di minor durata, fatta eccezione per i possessori di titoli di dottorato. Lo riferisce Hespress English.",
+   "more": [
+    "Le politiche sui visti per studenti internazionali nel Regno Unito subiscono periodicamente modifiche normative decise dal Ministero dell'Interno britannico per regolare i flussi migratori e l'ingresso nel mercato del lavoro dei laureati stranieri."
+   ],
+   "fonti": [
+    {
+     "n": "Hespress English",
+     "p": "XX",
+     "c": "Rabat",
+     "u": "https://en.hespress.com/151611-moroccan-students-in-the-uk-have-nine-days-to-secure-six-extra-months-on-their-graduate-visa.html",
+     "angolo": "",
+     "atlas": "Morocco",
+     "t": "2026-12-22T17:03+00:00"
+    },
+    {
+     "n": "Trend",
+     "p": "XX",
+     "c": "Baku",
+     "u": "https://www.trend.az/casia/kyrgyzstan/4260487.html",
+     "angolo": "",
+     "atlas": "Azerbaijan",
+     "t": "2026-12-22T20:07+04:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:22",
+   "uscita": "sera"
+  },
+  {
+   "id": "z0fe841b7",
+   "sez": "mondo",
+   "titolo": "Modifiche ai trasporti in Slovacchia per Natale e Capodanno",
+   "orig": "Christmas and New Year transport changes in Slovakia: What passengers need to know",
+   "lead": "Le autorità slovacche hanno annunciato le variazioni e le riduzioni dei servizi di trasporto pubblico previste in occasione delle festività natalizie, con particolare attenzione alla conclusione anticipata delle corse diurne durante la vigilia di Natale. Lo riferisce The Slovak Spectator.",
+   "more": [
+    "Durante le festività di fine anno, i sistemi di trasporto pubblico nei paesi europei adottano solitamente orari ridotti per consentire agli operatori di trascorrere le festività e per adeguarsi alla minore domanda di mobilità urbana."
+   ],
+   "fonti": [
+    {
+     "n": "The Slovak Spectator",
+     "p": "XX",
+     "c": "Bratislava",
+     "u": "https://spectator.sme.sk/travel/c/christmas-and-new-year-transport-changes-in-slovakia-what-passengers-need-to-know?utm_source=rss&utm_medium=feed&utm_campaign=spectator-rss",
+     "angolo": "",
+     "atlas": "Slovakia",
+     "t": "2026-12-21T19:07+01:00"
+    },
+    {
+     "n": "Croatia Week",
+     "p": "XX",
+     "c": "Zagabria",
+     "u": "https://www.croatiaweek.com/croatia-proposed-tax-changes-2027/",
+     "angolo": "",
+     "atlas": "Croatia",
+     "t": "2026-12-22T18:44+00:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:22",
+   "uscita": "sera"
+  },
+  {
+   "id": "z7160240c",
+   "sez": "viaggi",
+   "titolo": "Revisione tecnica dei veicoli in Argentina, cosa considerare prima di viaggiare",
+   "orig": "VTV 2027: qué hay que tener en cuenta antes de viajar",
+   "lead": "In vista dei viaggi e degli spostamenti previsti, le autorità argentine ricordano l'importanza di verificare lo stato di elementi fondamentali come la sospensione e lo sterzo ai fini della revisione tecnica obbligatoria, la cui mancanza può comportare sanzioni pecuniarie. Lo riferisce Clarín.",
+   "more": [
+    "La revisione tecnica periodica dei veicoli stradali è uno strumento di sicurezza obbligatorio volto a verificare l'efficienza dei sistemi di frenata, sterzo e visibilità per prevenire incidenti stradali."
+   ],
+   "fonti": [
+    {
+     "n": "Clarín",
+     "p": "XX",
+     "c": "Buenos Aires",
+     "u": "https://www.clarin.com/informacion-general/vtv-2027-tener-cuenta-viajar_0_GFNvwJGMOf.html",
+     "angolo": "",
+     "atlas": "Argentina",
+     "t": "2026-12-22T14:15+00:00"
+    },
+    {
+     "n": "El Universo",
+     "p": "XX",
+     "c": "Guayaquil",
+     "u": "https://eluniverso.com/deportes/otros-deportes/michael-morales-cuenta-con-la-compania-de-su-hermano-y-su-madre-en-tijuana-antes-de-enfrentar-a-carlos-prates-en-enero-nota/",
+     "angolo": "",
+     "atlas": "Ecuador",
+     "t": "2026-12-22T17:44+00:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:22",
+   "uscita": "sera"
+  },
+  {
+   "id": "zfcfdff52",
+   "sez": "sport",
+   "titolo": "Copa Argentina, definiti i primi avversari di River Plate e Boca Juniors",
+   "orig": "Copa Argentina 2027: estos son los rivales confirmados de River y Boca",
+   "lead": "Sono stati confermati gli abbinamenti del primo turno della Copa Argentina, che vedranno i due club calcistici di maggior rilievo del paese sfidare formazioni militanti nel campionato del Federal A. Lo riferisce La Nación.",
+   "more": [
+    "La Copa Argentina è una competizione calcistica nazionale a eliminazione diretta che mette a confronto squadre di differenti categorie professionistiche e dilettantistiche del panorama calcistico argentino."
+   ],
+   "fonti": [
+    {
+     "n": "La Nación",
+     "p": "XX",
+     "c": "Buenos Aires",
+     "u": "https://www.lanacion.com.ar/deportes/futbol/copa-argentina-2027-estos-son-los-rivales-confirmados-de-river-y-boca-nid22122026/",
+     "angolo": "",
+     "atlas": "Argentina",
+     "t": "2026-12-22T18:41+00:00"
+    },
+    {
+     "n": "El Observador",
+     "p": "XX",
+     "c": "Montevideo",
+     "u": "https://www.elobservador.com.uy/futbol/nacional-y-boca-juniors-afinan-detalles-reactivar-la-copa-aldao-apoyo-auf-y-afa-que-sea-nuevamente-un-torneo-internacional-n6068006",
+     "angolo": "",
+     "atlas": "Uruguay",
+     "t": "2026-12-22T14:48-03:00"
+    }
+   ],
+   "data": "22 dic",
+   "ora": "20:22",
+   "uscita": "sera"
+  },
+  {
    "id": "zef05a584",
    "sez": "mondo",
    "titolo": "Perù, nuova frana nel sud del Paese: almeno 23 vittime",
@@ -87,13 +783,38 @@ window.EDIZIONI["2026-12-22-sera"] = {
      "angolo": "",
      "atlas": "Qatar",
      "t": "2026-12-22T18:38+00:00"
+    },
+    {
+     "n": "Euronews Albania",
+     "p": "XX",
+     "c": "Tirana",
+     "u": "https://euronews.al/arrestohet-kryetari-i-bashkise-se-beogradit-aleksandar-sapic/",
+     "angolo": "",
+     "atlas": "Albania",
+     "t": "2026-12-22T10:52+00:00"
+    },
+    {
+     "n": "N1 Bosnia",
+     "p": "XX",
+     "c": "Sarajevo",
+     "u": "https://n1info.ba/regija/tuzilastvo-objavilo-zbog-cega-je-uhapsen-aleksandar-sapic-pod-lupom-vila-u-trstu-milionski-iznosi-na-racunima-i-sefovi/",
+     "angolo": "",
+     "atlas": "Bosnia and Herz.",
+     "t": "2026-12-22T12:12+01:00"
+    },
+    {
+     "n": "Turkish Minute",
+     "p": "XX",
+     "c": "Istanbul",
+     "u": "https://www.turkishminute.com/2026/12/22/turkish-football-federation-executive-jailed-in-illegal-betting-probe/",
+     "angolo": "",
+     "atlas": "Turkey",
+     "t": "2026-12-22T15:40+00:00"
     }
    ],
    "data": "22 dic",
    "ora": "20:09",
-   "uscita": "sera",
-   "sez_prima": "mondo",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "z3e575b8d",
@@ -193,39 +914,6 @@ window.EDIZIONI["2026-12-22-sera"] = {
      "angolo": "",
      "atlas": "United States of America",
      "t": "2026-12-22T17:01+00:00"
-    }
-   ],
-   "data": "22 dic",
-   "ora": "20:09",
-   "uscita": "sera"
-  },
-  {
-   "id": "z48204a2c",
-   "sez": "mondo",
-   "titolo": "Macron in Libano: «Nessun vuoto di sicurezza al Sud»",
-   "orig": "Macron au micro de France 24 : \"Il ne peut pas y avoir de vide sécuritaire au Sud-Liban",
-   "lead": "Il presidente francese Emmanuel Macron, al termine di una visita di due giorni in Libano, ha dichiarato a Beirut che non deve esserci un vuoto di sicurezza nel sud del Paese. Macron ha annunciato l'intenzione di avviare un dialogo con il premier israeliano Gadi Eisenkot sulla stabilità regionale.",
-   "more": [
-    "Macron si è recato in Libano per incontrare i Caschi Blu francesi e il capo dell'esercito Joseph Aoun. La missione avviene in un contesto di tensioni crescenti lungo il confine tra Israele e Libano, dove la missione UNIFIL opera per mantenere la pace."
-   ],
-   "fonti": [
-    {
-     "n": "France 24",
-     "p": "XX",
-     "c": "Parigi",
-     "u": "https://www.france24.com/fr/vid%C3%A9o/20261222-macron-au-micro-de-france-24-il-ne-peut-pas-y-avoir-de-vide-s%C3%A9curitaire-au-sud-liban",
-     "angolo": "",
-     "atlas": "France",
-     "t": "2026-12-22T18:16+00:00"
-    },
-    {
-     "n": "Le Figaro",
-     "p": "XX",
-     "c": "Parigi",
-     "u": "https://www.lefigaro.fr/international/au-liban-le-drole-de-panachage-d-emmanuel-macron-arborant-en-meme-temps-costume-de-ville-et-veste-de-treillis-militaire-20261222",
-     "angolo": "",
-     "atlas": "France",
-     "t": "2026-12-22T14:46+01:00"
     }
    ],
    "data": "22 dic",
@@ -350,39 +1038,6 @@ window.EDIZIONI["2026-12-22-sera"] = {
    "uscita": "sera",
    "sez_prima": "italia",
    "riempimento": true
-  },
-  {
-   "id": "z5d758b46",
-   "sez": "mondo",
-   "titolo": "Grecia: scoperto mosaico nel ginnasio di Aristotele",
-   "orig": "Scoperto il più grande mosaico dell’era classica nella scuola di Aristotele e Alessandro Magno",
-   "lead": "Un mosaico di 150 metri quadrati risalente al IV secolo a.C. è stato scoperto nel nord della Grecia, presso l'antico ginnasio reale di Mieza. Il reperto, composto da migliaia di ciottoli, si trova nel luogo in cui Aristotele insegnò ad Alessandro Magno, come confermato dalle autorità locali. Lo riferisce la Repubblica.",
-   "more": [
-    "Mieza era un centro culturale cruciale della Macedonia antica. La scoperta di questo mosaico nel ginnasio reale aggiunge dettagli fondamentali alla comprensione dell'ambiente educativo dove si formò Alessandro Magno sotto la guida di uno dei più grandi filosofi della storia."
-   ],
-   "fonti": [
-    {
-     "n": "la Repubblica",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.repubblica.it/cultura/2026/12/22/news/scoperta_grecia_mosaico_scuola_aristotele_alessandro_magno_archeologia-425817335/",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-22T09:06+00:00"
-    },
-    {
-     "n": "Orizzonte Scuola",
-     "p": "IT",
-     "c": "Italia",
-     "u": "https://www.orizzontescuola.it/mosaico-di-150-metri-quadrati-nel-ginnasio-dove-si-ritiene-insegnasse-aristotele-la-ministra-fu-la-prima-universita-del-mondo/",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2026-12-22T18:13+00:00"
-    }
-   ],
-   "data": "22 dic",
-   "ora": "20:09",
-   "uscita": "sera"
   },
   {
    "id": "zcd3a201c",
@@ -558,30 +1213,6 @@ window.EDIZIONI["2026-12-22-sera"] = {
      "angolo": "",
      "atlas": "Lithuania",
      "t": "2026-12-22T20:32+02:00"
-    }
-   ],
-   "data": "22 dic",
-   "ora": "20:09",
-   "uscita": "sera"
-  },
-  {
-   "id": "z7ff05380",
-   "sez": "mondo",
-   "titolo": "Ucraina: Zelensky nomina il nuovo ambasciatore negli Stati Uniti",
-   "orig": "Volodymyras Zelenskis paskyrė naują Ukrainos ambasadorių JAV",
-   "lead": "Il presidente ucraino Volodymyr Zelensky ha nominato un nuovo ambasciatore negli Stati Uniti, coprendo un ruolo vacante dalla scorsa estate. La mossa arriva in un momento di forte tensione diplomatica, mentre Kyjiv cerca di consolidare il sostegno di Washington in vista dell'insediamento della nuova amministrazione Trump. Lo riferisce LRT.",
-   "more": [
-    "La diplomazia tra Kyjiv e Washington è fondamentale per la fornitura di aiuti militari. La nomina di un ambasciatore esperto è considerata vitale per gestire le incertezze della politica estera statunitense e garantire la continuità dei rifornimenti bellici."
-   ],
-   "fonti": [
-    {
-     "n": "LRT",
-     "p": "XX",
-     "c": "Vilnius",
-     "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3152510/volodymyras-zelenskis-paskyre-nauja-ukrainos-ambasadoriu-jav",
-     "angolo": "",
-     "atlas": "Lithuania",
-     "t": "2026-12-22T20:12+02:00"
     }
    ],
    "data": "22 dic",
@@ -1154,7 +1785,7 @@ window.EDIZIONI["2026-12-22-sera"] = {
   },
   {
    "id": "z59a814cb",
-   "sez": "mondo",
+   "sez": "prima",
    "titolo": "Trump conferma l'accordo per la vendita della sede della Croce Rossa alla sua fondazione",
    "orig": "Trump confirms deal to sell historic building near White House to his library foundation",
    "lead": "Donald Trump ha confermato l'accordo per vendere uno storico edificio situato vicino alla Casa Bianca, la sede della Croce Rossa a Washington, alla fondazione per la sua biblioteca presidenziale. La transazione, fissata a un prezzo di 25 milioni di dollari, ha sollevato forti critiche da parte dei Democratici e dei gruppi di vigilanza governativa, i quali ritengono che il valore pattuito sia solo una frazione di quello reale. Gli oppositori considerano l'operazione illegale e promettono di bloccarla, mentre l'amministrazione sostiene di aver agito nel pieno rispetto della legge.",
@@ -1269,6 +1900,15 @@ window.EDIZIONI["2026-12-22-sera"] = {
      "angolo": "",
      "atlas": "United Kingdom",
      "t": "2026-12-22T16:41+00:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-22T14:54+00:00"
     }
    ],
    "data": "22 dic",
@@ -1301,7 +1941,7 @@ window.EDIZIONI["2026-12-22-sera"] = {
   },
   {
    "id": "z4a31c073",
-   "sez": "prima",
+   "sez": "italia",
    "titolo": "Il Consiglio dei ministri approva il decreto Milleproroghe",
    "orig": "Via libera del Consiglio dei ministri al decreto Milleproroghe",
    "lead": "Il Consiglio dei ministri ha approvato il decreto legge Milleproroghe, il provvedimento annuale contenente la proroga di numerose disposizioni legislative in scadenza. Nel corso dell'esame del testo, l'esecutivo ha espresso l'impegno di avviare un tavolo di confronto dedicato alla disciplina del settore idroelettrico. Il provvedimento è ora atteso alla Camera dei Deputati per il voto finale trasmesso in diretta televisiva, prima del passaggio al Senato per la conversione definitiva. Lo riferisce ANSA.",
@@ -1330,9 +1970,7 @@ window.EDIZIONI["2026-12-22-sera"] = {
    ],
    "data": "22 dic",
    "ora": "20:06",
-   "uscita": "sera",
-   "sez_prima": "italia",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "z4bc67323",
@@ -4024,30 +4662,6 @@ window.EDIZIONI["2026-12-22-sera"] = {
    "uscita": "17"
   },
   {
-   "id": "ze97a11e8",
-   "sez": "sport",
-   "titolo": "La Corte Suprema spagnola conferma la condanna per aggressione sessuale a Rubiales",
-   "orig": "Spanish Supreme Court upholds ex-football chief Rubiales ‘kiss’ conviction",
-   "lead": "Il procedimento legale trae origine dal bacio non consensuale impresso sulla bocca della calciatrice Jenni Hermoso durante la cerimonia di premiazione dei Mondiali femminili del 2023. La decisione dell'organo giudiziario supremo ha respinto i ricorsi della difesa, rendendo definitiva la qualificazione del gesto come atto lesivo della libertà personale privo di consenso sul palcoscenico sportivo internazionale. Lo riferisce Al Jazeera.",
-   "more": [
-    "Il caso scoppiato nell'agosto del 2023 ha innescato un ampio dibattito sul rispetto del consenso e sulle tutele per le atlete nello sport professionistico spagnolo e mondiale, portando all'adozione di protocolli più severi contro i comportamenti inappropriati nelle federazioni."
-   ],
-   "fonti": [
-    {
-     "n": "Al Jazeera",
-     "p": "QA",
-     "c": "Doha",
-     "u": "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales",
-     "angolo": "",
-     "atlas": "Qatar",
-     "t": "2026-12-22T14:54+00:00"
-    }
-   ],
-   "data": "22 dic",
-   "ora": "17:14",
-   "uscita": "17"
-  },
-  {
    "id": "zeda4dbcd",
    "sez": "mondo",
    "titolo": "La Russia installa tralicci difensivi contro gli sciami di droni ucraini",
@@ -4637,7 +5251,7 @@ window.EDIZIONI["2026-12-22-sera"] = {
   },
   {
    "id": "z9277aff3",
-   "sez": "mondo",
+   "sez": "prima",
    "titolo": "L'India proibisce ai cittadini stranieri di partecipare a manifestazioni antigovernative",
    "orig": "India bans foreigners from joining anti-government protests",
    "lead": "Il governo indiano ha varato un provvedimento restrittivo che vieta esplicitamente a tutti i cittadini stranieri e ai titolari dello status di residenti all'estero di prendere parte a scioperi, cortei e proteste di natura politica contro le autorità statali. La decisione è stata formalizzata a poche settimane dall'espulsione forzata disposta nei confronti di una celebrità cinematografica di Bollywood, allontanata dal paese per aver aderito a una manifestazione pubblica. Le nuove norme sull'immigrazione impongono controlli più severi sui permessi di soggiorno ed escludono categoricamente i non residenti dalle mobilitazioni sul territorio nazionale.",
@@ -4675,7 +5289,9 @@ window.EDIZIONI["2026-12-22-sera"] = {
    ],
    "data": "22 dic",
    "ora": "17:14",
-   "uscita": "17"
+   "uscita": "17",
+   "sez_prima": "mondo",
+   "riempimento": true
   },
   {
    "id": "z82342780",
@@ -6102,6 +6718,24 @@ window.EDIZIONI["2026-12-22-sera"] = {
      "angolo": "",
      "atlas": "Canada",
      "t": "2026-12-22T14:52+00:00"
+    },
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/cultura/2026/12/22/news/scoperta_grecia_mosaico_scuola_aristotele_alessandro_magno_archeologia-425817335/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-22T09:06+00:00"
+    },
+    {
+     "n": "Orizzonte Scuola",
+     "p": "IT",
+     "c": "Italia",
+     "u": "https://www.orizzontescuola.it/mosaico-di-150-metri-quadrati-nel-ginnasio-dove-si-ritiene-insegnasse-aristotele-la-ministra-fu-la-prima-universita-del-mondo/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-22T18:13+00:00"
     }
    ],
    "data": "22 dic",
@@ -6538,6 +7172,24 @@ window.EDIZIONI["2026-12-22-sera"] = {
      "angolo": "",
      "atlas": "Lebanon",
      "t": "2026-12-21T21:24+02:00"
+    },
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/vid%C3%A9o/20261222-macron-au-micro-de-france-24-il-ne-peut-pas-y-avoir-de-vide-s%C3%A9curitaire-au-sud-liban",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-22T18:16+00:00"
+    },
+    {
+     "n": "Le Figaro",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lefigaro.fr/international/au-liban-le-drole-de-panachage-d-emmanuel-macron-arborant-en-meme-temps-costume-de-ville-et-veste-de-treillis-militaire-20261222",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2026-12-22T14:46+01:00"
     }
    ],
    "data": "22 dic",
@@ -6600,6 +7252,15 @@ window.EDIZIONI["2026-12-22-sera"] = {
      "angolo": "",
      "atlas": "United Kingdom",
      "t": "2026-12-22T14:24+00:00"
+    },
+    {
+     "n": "LRT",
+     "p": "XX",
+     "c": "Vilnius",
+     "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3152510/volodymyras-zelenskis-paskyre-nauja-ukrainos-ambasadoriu-jav",
+     "angolo": "",
+     "atlas": "Lithuania",
+     "t": "2026-12-22T20:12+02:00"
     }
    ],
    "data": "22 dic",
@@ -6749,46 +7410,6 @@ window.EDIZIONI["2026-12-22-sera"] = {
    "uscita": "17"
   },
   {
-   "id": "zc95e2b95",
-   "sez": "mondo",
-   "titolo": "Cina, accuse agli Stati Uniti di frenare lo sviluppo tecnologico in America Latina",
-   "orig": "Pekín acusa a EE UU de presionar a América Latina y frenar su avance tecnológico",
-   "lead": "Il governo di Pechino ha accusato gli Stati Uniti di esercitare pressioni sui governi dell'America Latina per ostacolarne lo sviluppo tecnologico. La denuncia cinese fa seguito alle recenti sanzioni di Washington contro funzionari regionali e alle rigide restrizioni imposte sull'esportazione di chip per l'intelligenza artificiale. Lo riferisce 14ymedio.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "14ymedio",
-     "p": "XX",
-     "c": "Madrid (in esilio)",
-     "u": "https://www.14ymedio.com/internacional/pekin-acusa-ee-uu-presionar_1_1134831.html",
-     "angolo": "",
-     "atlas": "Cuba",
-     "t": "2026-12-22T11:46+00:00"
-    },
-    {
-     "n": "14ymedio",
-     "p": "XX",
-     "c": "Madrid (in esilio)",
-     "u": "https://www.14ymedio.com/cuba/cuba-politica-visados-restrictiva-america-latina-desplome-turistico_1_1134787.html",
-     "angolo": "",
-     "atlas": "Cuba",
-     "t": "2026-12-21T19:22+00:00"
-    },
-    {
-     "n": "El Deber",
-     "p": "XX",
-     "c": "Santa Cruz",
-     "u": "https://eldeber.com.bo/economia/bolivia-crecera-apenas-0-2-2026-proyeccion-baja-america-latina_1797951945",
-     "angolo": "",
-     "atlas": "Bolivia",
-     "t": "2026-12-22T15:05+00:00"
-    }
-   ],
-   "data": "22 dic",
-   "ora": "17:14",
-   "uscita": "17"
-  },
-  {
    "id": "zf63afa2d",
    "sez": "mondo",
    "titolo": "Repubblica Centrafricana, Touadéra rivendica progressi nella sicurezza ma ammette sacche instabili",
@@ -6874,6 +7495,15 @@ window.EDIZIONI["2026-12-22-sera"] = {
      "u": "https://www.panamaamerica.com.pa/sociedad/nuevo-director-del-sistema-penitenciario-promete-transparencia-y-cero-tolerancia-la",
      "angolo": "",
      "atlas": "Panama"
+    },
+    {
+     "n": "NPR",
+     "p": "US",
+     "c": "Washington",
+     "u": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-22T08:13-05:00"
     }
    ],
    "data": "22 dic",
@@ -7658,46 +8288,6 @@ window.EDIZIONI["2026-12-22-sera"] = {
    "uscita": "13"
   },
   {
-   "id": "z5478d7f0",
-   "sez": "mondo",
-   "titolo": "Arrestato il sindaco di Belgrado Aleksandar Šapić per un'inchiesta giudiziaria",
-   "orig": "Arrestohet kryetari i Bashkisë së Beogradit, Aleksandar Sapiç",
-   "lead": "Il sindaco di Belgrado, Aleksandar Šapić, è stato fermato dalla polizia e posto in custodia cautelare per 48 ore su ordine della procura. L'amministratore serbo è stato interrogato a Novi Beograd nell'ambito di un'indagine che coinvolge conti bancari milionari, cassette di sicurezza e una villa a Trieste.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "Euronews Albania",
-     "p": "XX",
-     "c": "Tirana",
-     "u": "https://euronews.al/arrestohet-kryetari-i-bashkise-se-beogradit-aleksandar-sapic/",
-     "angolo": "",
-     "atlas": "Albania",
-     "t": "2026-12-22T10:52+00:00"
-    },
-    {
-     "n": "N1 Bosnia",
-     "p": "XX",
-     "c": "Sarajevo",
-     "u": "https://n1info.ba/regija/tuzilastvo-objavilo-zbog-cega-je-uhapsen-aleksandar-sapic-pod-lupom-vila-u-trstu-milionski-iznosi-na-racunima-i-sefovi/",
-     "angolo": "",
-     "atlas": "Bosnia and Herz.",
-     "t": "2026-12-22T12:12+01:00"
-    },
-    {
-     "n": "Turkish Minute",
-     "p": "XX",
-     "c": "Istanbul",
-     "u": "https://www.turkishminute.com/2026/12/22/turkish-football-federation-executive-jailed-in-illegal-betting-probe/",
-     "angolo": "",
-     "atlas": "Turkey",
-     "t": "2026-12-22T15:40+00:00"
-    }
-   ],
-   "data": "22 dic",
-   "ora": "12:47",
-   "uscita": "13"
-  },
-  {
    "id": "z825a821b",
    "sez": "mondo",
    "titolo": "Il Gambia ribadisce il sostegno alla sovranità del Marocco sul Sahara Occidentale",
@@ -7849,7 +8439,6 @@ window.EDIZIONI["2026-12-22-sera"] = {
   "z0063decd": "ERR News evidenzia il netto contrasto tra la passione del personale dell'Opera Estone per il proprio lavoro e la sfiducia nella gestione del teatro.",
   "zc194ebe9": "The BMJ sottolinea il raddoppio dell'uso dell'intelligenza artificiale tra i medici dal 2023 e la rapida integrazione della tecnologia nella sanità.",
   "zbce896df": "Rappler mette in evidenza la risposta del senatore Ejercito alle polemiche sui fondi sanità previsti nella manovra filippina per il 2027.",
-  "z5478d7f0": "Euronews Albania sottolinea la notizia del fermo evidenziando le prime informazioni fornite dai media e dalle autorità inquirenti serbe.",
   "z825a821b": "MyJoyOnline mette in risalto il consolidamento delle relazioni diplomatiche e l'appoggio gambiano alla proposta di autonomia marocchina.",
   "z577b7281": "Le Monde analizza le tensioni politiche e laiche generate dall'uso identitario dei simboli religiosi da parte degli amministratori dell'estrema destra francese.",
   "zfc0f469b": "Diario Libre focalizza l'attenzione sulla doppia crisi cubana, sospesa tra le pressioni geopolitiche di Washington e la tenuta economica dell'isola.",
@@ -7858,7 +8447,6 @@ window.EDIZIONI["2026-12-22-sera"] = {
   "z59a814cb": "BBC News mette in evidenza la risposta dell'amministrazione Trump alle accuse e la contestazione sul prezzo d'acquisto dell'immobile.",
   "zee782a8a": "BBC News mette in luce la concomitanza tra l'incremento degli attacchi ai ponti e l'annuncio del nuovo missile balistico ucraino.",
   "ze6ae7325": "Al Jazeera mette in risalto l'ingente valore della fornitura militare approvata da Washington per la difesa aerea saudita.",
-  "ze97a11e8": "Al Jazeera evidenzia la definitività del giudizio emesso dai massimi giudici spagnoli sul bacio non consensuale.",
   "zeda4dbcd": "la Repubblica mette in luce le nuove fortificazioni verticali erette da Mosca a protezione delle periferie urbane.",
   "z4bba1ef9": "Deutsche Welle analizza i rischi di uno scontro armato a fronte del blocco economico promosso da Washington.",
   "ze5d8c23c": "Deutsche Welle richiama l'attenzione sulle difficoltà attuative del piano di pace statunitense per il dopoguerra a Gaza.",
@@ -7931,7 +8519,6 @@ window.EDIZIONI["2026-12-22-sera"] = {
   "zdd90a0af": "La radiotelevisione pubblica olandese analizza la posizione preventiva dei datori di lavoro nei confronti delle richieste sindacali.",
   "z6f231b94": "Il quotidiano locale dà risalto alle critiche dell'opposizione circa la rottura con la storica dottrina democratica del Paese.",
   "z52b324da": "L'emittente indipendente sottolinea il mancato rispetto degli accordi di pace e le continue proroghe della transizione democratica.",
-  "zc95e2b95": "La testata riporta lo scontro geopolitico tra Washington e Pechino sul controllo delle tecnologie strategiche nella regione.",
   "zf63afa2d": "L'emittente centrafricana mette in luce il bilancio presidenziale in chiaroscuro tra traguardi dichiarati e persistente insicurezza.",
   "zd1982260": "Il quotidiano messicano evidenzia i dati diffusi dalla marina sulla crescita a doppia cifra del turismo marittimo.",
   "z23f87613": "Il quotidiano argentino pone l'accento sulla rinnovata sfida nordcoreana verso la sicurezza internazionale.",
@@ -8040,18 +8627,15 @@ window.EDIZIONI["2026-12-22-sera"] = {
   "z3e575b8d": "Attenzione agli sviluppi istituzionali e alle audizioni parlamentari sulla conduzione del conflitto in Medio Oriente.",
   "z2f13a5cc": "Analisi dell'indignazione europea per l'unilateralismo tecnologico degli Stati Uniti.",
   "zcb6078b6": "Approfondimento sulle critiche degli esperti alla vaghezza operativa del piano governativo.",
-  "z48204a2c": "L'emittente francese si concentra sulle dichiarazioni strategiche di Macron e sul suo ruolo diplomatico in Medio Oriente.",
   "z06671c94": "La testata tunisina segue con attenzione le dinamiche di potere nel Paese confinante, evidenziando il cambio generazionale ai vertici militari.",
   "z1a9704e0": "I media locali enfatizzano le rassicurazioni del governo contro lo spettro dell'austerità imposta dall'esterno.",
   "z12bb4d3f": "L'ANSA riporta la notizia con un taglio asciutto, evidenziando la motivazione controversa fornita dagli studenti.",
-  "z5d758b46": "Il quotidiano italiano sottolinea il valore storico e archeologico della scoperta in un sito legato a figure leggendarie.",
   "zcd3a201c": "La testata riporta un mix tra l'inaugurazione ufficiale e il dibattito politico critico sulla gestione del presidente Bio.",
   "z44e1b2f0": "I media boliviani monitorano l'emergenza in tempo reale, focalizzandosi sul numero dei dispersi e sui danni infrastrutturali.",
   "zdd4eaa36": "La stampa locale evidenzia il prestigio internazionale derivante dalla presidenza dell'organizzazione regionale e l'attenzione all'ambiente.",
   "zbe49be29": "L'emittente pubblica lituana dà voce a una critica costruttiva verso le istituzioni scolastiche nazionali.",
   "zc69210dd": "L'attenzione è rivolta alle conseguenze economiche per i consumatori e alla giustificazione della riforma da parte delle autorità stradali.",
   "z3ce36356": "LRT analizza l'impatto della decisione sia sulle entrate statali che sulle abitudini di consumo dei cittadini.",
-  "z7ff05380": "La testata baltica riporta la notizia sottolineando l'urgenza diplomatica di Zelensky nel contesto del cambio di leadership negli USA.",
   "z3599ed17": "PBS si focalizza sulla risoluzione legale di una disputa elettorale che coinvolgeva direttamente l'ex presidente Trump.",
   "z3bd5135e": "La testata statunitense propone un'analisi comparativa storica e sociologica sulla deriva politica del Vecchio Continente.",
   "z5d6a8246": "PBS evidenzia il contrasto tra l'entusiasmo dei tech leader e la necessità di garanzie legali per la popolazione.",
@@ -8076,7 +8660,27 @@ window.EDIZIONI["2026-12-22-sera"] = {
   "zb5ab3aa6": "Testata indipendente ungherese segue le attività diplomatiche del premier e le sue posizioni internazionali.",
   "za47ec3d5": "La testata ungherese si concentra sulla ripresa dei servizi infrastrutturali nazionali e sui vantaggi economici immediati per i pendolari.",
   "z8549f586": "L'articolo evidenzia le ripercussioni pratiche delle sanzioni geopolitiche europee sull'organizzazione di prestigiosi eventi sportivi in territorio ungherese.",
-  "zb499c3ad": "Il media riporta un allarme per la sicurezza informatica che coinvolge un noto marchio internazionale e migliaia di piattaforme e-commerce."
+  "zb499c3ad": "Il media riporta un allarme per la sicurezza informatica che coinvolge un noto marchio internazionale e migliaia di piattaforme e-commerce.",
+  "z22c6cb7e": "L'agenzia ANSA evidenzia la reazione di irritazione degli alleati dei governatori Cdu a seguito del rifiuto del cancelliere.",
+  "z9fc1612c": "Rai News si concentra sull'esito della sentenza di secondo grado emessa dai giudici torinesi.",
+  "zb0c19238": "France 24 evidenzia la reazione critica di Pechino e la decisione legislativa adottata a Washington.",
+  "zd16eb176": "Al Jazeera mette in risalto la condanna del sesto imputato e l'impegno istituzionale per riformare le normative vigenti.",
+  "z5bc7c315": "Al Jazeera focalizza l'attenzione sul risultato della partita e sui singoli giocatori protagonisti della vittoria.",
+  "z1d972a25": "RNZ evidenzia il contrasto termico tra le diverse aree geografiche e l'impatto del maltempo sulle festività.",
+  "zf89e7207": "Premium Times evidenzia la riflessione teorica sul comportamento delle élite e sulle prospettive economiche future.",
+  "zc39920bb": "iWitness News sottolinea la percentuale elevata di detenuti con precedenti condanne penali.",
+  "z37b76b9e": "RTP evidenzia le rassicurazioni istituzionali fornite ai correntisti riguardo all'operatività dei servizi bancari.",
+  "z0e820f98": "NRK evidenzia le dichiarazioni personali rilasciate dal sovrano sulle condizioni di salute della regina.",
+  "z833962b6": "La Presse de Tunisie evidenzia l'iniziativa ministeriale volta a promuovere la coscienza ecologica e la pulizia urbana.",
+  "z879e986a": "La Presse de Tunisie sottolinea la persistenza di abitudini di consumo energetico non improntate al risparmio nonostante le crisi passate.",
+  "za648ae54": "Le Soleil evidenzia il dibattito sollevato in merito alla produzione locale delle future banconote della moneta regionale.",
+  "za62793f8": "Haaretz evidenzia il giudizio critico espresso dall'attore sul panorama politico e sui vertici istituzionali israeliani.",
+  "ze2409aaa": "New Civil Engineer evidenzia l'iniziativa promozionale e creativa dell'azienda nel settore dei lavori stradali.",
+  "za05ecd68": "The Straits Times evidenzia la condanna giudiziaria inflitta all'uomo per l'episodio di intimidazione.",
+  "zd224337b": "Hespress English evidenzia la scadenza imminente per gli studenti stranieri intenzionati a sfruttare le condizioni di permanenza attuali.",
+  "z0fe841b7": "The Slovak Spectator evidenzia gli orari ridotti e le modifiche operative dei trasporti pubblici durante la vigilia.",
+  "z7160240c": "Clarín evidenzia i controlli meccanici necessari e le possibili sanzioni previste per gli automobilisti in viaggio.",
+  "zfcfdff52": "La Nación evidenzia gli accoppiamenti preliminari della competizione nazionale per le squadre di vertice."
  },
  "contesti": {
   "z29f868c2": "Negli ultimi mesi, Meta ha accelerato l'integrazione dei propri strumenti di intelligenza artificiale all'interno dell'ecosistema di WhatsApp, sollevando forti preoccupazioni tra gli sviluppatori concorrenti. Diverse organizzazioni e fornitori terzi di servizi IA hanno denunciato limitazioni tecniche e commerciali imposte dalla piattaforma per ostacolare l'accesso ai bot rivali nel mercato indiano. Di fronte a queste segnalazioni formali, l'autorità garante della concorrenza di Nuova Delhi ha predisposto verifiche preliminari sulle condotte del gruppo statunitense.",
@@ -8098,7 +8702,9 @@ window.EDIZIONI["2026-12-22-sera"] = {
   "z4a31c073": "In vista della scadenza delle norme di fine anno, il governo ha lavorato alla stesura del decreto legge Milleproroghe. Durante la preparazione del testo, l'esecutivo ha concordato di aprire un tavolo di confronto specifico sulla disciplina del settore idroelettrico. Con il via libera del Consiglio dei ministri, il provvedimento passa ora all'esame della Camera dei Deputati per il voto trasmesso in diretta televisiva, in attesa della definitiva conversione al Senato.",
   "z9028a2dc": "Nel mese di novembre il settore delle vendite al dettaglio nel Regno Unito ha registrato un incremento dello 0,3% rispetto al mese precedente. A trainare i consumi sono stati gli sconti del Black Friday e la forte richiesta per il videogioco Grand Theft Auto VI, che ha attirato una numerosa platea di nuovi clienti, compreso un pubblico femminile incuriosito dalla presenza della prima storica protagonista donna nella celebre serie videoludica.",
   "z23e32fe9": "La vicenda si inserisce nell'indagine sul tragico crollo della tettoia alla stazione ferroviaria di Novi Sad, avvenuto il primo novembre 2024, che ha causato quindici vittime e scatenato imponenti proteste di piazza in tutta la Serbia. I manifestanti e le opposizioni hanno denunciato corruzione e gravi negligenze negli appalti pubblici, chiedendo conto agli amministratori locali e nazionali. La procura ha intensificato gli accertamenti, procedendo a interrogatori e misure cautelari verso figure apicali.",
-  "z12bb4d3f": "La proposta di conferire la laurea honoris causa in Scienze della comunicazione a Bebe Vio era stata avanzata dal Dipartimento di Storia, Società e Studi sull'Uomo dell'ateneo leccese per premiare il suo impegno sportivo e sociale. Nelle settimane successive, il dossier è approdato al Senato accademico, dove i rappresentanti degli studenti hanno sollevato forti perplessità metodologiche e ideologiche sul valore del messaggio comunicativo dell'atleta, portando infine alla bocciatura del riconoscimento e innescando una vasta bufera mediatica."
+  "z12bb4d3f": "La proposta di conferire la laurea honoris causa in Scienze della comunicazione a Bebe Vio era stata avanzata dal Dipartimento di Storia, Società e Studi sull'Uomo dell'ateneo leccese per premiare il suo impegno sportivo e sociale. Nelle settimane successive, il dossier è approdato al Senato accademico, dove i rappresentanti degli studenti hanno sollevato forti perplessità metodologiche e ideologiche sul valore del messaggio comunicativo dell'atleta, portando infine alla bocciatura del riconoscimento e innescando una vasta bufera mediatica.",
+  "zb0c19238": "La tensione tra Washington e Pechino sul fronte tecnologico è cresciuta costantemente. Negli ultimi mesi, gli Stati Uniti hanno intensificato le restrizioni per impedire alla Cina l'accesso a semiconduttori avanzati, citando rischi per la sicurezza nazionale. Il governo americano ha cercato di limitare le capacità di calcolo cinesi necessarie per lo sviluppo dell'intelligenza artificiale, spingendo Pechino a denunciare una strategia di contenimento economico che danneggia gravemente la stabilità delle catene di fornitura globali.",
+  "z9277aff3": "Recentemente, il governo di New Delhi ha mostrato una crescente insofferenza verso il coinvolgimento internazionale nel dibattito politico interno. Le autorità indiane hanno monitorato attentamente le attività dei non residenti, culminando nell'allontanamento forzato di figure pubbliche che avevano espresso dissenso. Questo giro di vite normativo mira a isolare le proteste locali da influenze esterne, rafforzando il controllo sui visti e ridefinendo i limiti dell'attivismo politico per chi non possiede la piena cittadinanza indiana."
  },
  "cronologie": {
   "z29f868c2": [
@@ -8383,6 +8989,34 @@ window.EDIZIONI["2026-12-22-sera"] = {
    [
     "Febbraio 2025",
     "Bocciatura formale del conferimento e polemiche delle istituzioni nazionali"
+   ]
+  ],
+  "zb0c19238": [
+   [
+    "Ottobre 2022",
+    "Washington introduce i primi ampi controlli sulle esportazioni di chip avanzati."
+   ],
+   [
+    "Agosto 2023",
+    "Biden firma l'ordine esecutivo per limitare investimenti in tecnologia sensibile in Cina."
+   ],
+   [
+    "Recente",
+    "Il Congresso USA approva nuove norme per inasprire il controllo sull'export AI."
+   ]
+  ],
+  "z9277aff3": [
+   [
+    "Settimane scorse",
+    "Espulsione di una celebrità di Bollywood per partecipazione a proteste."
+   ],
+   [
+    "Mesi recenti",
+    "Inasprimento delle verifiche sui titolari di status OCI e permessi di soggiorno."
+   ],
+   [
+    "Oggi",
+    "Formalizzazione del divieto di sciopero e protesta per i cittadini stranieri."
    ]
   ]
  },
@@ -8836,6 +9470,46 @@ window.EDIZIONI["2026-12-22-sera"] = {
     }
    ],
    "divergono": "NPR e South China Morning Post pongono enfasi sul valore di mercato stimato in 111 milioni di dollari per evidenziare la svendita, mentre BBC riporta la versione di un funzionario secondo cui il prezzo è del 45% superiore a una diversa perizia di 17,2 milioni. Gulf News è l'unica a citare esplicitamente il ruolo del Qatar nella donazione di un jet per la futura biblioteca di Miami."
+  },
+  "zb0c19238": {
+   "voci": [
+    {
+     "n": "France 24",
+     "c": "Parigi",
+     "p": "XX",
+     "t": "La voce della Francia riferisce che Pechino accusa gli Stati Uniti di violare le \"regole internazionali\" e minaccia \"contromisure\". Poiché il testo è assente, il giudizio è parziale e basato sull'occhiello che cita restrizioni ai chip per l'intelligenza artificiale.",
+     "b": "t"
+    },
+    {
+     "n": "Le Monde",
+     "c": "Parigi",
+     "p": "XX",
+     "t": "Riporta l'adozione di una legge per limitare la capacità cinese di acquisire chip e attrezzature. Descrive falle di sicurezza legate alla relazione extragiudiziale del CEO di Nvidia con una presunta spia cinese. Protagonisti sono il Congresso americano, Jensen Huang e la società \"Megaspeed\".",
+     "b": "a"
+    },
+    {
+     "n": "Le Figaro",
+     "c": "Parigi",
+     "p": "XX",
+     "t": "Definisce la legge un \"dito d'onore\" agli alleati, denunciando l'offensiva \"extraterritoriale\" contro l'azienda olandese ASML. Menziona un eccedente commerciale UE di 27 miliardi nel settore. Essendo il testo troncato, il giudizio è parziale; la testata pone al centro il danno economico all'Europa.",
+     "b": "a"
+    },
+    {
+     "n": "2424.mg",
+     "c": "Antananarivo",
+     "p": "XX",
+     "t": "L'articolo è puramente informativo ma non tratta la notizia dei chip. Riporta i dettagli di un evento musicale per la diaspora malgascia negli Stati Uniti, citando le artiste Aina Cook e Niu Raza e la raccolta fondi per una \"Rencontre Sportive\" nel 2027.",
+     "b": "a"
+    },
+    {
+     "n": "Kapitalis",
+     "c": "Tunisi",
+     "p": "XX",
+     "t": "Testo neutro e ricco di dati economici che ignora il tema dei semiconduttori. Si focalizza sul mercato dell'olio d'oliva, citando fonti USITC per descrivere come la Tunisia stia superando la Spagna nelle esportazioni verso gli Stati Uniti con 8.750 tonnellate fornite.",
+     "b": "a"
+    }
+   ],
+   "divergono": "Le testate francesi divergono sulla cornice narrativa: Le Monde si concentra sullo spionaggio e sulla sicurezza nazionale legata a Nvidia; Le Figaro sottolinea invece l'impatto negativo sugli interessi economici europei e su ASML. France 24 è l'unica a riportare la reazione ufficiale cinese. In totale contrasto, 2424.mg e Kapitalis omettono completamente la notizia dei chip, trattando temi radicalmente diversi come eventi culturali e scambi agroalimentari, evidenziando una divergenza assoluta nella selezione delle notizie di prima pagina."
   }
  },
  "luoghi": {
@@ -9012,13 +9686,6 @@ window.EDIZIONI["2026-12-22-sera"] = {
    ],
    "pt": []
   },
-  "z5478d7f0": {
-   "n": "Belgrado",
-   "p": [
-    "Serbia"
-   ],
-   "pt": []
-  },
   "z825a821b": {
    "n": "Rabat",
    "p": [
@@ -9073,13 +9740,6 @@ window.EDIZIONI["2026-12-22-sera"] = {
    "p": [
     "Saudi Arabia",
     "United States of America"
-   ],
-   "pt": []
-  },
-  "ze97a11e8": {
-   "n": "Madrid",
-   "p": [
-    "Spain"
    ],
    "pt": []
   },
@@ -9592,13 +10252,6 @@ window.EDIZIONI["2026-12-22-sera"] = {
    "n": "Giuba",
    "p": [
     "S. Sudan"
-   ],
-   "pt": []
-  },
-  "zc95e2b95": {
-   "n": "Pechino",
-   "p": [
-    "China"
    ],
    "pt": []
   },
@@ -10359,13 +11012,6 @@ window.EDIZIONI["2026-12-22-sera"] = {
    ],
    "pt": []
   },
-  "z48204a2c": {
-   "n": "Beirut",
-   "p": [
-    "Lebanon"
-   ],
-   "pt": []
-  },
   "z06671c94": {
    "n": "Tobruk",
    "p": [
@@ -10384,13 +11030,6 @@ window.EDIZIONI["2026-12-22-sera"] = {
    "n": "Lecce",
    "p": [
     "Italy"
-   ],
-   "pt": []
-  },
-  "z5d758b46": {
-   "n": "Mieza",
-   "p": [
-    "Greece"
    ],
    "pt": []
   },
@@ -10433,13 +11072,6 @@ window.EDIZIONI["2026-12-22-sera"] = {
    "n": "Vilnius",
    "p": [
     "Lithuania"
-   ],
-   "pt": []
-  },
-  "z7ff05380": {
-   "n": "Kyiv",
-   "p": [
-    "Ukraine"
    ],
    "pt": []
   },
@@ -10617,6 +11249,152 @@ window.EDIZIONI["2026-12-22-sera"] = {
     "Hungary"
    ],
    "pt": []
+  },
+  "z22c6cb7e": {
+   "n": "Roma",
+   "p": [
+    "Italy",
+    "Germany"
+   ],
+   "pt": []
+  },
+  "z9fc1612c": {
+   "n": "Torino",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "zb0c19238": {
+   "n": "Parigi",
+   "p": [
+    "France",
+    "China",
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "zd16eb176": {
+   "n": "Doha",
+   "p": [
+    "Qatar",
+    "United Kingdom"
+   ],
+   "pt": []
+  },
+  "z5bc7c315": {
+   "n": "Doha",
+   "p": [
+    "Qatar",
+    "India",
+    "Sri Lanka"
+   ],
+   "pt": []
+  },
+  "z1d972a25": {
+   "n": "Wellington",
+   "p": [
+    "New Zealand"
+   ],
+   "pt": []
+  },
+  "zf89e7207": {
+   "n": "Abuja",
+   "p": [
+    "Nigeria"
+   ],
+   "pt": []
+  },
+  "zc39920bb": {
+   "n": "Kingstown",
+   "p": [],
+   "pt": []
+  },
+  "z37b76b9e": {
+   "n": "Lisbona",
+   "p": [
+    "Portugal"
+   ],
+   "pt": []
+  },
+  "z0e820f98": {
+   "n": "Oslo",
+   "p": [
+    "Norway"
+   ],
+   "pt": []
+  },
+  "z833962b6": {
+   "n": "Tunisi",
+   "p": [
+    "Tunisia"
+   ],
+   "pt": []
+  },
+  "z879e986a": {
+   "n": "Tunisi",
+   "p": [
+    "Tunisia"
+   ],
+   "pt": []
+  },
+  "za648ae54": {
+   "n": "Dakar",
+   "p": [
+    "Senegal"
+   ],
+   "pt": []
+  },
+  "za62793f8": {
+   "n": "Tel Aviv",
+   "p": [
+    "Israel",
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "ze2409aaa": {
+   "n": "Londra",
+   "p": [
+    "United Kingdom"
+   ],
+   "pt": []
+  },
+  "za05ecd68": {
+   "n": "Singapore",
+   "p": [
+    "United Kingdom"
+   ],
+   "pt": []
+  },
+  "zd224337b": {
+   "n": "Rabat",
+   "p": [
+    "Morocco",
+    "United Kingdom"
+   ],
+   "pt": []
+  },
+  "z0fe841b7": {
+   "n": "Bratislava",
+   "p": [
+    "Slovakia"
+   ],
+   "pt": []
+  },
+  "z7160240c": {
+   "n": "Buenos Aires",
+   "p": [
+    "Argentina"
+   ],
+   "pt": []
+  },
+  "zfcfdff52": {
+   "n": "Buenos Aires",
+   "p": [
+    "Argentina"
+   ],
+   "pt": []
   }
  },
  "rilievo": {
@@ -10645,7 +11423,6 @@ window.EDIZIONI["2026-12-22-sera"] = {
   "z0063decd": 1,
   "zc194ebe9": 1,
   "zbce896df": 2,
-  "z5478d7f0": 2,
   "z825a821b": 1,
   "z577b7281": 1,
   "zfc0f469b": 1,
@@ -10654,7 +11431,6 @@ window.EDIZIONI["2026-12-22-sera"] = {
   "z59a814cb": 2,
   "zee782a8a": 1,
   "ze6ae7325": 1,
-  "ze97a11e8": 1,
   "zeda4dbcd": 1,
   "z4bba1ef9": 1,
   "ze5d8c23c": 1,
@@ -10666,7 +11442,7 @@ window.EDIZIONI["2026-12-22-sera"] = {
   "zc7ff00db": 2,
   "zbad2b9c3": 1,
   "za220f174": 3,
-  "z9277aff3": 2,
+  "z9277aff3": 3,
   "z82342780": 2,
   "z7e31fc27": 1,
   "z19ad0ee4": 1,
@@ -10720,17 +11496,16 @@ window.EDIZIONI["2026-12-22-sera"] = {
   "z0fb4b2fd": 1,
   "z717e4b95": 2,
   "z0c7f09f1": 3,
-  "zd9c2db52": 1,
+  "zd9c2db52": 2,
   "z35dca9da": 1,
-  "zddc5e87b": 1,
+  "zddc5e87b": 2,
   "z003819cb": 1,
   "zdd90a0af": 1,
   "z6f231b94": 1,
   "z52b324da": 1,
-  "zc95e2b95": 1,
   "zf63afa2d": 1,
   "zd1982260": 1,
-  "z23f87613": 1,
+  "z23f87613": 2,
   "z800aaf67": 1,
   "z6cd18563": 1,
   "z41c46d46": 1,
@@ -10739,7 +11514,7 @@ window.EDIZIONI["2026-12-22-sera"] = {
   "z7c39e611": 1,
   "zb8757b3e": 1,
   "z0d10d0c9": 1,
-  "z3a94dc9f": 1,
+  "z3a94dc9f": 2,
   "z4a31c073": 2,
   "z4bc67323": 1,
   "z67bec815": 1,
@@ -10836,18 +11611,15 @@ window.EDIZIONI["2026-12-22-sera"] = {
   "z3e575b8d": 1,
   "z2f13a5cc": 1,
   "zcb6078b6": 1,
-  "z48204a2c": 1,
   "z06671c94": 1,
   "z1a9704e0": 1,
   "z12bb4d3f": 2,
-  "z5d758b46": 1,
   "zcd3a201c": 1,
   "z44e1b2f0": 1,
   "zdd4eaa36": 1,
   "zbe49be29": 1,
   "zc69210dd": 1,
   "z3ce36356": 1,
-  "z7ff05380": 1,
   "z3599ed17": 1,
   "z3bd5135e": 1,
   "z5d6a8246": 1,
@@ -10872,7 +11644,27 @@ window.EDIZIONI["2026-12-22-sera"] = {
   "zb5ab3aa6": 1,
   "za47ec3d5": 1,
   "z8549f586": 1,
-  "zb499c3ad": 1
+  "zb499c3ad": 1,
+  "z22c6cb7e": 1,
+  "z9fc1612c": 1,
+  "zb0c19238": 2,
+  "zd16eb176": 1,
+  "z5bc7c315": 1,
+  "z1d972a25": 1,
+  "zf89e7207": 1,
+  "zc39920bb": 1,
+  "z37b76b9e": 1,
+  "z0e820f98": 1,
+  "z833962b6": 1,
+  "z879e986a": 1,
+  "za648ae54": 1,
+  "za62793f8": 1,
+  "ze2409aaa": 1,
+  "za05ecd68": 1,
+  "zd224337b": 1,
+  "z0fe841b7": 1,
+  "z7160240c": 1,
+  "zfcfdff52": 1
  },
  "video": {},
  "pillole": []
