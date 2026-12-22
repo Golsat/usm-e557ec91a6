@@ -1,0 +1,1 @@
+window.COLLEGAMENTI = Object.assign(window.COLLEGAMENTI||{}, {"z79ac4e2d":[["2026-12-20-sera","zed0e513f","20 dic","New York: enti locali fanno causa a Trump per il cambio di nome del Lago Ontario"]],"z3e42a857":[["2026-12-21-sera","ze86474b5","21 dic","Manovra 2027: vietato l'accredito dello stipendio su conti cointestati"]]});
