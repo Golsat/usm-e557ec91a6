@@ -3337,7 +3337,7 @@ window.EDIZIONI["2026-12-22-sera"] = {
   },
   {
    "id": "z4492464f",
-   "sez": "musica",
+   "sez": "tech",
    "titolo": "Bernie Taupin esclude che l'intelligenza artificiale possa sostituire l'uomo",
    "orig": "Bernie Taupin Tells Anderson Cooper That ‘AI Has No Heart’ and That’s Why It Will Never Replace Humans: ‘Doesn’t Work in Bernie World’",
    "lead": "Il paroliere Bernie Taupin, storico collaboratore musicale di Elton John, ha dichiarato in un colloquio con Anderson Cooper che l'intelligenza artificiale non ha un cuore e che per questa ragione non potrà mai prendere il posto della sensibilità umana. L'autore ha spiegato di non temere che le tecnologie digitali o i modelli computazionali possano superare la creatività artistica delle persone, ribadendo che un simile meccanismo non appartiene al suo mondo creativo. Lo riferisce Billboard.",
