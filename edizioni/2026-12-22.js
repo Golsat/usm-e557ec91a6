@@ -1174,7 +1174,7 @@ window.EDIZIONI["2026-12-22"] = {
   },
   {
    "id": "z8ca9a972",
-   "sez": "tech",
+   "sez": "ambiente",
    "titolo": "Perché le renne femmine mantengono i palchi",
    "orig": "Perché le renne femmine hanno i palchi?",
    "lead": "A Milano, la rivista Focus spiega le ragioni biologiche per cui le renne femmine sono le uniche tra i cervidi a sviluppare e conservare i palchi, utilizzati per scopi legati alla ricerca del cibo e alla sopravvivenza nell'ambiente artico. Lo riferisce Focus.",
@@ -1748,7 +1748,7 @@ window.EDIZIONI["2026-12-22"] = {
   },
   {
    "id": "zbee6304d",
-   "sez": "mondo",
+   "sez": "economia",
    "titolo": "Johan Mahmood Merican è il nuovo ministro delle Finanze della Malaysia",
    "orig": "Who is Johan Mahmood Merican, Malaysia’s new finance minister?",
    "lead": "A Singapore, CNA riferisce che Johan Mahmood Merican, un commercialista qualificato, ha assunto l'incarico di nuovo ministro delle Finanze della Malaysia, con l'obiettivo di sostenere l'agenda fiscale del governo e promuovere la crescita economica. Lo riferisce CNA.",
@@ -1808,7 +1808,7 @@ window.EDIZIONI["2026-12-22"] = {
   },
   {
    "id": "z785eb296",
-   "sez": "mondo",
+   "sez": "spazio",
    "titolo": "Un nuovo studio suggerisce di cercare la materia oscura nell'universo primordiale",
    "orig": "New Study Suggests Looking for Dark Matter in the Very Early Universe",
    "lead": "A Vancouver, Universe Today riporta che un gruppo di ricerca guidato dall'Osservatorio Astronomico di Shanghai dell'Accademia Cinese delle Scienze ha elaborato un quadro teorico per collegare le proprietà della materia oscura alla formazione delle prime galassie e alla reionizzazione cosmica. Lo riferisce Universe Today.",
