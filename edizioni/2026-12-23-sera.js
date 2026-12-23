@@ -509,7 +509,7 @@ window.EDIZIONI["2026-12-23-sera"] = {
   },
   {
    "id": "zea3628fc",
-   "sez": "ingegneria",
+   "sez": "mondo",
    "titolo": "Saint Vincent, il premier: pista di Argyle costruita nonostante difetti strutturali",
    "orig": "‘Serious problems’ after ULP built Argyle runway despite structural flaws",
    "lead": "Il primo ministro di Saint Vincent e Grenadine, Godwin Friday, ha dichiarato giovedì in Parlamento che il precedente governo dell'Unity Labour Party era da tempo a conoscenza di «gravi problemi» strutturali relativi alla pista di Argyle. Secondo l'accusa, riassunta nel titolo di iWitness News, l'opera sarebbe stata realizzata nonostante i difetti. Le informazioni disponibili non precisano la natura dei problemi e non riportano la replica del partito chiamato in causa. Lo riferisce iWitness News.",
@@ -1187,30 +1187,6 @@ window.EDIZIONI["2026-12-23-sera"] = {
      "angolo": "",
      "atlas": "S. Sudan",
      "t": "2026-12-23T09:04+00:00"
-    }
-   ],
-   "data": "23 dic",
-   "ora": "12:33",
-   "uscita": "13"
-  },
-  {
-   "id": "zbc942653",
-   "sez": "sport",
-   "titolo": "NBA, confermata la 31ª squadra: sarà a Las Vegas dal 2029-2030",
-   "orig": "NBA plečiasi pirmą kartą per daugiau nei du dešimtmečius: patvirtinta 31-oji komanda",
-   "lead": "La NBA, la principale lega di basket al mondo, ha confermato ufficialmente la propria espansione. La trentunesima squadra avrà sede a Las Vegas e farà il suo debutto nella stagione 2029-2030. Si tratta del primo allargamento del campionato nordamericano da oltre due decenni. Le informazioni disponibili non indicano il nome della nuova franchigia, i proprietari o le modalità con cui sarà composta la rosa. Lo riferisce l'emittente pubblica lituana LRT.",
-   "more": [
-    "La NBA conta 30 squadre dal 2004, quando debuttarono i Charlotte Bobcats. Le squadre sono franchigie: l'ingresso di nuove città viene deciso dai proprietari della lega, senza promozioni o retrocessioni."
-   ],
-   "fonti": [
-    {
-     "n": "LRT",
-     "p": "XX",
-     "c": "Vilnius",
-     "u": "https://www.lrt.lt/naujienos/sportas/10/3153221/nba-pleciasi-pirma-karta-per-daugiau-nei-du-desimtmecius-patvirtinta-31-oji-komanda",
-     "angolo": "",
-     "atlas": "Lithuania",
-     "t": "2026-12-23T13:06+02:00"
     }
    ],
    "data": "23 dic",
@@ -2529,7 +2505,6 @@ window.EDIZIONI["2026-12-23-sera"] = {
   "z52334068": "La testata riporta la difesa del presepe come simbolo di accoglienza.",
   "z0c6f9072": "Le testate evidenziano l'ok della Camera e il passaggio del testo al Senato.",
   "zbc008d77": "Le testate mettono in primo piano i mancati pagamenti al personale sanitario.",
-  "zbc942653": "La testata evidenzia il primo allargamento della lega da oltre vent'anni.",
   "zf06cf599": "La testata mette in evidenza il passaggio di quote in un'azienda estone dell'idrogeno.",
   "z13155c90": "La testata evidenzia il risultato della docente e il secondo posto dell'Italia.",
   "zb1ab9e77": "La testata offre indicazioni pratiche a scuole e dirigenti sulle assenze.",
@@ -2905,13 +2880,6 @@ window.EDIZIONI["2026-12-23-sera"] = {
    ],
    "pt": []
   },
-  "zbc942653": {
-   "n": "Las Vegas",
-   "p": [
-    "United States of America"
-   ],
-   "pt": []
-  },
   "zf06cf599": {
    "n": "Estonia",
    "p": [
@@ -3232,7 +3200,6 @@ window.EDIZIONI["2026-12-23-sera"] = {
   "z52334068": 1,
   "z0c6f9072": 2,
   "zbc008d77": 1,
-  "zbc942653": 2,
   "zf06cf599": 1,
   "z13155c90": 1,
   "zb1ab9e77": 1,
