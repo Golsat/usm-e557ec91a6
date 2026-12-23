@@ -2239,39 +2239,6 @@ window.EDIZIONI["2026-12-23-sera"] = {
    "uscita": "17"
   },
   {
-   "id": "zc70df384",
-   "sez": "salute",
-   "titolo": "Mers, tre casi nel nord della Cina. L'OMS richiama i rischi del virus",
-   "orig": "International News: World Health Organization warns of MERS coronavirus risks, with no vaccine or treatment available",
-   "lead": "Tre casi di infezione da Mers sono stati individuati nel nord della Cina, destando preoccupazione perché il virus è parente di quello del Covid. Non è ancora chiaro dove le persone si siano contagiate e finora non ci sono indizi di un focolaio locale più ampio. L'Organizzazione mondiale della sanità richiama i rischi della malattia respiratoria, per la quale non esistono vaccini né cure, e annovera il virus tra i tre coronavirus zoonotici ad alto impatto con potenziale pandemico.",
-   "more": [
-    "La Mers, sindrome respiratoria del Medio Oriente, è causata da un coronavirus identificato nel 2012. I dromedari ne sono un serbatoio; il contagio tra persone avviene soprattutto con contatti stretti, spesso in ambito ospedaliero."
-   ],
-   "fonti": [
-    {
-     "n": "Breaking Belize News",
-     "p": "XX",
-     "c": "Belmopan",
-     "u": "https://www.breakingbelizenews.com/2026/12/23/international-news-world-health-organization-warns-of-mers-coronavirus-risks-with-no-vaccine-or-treatment-available/",
-     "angolo": "",
-     "atlas": "Belize",
-     "t": "2026-12-23T14:16+00:00"
-    },
-    {
-     "n": "NZZ",
-     "p": "XX",
-     "c": "Zurigo",
-     "u": "https://www.nzz.ch/wissenschaft/mers-faelle-in-nordchina-gefahr-einer-neuen-pandemie-ld.10100263",
-     "angolo": "",
-     "atlas": "Switzerland",
-     "t": "2026-12-23T14:58+00:00"
-    }
-   ],
-   "data": "23 dic",
-   "ora": "17:02",
-   "uscita": "17"
-  },
-  {
    "id": "z7f76351f",
    "sez": "salute",
    "titolo": "Pakistan, nuovo caso di polio a Bajaur: sono 13 nel 2026",
@@ -3091,6 +3058,24 @@ window.EDIZIONI["2026-12-23-sera"] = {
      "u": "https://www.science.org/content/article/mysterious-mers-cases-china-are-no-cause-alarm-scientists-say",
      "angolo": "",
      "atlas": "United States of America"
+    },
+    {
+     "n": "Breaking Belize News",
+     "p": "XX",
+     "c": "Belmopan",
+     "u": "https://www.breakingbelizenews.com/2026/12/23/international-news-world-health-organization-warns-of-mers-coronavirus-risks-with-no-vaccine-or-treatment-available/",
+     "angolo": "",
+     "atlas": "Belize",
+     "t": "2026-12-23T14:16+00:00"
+    },
+    {
+     "n": "NZZ",
+     "p": "XX",
+     "c": "Zurigo",
+     "u": "https://www.nzz.ch/wissenschaft/mers-faelle-in-nordchina-gefahr-einer-neuen-pandemie-ld.10100263",
+     "angolo": "",
+     "atlas": "Switzerland",
+     "t": "2026-12-23T14:58+00:00"
     }
    ],
    "data": "23 dic",
@@ -5353,7 +5338,6 @@ window.EDIZIONI["2026-12-23-sera"] = {
   "zbcd7782b": "Agência Brasil illustra il potenziamento dei controlli durante le festività.",
   "zb1c97fc0": "La Presse de Tunisie mette in primo piano la vulnerabilità delle comunità cristiane palestinesi.",
   "z12f33bdc": "The Guardian collega la permanenza prolungata nel sussidio alle restrizioni sulle pensioni.",
-  "zc70df384": "Breaking Belize News riporta l'avvertimento dell'OMS, la NZZ i tre casi cinesi.",
   "z7f76351f": "Dawn evidenzia il bilancio annuale e il legame genetico del virus.",
   "z9d77eb5d": "Haaretz sottolinea la dimensione ridotta dell'avvio rispetto al piano originario.",
   "z6ac1e004": "Cyprus Mail evidenzia la scadenza imminente del mandato dell'investigatore.",
@@ -6585,13 +6569,6 @@ window.EDIZIONI["2026-12-23-sera"] = {
    ],
    "pt": []
   },
-  "zc70df384": {
-   "n": "Cina settentrionale",
-   "p": [
-    "China"
-   ],
-   "pt": []
-  },
   "z7f76351f": {
    "n": "Bajaur",
    "p": [
@@ -6846,7 +6823,6 @@ window.EDIZIONI["2026-12-23-sera"] = {
   "zbcd7782b": 1,
   "zb1c97fc0": 1,
   "z12f33bdc": 1,
-  "zc70df384": 2,
   "z7f76351f": 1,
   "z9d77eb5d": 1,
   "z6ac1e004": 1,
