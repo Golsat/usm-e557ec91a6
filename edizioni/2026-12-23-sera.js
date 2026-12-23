@@ -3,6 +3,30 @@ window.EDIZIONI["2026-12-23-sera"] = {
  "tipo": "sera",
  "news": [
   {
+   "id": "z5df838ae",
+   "sez": "salute",
+   "titolo": "Congo, i combattimenti ostacolano la lotta contro Ebola",
+   "orig": "DR Congo: Fighting threatens efforts to contain Ebola",
+   "lead": "Nell'est della Repubblica Democratica del Congo i combattimenti mettono a rischio gli sforzi per contenere l'epidemia di Ebola, che si sta diffondendo nella regione. Gli scontri costringono le famiglie a lasciare le proprie case e bloccano l'accesso degli aiuti umanitari. Per questo l'Organizzazione mondiale della sanità (OMS) chiede delle tregue, in modo che gli operatori sanitari possano lavorare per circoscrivere il focolaio. Lo riferisce Deutsche Welle.",
+   "more": [
+    "Ebola è una malattia virale grave e spesso letale, che si trasmette attraverso il contatto diretto con i fluidi corporei di persone infette. Per fermarne la diffusione servono diagnosi rapide, isolamento dei malati e tracciamento dei contatti, attività difficili da svolgere dove si combatte e la popolazione è in fuga."
+   ],
+   "fonti": [
+    {
+     "n": "Deutsche Welle",
+     "p": "DE",
+     "c": "Bonn",
+     "u": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-23T13:41+00:00"
+    }
+   ],
+   "data": "23 dic",
+   "ora": "20:41",
+   "uscita": "sera"
+  },
+  {
    "id": "z9d8a3db5",
    "sez": "tech",
    "titolo": "L'impatto dell'intelligenza artificiale sul lavoro divide il dibattito",
@@ -87,30 +111,6 @@ window.EDIZIONI["2026-12-23-sera"] = {
     }
    ],
    "data": "",
-   "ora": "20:23",
-   "uscita": "sera"
-  },
-  {
-   "id": "z053e0f39",
-   "sez": "economia",
-   "titolo": "Il governo marocchino esclude tetti ai prezzi dei carburanti per ragioni di bilancio",
-   "orig": "Morocco rules out fuel price caps, citing MAD 58 billion cost",
-   "lead": "Il governo del Marocco ha respinto l'ipotesi di introdurre un tetto ai prezzi dei carburanti alla pompa, spiegando che un intervento simile costerebbe alle finanze statali circa cinquantotto miliardi di dirham. Secondo l'esecutivo, una spesa di tale portata costringerebbe le autorità a riconsiderare i fondi destinati ai programmi di assistenza sociale. La stima è stata illustrata dalla rappresentante del governo Fatima Ezzahra El Mansouri nel corso di una sessione parlamentare dedicata alla difesa del potere d'acquisto dei nuclei familiari e al controllo dei conti pubblici. Lo riferisce Hespress English.",
-   "more": [
-    "La gestione dei prezzi dei prodotti petroliferi nei Paesi importatori di energia comporta frequenti compromessi tra il contenimento dell'inflazione e la tenuta dei conti pubblici. Le sovvenzioni dirette o i blocchi dei prezzi possono gravare pesantemente sui bilanci statali, limitando le risorse destinate ai servizi pubblici di base e al welfare."
-   ],
-   "fonti": [
-    {
-     "n": "Hespress English",
-     "p": "XX",
-     "c": "Rabat",
-     "u": "https://en.hespress.com/151686-morocco-rules-out-fuel-price-caps-citing-mad-58-billion-cost.html",
-     "angolo": "",
-     "atlas": "Morocco",
-     "t": "2026-12-23T17:03+00:00"
-    }
-   ],
-   "data": "23 dic",
    "ora": "20:23",
    "uscita": "sera"
   },
@@ -383,37 +383,6 @@ window.EDIZIONI["2026-12-23-sera"] = {
    "uscita": "sera"
   },
   {
-   "id": "z573d90a3",
-   "sez": "mondo",
-   "titolo": "Forze armate canadesi escluse da due esercitazioni militari statunitensi",
-   "orig": "U.S. excludes Canadian military from two exercises, report says",
-   "lead": "Il Pentagono ha escluso il personale militare delle forze armate canadesi dalla partecipazione a due esercitazioni congiunte di livello secondario. La conferma è giunta da un alto comandante di Ottawa attraverso dichiarazioni all'emittente pubblica nazionale CBC News. Il funzionario non ha fornito dettagli specifici sui contenuti operativi delle manovre né sui tempi del loro svolgimento, precisando però che il governo canadese ha formalmente richiesto chiarimenti e delucidazioni alle controparti di Washington per comprendere le motivazioni all'origine di questa improvvisa esclusione bilaterale.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "The Globe and Mail",
-     "p": "XX",
-     "c": "Toronto",
-     "u": "https://www.theglobeandmail.com/world/article-us-excludes-canadian-military-from-exercises/",
-     "angolo": "",
-     "atlas": "Canada",
-     "t": "2026-12-23T17:27+00:00"
-    },
-    {
-     "n": "The Straits Times",
-     "p": "XX",
-     "c": "Singapore",
-     "u": "https://www.straitstimes.com/world/us-excludes-canadian-military-from-two-exercises-general-tells-cbc-news",
-     "angolo": "",
-     "atlas": "Singapore",
-     "t": "2026-12-24T01:08+08:00"
-    }
-   ],
-   "data": "23 dic",
-   "ora": "20:23",
-   "uscita": "sera"
-  },
-  {
    "id": "ze6bb1e39",
    "sez": "mondo",
    "titolo": "Bilancio delle operazioni antidroga in Kenya tra maxi sequestri e narcotrafficanti latitanti",
@@ -674,7 +643,7 @@ window.EDIZIONI["2026-12-23-sera"] = {
   },
   {
    "id": "zb80ce14d",
-   "sez": "prima",
+   "sez": "italia",
    "titolo": "Centrosinistra, nel programma del Campo largo spunta la proposta di patrimoniale sui grandi patrimoni",
    "orig": "Come funzionerebbe la patrimoniale del Campo largo, sempre che funzioni",
    "lead": "I partiti del Campo largo hanno inserito nella loro piattaforma programmatica per le prossime elezioni l'introduzione di una tassa patrimoniale destinata a colpire i grandi patrimoni. L'intesa della coalizione di centrosinistra comprende anche interventi sull'istruzione, con aumenti per i docenti e tempo pieno, pur tra divergenze interne sulle bozze.",
@@ -710,9 +679,7 @@ window.EDIZIONI["2026-12-23-sera"] = {
    ],
    "data": "23 dic",
    "ora": "20:23",
-   "uscita": "sera",
-   "sez_prima": "italia",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "zba1a9cd3",
@@ -747,7 +714,7 @@ window.EDIZIONI["2026-12-23-sera"] = {
   },
   {
    "id": "zb657b072",
-   "sez": "prima",
+   "sez": "italia",
    "titolo": "Naufragio a Lampedusa, recuperato il corpo della ventunesima vittima a Grottacce",
    "orig": "Il naufragio di Lampedusa, recuperato il corpo della 21esima vittima",
    "lead": "I vigili del fuoco hanno individuato e recuperato in località Grottacce, a Lampedusa, il cadavere di un migrante adulto, ventunesima vittima accertata del naufragio avvenuto al largo di Cala Maluk. Le salme sono state trasferite a Porto Empedocle, mentre proseguono senza sosta gli interrogatori dei superstiti per ricostruire la dinamica dell'incidente.",
@@ -774,9 +741,7 @@ window.EDIZIONI["2026-12-23-sera"] = {
    ],
    "data": "23 dic",
    "ora": "20:23",
-   "uscita": "sera",
-   "sez_prima": "italia",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "z9569c7bb",
@@ -909,28 +874,6 @@ window.EDIZIONI["2026-12-23-sera"] = {
      "angolo": "",
      "atlas": "Qatar",
      "t": "2026-12-23T17:00+00:00"
-    }
-   ],
-   "data": "23 dic",
-   "ora": "20:23",
-   "uscita": "sera"
-  },
-  {
-   "id": "zee4e0971",
-   "sez": "mondo",
-   "titolo": "Francia, anticipate di una settimana le elezioni presidenziali del 2027",
-   "orig": "France advances 2027 presidential election by a week",
-   "lead": "Le autorità francesi hanno stabilito l'anticipo di una settimana delle elezioni presidenziali previste per la primavera del 2027. La contesa politica volta a individuare il successore del presidente Emmanuel Macron si preannuncia particolarmente affollata e frammentata, con già oltre trenta candidature annunciate per l'Eliseo. Lo riferisce CNA.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "CNA",
-     "p": "XX",
-     "c": "Singapore",
-     "u": "https://www.channelnewsasia.com/world/france-advances-2027-presidential-election-week-6734506",
-     "angolo": "",
-     "atlas": "Singapore",
-     "t": "2026-12-24T01:22+08:00"
     }
    ],
    "data": "23 dic",
@@ -1635,6 +1578,15 @@ window.EDIZIONI["2026-12-23-sera"] = {
      "angolo": "",
      "atlas": "Serbia",
      "t": "2026-12-23T19:24+01:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-23T16:38+00:00"
     }
    ],
    "data": "23 dic",
@@ -1912,7 +1864,7 @@ window.EDIZIONI["2026-12-23-sera"] = {
   },
   {
    "id": "z6342ecaa",
-   "sez": "mondo",
+   "sez": "prima",
    "titolo": "Finlandia: caccia abbattono un velivolo proveniente dalla Russia nei cieli orientali",
    "orig": "La Finlandia ha abbattuto per la prima volta un drone o un missile proveniente dalla Russia",
    "lead": "L'aeronautica militare della Finlandia ha intercettato e abbattuto un velivolo, presumibilmente un drone o un razzo, entrato senza autorizzazione nello spazio aereo nazionale dopo essere giunto dalla Russia. L'azione di contrasto si è svolta nel primo pomeriggio presso l'area di Havukkamäki, nella parte orientale del Paese scandinavo. Le forze armate finlandesi hanno rilevato l'incursione confermando l'origine del mezzo, pur precisando che sono in corso approfonditi rilievi tecnici per identificare la natura esatta e i compiti operativi del velivolo distrutto.",
@@ -1972,66 +1924,33 @@ window.EDIZIONI["2026-12-23-sera"] = {
      "angolo": "",
      "atlas": "Norway",
      "t": "2026-12-23T17:24+00:00"
-    }
-   ],
-   "data": "23 dic",
-   "ora": "20:11",
-   "uscita": "sera"
-  },
-  {
-   "id": "z9830635c",
-   "sez": "economia",
-   "titolo": "Attacchi con droni contro tre petroliere a Bassora: l'Iraq interrompe le esportazioni di greggio",
-   "orig": "UKMTO says another vessel hit near Iraq’s Basra",
-   "lead": "L'Iraq è stato costretto a sospendere temporaneamente le esportazioni marittime di greggio dopo che tre diverse petroliere sono state bersagliate da attacchi con droni e proiettili sconosciuti nelle acque territoriali al largo del porto di Bassora nel giro di sei ore. L'agenzia britannica UKMTO ha segnalato che per l'ultima nave colpita i marinai risultano sani e salvi e l'unità operativa con danni minimi e senza sversamenti. L'escalation armata ha tuttavia indotto le autorità di Baghdad a bloccare le partenze mercantili.",
-   "more": [
-    "Il terminal di Bassora e le rotte del Golfo Persico rappresentano il canale vitale per l'economia dell'Iraq, Paese membro dell'Opec le cui entrate dipendono quasi per intero dalla vendita di idrocarburi. Qualsiasi minaccia al traffico marittimo locale genera immediate ripercussioni sulle forniture globali di greggio e sui mercati energetici."
-   ],
-   "fonti": [
-    {
-     "n": "Middle East Eye",
-     "p": "XX",
-     "c": "Londra",
-     "u": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-says-another-vessel-hit-near-iraqs-basra",
-     "angolo": "",
-     "atlas": "",
-     "t": "2026-12-23T17:12+00:00"
     },
     {
-     "n": "Cyprus Mail",
+     "n": "IPN (inglese)",
      "p": "XX",
-     "c": "Nicosia",
-     "u": "https://cyprus-mail.com/2026/12/23/three-oil-tankers-attacked-off-iraqs-basra-port",
+     "c": "Chisinau",
+     "u": "https://ipn.md/en/the-finnish-air-force-shot-down-a-drone-that-had-illegally-entered-the-countrys-airspace/",
      "angolo": "",
-     "atlas": "Cyprus",
-     "t": "2026-12-23T19:50+02:00"
+     "atlas": "Moldova",
+     "t": "2026-12-23T14:13+00:00"
     },
     {
-     "n": "Iraqi News",
+     "n": "South China Morning Post",
      "p": "XX",
-     "c": "Baghdad",
-     "u": "https://www.iraqinews.com/iraq/iraq-halts-oil-exports-three-tankers-targeted-basra-december-23-2026/",
+     "c": "Hong Kong",
+     "u": "https://www.scmp.com/news/world/europe/article/3379170/finlands-air-force-shoots-down-suspected-drone-latest-security-incident",
      "angolo": "",
-     "atlas": "Iraq",
-     "t": "2026-12-23T17:17+00:00"
+     "atlas": "China",
+     "t": "2026-12-23T14:47+00:00"
     },
     {
-     "n": "Kurdistan24",
+     "n": "The Straits Times",
      "p": "XX",
-     "c": "Baghdad",
-     "u": "https://www.kurdistan24.net/en/story/962337/third-oil-tanker-targeted-by-drone-in-iraqi-territorial-waters",
+     "c": "Singapore",
+     "u": "https://www.straitstimes.com/world/europe/finland-fighter-jet-shoots-down-drone-in-latest-security-scare",
      "angolo": "",
-     "atlas": "Iraq",
-     "t": "2026-12-23T20:06+03:00"
-    },
-    {
-     "n": "TASS",
-     "p": "XX",
-     "c": "Mosca",
-     "u": "https://tass.com/world/2240265",
-     "angolo": "",
-     "atlas": "Russia",
-     "t": "2026-12-23T21:49+03:00"
+     "atlas": "Singapore",
+     "t": "2026-12-23T22:22+08:00"
     }
    ],
    "data": "23 dic",
@@ -2140,6 +2059,24 @@ window.EDIZIONI["2026-12-23-sera"] = {
      "angolo": "",
      "atlas": "S. Sudan",
      "t": "2026-12-23T16:59+00:00"
+    },
+    {
+     "n": "Sudans Post",
+     "p": "XX",
+     "c": "Juba",
+     "u": "https://www.sudanspost.com/no-money-no-work-gudele-hospital-staff-strike-over-unpaid-salaries/?utm_source=rss&utm_medium=rss&utm_campaign=no-money-no-work-gudele-hospital-staff-strike-over-unpaid-salaries",
+     "angolo": "",
+     "atlas": "S. Sudan",
+     "t": "2026-12-22T16:05+00:00"
+    },
+    {
+     "n": "Eye Radio",
+     "p": "XX",
+     "c": "Juba",
+     "u": "https://eyeradio.org/health-workers-at-twic-easts-main-hospital-strike-over-nine-months-of-unpaid-incentives/?utm_source=rss&utm_medium=rss&utm_campaign=health-workers-at-twic-easts-main-hospital-strike-over-nine-months-of-unpaid-incentives",
+     "angolo": "",
+     "atlas": "S. Sudan",
+     "t": "2026-12-23T09:04+00:00"
     }
    ],
    "data": "23 dic",
@@ -2333,7 +2270,7 @@ window.EDIZIONI["2026-12-23-sera"] = {
   },
   {
    "id": "z2e312a1e",
-   "sez": "prima",
+   "sez": "economia",
    "titolo": "Fondo Valore nuovi nati: salta l'affidamento a Cdp e la gestione si apre ai privati",
    "orig": "Fondo neonati, salta l’affidamento a Cdp: nove miliardi di risparmi aperti ai privati",
    "lead": "La manovra finanziaria modifica la gestione del Fondo Valore nuovi nati, cancellando l'affidamento diretto a Cassa Depositi e Prestiti inizialmente voluto dall'esecutivo. Grazie all'approvazione di un emendamento a prima firma Luigi Marattin, accolto dal governo, la gestione di una massa di risparmi stimata in nove miliardi di euro andrà a gara pubblica, aprendo l'accesso agli operatori finanziari privati ed eliminando il vincolo originario del criterio di prudenza. Le opposizioni denunciano rischi di privatizzazione e l'assenza di tutele normative chiare sui costi, sulle tipologie di investimento e sul trattamento fiscale.",
@@ -2371,9 +2308,7 @@ window.EDIZIONI["2026-12-23-sera"] = {
    ],
    "data": "23 dic",
    "ora": "20:11",
-   "uscita": "sera",
-   "sez_prima": "economia",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "z78d4b3a9",
@@ -4546,48 +4481,6 @@ window.EDIZIONI["2026-12-23-sera"] = {
    "uscita": "17"
   },
   {
-   "id": "z53941119",
-   "sez": "mondo",
-   "titolo": "Finlandia, un caccia abbatte un drone entrato nello spazio aereo",
-   "orig": "The Finnish Air Force shot down a drone that had illegally entered the country’s airspace",
-   "lead": "Mercoledì l'aeronautica finlandese ha abbattuto un drone non identificato sopra la parte centrale del Paese, dopo che era entrato nello spazio aereo senza autorizzazione. Secondo le informazioni diffuse, i velivoli militari lo hanno seguito dopo l'ingresso e un caccia lo ha poi colpito. Le autorità hanno avviato un'indagine per stabilirne l'origine. La Finlandia condivide con la Russia un confine di 1.340 chilometri, e nel corso dell'anno droni militari ucraini e russi sono finiti nello spazio aereo dei Paesi baltici.",
-   "more": [
-    "La Finlandia è entrata nella Nato nel 2023, abbandonando la tradizionale politica di non allineamento militare dopo l'invasione russa dell'Ucraina. La sorveglianza dello spazio aereo è uno dei compiti centrali della difesa del Paese."
-   ],
-   "fonti": [
-    {
-     "n": "IPN (inglese)",
-     "p": "XX",
-     "c": "Chisinau",
-     "u": "https://ipn.md/en/the-finnish-air-force-shot-down-a-drone-that-had-illegally-entered-the-countrys-airspace/",
-     "angolo": "",
-     "atlas": "Moldova",
-     "t": "2026-12-23T14:13+00:00"
-    },
-    {
-     "n": "South China Morning Post",
-     "p": "XX",
-     "c": "Hong Kong",
-     "u": "https://www.scmp.com/news/world/europe/article/3379170/finlands-air-force-shoots-down-suspected-drone-latest-security-incident",
-     "angolo": "",
-     "atlas": "China",
-     "t": "2026-12-23T14:47+00:00"
-    },
-    {
-     "n": "The Straits Times",
-     "p": "XX",
-     "c": "Singapore",
-     "u": "https://www.straitstimes.com/world/europe/finland-fighter-jet-shoots-down-drone-in-latest-security-scare",
-     "angolo": "",
-     "atlas": "Singapore",
-     "t": "2026-12-23T22:22+08:00"
-    }
-   ],
-   "data": "23 dic",
-   "ora": "17:02",
-   "uscita": "17"
-  },
-  {
    "id": "za25e1b5e",
    "sez": "economia",
    "titolo": "Giappone, per ora la banca centrale resta su rialzi trimestrali dei tassi",
@@ -5854,6 +5747,51 @@ window.EDIZIONI["2026-12-23-sera"] = {
      "angolo": "",
      "atlas": "Iraq",
      "t": "2026-12-23T14:43+03:00"
+    },
+    {
+     "n": "Middle East Eye",
+     "p": "XX",
+     "c": "Londra",
+     "u": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-says-another-vessel-hit-near-iraqs-basra",
+     "angolo": "",
+     "atlas": "",
+     "t": "2026-12-23T17:12+00:00"
+    },
+    {
+     "n": "Cyprus Mail",
+     "p": "XX",
+     "c": "Nicosia",
+     "u": "https://cyprus-mail.com/2026/12/23/three-oil-tankers-attacked-off-iraqs-basra-port",
+     "angolo": "",
+     "atlas": "Cyprus",
+     "t": "2026-12-23T19:50+02:00"
+    },
+    {
+     "n": "Iraqi News",
+     "p": "XX",
+     "c": "Baghdad",
+     "u": "https://www.iraqinews.com/iraq/iraq-halts-oil-exports-three-tankers-targeted-basra-december-23-2026/",
+     "angolo": "",
+     "atlas": "Iraq",
+     "t": "2026-12-23T17:17+00:00"
+    },
+    {
+     "n": "Kurdistan24",
+     "p": "XX",
+     "c": "Baghdad",
+     "u": "https://www.kurdistan24.net/en/story/962337/third-oil-tanker-targeted-by-drone-in-iraqi-territorial-waters",
+     "angolo": "",
+     "atlas": "Iraq",
+     "t": "2026-12-23T20:06+03:00"
+    },
+    {
+     "n": "TASS",
+     "p": "XX",
+     "c": "Mosca",
+     "u": "https://tass.com/world/2240265",
+     "angolo": "",
+     "atlas": "Russia",
+     "t": "2026-12-23T21:49+03:00"
     }
    ],
    "data": "23 dic",
@@ -6052,6 +5990,15 @@ window.EDIZIONI["2026-12-23-sera"] = {
      "angolo": "",
      "atlas": "Gabon",
      "t": "2026-12-23T15:47+00:00"
+    },
+    {
+     "n": "CNA",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.channelnewsasia.com/world/france-advances-2027-presidential-election-week-6734506",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-24T01:22+08:00"
     }
    ],
    "data": "23 dic",
@@ -7661,6 +7608,15 @@ window.EDIZIONI["2026-12-23-sera"] = {
      "angolo": "",
      "atlas": "Tajikistan",
      "t": "2026-12-23T08:55+00:00"
+    },
+    {
+     "n": "Hespress English",
+     "p": "XX",
+     "c": "Rabat",
+     "u": "https://en.hespress.com/151686-morocco-rules-out-fuel-price-caps-citing-mad-58-billion-cost.html",
+     "angolo": "",
+     "atlas": "Morocco",
+     "t": "2026-12-23T17:03+00:00"
     }
    ],
    "data": "23 dic",
@@ -7979,39 +7935,6 @@ window.EDIZIONI["2026-12-23-sera"] = {
    "uscita": "13",
    "sez_prima": "economia",
    "riempimento": true
-  },
-  {
-   "id": "zbc008d77",
-   "sez": "salute",
-   "titolo": "Sud Sudan, sciopero negli ospedali per stipendi e incentivi non pagati",
-   "orig": "‘No money, no work’: Gudele Hospital staff strike over unpaid salaries",
-   "lead": "In Sud Sudan il personale dell'ospedale di Gudele, a Juba, ha proclamato uno sciopero per stipendi non pagati, arretrati e problemi irrisolti di lavoro e benessere, affermando che non tornerà in servizio finché le richieste non avranno risposta. Protestano anche gli operatori del Panyagor County Hospital, nella contea di Twic East, nello Stato di Jonglei, che lamentano nove mesi di incentivi non corrisposti. Le informazioni disponibili non riportano risposte delle autorità.",
-   "more": [
-    "Il Sud Sudan, indipendente dal 2011, ha un sistema sanitario fragile, segnato da anni di conflitti e difficoltà economiche. I ritardi nei pagamenti del personale pubblico possono compromettere la continuità dei servizi di cura."
-   ],
-   "fonti": [
-    {
-     "n": "Sudans Post",
-     "p": "XX",
-     "c": "Juba",
-     "u": "https://www.sudanspost.com/no-money-no-work-gudele-hospital-staff-strike-over-unpaid-salaries/?utm_source=rss&utm_medium=rss&utm_campaign=no-money-no-work-gudele-hospital-staff-strike-over-unpaid-salaries",
-     "angolo": "",
-     "atlas": "S. Sudan",
-     "t": "2026-12-22T16:05+00:00"
-    },
-    {
-     "n": "Eye Radio",
-     "p": "XX",
-     "c": "Juba",
-     "u": "https://eyeradio.org/health-workers-at-twic-easts-main-hospital-strike-over-nine-months-of-unpaid-incentives/?utm_source=rss&utm_medium=rss&utm_campaign=health-workers-at-twic-easts-main-hospital-strike-over-nine-months-of-unpaid-incentives",
-     "angolo": "",
-     "atlas": "S. Sudan",
-     "t": "2026-12-23T09:04+00:00"
-    }
-   ],
-   "data": "23 dic",
-   "ora": "12:33",
-   "uscita": "13"
   },
   {
    "id": "zf06cf599",
@@ -8517,7 +8440,7 @@ window.EDIZIONI["2026-12-23-sera"] = {
   },
   {
    "id": "z82ae3651",
-   "sez": "mondo",
+   "sez": "prima",
    "titolo": "Esercitazioni militari USA a Guantanamo, cresce la tensione con Cuba",
    "orig": "US Marines launch Guantanamo Bay drills to crush 'hemispheric threats' amid Cuba tension",
    "lead": "Le forze armate statunitensi hanno avviato esercitazioni congiunte nella base navale di Guantanamo Bay, a Cuba, mentre aumenta la tensione con l'Avana. Le manovre comprendono interdizione marittima, recupero di personale ed evacuazione di feriti, e secondo Fox News servono a contrastare le minacce nell'emisfero. Il Comando Sud le ha confermate alla CNN. Secondo la Repubblica, che cita media americani, voli spia e truppe fanno parte dei preparativi di un possibile attacco, che potrebbe partire il 3 gennaio. Un'invasione resta però un'ipotesi non confermata.",
@@ -8560,6 +8483,24 @@ window.EDIZIONI["2026-12-23-sera"] = {
      "angolo": "",
      "atlas": "Benin",
      "t": "2026-12-22T16:44+00:00"
+    },
+    {
+     "n": "The Globe and Mail",
+     "p": "XX",
+     "c": "Toronto",
+     "u": "https://www.theglobeandmail.com/world/article-us-excludes-canadian-military-from-exercises/",
+     "angolo": "",
+     "atlas": "Canada",
+     "t": "2026-12-23T17:27+00:00"
+    },
+    {
+     "n": "The Straits Times",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.straitstimes.com/world/us-excludes-canadian-military-from-two-exercises-general-tells-cbc-news",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2026-12-24T01:08+08:00"
     }
    ],
    "data": "23 dic",
@@ -9290,7 +9231,6 @@ window.EDIZIONI["2026-12-23-sera"] = {
   "z492cd6cc": "La testata mette in risalto la crescita dei visitatori nella «mini Amazzonia».",
   "z52334068": "La testata riporta la difesa del presepe come simbolo di accoglienza.",
   "z0c6f9072": "Le testate evidenziano l'ok della Camera e il passaggio del testo al Senato.",
-  "zbc008d77": "Le testate mettono in primo piano i mancati pagamenti al personale sanitario.",
   "zf06cf599": "La testata mette in evidenza il passaggio di quote in un'azienda estone dell'idrogeno.",
   "z13155c90": "La testata evidenzia il risultato della docente e il secondo posto dell'Italia.",
   "zb1ab9e77": "La testata offre indicazioni pratiche a scuole e dirigenti sulle assenze.",
@@ -9343,7 +9283,6 @@ window.EDIZIONI["2026-12-23-sera"] = {
   "z43eb30cf": "Le Soleil riprende la comunicazione ufficiale della Presidenza sull'incontro.",
   "z71883d97": "La Presse de Tunisie si concentra sull'effetto netto per salariati e pensionati.",
   "z6a4edd10": "Antara News riporta la rassicurazione del ministero sulle forniture festive.",
-  "z53941119": "IPN mette in evidenza l'ingresso non autorizzato del drone e il suo abbattimento.",
   "za25e1b5e": "Il Financial Times si concentra sul ritmo atteso dei prossimi rialzi.",
   "zca11bf51": "Al Jazeera presenta la gara come uno scontro cruciale per la salvezza.",
   "z4e18de10": "Universe Today evidenzia il problema delle dimensioni che il progetto vuole superare.",
@@ -9423,7 +9362,6 @@ window.EDIZIONI["2026-12-23-sera"] = {
   "zc62d95f3": "The Punch pone l'accento sulla conferma giudiziaria che esclude la candidatura di Atiku per la corsa elettorale.",
   "z88e54bf6": "14ymedio pone l'accento sul possibile spostamento dei capi dell'ELN a Managua a fronte delle sanzioni statunitensi.",
   "z6342ecaa": "Il Post pone l'accento sulla prima volta in cui l'aeronautica finlandese abbatte un mezzo aereo russo.",
-  "z9830635c": "Middle East Eye pone l'accento sulla segnalazione dell'agenzia UKMTO riguardo all'ennesima nave colpita al largo di Bassora.",
   "z578b54ee": "Al Jazeera pone l'accento sulla condizione di Jake Paul e sulla scommessa di abbandonare la boxe se sconfitto.",
   "z9c603215": "OndaRock pone l'accento sulla scaletta e sulle undici tappe consecutive fissate dal cantautore a Milano.",
   "z82e98601": "Radio Tamazuj pone l'accento sulla sospensione delle prestazioni sanitarie a Juba per le buste paga non saldate.",
@@ -9507,7 +9445,6 @@ window.EDIZIONI["2026-12-23-sera"] = {
   "z8acb5fc2": "La testata evidenzia le difficoltà comuni che gli imprenditori affrontano quando le vendite smettono di salire con regolarità.",
   "z715a0871": "The Baltic Times segnala il rinnovo parziale dell'organo di controllo della rete elettrica da parte del ministero competente.",
   "z750fed8b": "Il periodico sottolinea la revisione al rialzo della crescita economica comunicata dalla banca centrale di Riga.",
-  "z053e0f39": "La testata marocchina mette a fuoco l'impatto economico che il sussidio ai carburanti avrebbe sui programmi per le famiglie vulnerabili.",
   "z75e4e9f9": "Il quotidiano della capitale evidenzia la sfida di convertire un tasso di crescita modesto in effettivi benefici per la popolazione.",
   "z0cf234b7": "La testata di Accra pone l'accento sulla valenza strategica delle esplorazioni nel nord dopo mezzo secolo di assenza di scavi.",
   "z21d8854c": "I resoconti evidenziano la crescente insicurezza per i lavoratori del trasporto pubblico e la reazione sindacale.",
@@ -9516,7 +9453,6 @@ window.EDIZIONI["2026-12-23-sera"] = {
   "z7cc5ed41": "L'emittente delle Figi evidenzia il traguardo record degli ingressi stranieri che sostiene l'economia turistica locale.",
   "z448c3269": "Meduza evidenzia i rilievi di Bruxelles sui requisiti di sicurezza connessi alle naturalizzazioni rapide concesse da Belgrado.",
   "za93d9418": "La testata di Kiev mette a fuoco l'assistenza e il ritorno dei cittadini attraverso il varco settentrionale di frontiera.",
-  "z573d90a3": "I media evidenziano la richiesta formale di spiegazioni inviata da Ottawa a Washington dopo il mancato coinvolgimento.",
   "ze6bb1e39": "Il giornale di Nairobi analizza l'efficacia delle operazioni di polizia a fronte della fuga dei capi del narcotraffico.",
   "zd6478b8b": "La testata di Manila pone l'accento sul rientro dai termini di default grazie all'intervento finanziario della controllante.",
   "zcfb9a891": "Sudans Post documenta l'esito della conferenza a Bor e il rinnovo pacifico della leadership civile territoriale.",
@@ -9533,7 +9469,6 @@ window.EDIZIONI["2026-12-23-sera"] = {
   "zf32693ab": "La stampa boliviana enfatizza l'impegno finanziario del governo a supporto del decentramento e dell'alleggerimento fiscale per gli enti territoriali.",
   "z8001b542": "Al Jazeera mette in luce la decisione legale del Tas che ribadisce l'isolamento sportivo delle federazioni russe sullo scacchiere internazionale.",
   "z970ee837": "L'emittente qatariota evidenzia i dubbi strategici sulla tenuta della Nato alla luce del progressivo disimpegno americano nello scacchiere euro-atlantico.",
-  "zee4e0971": "L'emittente asiatica osserva la frammentazione del quadro politico transalpino in vista dell'apertura formale della successione a Macron.",
   "z72c4efd1": "L'emittente pubblica greca evidenzia la gravità delle intimidazioni iraniane contro la libertà di stampa internazionale.",
   "zefa74b82": "Il media ellenico sottolinea il momento positivo del comparto turistico e ricettivo della seconda città greca.",
   "z450f8b13": "L'agenzia macedone riporta con attenzione burocratica i dettagli sui trasferimenti finanziari dell'Unione europea.",
@@ -9552,7 +9487,8 @@ window.EDIZIONI["2026-12-23-sera"] = {
   "z265f1c32": "Il giornale sudafricano dà risalto al coraggio personale del nuovo sindaco e alle sfide finanziarie del comune.",
   "z1adbc3e4": "La testata sudafricana analizza i vincoli infrastrutturali e valutari che impediscono al Paese di attrarre stabilmente le grandi star mondiali.",
   "zc4e01797": "L'analisi sottolinea i problemi pratici, legali e le criticità logistiche che stanno compromettendo il programma di reinsediamento.",
-  "z0b5da3ff": "La testata mette in luce sia le considerazioni strategiche sulle istituzioni sia gli aspetti personali e comunicativi del leader politico."
+  "z0b5da3ff": "La testata mette in luce sia le considerazioni strategiche sulle istituzioni sia gli aspetti personali e comunicativi del leader politico.",
+  "z5df838ae": "Deutsche Welle evidenzia il legame tra il conflitto e le difficoltà nel contenere l'epidemia."
  },
  "contesti": {
   "z022211a7": "La direttrice dell'Osservatorio Vesuviano, Lucia Pappalardo, spiega che la sismicità è in aumento e che cresce la velocità di sollevamento del suolo. Collega le scosse allo stress accumulato per questo sollevamento, esclude che sia in atto una risalita di magma e avverte che non si possono fare previsioni.",
@@ -9570,7 +9506,8 @@ window.EDIZIONI["2026-12-23-sera"] = {
   "z7d7ac4ba": "Dall'inizio del conflitto regionale scoppiato nell'ottobre 2023, la Cisgiordania ha registrato un'escalation senza precedenti di violenze, arresti ed espropri. Il governo israeliano ha accelerato le approvazioni di nuovi alloggi nelle colonie e moltiplicato gli ordini di demolizione di strutture palestinesi prive di permessi nell'Area C. Parallelamente, le organizzazioni umanitarie hanno documentato un'impennata di raid intimidatori da parte di gruppi di coloni radicali contro villaggi agricoli e comunità di pastori.",
   "z4ac6c623": "Il mandato del segretario generale uscente António Guterres è giunto al termine a fine dicembre. Nelle scorse settimane le consultazioni all'interno del Consiglio di Sicurezza si sono intensificate per individuare un successore definitivo condiviso, ma le divisioni tra i membri permanenti hanno impedito il raggiungimento dell'accordo prima della scadenza formale, rendendo necessaria una soluzione ponte.",
   "zb80ce14d": "Nelle ultime settimane i tavoli programmatici del centrosinistra hanno accelerato i lavori per definire una piattaforma comune in vista delle prossime scadenze elettorali. Tra Partito Democratico, Movimento 5 Stelle e Alleanza Verdi e Sinistra il confronto si è concentrato su scuola, sanità e redistribuzione fiscale. Nonostante le riserve dell'ala più moderata della coalizione, la spinta della sinistra ha portato all'inclusione di un prelievo sui grandi patrimoni per finanziare i servizi pubblici essenziali.",
-  "zb657b072": "Nei giorni scorsi un barchino carico di migranti partito dalle coste nordafricane è naufragato a breve distanza dalle scogliere di Lampedusa, nei pressi di Cala Maluk, a causa delle avverse condizioni del mare. La Guardia Costiera e le forze dell'ordine hanno tratto in salvo diversi superstiti, avviando contemporaneamente estese ricerche in mare e lungo il litorale. Con il passare delle ore il bilancio delle vittime è progressivamente salito con il recupero di ulteriori corpi."
+  "zb657b072": "Nei giorni scorsi un barchino carico di migranti partito dalle coste nordafricane è naufragato a breve distanza dalle scogliere di Lampedusa, nei pressi di Cala Maluk, a causa delle avverse condizioni del mare. La Guardia Costiera e le forze dell'ordine hanno tratto in salvo diversi superstiti, avviando contemporaneamente estese ricerche in mare e lungo il litorale. Con il passare delle ore il bilancio delle vittime è progressivamente salito con il recupero di ulteriori corpi.",
+  "z6342ecaa": "L'episodio si inserisce in un contesto di crescente allerta sul fianco nord-orientale della NATO, di cui la Finlandia, che condivide un lungo confine con la Russia, fa parte dal 2023. Nella primavera del 2026, droni legati alle operazioni della guerra tra Russia e Ucraina avevano già interessato il Paese: a marzo alcuni velivoli ucraini erano precipitati nel sud-est, portando Helsinki a rafforzare la sorveglianza."
  },
  "cronologie": {
   "z022211a7": [
@@ -9788,6 +9725,24 @@ window.EDIZIONI["2026-12-23-sera"] = {
     "Oggi",
     "Recuperata a Grottacce la ventunesima vittima e trasferimento delle salme"
    ]
+  ],
+  "z6342ecaa": [
+   [
+    "4 aprile 2023",
+    "La Finlandia entra ufficialmente nella NATO"
+   ],
+   [
+    "29 marzo 2026",
+    "Droni ucraini precipitano nel sud-est della Finlandia, nell'area di Kouvola"
+   ],
+   [
+    "15 maggio 2026",
+    "Allerta droni nella regione di Helsinki: temporaneamente sospeso il traffico aereo nella capitale"
+   ],
+   [
+    "Oggi",
+    "L'aeronautica finlandese abbatte a Havukkamäki un velivolo proveniente dalla Russia"
+   ]
   ]
  },
  "confronti": {
@@ -9974,6 +9929,112 @@ window.EDIZIONI["2026-12-23-sera"] = {
     }
    ],
    "divergono": "Il Post dedica una disamina approfondita agli aspetti tecnici e ai rischi della proposta di imposta patrimoniale per i grandi patrimoni. Al contrario, nei due frammenti di la Repubblica il tema della patrimoniale non viene menzionato: un articolo si focalizza sulle dinamiche d'intesa politica e le sanzioni interne del M5S, mentre l'altro descrive i punti programmatici legati all'istruzione."
+  },
+  "z93a3a53b": {
+   "voci": [
+    {
+     "n": "BBC News",
+     "c": "Londra",
+     "p": "UK",
+     "t": "Apre con l'ordine del premier Salam di agire con «più fermezza» e riporta i blocchi, anche verso l'aeroporto, e i vandalismi. Collega le tre settimane di proteste di Hezbollah al disarmo e al caso di mezza tonnellata di esplosivi, citando Salam e spiegando la storia del gruppo.",
+     "b": "a"
+    },
+    {
+     "n": "N1 Serbia",
+     "c": "Belgrado",
+     "p": "XX",
+     "t": "Citando Anadolu, riferisce del 23° giorno di proteste: oltre dieci strade bloccate, gomme e un'auto incendiate, scontri con le forze di sicurezza. Al centro c'è il sequestro, il 5 ottobre, di un camion di esplosivi e il suo deferimento al Consiglio giudiziario. Tono informativo.",
+     "b": "a"
+    },
+    {
+     "n": "Al Jazeera",
+     "c": "Doha",
+     "p": "QA",
+     "t": "Giudizio parziale, basato solo su titolo e occhiello: mette al centro come le persone in Libano si adattano alle proteste e alle chiusure stradali, parlando di manifestazioni «pro-Hezbollah» giunte alla quarta settimana.",
+     "b": "t"
+    }
+   ],
+   "divergono": "BBC News presenta lo scontro soprattutto come legato al disarmo di Hezbollah e dà spazio alle parole del premier Salam; N1 Serbia parte dal caso degli esplosivi, riporta le richieste di Hezbollah (ritiro della decisione e rilascio degli arrestati) e cita il disarmo come fattore che ha aggravato la disputa. Sull'albero di Natale bruciato, BBC News riporta che gli organizzatori negano ogni coinvolgimento e lo collocano prima delle proteste; per N1 Serbia non è noto se l'episodio sia collegato. N1 Serbia riferisce di scontri con le forze di sicurezza, assenti nel testo BBC. Al Jazeera, da titolo e occhiello, si concentra sugli effetti sulla popolazione."
+  },
+  "z6342ecaa": {
+   "voci": [
+    {
+     "n": "Il Post",
+     "c": "Milano",
+     "p": "IT",
+     "t": "Sottolinea la prima volta: un caccia ha abbattuto un oggetto entrato dalla Russia, «quasi sicuramente» un drone o un missile. Precisa che il punto di lancio è ignoto, ricorda i precedenti di droni russi e ucraini e l'ultimo tiro aereo nel 1944.",
+     "b": "a"
+    },
+    {
+     "n": "El Mundo",
+     "c": "Madrid",
+     "p": "XX",
+     "t": "Il testo fornito non riguarda l'abbattimento in Finlandia: tratta lo scontro tra la Procura anticorruzione spagnola e il giudice Calama sul caso Plus Ultra, o caso Zapatero. Non è quindi possibile confrontarne il racconto.",
+     "b": "a"
+    },
+    {
+     "n": "NOS",
+     "c": "Hilversum",
+     "p": "XX",
+     "t": "Parla di un «presunto drone» arrivato da est, di origine ignota, e nota che i militari finlandesi non indicano esplicitamente la Russia. Riporta orari, fonti Yle e una propria localizzazione; giudica improbabile un missile e aggiunge il contesto europeo, inclusa l'esplosione in Serbia.",
+     "b": "a"
+    },
+    {
+     "n": "NRK",
+     "c": "Oslo",
+     "p": "XX",
+     "t": "Ricostruisce l'operazione con le parole dei generali: orari, caccia F-18, ordine di fuoco. Riporta un drone o missile proveniente dal sudest della Russia, la stima di velocità di Yle, un testimone e il presidente della commissione difesa, che collega l'episodio alla guerra russa.",
+     "b": "a"
+    },
+    {
+     "n": "IPN (inglese)",
+     "c": "Chisinau",
+     "p": "XX",
+     "t": "Riferisce in modo informativo dell'abbattimento di un drone non identificato, citando Euronews: intercettato verso mezzogiorno vicino a Pihtipudas. Ricorda l'acquisto finlandese di un sistema antidrone e le violazioni dello spazio aereo UE e NATO nel contesto della guerra russa.",
+     "b": "a"
+    }
+   ],
+   "divergono": "Sulla natura dell'oggetto, IPN (inglese) parla di drone; NOS di presunto drone, ritenendo improbabile un missile; NRK e Il Post lasciano aperte entrambe le ipotesi, e NRK riporta una stima di velocità compatibile con un drone a reazione o un missile da crociera. L'abbattimento è alle 11:55 per NOS, alle 11:53 per NRK, verso mezzogiorno per IPN. Sull'origine, NOS evidenzia che i militari non indicano esplicitamente la Russia; NRK riferisce che, secondo l'aeronautica, l'oggetto arrivava dal sudest della Russia; Il Post precisa che il punto di partenza è ignoto. Il testo di El Mundo tratta un altro argomento."
+  },
+  "z82ae3651": {
+   "voci": [
+    {
+     "n": "Fox News",
+     "c": "New York",
+     "p": "US",
+     "t": "Al centro l'avvio di addestramenti congiunti con i Marines, confermato da due funzionari della Difesa; cita anche il Comando Sud. Li colloca mentre Washington valuta possibili azioni contro i leader del «regime» cubano; riporta Trump, Rubio e Díaz-Canel. Il titolo parla di «schiacciare» minacce.",
+     "b": "a"
+    },
+    {
+     "n": "la Repubblica – Esteri",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Giudizio parziale, su titolo e occhiello. Mette al centro voli spia, truppe e un'accelerazione dei preparativi statunitensi per un attacco a Cuba. Secondo i media americani, il raid «potrebbe partire» il 3 gennaio, per oscurare l'insediamento del nuovo Congresso democratico.",
+     "b": "t"
+    },
+    {
+     "n": "La Nouvelle Tribune",
+     "c": "Cotonou",
+     "p": "XX",
+     "t": "Riferisce la conferma del Comando Sud alla CNN sulle manovre e l'attesa di centinaia di militari, soprattutto Marines. Dà spazio a Trump, Rubio, repliche cubane, sanzioni e carenze energetiche. Precisa, citando un funzionario tramite AP, che nessuna operazione è stata ordinata.",
+     "b": "a"
+    },
+    {
+     "n": "The Globe and Mail",
+     "c": "Toronto",
+     "p": "XX",
+     "t": "Non tratta di Guantanamo: riferisce l'esclusione dei militari canadesi da due esercitazioni statunitensi minori, rivelata dal generale Boivin a CBC News. Riporta il portavoce del Pentagono, le critiche di Trump alla spesa militare canadese e gli impegni di Ottawa. Informativo.",
+     "b": "a"
+    },
+    {
+     "n": "The Straits Times",
+     "c": "Singapore",
+     "p": "XX",
+     "t": "Anche qui il tema è l'esclusione del Canada da due esercitazioni, non Cuba. Con testo Reuters, riporta il generale Boivin, che a CBC News parla di impatto «molto minimo», il portavoce del Pentagono e il contesto sulla spesa militare canadese. Informativo.",
+     "b": "a"
+    }
+   ],
+   "divergono": "La Repubblica, nel titolo e nell'occhiello, parla di preparativi per un attacco e di un possibile raid il 3 gennaio. Fox News scrive che Washington valuta possibili azioni; La Nouvelle Tribune precisa che nessuna operazione è stata ordinata. Fox News dice che gli Stati Uniti hanno in affitto la base dal 1903; La Nouvelle Tribune che la occupano da allora e che Cuba ne chiede la restituzione. The Globe and Mail e The Straits Times trattano invece un'altra vicenda, l'esclusione del Canada da due esercitazioni, senza parlare di Cuba."
   }
  },
  "luoghi": {
@@ -10183,13 +10244,6 @@ window.EDIZIONI["2026-12-23-sera"] = {
    "n": "Roma",
    "p": [
     "Italy"
-   ],
-   "pt": []
-  },
-  "zbc008d77": {
-   "n": "Juba, Sud Sudan",
-   "p": [
-    "S. Sudan"
    ],
    "pt": []
   },
@@ -10560,13 +10614,6 @@ window.EDIZIONI["2026-12-23-sera"] = {
    "n": "Indonesia",
    "p": [
     "Indonesia"
-   ],
-   "pt": []
-  },
-  "z53941119": {
-   "n": "Finlandia centrale",
-   "p": [
-    "Finland"
    ],
    "pt": []
   },
@@ -11120,13 +11167,6 @@ window.EDIZIONI["2026-12-23-sera"] = {
    "n": "Havukkamäki",
    "p": [
     "Finland"
-   ],
-   "pt": []
-  },
-  "z9830635c": {
-   "n": "Bassora",
-   "p": [
-    "Iraq"
    ],
    "pt": []
   },
@@ -11717,13 +11757,6 @@ window.EDIZIONI["2026-12-23-sera"] = {
    ],
    "pt": []
   },
-  "z053e0f39": {
-   "n": "Rabat",
-   "p": [
-    "Morocco"
-   ],
-   "pt": []
-  },
   "z75e4e9f9": {
    "n": "Windhoek",
    "p": [
@@ -11777,13 +11810,6 @@ window.EDIZIONI["2026-12-23-sera"] = {
    "n": "Novi Yarylovychi",
    "p": [
     "Ukraine"
-   ],
-   "pt": []
-  },
-  "z573d90a3": {
-   "n": "Ottawa",
-   "p": [
-    "Canada"
    ],
    "pt": []
   },
@@ -11896,13 +11922,6 @@ window.EDIZIONI["2026-12-23-sera"] = {
    "n": "Bruxelles",
    "p": [
     "Belgium"
-   ],
-   "pt": []
-  },
-  "zee4e0971": {
-   "n": "Parigi",
-   "p": [
-    "France"
    ],
    "pt": []
   },
@@ -12048,6 +12067,13 @@ window.EDIZIONI["2026-12-23-sera"] = {
     "Hungary"
    ],
    "pt": []
+  },
+  "z5df838ae": {
+   "n": "Repubblica Democratica del Congo orientale",
+   "p": [
+    "Dem. Rep. Congo"
+   ],
+   "pt": []
   }
  },
  "rilievo": {
@@ -12071,7 +12097,7 @@ window.EDIZIONI["2026-12-23-sera"] = {
   "z8881a5f3": 1,
   "z14c9694e": 1,
   "zed14440c": 2,
-  "z8904375a": 1,
+  "z8904375a": 2,
   "z8fe679a3": 1,
   "z941145c0": 1,
   "z51b8ecff": 2,
@@ -12082,7 +12108,6 @@ window.EDIZIONI["2026-12-23-sera"] = {
   "z492cd6cc": 1,
   "z52334068": 1,
   "z0c6f9072": 2,
-  "zbc008d77": 1,
   "zf06cf599": 1,
   "z13155c90": 1,
   "zb1ab9e77": 1,
@@ -12102,7 +12127,7 @@ window.EDIZIONI["2026-12-23-sera"] = {
   "z283df4aa": 1,
   "z8cc0a264": 1,
   "z11b1c025": 2,
-  "z82ae3651": 1,
+  "z82ae3651": 2,
   "zb3636f12": 1,
   "z2f6a7840": 1,
   "z08cdb951": 1,
@@ -12135,7 +12160,6 @@ window.EDIZIONI["2026-12-23-sera"] = {
   "z43eb30cf": 1,
   "z71883d97": 2,
   "z6a4edd10": 1,
-  "z53941119": 2,
   "za25e1b5e": 1,
   "zca11bf51": 1,
   "z4e18de10": 1,
@@ -12214,8 +12238,7 @@ window.EDIZIONI["2026-12-23-sera"] = {
   "z525fdb64": 1,
   "zc62d95f3": 2,
   "z88e54bf6": 2,
-  "z6342ecaa": 2,
-  "z9830635c": 2,
+  "z6342ecaa": 3,
   "z578b54ee": 1,
   "z9c603215": 1,
   "z82e98601": 2,
@@ -12299,7 +12322,6 @@ window.EDIZIONI["2026-12-23-sera"] = {
   "z8acb5fc2": 1,
   "z715a0871": 1,
   "z750fed8b": 1,
-  "z053e0f39": 1,
   "z75e4e9f9": 1,
   "z0cf234b7": 1,
   "z21d8854c": 2,
@@ -12308,7 +12330,6 @@ window.EDIZIONI["2026-12-23-sera"] = {
   "z7cc5ed41": 1,
   "z448c3269": 1,
   "za93d9418": 1,
-  "z573d90a3": 1,
   "ze6bb1e39": 1,
   "zd6478b8b": 1,
   "zcfb9a891": 1,
@@ -12325,7 +12346,6 @@ window.EDIZIONI["2026-12-23-sera"] = {
   "zf32693ab": 1,
   "z8001b542": 1,
   "z970ee837": 1,
-  "zee4e0971": 1,
   "z72c4efd1": 1,
   "zefa74b82": 1,
   "z450f8b13": 1,
@@ -12344,7 +12364,8 @@ window.EDIZIONI["2026-12-23-sera"] = {
   "z265f1c32": 1,
   "z1adbc3e4": 1,
   "zc4e01797": 1,
-  "z0b5da3ff": 1
+  "z0b5da3ff": 1,
+  "z5df838ae": 2
  },
  "video": {},
  "pillole": []
