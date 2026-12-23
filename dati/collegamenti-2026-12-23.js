@@ -1,1 +1,1 @@
-window.COLLEGAMENTI = Object.assign(window.COLLEGAMENTI||{}, {"z35747b1f":[["2026-12-11-sera","zbb3bd465","11 dic","Grecia, scandalo intercettazioni: il fondatore di Intellexa scuote il governo Mitsotakis"]]});
+window.COLLEGAMENTI = Object.assign(window.COLLEGAMENTI||{}, {"z4ac6c623":[["2026-12-22-sera","z7b9dd1ae","22 dic","Catherine Pollard proposta come segretaria generale interina dell'ONU"]],"z35747b1f":[["2026-12-11-sera","zbb3bd465","11 dic","Grecia, scandalo intercettazioni: il fondatore di Intellexa scuote il governo Mitsotakis"]]});
