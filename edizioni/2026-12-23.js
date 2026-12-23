@@ -516,7 +516,7 @@ window.EDIZIONI["2026-12-23"] = {
   },
   {
    "id": "zdc38564c",
-   "sez": "mondo",
+   "sez": "ambiente",
    "titolo": "Antiche foreste sommerse dall'oceano scoperte al largo del Mozambico e trasformate in barriere di torba ricche di vita marina",
    "orig": "Ancient Forests Swallowed by the Ocean Have Become ‘Peat Reefs’ Teeming with Marine Life",
    "lead": "I resti di antiche foreste cresciute millenni fa lungo la costa del Mozambico sono stati individuati sul fondo dell'oceano, dove oggi formano particolari strutture note come barriere di torba. Queste aree sommerse ospitano livelli di biodiversità marina paragonabili a quelli delle barriere coralline tradizionali. La scoperta apre interrogativi scientifici su quanti ecosistemi analoghi esistano ancora lungo le linee costiere globali. Lo riferisce Good News Network.",
@@ -1452,7 +1452,7 @@ window.EDIZIONI["2026-12-23"] = {
   },
   {
    "id": "z007fdf42",
-   "sez": "economia",
+   "sez": "italia",
    "titolo": "Palazzo Chigi adotta la Strategia nazionale di cybersicurezza 2027-2031",
    "orig": "Cybersicurezza, a Palazzo Chigi la Strategia nazionale 2027-2031: più peso ai rapporti internazionali",
    "lead": "Il Comitato interministeriale, presieduto dalla premier Giorgia Meloni e dal sottosegretario Alfredo Mantovano, ha esaminato e approvato la nuova Strategia nazionale di cybersicurezza per il quinquennio 2027-2031, ponendo un accento particolare sui rapporti internazionali tra i cinque pilastri del piano. Durante il Consiglio dei ministri sono stati inoltre esaminati i decreti legislativi sul Cyber Solidarity Act e sul Cyber Resilience Act, ribadendo il perimetro delle competenze tra la Difesa e l'Agenzia per la Cybersicurezza Nazionale nella gestione delle crisi informatiche. Lo riferisce Il Sole 24 Ore.",
