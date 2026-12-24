@@ -1897,6 +1897,42 @@ window.EDIZIONI["2026-12-24"] = {
      "angolo": "",
      "atlas": "Portugal",
      "t": "2026-12-23T22:56+00:00"
+    },
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/c9m228j70d4go",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-24T05:21+00:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2026-12-24T05:45+00:00"
+    },
+    {
+     "n": "Deutsche Welle",
+     "p": "DE",
+     "c": "Bonn",
+     "u": "https://www.dw.com/en/ukraine-christmas-holiday-ceasefire-goes-into-effect/live-80289926",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-23T21:24+00:00"
+    },
+    {
+     "n": "Deutsche Welle",
+     "p": "DE",
+     "c": "Bonn",
+     "u": "https://www.dw.com/en/myanmar-military-announces-christmas-ceasefire/a-80288164",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2026-12-23T15:46+00:00"
     }
    ],
    "data": "24 dic",
@@ -2587,59 +2623,6 @@ window.EDIZIONI["2026-12-24"] = {
    "top": true
   },
   {
-   "id": "zbf4a13c2",
-   "sez": "prima",
-   "titolo": "Ucraina, in vigore la prima tregua nazionale dalla primavera",
-   "orig": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-   "lead": "È entrata in vigore la tregua natalizia di due giorni tra Ucraina e Russia, dopo ore di pesanti bombardamenti durante le quali Mosca ha martellato la capitale Kiev. Si tratta, secondo BBC News, della prima sospensione delle ostilità estesa a tutto il Paese dalla primavera. Gli ucraini sperano che la pausa porti un po' di sollievo alla fine di un altro anno di guerra. Il presidente statunitense Donald Trump ha definito la tregua di 48 ore un passo verso la pace, chiedendo alle parti di onorare gli impegni.",
-   "more": [
-    "Un cessate il fuoco temporaneo sospende i combattimenti per un periodo definito, senza risolvere le cause del conflitto né equivalere a un accordo di pace. La Russia ha avviato l'invasione su larga scala dell'Ucraina nel febbraio 2022; Kiev è stata più volte bersaglio di missili e droni."
-   ],
-   "fonti": [
-    {
-     "n": "BBC News",
-     "p": "UK",
-     "c": "Londra",
-     "u": "https://www.bbc.co.uk/news/articles/c9m228j70d4go",
-     "angolo": "",
-     "atlas": "United Kingdom",
-     "t": "2026-12-24T05:21+00:00"
-    },
-    {
-     "n": "Al Jazeera",
-     "p": "QA",
-     "c": "Doha",
-     "u": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
-     "angolo": "",
-     "atlas": "Qatar",
-     "t": "2026-12-24T05:45+00:00"
-    },
-    {
-     "n": "Deutsche Welle",
-     "p": "DE",
-     "c": "Bonn",
-     "u": "https://www.dw.com/en/ukraine-christmas-holiday-ceasefire-goes-into-effect/live-80289926",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-23T21:24+00:00"
-    },
-    {
-     "n": "Deutsche Welle",
-     "p": "DE",
-     "c": "Bonn",
-     "u": "https://www.dw.com/en/myanmar-military-announces-christmas-ceasefire/a-80288164",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2026-12-23T15:46+00:00"
-    }
-   ],
-   "data": "24 dic",
-   "ora": "07:32",
-   "uscita": "mattino",
-   "sez_prima": "mondo",
-   "riempimento": true
-  },
-  {
    "id": "z5b72fa37",
    "sez": "spazio",
    "titolo": "SpaceX: «Limitato Starlink in Ucraina per l'uso non autorizzato di droni»",
@@ -2806,7 +2789,6 @@ window.EDIZIONI["2026-12-24"] = {
   "za7440391": "BBC, Deutsche Welle e Dawn sottolineano la fragilità della tregua per la contesa sui chip, mentre il Financial Times mette in evidenza il rinvio a luglio della scadenza.",
   "zcca62d06": "BBC Newsround punta sull'accessibilità per il pubblico sordo, Le Monde sulle controversie e FBC News sulla difesa del progetto da parte del regista.",
   "z71c59868": "La Repubblica insiste sulla complessità e sull'umanità dell'artista, mentre Rai News ne sottolinea l'ostilità al «politically correct».",
-  "zbf4a13c2": "BBC News guarda alla speranza di sollievo degli ucraini, Deutsche Welle al contrasto tra la tregua e i raid che l'hanno preceduta.",
   "z5b72fa37": "The Guardian evidenzia la distinzione tra servizio commerciale e militare, Al Jazeera la replica di Kiev.",
   "z48c35556": "Al Jazeera affianca le intercettazioni saudite alle rivendicazioni e ai raid in Yemen, l'ANSA dà risalto agli obiettivi indicati dagli Houthi.",
   "z564e38e3": "La Repubblica mette in risalto la mossa dei centristi, l'ANSA il nodo ancora aperto delle regole.",
@@ -2883,7 +2865,6 @@ window.EDIZIONI["2026-12-24"] = {
   "za7440391": "La tregua era destinata a scadere nelle prossime settimane: El Nacional indica la data del 10 gennaio. Nel frattempo negli Stati Uniti si è aperto il fronte di nuove norme per limitare l'accesso cinese ai chip di intelligenza artificiale, contestate da Pechino, che sta valutando una risposta.",
   "zcca62d06": "Alla vigilia del debutto il dibattito si è acceso tra le contestazioni di una parte del pubblico. Il regista e produttore esecutivo Mark Mylod si è rivolto ai fan che dubitano della necessità di un adattamento televisivo dopo il successo dei film, invitandoli a dare una possibilità alla serie.",
   "z71c59868": "Eastwood è morto il 22 dicembre a 96 anni. Da allora si sono susseguiti gli omaggi di Hollywood e i ricordi di colleghi e critici, insieme a riflessioni sulle sue idee politiche e alle polemiche segnalate dall'ANSA. Rai News ne ha ricordato i cinque Oscar e il profilo «anti woke».",
-  "zbf4a13c2": "L'attesa per la pausa natalizia è stata accompagnata da un'intensificazione degli attacchi: nelle ore precedenti la Russia ha colpito duramente Kiev. Entrambe le parti hanno poi avvertito che risponderanno a eventuali violazioni. L'ultima tregua estesa a tutto il territorio risaliva alla primavera.",
   "z5b72fa37": "In ottobre SpaceX ha imposto limiti di velocità all'accesso ucraino a Starlink, sospettando impieghi non autorizzati legati ai droni. La misura ha aperto una disputa. Ora la società rende note le proprie ragioni, mentre le autorità ucraine contestano di non aver ricevuto alcuna segnalazione.",
   "z48c35556": "Diverse località dello Yemen, compresa Sanaa, sono state colpite da raid. Gli Houthi hanno quindi annunciato attacchi contro tre siti energetici sauditi, sostenendo di averli centrati. Da parte saudita risulta l'intercettazione di un missile e di droni.",
   "z564e38e3": "Il confronto nel campo progressista si è aperto attorno alla scelta del candidato. Ai nomi di Schlein e Conte si aggiungono le ipotesi centriste di Ruffini e Onorato. Il Pd cerca di convincere gli alleati a fare un passo indietro, mentre rimane il nodo delle regole, dal numero dei turni ai contributi.",
@@ -2933,20 +2914,6 @@ window.EDIZIONI["2026-12-24"] = {
    [
     "Nei giorni successivi",
     "Omaggi, testimonianze e dibattito sulla sua figura politica"
-   ]
-  ],
-  "zbf4a13c2": [
-   [
-    "Primavera 2026",
-    "Ultima tregua su scala nazionale prima di questa"
-   ],
-   [
-    "23 dicembre",
-    "Pesanti bombardamenti russi, anche su Kiev"
-   ],
-   [
-    "24 dicembre",
-    "Entra in vigore la pausa di Natale"
    ]
   ],
   "z5b72fa37": [
@@ -3232,13 +3199,6 @@ window.EDIZIONI["2026-12-24"] = {
    "n": "Stati Uniti",
    "p": [
     "United States of America"
-   ],
-   "pt": []
-  },
-  "zbf4a13c2": {
-   "n": "Kiev",
-   "p": [
-    "Ukraine"
    ],
    "pt": []
   },
@@ -3747,7 +3707,6 @@ window.EDIZIONI["2026-12-24"] = {
   "za7440391": 3,
   "zcca62d06": 2,
   "z71c59868": 3,
-  "zbf4a13c2": 3,
   "z5b72fa37": 3,
   "z48c35556": 2,
   "z564e38e3": 2,
