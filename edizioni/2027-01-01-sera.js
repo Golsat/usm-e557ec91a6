@@ -2300,37 +2300,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
    "uscita": "13"
   },
   {
-   "id": "ze45e405a",
-   "sez": "mondo",
-   "titolo": "L'Iran avverte di essere pronto a tornare in guerra mentre Trump valuta una possibile ripresa delle operazioni militari",
-   "orig": "Iran warns it is ready for return to war as Trump mulls possible resumption of military action",
-   "lead": "L'Iran avverte di essere pronto a un ritorno della guerra mentre il presidente statunitense Donald Trump valuta una possibile ripresa dell'azione militare. I funzionari per la sicurezza nazionale di Washington si sono riuniti mercoledì per discutere i prossimi passi nel conflitto. Lo riferisce The Globe and Mail.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "The Globe and Mail",
-     "p": "XX",
-     "c": "Toronto",
-     "u": "https://www.theglobeandmail.com/world/article-iran-warns-it-is-ready-for-return-to-war/",
-     "angolo": "",
-     "atlas": "Canada",
-     "t": "2026-12-31T11:20+00:00"
-    },
-    {
-     "n": "Sydney Morning Herald",
-     "p": "XX",
-     "c": "Sydney",
-     "u": "https://www.smh.com.au/sport/tennis/fan-favourite-ready-for-united-cup-return-20270101-p61poz.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-     "angolo": "",
-     "atlas": "Australia",
-     "t": "2027-01-01T20:51+11:00"
-    }
-   ],
-   "data": "1 gen",
-   "ora": "12:32",
-   "uscita": "13"
-  },
-  {
    "id": "z3a19ce59",
    "sez": "mondo",
    "titolo": "Il Ruanda sfida l'accordo di pace di Trump inviando 2.700 soldati in Congo, secondo l'ONU",
@@ -2496,7 +2465,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "z1d2f5a66": "Notes from Poland evidenzia l'accusa e la pena massima prevista.",
   "z759d423d": "Asia-Plus mette in evidenza il rincaro e il crollo della produzione tagika.",
   "z65f9ee56": "La Repubblica risale alle radici bibliche e romane del rito.",
-  "ze45e405a": "La testata privilegia il tono di Teheran e il dibattito interno statunitense sulla ripresa delle operazioni militari.",
   "z3a19ce59": "Il Globe and Mail punta sulla denuncia delle Nazioni Unite e sulla violazione dell'accordo di pace voluto da Trump.",
   "z77d03279": "La SCMP inquadra la legge come nuova fonte di tensione tra Pechino e Washington sulle forniture militari a Taiwan.",
   "z07355e78": "La SCMP usa il caso per sollevare il tema del trattamento dei lavoratori in prima linea negli aeroporti."
@@ -3157,13 +3125,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
    ],
    "pt": []
   },
-  "ze45e405a": {
-   "n": "Iran",
-   "p": [
-    "Iran"
-   ],
-   "pt": []
-  },
   "z3a19ce59": {
    "n": "Ruanda e Repubblica Democratica del Congo",
    "p": [
@@ -3259,7 +3220,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "z1d2f5a66": 1,
   "z759d423d": 1,
   "z65f9ee56": 1,
-  "ze45e405a": 1,
   "z3a19ce59": 1,
   "z77d03279": 1,
   "z07355e78": 1
