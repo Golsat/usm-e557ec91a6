@@ -3,6 +3,2465 @@ window.EDIZIONI["2027-01-01-sera"] = {
  "tipo": "sera",
  "news": [
   {
+   "id": "zd8291905",
+   "sez": "prima",
+   "titolo": "Istanbul, grande corteo di Capodanno per la Palestina",
+   "orig": "Tens of thousands rally in Istanbul in support of Palestine",
+   "lead": "Il giorno di Capodanno una grande folla ha manifestato a Istanbul in solidarietà con la Palestina e con Gaza, per chiedere la fine della guerra condotta da Israele nella Striscia, definita genocida nell'occhiello di Al Jazeera. È la quarta mobilitazione di questo tipo organizzata in Turchia il primo giorno dell'anno. Sulla partecipazione l'emittente usa due indicazioni diverse: in un articolo parla di decine di migliaia di persone, in un altro di centinaia di migliaia. Lo riferisce Al Jazeera.",
+   "more": [
+    "La guerra nella Striscia di Gaza è iniziata dopo l'attacco di Hamas contro Israele del 7 ottobre 2023. La Turchia, guidata dal presidente Recep Tayyip Erdoğan, è tra i Paesi più critici verso le operazioni militari israeliane. Israele respinge l'accusa di genocidio."
+   ],
+   "fonti": [
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2027-01-01T15:14+00:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2027-01-01T13:54+00:00"
+    },
+    {
+     "n": "NOS",
+     "p": "XX",
+     "c": "Hilversum",
+     "u": "https://nos.nl/l/2646099",
+     "angolo": "",
+     "atlas": "Netherlands",
+     "t": "2027-01-01T15:59+01:00"
+    },
+    {
+     "n": "VRT NWS",
+     "p": "XX",
+     "c": "Bruxelles",
+     "u": "https://www.vrt.be/vrtnws/nl/2027/01/01/sneeuw-ovifat.rss.xml",
+     "angolo": "",
+     "atlas": "Belgium",
+     "t": "2027-01-01T15:47+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17",
+   "sez_prima": "mondo",
+   "riempimento": true
+  },
+  {
+   "id": "zd0fdc475",
+   "sez": "prima",
+   "titolo": "Milano, ragazza irlandese denuncia molestie a Capodanno",
+   "orig": "Molestata tra la folla vicino a piazza Duomo: la denuncia di una ragazza irlandese a Capodanno",
+   "lead": "Una ragazza irlandese, a Milano da qualche mese per lavoro, ha denunciato di essere stata molestata la notte di Capodanno vicino a piazza Duomo. Secondo il racconto riportato da la Repubblica, dopo una cena con un'amica si stava dirigendo verso il concerto organizzato in piazza quando, tra la folla, tre uomini l'hanno avvicinata e uno di loro l'ha palpeggiata. La notizia della denuncia è riferita anche da Rai News, che colloca l'episodio in occasione del concertone di fine anno.",
+   "more": [
+    "In Italia il palpeggiamento senza consenso può configurare il reato di violenza sessuale, previsto dall'articolo 609-bis del codice penale. Le molestie in piazza Duomo durante i festeggiamenti di Capodanno erano già state al centro dell'attenzione pubblica e giudiziaria negli anni scorsi."
+   ],
+   "fonti": [
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://milano.repubblica.it/cronaca/2027/01/01/news/molestata_tra_la_folla_vicino_a_piazza_duomo-425839617/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T12:49+00:00"
+    },
+    {
+     "n": "Rai News",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.rainews.it/articoli/ultimora/milano-irlandese-denuncia-molestie--bf76170a-b26b-4901-aaed-90d803afb31e.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T14:51+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17",
+   "sez_prima": "italia",
+   "riempimento": true
+  },
+  {
+   "id": "ze59282f5",
+   "sez": "prima",
+   "titolo": "Primo Angelus dell'anno, Leone XIV: superare i conflitti con il dialogo",
+   "orig": "Papa Leone: “Grato a chi lavora per superare i conflitti con i negoziati”. Poi ringrazia Mattarella",
+   "lead": "Al primo Angelus dell'anno, in Vaticano, papa Leone XIV si è detto grato a chi lavora per superare i conflitti attraverso i negoziati e ha richiamato l'attenzione sulle tante guerre dimenticate. Il pontefice ha affermato che la pace esiste, anche se la si può disprezzare, e ha chiesto di non compiere scelte di morte. Ha poi ringraziato il presidente Mattarella. Nel messaggio per la Giornata mondiale della pace ha inoltre messo in guardia dall'uso dell'intelligenza artificiale nelle guerre.",
+   "more": [
+    "La Giornata mondiale della pace è celebrata dalla Chiesa cattolica il 1° gennaio fin dal 1968, per iniziativa di Paolo VI. L'Angelus è la preghiera che il Papa recita affacciandosi su piazza San Pietro, spesso accompagnata da riflessioni sull'attualità internazionale."
+   ],
+   "fonti": [
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/cronaca/2027/01/01/news/papa_leone_angelus_pace_mattarella_ia-425839562/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T12:09+00:00"
+    },
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/vaticano/notizie/2027/01/01/il-papa-tante-guerre-dimenticate-superare-i-conflitti-con-il-dialogo_795ee946-99f8-47cd-aa45-09b83ac8f3fc.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T15:56+01:00"
+    },
+    {
+     "n": "Vatican News (italiano)",
+     "p": "XX",
+     "c": "Città del Vaticano",
+     "u": "https://www.vaticannews.va/it/vaticano/news/2027-01/mattarella-messaggio-papa-intelligenza-artificiale-dignita-umana.html",
+     "angolo": "",
+     "atlas": "Vatican",
+     "t": "2027-01-01T15:46+01:00"
+    },
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/sito/notizie/politica/2027/01/01/mattarella-conflitti-di-inusitata-drammaticita-e-minacce-nucleari_f1a5ef3a-8fca-4823-9d61-75e37a9dc1b9.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T13:01+01:00"
+    },
+    {
+     "n": "Vatican News (italiano)",
+     "p": "XX",
+     "c": "Città del Vaticano",
+     "u": "https://www.vaticannews.va/it/papa/news/2027-01/papa-leonexiv-angelus-1-gennaio-maria-pace-dono-dio-storia-si.html",
+     "angolo": "",
+     "atlas": "Vatican",
+     "t": "2027-01-01T12:14+01:00"
+    },
+    {
+     "n": "San Marino RTV",
+     "p": "XX",
+     "c": "San Marino",
+     "u": "https://www.sanmarinortv.sm/news/attualita-c4/papa-leone-xiv-all-angelus-disarmare-la-tecnica-servire-la-pace-a300462",
+     "angolo": "",
+     "atlas": "San Marino",
+     "t": "2027-01-01T03:51+01:00"
+    },
+    {
+     "n": "Il Sole 24 Ore",
+     "p": "IT",
+     "c": "Milano",
+     "u": "https://www.ilsole24ore.com/art/il-papa-richiama-responsabilita-non-si-facciano-scelte-morte-AJuGXE2C",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T11:41+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z82eeddb4",
+   "sez": "mondo",
+   "titolo": "Iran, Trump valuta nuovi attacchi",
+   "orig": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+   "lead": "Il presidente degli Stati Uniti Donald Trump sta valutando nuovi attacchi contro l'Iran. Cresce intanto l'incertezza sulla possibilità che i colloqui diplomatici riescano a evitare un'altra escalation tra Washington e Teheran. Il tema è affrontato dall'emittente statunitense all'inizio del nuovo anno, insieme a una rassegna in cui i suoi corrispondenti internazionali indicano le questioni da seguire nei prossimi mesi. Non risultano, dagli elementi disponibili, decisioni già prese sull'eventuale azione militare. Lo riferisce NPR.",
+   "more": [
+    "I rapporti tra Stati Uniti e Iran sono ostili dal 1979. Al centro delle tensioni c'è soprattutto il programma nucleare iraniano: nel giugno 2025 gli Stati Uniti hanno bombardato alcuni impianti nucleari dell'Iran, nel contesto del conflitto tra Teheran e Israele."
+   ],
+   "fonti": [
+    {
+     "n": "NPR",
+     "p": "US",
+     "c": "Washington",
+     "u": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2027-01-01T07:23-05:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z33a3cd11",
+   "sez": "cultura",
+   "titolo": "Burkina Faso, un libro torna sul progetto di golpe del 2003",
+   "orig": "Affaire du coup d'État de Ouali : Les confidences du médecin militaire Dominique Zouré, vingt ans après son expertise judiciaire",
+   "lead": "Il medico militare in pensione Dominique Zouré torna, in un nuovo libro, sul progetto di colpo di Stato attribuito a Luther D. Ouali contro il regime del presidente Blaise Compaoré nel 2003, in Burkina Faso. L'opera si intitola «L'Affaire Ouali» ed esamina la psicologia dei presunti autori. Zouré, anche sociologo, economista sanitario e scrittore, era stato incaricato nel 2004 di una perizia dal giudice istruttore Francis Somda, nell'ambito della vicenda politico-militare. Lo riferisce Lefaso.net.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Lefaso.net",
+     "p": "XX",
+     "c": "Ouagadougou",
+     "u": "https://lefaso.net/Affaire-du-coup-d-Etat-de-Ouali-Les-confidences-du-medecin-militaire-Dominique",
+     "angolo": "",
+     "atlas": "Burkina Faso",
+     "t": "2026-12-31T23:30+00:00"
+    },
+    {
+     "n": "Tchadinfos",
+     "p": "XX",
+     "c": "N'Djamena",
+     "u": "https://tchadinfos.com/2027/01/01/infrastructures-au-tchad-entre-chantiers-engages-retards-persistants-et-ambitions-de-desenclavement-en-2026/",
+     "angolo": "",
+     "atlas": "Chad",
+     "t": "2027-01-01T09:00+00:00"
+    },
+    {
+     "n": "Mosaïque Guinée",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://mosaiqueguinee.com/2026/12/mamadi-doumbouya-exprime-sa-solidarite-aux-familles-endeuillees-de-dar-es-salam/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-31T22:27+00:00"
+    },
+    {
+     "n": "Mosaïque Guinée",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://mosaiqueguinee.com/2026/12/guinee-mamadi-doumbouya-place-le-partage-des-richesses-et-lamelioration-des-conditions-de-vie-au-coeur-de-sa-vision/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-31T22:07+00:00"
+    },
+    {
+     "n": "Guinée News",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://guineenews.org/2027/01/01/guinee-les-exportations-de-bauxite-desormais-soumises-a-des-quotas-annuels-decret/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2027-01-01T15:16+00:00"
+    },
+    {
+     "n": "Guinée News",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://guineenews.org/2026/12/31/capital-humain-et-infrastructures-le-president-doumbouya-met-en-avant-ses-ambitions-pour-la-transformation-de-la-guinee/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2026-12-31T20:55+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "zad51f546",
+   "sez": "cultura",
+   "titolo": "«Dune: Parte tre» esce in Cina dopo il caso Dalai Lama",
+   "orig": "New Dune film to be released in China despite cancellation of premiere",
+   "lead": "«Dune: Parte tre» è arrivato giovedì nelle sale cinesi, evitando l'esclusione da uno dei principali mercati dell'intrattenimento. L'anteprima prevista il 21 dicembre era stata annullata in seguito a una polemica: secondo quanto riportato, il costumista del film aveva dichiarato in un'intervista che un abito era ispirato al Dalai Lama, il leader tibetano in esilio. Nonostante la cancellazione dell'evento, la pellicola è stata comunque distribuita. Ne danno notizia BBC News, NZ Herald e Hong Kong Free Press.",
+   "more": [
+    "La Cina considera il Dalai Lama un separatista, e ogni riferimento a lui è politicamente molto sensibile. Il mercato cinematografico cinese è tra i più grandi al mondo e l'accesso dei film stranieri dipende dall'approvazione delle autorità, per questo gli studi prestano grande attenzione alle controversie."
+   ],
+   "fonti": [
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/cvzeede52dldo",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-30T12:51+00:00"
+    },
+    {
+     "n": "NZ Herald",
+     "p": "XX",
+     "c": "Auckland",
+     "u": "https://www.nzherald.co.nz/world/dune-movie-opens-in-china-despite-dalai-lama-controversy/H5W3J6X46BB4RBNP3MESS6GEAA/",
+     "angolo": "",
+     "atlas": "New Zealand",
+     "t": "2026-12-31T23:05+00:00"
+    },
+    {
+     "n": "Hong Kong Free Press",
+     "p": "XX",
+     "c": "Hong Kong",
+     "u": "https://hongkongfp.com/2026/12/31/dune-to-show-in-china-after-dalai-lama-spat-spoils-premiere/",
+     "angolo": "",
+     "atlas": "China",
+     "t": "2026-12-31T02:32+00:00"
+    },
+    {
+     "n": "Prothom Alo (inglese)",
+     "p": "XX",
+     "c": "Dacca",
+     "u": "https://en.prothomalo.com/entertainment/movies/3nhyt3l8r2",
+     "angolo": "",
+     "atlas": "Bangladesh",
+     "t": "2027-01-01T12:25+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "zc922717c",
+   "sez": "mondo",
+   "titolo": "Cuba apre a un possibile dialogo dopo i raid statunitensi",
+   "orig": "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence",
+   "lead": "Cuba si dice disponibile a un possibile confronto con Washington dopo gli attacchi ordinati dal presidente Donald Trump contro l'isola. Giovedì il viceministro degli Esteri Carlos Fernández de Cossío ha parlato della «possibilità di un dialogo strutturato, serio e responsabile». Nello stesso tempo all'Avana si osserva un aumento della presenza militare. Secondo The Globe and Mail, lunedì gli Stati Uniti hanno intensificato la pressione sul Paese lanciando raid aerei contro un cantiere navale nella capitale cubana.",
+   "more": [
+    "I rapporti tra Stati Uniti e Cuba sono tesi dalla rivoluzione del 1959 guidata da Fidel Castro. Dagli anni Sessanta Washington applica un embargo economico contro l'isola. Un riavvicinamento, con la ripresa delle relazioni diplomatiche, fu avviato nel 2014-2015 sotto la presidenza Obama."
+   ],
+   "fonti": [
+    {
+     "n": "PBS NewsHour",
+     "p": "US",
+     "c": "Arlington",
+     "u": "https://www.pbs.org/newshour/nation/cuba-signals-potential-for-dialogue-after-u-s-strikes-as-havana-sees-increased-military-presence",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2027-01-01T09:05-05:00"
+    },
+    {
+     "n": "The Globe and Mail",
+     "p": "XX",
+     "c": "Toronto",
+     "u": "https://www.theglobeandmail.com/world/article-cuban-military-presence-havana-days-after-us-strikes/",
+     "angolo": "",
+     "atlas": "Canada",
+     "t": "2026-12-31T22:05+00:00"
+    },
+    {
+     "n": "Philippine Daily Inquirer",
+     "p": "XX",
+     "c": "Manila",
+     "u": "https://cebudailynews.inquirer.net/799057/cuba-signals-potential-for-dialogue-after-us-strikes",
+     "angolo": "",
+     "atlas": "Philippines",
+     "t": "2027-01-01T21:30+08:00"
+    },
+    {
+     "n": "NOW Grenada",
+     "p": "XX",
+     "c": "St. George's",
+     "u": "https://nowgrenada.com/2026/12/caribbean-overseas-territories-seek-increased-british-naval-presence/?utm_source=rss&utm_medium=rss&utm_campaign=caribbean-overseas-territories-seek-increased-british-naval-presence",
+     "angolo": "",
+     "atlas": "Grenada",
+     "t": "2027-01-01T00:35+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "zd4663147",
+   "sez": "spazio",
+   "titolo": "Quadrantidi, il primo grande sciame di meteore del 2027",
+   "orig": "Meteor shower to light up sky",
+   "lead": "Il nuovo anno si apre con le Quadrantidi, lo sciame di meteore che dovrebbe raggiungere il picco tra il 3 e il 4 gennaio. Secondo l'Organizzazione meteorica internazionale, citata da Hespress, il massimo è atteso nelle prime ore di lunedì 4, con condizioni particolarmente favorevoli in Marocco e nel resto del Nord Africa. Il Guardian segnala che anche nel Regno Unito lo spettacolo potrebbe essere notevole, grazie alla scarsa interferenza della luce lunare.",
+   "more": [
+    "Gli sciami meteorici si verificano quando la Terra attraversa una scia di detriti lasciata da un asteroide o da una cometa: i frammenti, entrando nell'atmosfera, si incendiano e producono scie luminose. Le Quadrantidi prendono il nome da una costellazione oggi non più in uso, il Quadrante Murale."
+   ],
+   "fonti": [
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2027-01-01T06:39+00:00"
+    },
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/videos/c6qxx005l8xlo",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-29T07:06+00:00"
+    },
+    {
+     "n": "The Guardian",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.theguardian.com/science/2027/jan/01/a-hidden-gem-quadrantid-meteor-shower-set-to-peak-on-sunday-night",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2027-01-01T15:28+00:00"
+    },
+    {
+     "n": "Hespress English",
+     "p": "XX",
+     "c": "Rabat",
+     "u": "https://en.hespress.com/152089-morocco-among-best-places-to-observe-2027s-first-major-meteor-shower.html",
+     "angolo": "",
+     "atlas": "Morocco",
+     "t": "2027-01-01T12:25+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z7cc93948",
+   "sez": "economia",
+   "titolo": "Turchia, il deficit commerciale sale del 30% a novembre",
+   "orig": "Turkey’s trade deficit jumps 30 percent to $10.4 billion in November",
+   "lead": "Il deficit commerciale della Turchia è salito a novembre a 10,4 miliardi di dollari, il 30,1% in più rispetto agli 8 miliardi dello stesso mese dell'anno precedente. I dati sono stati diffusi giovedì dall'istituto statistico turco TurkStat. L'aumento del disavanzo dipende dalla crescita delle importazioni, più rapida di quella delle esportazioni: le prime sono salite del 14,6%, a 35 miliardi di dollari, le seconde del 9,1%, a 24,6 miliardi. Lo riferisce Turkish Minute.",
+   "more": [
+    "Il deficit commerciale si registra quando il valore delle merci importate supera quello delle merci esportate. La Turchia dipende fortemente dall'estero per petrolio e gas, quindi i prezzi dell'energia incidono molto sui suoi conti. Negli ultimi anni il Paese ha affrontato anche un'inflazione elevata."
+   ],
+   "fonti": [
+    {
+     "n": "Turkish Minute",
+     "p": "XX",
+     "c": "Istanbul",
+     "u": "https://www.turkishminute.com/2026/12/31/turkeys-trade-deficit-jumps-30-percent-to-10-4-billion-in-november/",
+     "angolo": "",
+     "atlas": "Turkey",
+     "t": "2026-12-31T14:49+00:00"
+    },
+    {
+     "n": "Antara",
+     "p": "XX",
+     "c": "Giacarta",
+     "u": "https://en.antaranews.com/news/452359/indonesia-romania-trade-surges-152-percent-to-us6473-million-in-2026",
+     "angolo": "",
+     "atlas": "Indonesia",
+     "t": "2027-01-01T20:02+07:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z9d308ce9",
+   "sez": "mondo",
+   "titolo": "Cuba, l'intelligence USA non vedeva una minaccia imminente dai droni",
+   "orig": "US intelligence did not believe there was imminent threat from Cuban drones before airstrike",
+   "lead": "Le agenzie di intelligence statunitensi non avevano valutato l'esistenza di una minaccia imminente da parte dei droni cubani prima del raid aereo contro l'isola: lo hanno dichiarato alcuni funzionari, secondo Sky News. Fox News riferisce invece di informazioni di intelligence declassificate secondo cui Cuba sta sviluppando droni aerei e subacquei con tecnologia cinese. Gli stessi documenti, sempre secondo l'emittente, indicano che L'Avana sta ampliando la cooperazione militare con il Nicaragua.",
+   "more": [
+    "Nel diritto internazionale l'esistenza di una minaccia imminente è uno degli argomenti usati per giustificare un attacco preventivo come legittima difesa, ed è spesso oggetto di controversia. Negli Stati Uniti, inoltre, il potere di decidere sull'uso della forza è diviso tra il presidente e il Congresso."
+   ],
+   "fonti": [
+    {
+     "n": "Sky News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://news.sky.com/story/us-intelligence-did-not-believe-there-was-imminent-threat-from-cuban-drones-before-havana-airstrike-13629086",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2027-01-01T14:15+00:00"
+    },
+    {
+     "n": "Fox News",
+     "p": "US",
+     "c": "New York",
+     "u": "https://www.foxnews.com/world/declassified-intelligence-reveals-cubas-aerial-maritime-drone-buildup-us-strikes",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2027-01-01T10:53-05:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z6b34a7a2",
+   "sez": "mondo",
+   "titolo": "Air Arabia Dammam avvia i voli diretti tra Dammam e Il Cairo",
+   "orig": "Air Arabia Dammam Commences Direct Flights Between Dammam and Cairo",
+   "lead": "La compagnia Air Arabia Dammam ha avviato i collegamenti aerei diretti tra Dammam, in Arabia Saudita, e Il Cairo, capitale dell'Egitto. Il vettore segue il modello di business a basso costo già sperimentato da Air Arabia. La nuova rotta mette in comunicazione senza scali le due città, offrendo ai passeggeri un'ulteriore possibilità di spostamento tra i due Paesi. Lo riferisce Construction Business News Middle East.",
+   "more": [
+    "Air Arabia è una compagnia a basso costo con sede a Sharjah, negli Emirati Arabi Uniti, che opera anche attraverso società collegate in altri Paesi. Dammam è il principale centro della Provincia Orientale saudita, area chiave per l'industria petrolifera."
+   ],
+   "fonti": [
+    {
+     "n": "Construction Business News Middle East",
+     "p": "XX",
+     "c": "Dubai",
+     "u": "https://www.cbnme.com/logistics-news/air-arabia-dammam-commences-direct-flights-between-dammam-and-cairo/",
+     "angolo": "",
+     "atlas": "United Arab Emirates",
+     "t": "2026-12-29T07:18+00:00"
+    },
+    {
+     "n": "Malay Mail",
+     "p": "XX",
+     "c": "Kuala Lumpur",
+     "u": "https://www.malaymail.com/news/malaysia/2027/01/01/sabah-to-seek-return-of-suspended-direct-flights-as-visit-sabah-year-2027-begins-says-stb-chief/249211",
+     "angolo": "",
+     "atlas": "Malaysia",
+     "t": "2027-01-01T19:32+08:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "zfb93283a",
+   "sez": "dibattito",
+   "titolo": "Inghilterra, il sostegno agli alunni con bisogni speciali cambia da zona a zona",
+   "orig": "Special educational needs overhaul in England is postcode lottery, minister says",
+   "lead": "In Inghilterra si discute della riforma del sostegno agli alunni con bisogni educativi speciali. La ministra per la Scuola, Georgia Gould, riconosce che l'attuazione è disomogenea, una «lotteria del codice postale», e che c'è ancora molto da fare. Le amministrazioni locali avvertono che mancano cronicamente i professionisti necessari. Al centro c'è il servizio «experts at hand», gestito dagli enti locali da settembre, che finanzia insegnanti specializzati e logopedisti in più. Lo riferisce The Guardian.",
+   "more": [
+    "In Inghilterra il sistema per gli alunni con bisogni educativi speciali e disabilità è noto con la sigla Send. Comprende, per esempio, difficoltà di apprendimento, di comunicazione o disabilità fisiche. Gli enti locali hanno un ruolo centrale nell'organizzare i servizi. «Lotteria del codice postale» indica che la qualità dell'assistenza dipende da dove si abita."
+   ],
+   "fonti": [
+    {
+     "n": "The Guardian – Istruzione",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.theguardian.com/education/2026/dec/29/special-educational-needs-send-postcode-lottery-england-minister",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-29T09:57+00:00"
+    },
+    {
+     "n": "Stuff NZ",
+     "p": "XX",
+     "c": "Wellington",
+     "u": "https://www.stuff.co.nz/nz-news/361070813/postcode-lottery-leaves-some-waiting-years-electric-wheelchairs",
+     "angolo": "",
+     "atlas": "New Zealand",
+     "t": "2027-01-01T15:00+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z5b4f95c0",
+   "sez": "economia",
+   "titolo": "Gabon, carburanti: il trasporto in autobotte è la sfida prima dei nuovi prezzi",
+   "orig": "Carburant : le transport par camions-citernes, principal défi avant le changement des prix",
+   "lead": "In Gabon, alla vigilia del passaggio ai nuovi prezzi alla pompa, il governo temeva tensioni nel rifornimento delle stazioni di servizio, in un 31 dicembre di grande affluenza. La principale difficoltà indicata riguarda il trasporto con autobotti: le capacità logistiche sono limitate, c'è il rischio di una corsa degli automobilisti ai distributori e occorre garantire la distribuzione. Sul tema è intervenuto il ministro del Petrolio. Lo riferisce Gabonreview.",
+   "more": [
+    "Il Gabon, sulla costa atlantica dell'Africa centrale, è un Paese produttore di petrolio. In molti Stati africani i prezzi dei carburanti sono regolati o sovvenzionati dal governo, e le loro variazioni possono provocare code ai distributori e avere effetti sui costi dei trasporti e delle merci."
+   ],
+   "fonti": [
+    {
+     "n": "Gabonreview",
+     "p": "XX",
+     "c": "Libreville",
+     "u": "https://www.gabonreview.com/carburant-le-transport-par-camions-citernes-principal-defi-avant-le-changement-des-prix/",
+     "angolo": "",
+     "atlas": "Gabon",
+     "t": "2026-12-31T09:52+00:00"
+    },
+    {
+     "n": "Seneweb",
+     "p": "XX",
+     "c": "Dakar",
+     "u": "https://www.seneweb.com/fr/news/Hydrocarbures/tout-est-possible-prix-du-carburant-les-explications-du-ministre-de-lenergie-sur-le-nouveau-mecanisme_n_999007966.html",
+     "angolo": "",
+     "atlas": "Senegal",
+     "t": "2027-01-01T15:51+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "zbe7d2a92",
+   "sez": "mondo",
+   "titolo": "Tennessee, un sedicenne aiuta a riparare un organo di 136 anni",
+   "orig": "Teaching Himself, Passionate Teen Leads Effort to Repair Town’s 136-year-old Church Organ",
+   "lead": "Uno studente di 16 anni, Dominic Botea, ha contribuito a rimettere in funzione un organo di 136 anni in una chiesa metodista di Bell Buckle, nel Tennessee. La congregazione non sentiva lo strumento durante le funzioni da anni. Il ragazzo, che ha imparato da autodidatta, ha guidato con passione il lavoro di riparazione: secondo il racconto, non era stato incaricato professionalmente di intervenire sull'organo guasto. Grazie al suo impegno la musica è tornata nella chiesa. Lo riferisce Good News Network.",
+   "more": [
+    "L'organo a canne produce il suono facendo passare aria attraverso tubi di diverse dimensioni, azionati da tastiere e registri. È uno strumento complesso, composto da molte parti meccaniche, e il restauro richiede di solito competenze artigianali specializzate."
+   ],
+   "fonti": [
+    {
+     "n": "Good News Network",
+     "p": "US",
+     "c": "Stati Uniti",
+     "u": "https://www.goodnewsnetwork.org/teaching-himself-passionate-teen-leads-effort-to-repair-towns-136-year-old-church-organ/",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2027-01-01T14:00+00:00"
+    },
+    {
+     "n": "Matador Network",
+     "p": "US",
+     "c": "Denver",
+     "u": "https://matadornetwork.com/read/winter-in-alexandria-virginia/",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2026-12-28T22:56+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "good": true,
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "za0b98380",
+   "sez": "musica",
+   "titolo": "Alicia Keys condurrà i Grammy 2027",
+   "orig": "Alicia Keys to Host 2027 Grammys",
+   "lead": "Sarà Alicia Keys a condurre l'edizione 2027 dei Grammy, i più noti premi dell'industria musicale. Per la cantante statunitense, che ha vinto diciassette statuette, si tratta di un ritorno: aveva già presentato la cerimonia nel 2019 e nel 2020. Con questo nuovo incarico, sottolinea Billboard, diventerà la prima donna a condurre per tre volte quella che viene definita la serata più importante della musica. La notizia è riportata da Pitchfork e Billboard.",
+   "more": [
+    "I Grammy Awards sono assegnati ogni anno dalla Recording Academy degli Stati Uniti a partire dal 1959. Premiano artisti, autori e tecnici in numerose categorie; tra le più prestigiose ci sono album, disco e canzone dell'anno e miglior nuovo artista."
+   ],
+   "fonti": [
+    {
+     "n": "Pitchfork",
+     "p": "US",
+     "c": "New York",
+     "u": "https://pitchfork.com/story/alicia-keys-to-host-2027-grammys/",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2027-01-01T15:12+00:00"
+    },
+    {
+     "n": "Billboard",
+     "p": "US",
+     "c": "Los Angeles",
+     "u": "https://www.billboard.com/music/awards/alicia-keys-2027-grammys-host-1236415685/",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2027-01-01T05:20+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "ze5034c24",
+   "sez": "organizzazioni",
+   "titolo": "MSF critica la nomina di Israele nel board dell'UNICEF",
+   "orig": "Doctors Without Borders calls out Israel’s UNICEF board appointment",
+   "lead": "Isabelle Defourny, presidente di Medici Senza Frontiere, ha criticato la nomina di Israele nel consiglio di amministrazione dell'UNICEF, l'agenzia delle Nazioni Unite che si occupa dell'infanzia. La presa di posizione riguarda l'ingresso del Paese nell'organo esecutivo dell'agenzia. Le informazioni disponibili non precisano nel dettaglio le motivazioni della critica, né riportano repliche da parte israeliana o dell'UNICEF. Lo riferisce Al Jazeera.",
+   "more": [
+    "Il consiglio esecutivo dell'UNICEF è l'organo che indirizza e controlla le attività dell'agenzia. È composto da 36 Stati, eletti dal Consiglio economico e sociale dell'ONU per mandati triennali e distribuiti per gruppi regionali. Medici Senza Frontiere è un'organizzazione umanitaria internazionale indipendente."
+   ],
+   "fonti": [
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/doctors-without-borders-calls-out-israels-unicef-board-appointment",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2027-01-01T14:51+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z0b6bf79c",
+   "sez": "cultura",
+   "titolo": "Hong Kong, oltre un terzo dei prenotati non si presenta a Po Pin Chau",
+   "orig": "Over one-third of Po Pin Chau visitors skip New Year’s Day bookings in Hong Kong",
+   "lead": "A Capodanno più di un terzo degli escursionisti che avevano prenotato la visita a Po Pin Chau, sito geologico dell'UNESCO a Sai Kung, Hong Kong, non si è presentato. Secondo il dipartimento per l'agricoltura, la pesca e la conservazione, le prenotazioni erano circa 2.260, mentre i visitatori indicati sono 1.430. Le autorità sono inoltre intervenute in sette casi di abbandono di rifiuti, accesso non autorizzato o campeggio illegale. Lo riferisce il South China Morning Post.",
+   "more": [
+    "Po Pin Chau fa parte del geoparco di Hong Kong riconosciuto dall'UNESCO ed è noto per le spettacolari colonne di roccia di origine vulcanica affacciate sul mare, nella zona del bacino di High Island. I sistemi di prenotazione servono a limitare l'affollamento nelle aree naturali fragili."
+   ],
+   "fonti": [
+    {
+     "n": "South China Morning Post",
+     "p": "XX",
+     "c": "Hong Kong",
+     "u": "https://www.scmp.com/news/hong-kong/society/article/3380096/over-one-third-po-pin-chau-visitors-skip-new-years-day-bookings-hong-kong",
+     "angolo": "",
+     "atlas": "China",
+     "t": "2027-01-01T15:20+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z3c0c7280",
+   "sez": "ambiente",
+   "titolo": "India, la siccità distrugge i raccolti: 66 agricoltori chiedono l'eutanasia",
+   "orig": "India, la siccità devasta i raccolti: 66 agricoltori chiedono di ricorrere all’eutanasia",
+   "lead": "In India 66 agricoltori, 50 uomini e 16 donne, hanno presentato alle autorità locali richiesta di «ichha maran», cioè di poter ricorrere all'eutanasia. La siccità, legata a El Niño, ha inaridito i campi e compromesso i raccolti, lasciandoli senza risorse e sommersi dai debiti. Con questo gesto estremo sperano di attirare l'attenzione e di ottenere maggiori aiuti dal governo. La vicenda mostra quanto un'annata senza pioggia possa pesare sulle famiglie che vivono di agricoltura. Lo riferisce la Repubblica.",
+   "more": [
+    "El Niño è un riscaldamento periodico delle acque del Pacifico equatoriale che altera il clima in molte regioni del mondo. In India può indebolire il monsone, la stagione delle piogge da cui dipende gran parte dell'agricoltura."
+   ],
+   "fonti": [
+    {
+     "n": "la Repubblica – Esteri",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/esteri/2027/01/01/news/india_siccita_el_nino_devasta_raccolti_66_agricoltori_chiedono_eutanasia-425839812/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T16:33+01:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z14dca99a",
+   "sez": "cultura",
+   "titolo": "«Werwulf», Robert Eggers porta al cinema un lupo mannaro brutale",
+   "orig": "‘Werwulf’ di Robert Eggers non va per il sottile (e va bene così)",
+   "lead": "Con «Werwulf» il regista Robert Eggers, indicato da Rolling Stone Italia come nuovo maestro dell'horror, affronta il filone dei film sui lupi mannari. La recensione della rivista lo descrive come un'opera brutale e spietata, capace di offrire una lettura inedita della bestia che si nasconde in ognuno di noi, ma destinata a dividere il pubblico. El Comercio ha intervistato in esclusiva il regista da Città del Messico, presentando un protagonista che è insieme vittima e carnefice.",
+   "more": [
+    "Robert Eggers è un regista statunitense noto per film come «The Witch», «The Lighthouse», «The Northman» e «Nosferatu», caratterizzati da una forte attenzione alla ricostruzione storica e al folclore."
+   ],
+   "fonti": [
+    {
+     "n": "Rolling Stone Italia",
+     "p": "IT",
+     "c": "Milano",
+     "u": "https://www.rollingstone.it/cinema-tv/film/werwulf-di-robert-eggers-ha-voglia-di-litigare/1048527/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T06:00+00:00"
+    },
+    {
+     "n": "El Comercio",
+     "p": "XX",
+     "c": "Lima",
+     "u": "https://elcomercio.pe/somos/historias/robert-eggers-director-de-werwulf-solia-tener-muchas-pesadillas-donde-estoy-en-el-bosque-sobrecogido-por-el-poder-de-la-naturaleza-noticia/",
+     "angolo": "",
+     "atlas": "Peru",
+     "t": "2027-01-01T14:52+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "zf983b04b",
+   "sez": "ambiente",
+   "titolo": "Dopo le feste di Capodanno, tonnellate di rifiuti raccolte a Erbil e Bishkek",
+   "orig": "Erbil Cleanup Crews Remove Nearly 20 Tonnes of Celebration Litter",
+   "lead": "Le feste di Capodanno hanno lasciato molti rifiuti nelle città. A Erbil, nel Kurdistan iracheno, nove squadre di pulizia ne hanno raccolti quasi 20 tonnellate, liberando mercati, parchi e strade entro la tarda mattinata di venerdì. A Bishkek, capitale del Kirghizistan, gli addetti hanno invece portato via 1,8 tonnellate di immondizia dalla piazza Ala-Too. I due interventi mostrano il lavoro necessario per ripulire gli spazi pubblici dopo i festeggiamenti di fine anno.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Kurdistan24",
+     "p": "XX",
+     "c": "Baghdad",
+     "u": "https://www.kurdistan24.net/en/story/964312/erbil-cleanup-crews-remove-nearly-20-tonnes-of-celebration-litter",
+     "angolo": "",
+     "atlas": "Iraq",
+     "t": "2027-01-01T14:38+03:00"
+    },
+    {
+     "n": "AKIpress",
+     "p": "XX",
+     "c": "Bishkek",
+     "u": "https://akipress.com/news:939560",
+     "angolo": "",
+     "atlas": "Kyrgyzstan",
+     "t": "2027-01-01T14:12+06:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z5cf23b7c",
+   "sez": "salute",
+   "titolo": "Tumore del pancreas, il farmaco Rasonque costa 39.800 dollari al mese negli Usa",
+   "orig": "Cancer du pancréas : le Rasonque, qui double presque la survie, coûte 39 800 dollars par mois aux États-Unis",
+   "lead": "Il Rasonque, compressa contro il tumore del pancreas che secondo la testata quasi raddoppia la sopravvivenza, ha negli Stati Uniti un prezzo di listino di 39.800 dollari per 30 giorni. La cifra è stata fissata dal laboratorio Revolution Medicines il 26 agosto 2026, giorno dell'autorizzazione del farmaco nel Paese. Sei mesi di terapia valgono così 238.800 dollari, mentre in un anno la spesa supera i 477.000 dollari. Lo riferisce La Nouvelle Tribune.",
+   "more": [
+    "Il tumore del pancreas è tra i più difficili da curare, anche perché spesso viene scoperto in fase avanzata. Il prezzo di listino statunitense non coincide necessariamente con quanto paga il singolo paziente, che dipende dalle coperture assicurative."
+   ],
+   "fonti": [
+    {
+     "n": "La Nouvelle Tribune",
+     "p": "XX",
+     "c": "Cotonou",
+     "u": "https://lanouvelletribune.info/2027/01/cancer-du-pancreas-le-rasonque-qui-double-presque-la-survie-coute-39-800-dollars-par-mois-aux-etats-unis/",
+     "angolo": "",
+     "atlas": "Benin",
+     "t": "2027-01-01T12:58+00:00"
+    },
+    {
+     "n": "Haïti Libre",
+     "p": "XX",
+     "c": "Port-au-Prince",
+     "u": "https://www.icihaiti.com/article-49240-icihaiti-politique-des-amis-de-cuba-en-haiti-rejettent-l-attaque-militaire-des-etats-unis.html",
+     "angolo": "",
+     "atlas": "Haiti",
+     "t": "2027-01-01T08:42-05:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z4966e8ec",
+   "sez": "musica",
+   "titolo": "Roma, in 80mila al concerto al Circo Massimo",
+   "orig": "80mila al concerto al Circo Massimo",
+   "lead": "Sono stati 80mila gli spettatori del concerto che si è tenuto al Circo Massimo, a Roma. La partecipazione è indicata come un record di pubblico nella capitale. Lo riferisce Rai News.",
+   "more": [
+    "Il Circo Massimo, antico stadio romano per le corse dei carri tra i colli Palatino e Aventino, è oggi uno dei principali spazi all'aperto della città per concerti e grandi eventi."
+   ],
+   "fonti": [
+    {
+     "n": "Rai News",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.rainews.it/articoli/ultimora/80mila-al-concerto-al-circo-massimo-17bd1796-efc2-4d50-b175-a8c7f925fac5.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T13:27+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z30063765",
+   "sez": "mondo",
+   "titolo": "Ucraina e Norvegia presentano Desna, sistema di difesa contro i droni russi",
+   "orig": "What Ukrainian-Norwegian Desna air defense system could mean for Russian strikes",
+   "lead": "Ucraina e Norvegia hanno presentato a fine novembre «Desna», un sistema di difesa aerea sviluppato insieme. Il nuovo mezzo si aggiunge agli sforzi di Kiev per contrastare il crescente impiego russo di droni a reazione. Secondo il Kyiv Independent, le forze di Mosca lanciano ogni notte in media diverse centinaia di droni a lungo raggio contro l'Ucraina, e la testata si interroga su che cosa il sistema possa significare per questi attacchi. Lo riferisce The Kyiv Independent.",
+   "more": [
+    "I droni a reazione volano molto più veloci di quelli a elica e lasciano meno tempo per intercettarli. Per questo richiedono difese in grado di individuarli e colpirli rapidamente."
+   ],
+   "fonti": [
+    {
+     "n": "The Kyiv Independent",
+     "p": "XX",
+     "c": "Kyiv",
+     "u": "https://kyivindependent.com/what-ukrainian-norwegian-desna-air-defense-system-could-mean-for-russian-strikes/",
+     "angolo": "",
+     "atlas": "Ukraine",
+     "t": "2027-01-01T14:55+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "zf5775831",
+   "sez": "mondo",
+   "titolo": "Mini barca a vela costruita da studenti arriva in Inghilterra dopo 197 giorni",
+   "orig": "Middle School’s Mini-Sailboat Project ‘Mr. Boat-Jangles’ Completes 197-day Trip, Lands in England",
+   "lead": "Una famiglia di Londra, passeggiando su una spiaggia in Cornovaglia, ha trovato quella che sembrava una barca in miniatura. Sul ponte c'erano i contatti della Newport Middle School, una scuola media della Carolina del Nord. Erano stati i suoi studenti a costruire il piccolo natante, battezzato «Mr. Boat-Jangles», e a metterlo in mare. Il viaggio si è concluso in Inghilterra dopo 197 giorni. Lo riferisce Good News Network.",
+   "more": [
+    "Le mini imbarcazioni di questo tipo vengono usate in progetti scolastici per studiare venti e correnti oceaniche. La Corrente del Golfo e la sua prosecuzione atlantica spingono gli oggetti dalle coste americane verso l'Europa."
+   ],
+   "fonti": [
+    {
+     "n": "Good News Network",
+     "p": "US",
+     "c": "Stati Uniti",
+     "u": "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2027-01-01T12:00+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "good": true,
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z76ee6008",
+   "sez": "salute",
+   "titolo": "Nigeria, nello Stato di Kano via libera a 3.290 assunzioni nella sanità",
+   "orig": "Kano gov approves recruitment of 3,290 health workers",
+   "lead": "Il governatore dello Stato di Kano, in Nigeria, Abba Yusuf, ha approvato il reclutamento di 3.290 operatori sanitari. L'obiettivo è colmare le carenze di personale nei centri di assistenza sanitaria di base distribuiti nelle 44 aree di governo locale dello Stato. Il provvedimento riguarda quindi le strutture di primo livello, quelle più vicine ai cittadini, dove mancano lavoratori per garantire il servizio. Lo riferisce The Punch.",
+   "more": [
+    "L'assistenza sanitaria di base comprende servizi come vaccinazioni, cure materno-infantili e trattamento delle malattie più comuni. In Nigeria la carenza di personale sanitario è un problema noto."
+   ],
+   "fonti": [
+    {
+     "n": "The Punch",
+     "p": "XX",
+     "c": "Lagos",
+     "u": "https://punchng.com/kano-gov-approves-recruitment-of-3290-health-workers/?utm_source=rss.punchng.com&utm_medium=web",
+     "angolo": "",
+     "atlas": "Nigeria"
+    }
+   ],
+   "data": "",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "zd78cfbff",
+   "sez": "cucina",
+   "titolo": "Los Angeles, tre nuovi ristoranti da provare a gennaio",
+   "orig": "3 Noteworthy new restaurants to try in Los Angeles this January",
+   "lead": "La rivista Wallpaper* segnala tre nuovi locali di Los Angeles da provare a gennaio. La selezione spazia da un salotto dedicato all'ascolto di musica nelle ore notturne a un indirizzo sontuoso per gli amanti del caviale. Secondo la testata, queste nuove aperture dimostrano che l'atmosfera di festa del Capodanno non è destinata a finire presto e offre ancora occasioni a chi vuole uscire nella città californiana. Lo riferisce Wallpaper*.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Wallpaper*",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.wallpaper.com/travel/restaurants/best-los-angeles-restaurants-to-try-january-2027",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2027-01-01T14:00+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z463fd93a",
+   "sez": "adolescenti",
+   "titolo": "La scuola che usa l'IA al posto degli insegnanti punta ad aprire a Londra",
+   "orig": "US school group that educates children using AI prepares to open London branch",
+   "lead": "Alpha School, gruppo privato statunitense, si prepara ad aprire nel 2027 una sede a Londra. Nelle sue scuole non ci sono insegnanti tradizionali: gli alunni studiano davanti a uno schermo con applicazioni basate sull'intelligenza artificiale, seguiti da «guide» con il compito di motivarli. Il gruppo, che afferma di far apprendere i ragazzi a velocità doppia e negli Usa chiede fino a 55.000 sterline l'anno, ha invitato potenziali genitori in ristoranti di lusso londinesi. Lo riferisce The Guardian.",
+   "more": [
+    "L'uso dell'intelligenza artificiale a scuola è al centro di un dibattito internazionale: può adattare esercizi e ritmi al singolo studente, ma pone domande sul ruolo dei docenti, sulle relazioni in classe e sulla verifica dei risultati."
+   ],
+   "fonti": [
+    {
+     "n": "The Guardian – Istruzione",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2027-01-01T12:00+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17",
+   "sub": "scuola"
+  },
+  {
+   "id": "za0274f49",
+   "sez": "musica",
+   "titolo": "Concerto di Capodanno 2027, il debutto di Tugan Sokhiev",
+   "orig": "Concierto de Año Nuevo 2027: Tugan Sokhiev, más ocupado que inspirado en los valses y polcas",
+   "lead": "Il direttore d'orchestra russo Tugan Sokhiev ha debuttato al Concerto di Capodanno 2027. Secondo El País, la sua direzione è stata chiara e ordinata, ma più impegnata che ispirata in valzer e polke: il maestro ha convinto maggiormente in Čajkovskij che nelle musiche degli Strauss. L'edizione è stata segnata dalla protesta dell'Ucraina. Per il 2028 è previsto il ritorno del direttore lettone Andris Nelsons. Lo riferisce El País.",
+   "more": [
+    "Il Concerto di Capodanno dei Wiener Philharmoniker si tiene ogni anno nella sala del Musikverein di Vienna, è trasmesso in molti Paesi ed è dedicato soprattutto alla musica della famiglia Strauss. L'orchestra sceglie di volta in volta il direttore."
+   ],
+   "fonti": [
+    {
+     "n": "El País",
+     "p": "XX",
+     "c": "Madrid",
+     "u": "https://elpais.com/cultura/2027-01-01/concierto-de-ano-nuevo-2027-tugan-sokhiev-mas-ocupado-que-inspirado-en-los-valses-y-polcas.html",
+     "angolo": "",
+     "atlas": "Spain",
+     "t": "2027-01-01T13:12+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z61728ae5",
+   "sez": "ambiente",
+   "titolo": "Allerta gialla per ghiaccio in Irlanda del Nord e per nebbia in Moldavia",
+   "orig": "Yellow weather warning for icy surfaces across NI on NYE",
+   "lead": "Il passaggio al nuovo anno è accompagnato da avvisi meteo in diversi Paesi. In Irlanda del Nord è prevista un'allerta gialla per superfici ghiacciate, valida dalle 18 di giovedì fino alle 11 di venerdì. In Moldavia i meteorologi hanno emesso un'allerta gialla per nebbia fitta su tutto il territorio, in vigore dalle 8 di venerdì, con una visibilità che può scendere a 200 metri o meno.",
+   "more": [
+    "L'allerta gialla è in genere il primo livello di avviso: segnala condizioni potenzialmente pericolose, per esempio per chi guida o cammina, e invita alla prudenza."
+   ],
+   "fonti": [
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/cw622g3z2mggo",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-31T11:20+00:00"
+    },
+    {
+     "n": "IPN (inglese)",
+     "p": "XX",
+     "c": "Chisinau",
+     "u": "https://ipn.md/en/yellow-fog-warning-issued-nationwide/",
+     "angolo": "",
+     "atlas": "Moldova",
+     "t": "2027-01-01T12:33+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "za8be27ea",
+   "sez": "sport",
+   "titolo": "Barcellona, Yamal torna disponibile per il derby con l'Espanyol",
+   "orig": "Barcelona's Lamine Yamal available for Espanyol derby after month out",
+   "lead": "Lamine Yamal torna a disposizione del Barcellona per il derby di Liga contro l'Espanyol, in programma sabato. L'attaccante era rimasto fermo per circa un mese a causa di un infortunio alla coscia. Secondo l'allenatore Hansi Flick, il giocatore ha recuperato ed è in condizioni sufficienti per scendere in campo fin dal primo minuto. Il suo rientro arriva quindi in occasione della sfida tra le due squadre della città catalana.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "CNA",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.channelnewsasia.com/sport/barcelonas-lamine-yamal-available-espanyol-derby-after-month-out-6745886",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2027-01-01T22:17+08:00"
+    },
+    {
+     "n": "The Punch",
+     "p": "XX",
+     "c": "Lagos",
+     "u": "https://punchng.com/la-liga-yamal-set-for-barcelona-return-against-espanyol/?utm_source=rss.punchng.com&utm_medium=web",
+     "angolo": "",
+     "atlas": "Nigeria"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "zaf8495bc",
+   "sez": "tech",
+   "titolo": "Attacchi informatici, disservizi sanitari in Toscana e dati violati ad A2A",
+   "orig": "Toscana, attacco informatico a servizi",
+   "lead": "Due attacchi informatici riguardano l'Italia. In Toscana un'intrusione ha causato disservizi ai servizi sanitari. La società A2A ha invece comunicato che nell'attacco del 24 dicembre, di cui aveva già dato notizia, sono stati violati dati personali di alcuni clienti di A2A Energia, in particolare informazioni anagrafiche e di contatto. Secondo quanto riportato, l'operazione è stata condotta con l'uso dell'intelligenza artificiale.",
+   "more": [
+    "Quando vengono sottratti nomi e contatti, il rischio principale è il phishing: messaggi o telefonate ingannevoli che sembrano provenire da un'azienda conosciuta. È prudente non cliccare su link sospetti e non comunicare password o dati bancari."
+   ],
+   "fonti": [
+    {
+     "n": "Rai News",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.rainews.it/articoli/ultimora/-toscana-attacco-informatico-a-servizi--a4e4f676-0676-48e4-b406-c0913cc52bf7.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-31T19:07+00:00"
+    },
+    {
+     "n": "Il Sole 24 Ore",
+     "p": "IT",
+     "c": "Milano",
+     "u": "https://www.ilsole24ore.com/art/attacco-informatico-ad-a2a-violati-dati-anagrafici-e-contatto-AJbocG2C",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T12:46+00:00"
+    },
+    {
+     "n": "la Repubblica – Economia",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/economia/2027/01/01/news/a2a_attacco_hacker_dati_rubati_ia-425839580/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T13:22+01:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z7e48ff6c",
+   "sez": "cultura",
+   "titolo": "Mostre, da Miró all'Arte Povera: gli appuntamenti di Capodanno e del 2027",
+   "orig": "Le mostre di Capodanno, da Miró all'Arte Povera",
+   "lead": "Il nuovo anno si apre con molte proposte d'arte. Tra le mostre di Capodanno ci sono opere tra Rinascimento e Novecento ai Musei Capitolini di Roma e Alice Springs con Helmut Newton a Venezia. Guardando al 2027, in Italia e in Europa sono attesi appuntamenti con nomi come Velázquez, Miró, Klimt, Giacometti, Basquiat, Cindy Sherman e Louise Bourgeois. Ricorrono inoltre i 650 anni dalla nascita di Brunelleschi e i 500 da quella di Arcimboldo.",
+   "more": [
+    "L'Arte Povera è un movimento nato in Italia alla fine degli anni Sessanta, che usava materiali semplici e di uso comune come legno, pietra, stracci e ferro."
+   ],
+   "fonti": [
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/canale_viaggi/notizie/arte/2026/12/30/le-mostre-di-capodanno-da-miro-allarte-povera_48564e38-e8df-4458-be11-fc604ec2e20d.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2026-12-30T17:04+01:00"
+    },
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/cultura/2027/01/01/news/mostre_arte_2027_cosa_vedere_in_italia_in_europa-425838336/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T05:00+00:00"
+    },
+    {
+     "n": "Il Fatto Quotidiano",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ilfattoquotidiano.it/2027/01/01/le-mostre-imperdibili-del-2027-da-klimt-e-giacometti-a-basquiat-e-miro-il-calendario-con-le-date-e-gli-appuntamenti-da-non-perdere/8616384/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T14:33+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z073d0c7e",
+   "sez": "economia",
+   "titolo": "L'euro compie venticinque anni, «cemento» dell'integrazione europea",
+   "orig": "Venticinque anni con l'euro, cemento dell'integrazione europea e faro per l'Ue",
+   "lead": "L'euro raggiunge il quarto di secolo. ANSA lo presenta come il cemento dell'integrazione europea e un faro per l'Unione. L'anniversario cade in quello che l'agenzia definisce l'anno più pericoloso per il futuro comune dei Ventisette Paesi membri. La ricorrenza diventa così l'occasione per riflettere sul ruolo della moneta unica e sulle prospettive dell'Europa. Lo riferisce ANSA.",
+   "more": [
+    "Le banconote e le monete in euro entrarono in circolazione il 1° gennaio 2002; la moneta esisteva già dal 1999 per le transazioni non in contanti. Non tutti i 27 Stati dell'Unione l'hanno adottata."
+   ],
+   "fonti": [
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/sito/notizie/economia/2027/01/01/venticinque-anni-con-leuro-cemento-dellintegrazione-europea-e-faro-per-lue_cf70fcdb-82f0-4344-b48a-2f93f31904ec.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T13:49+01:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z43d3b759",
+   "sez": "adolescenti",
+   "titolo": "Unicef: in Italia oltre un minore su quattro a rischio povertà o esclusione",
+   "orig": "Minori, più di 1 su 4 a rischio povertà o esclusione sociale: il report Unicef",
+   "lead": "In Italia più di un minorenne su quattro vive a rischio di povertà o di esclusione sociale. Si tratta di circa 2,4 milioni di bambini e ragazzi, un dato un po' inferiore rispetto a quello dell'anno precedente. I numeri emergono da un report dell'Unicef e indicano che, nonostante il lieve miglioramento, il fenomeno continua a riguardare una parte consistente dei più giovani nel Paese. Lo riferisce Orizzonte Scuola.",
+   "more": [
+    "Nelle statistiche europee il rischio di povertà o esclusione sociale considera tre aspetti: un reddito molto inferiore a quello medio, gravi privazioni materiali e la scarsa occupazione degli adulti in famiglia."
+   ],
+   "fonti": [
+    {
+     "n": "Orizzonte Scuola",
+     "p": "IT",
+     "c": "Italia",
+     "u": "https://www.orizzontescuola.it/minori-piu-di-1-su-4-a-rischio-poverta-o-esclusione-sociale-il-report-unicef/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T15:32+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17",
+   "sub": "scuola"
+  },
+  {
+   "id": "z16eb4639",
+   "sez": "salute",
+   "titolo": "The Lancet: la sicurezza informatica riguarda anche quella dei pazienti",
+   "orig": "[Editorial] Cybersecurity: a dimension of patient safety",
+   "lead": "Un editoriale di The Lancet invita a considerare la cybersicurezza parte della sicurezza dei pazienti. Nel 2026, secondo l'European Repository of Cyber Incidents, quasi un attacco informatico su sette nel mondo ha colpito il settore sanitario, dagli ospedali alle assicurazioni. La crescente dipendenza dalle infrastrutture digitali espone cure, dati e pazienti, e il rapido sviluppo dell'intelligenza artificiale aggiunge una nuova dimensione al problema. Lo riferisce The Lancet.",
+   "more": [
+    "Un attacco a un ospedale può bloccare cartelle cliniche, prenotazioni, esami e apparecchiature, costringendo a rinviare interventi o a lavorare su carta. I dati sanitari sono inoltre particolarmente sensibili."
+   ],
+   "fonti": [
+    {
+     "n": "The Lancet",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02639-5/fulltext?rss=yes",
+     "angolo": "",
+     "atlas": "United Kingdom"
+    }
+   ],
+   "data": "",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z274d8bc1",
+   "sez": "ingegneria",
+   "titolo": "Le grandi architetture attese nel 2027",
+   "orig": "Le grandi architetture che aspettiamo di vedere nel 2027",
+   "lead": "La rivista Domus dedica un articolo alle grandi architetture che si aspetta di vedere nel 2027, uno sguardo in avanti sulle opere più attese del nuovo anno. Lo riferisce Domus.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Domus",
+     "p": "IT",
+     "c": "Milano",
+     "u": "https://www.domusweb.it/it/architettura/2026/12/21/architetture-piu-attese-2027.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T15:00+01:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z3985ac54",
+   "sez": "musica",
+   "titolo": "Indie rock, i dischi del 1977 che nel 2027 compiono cinquant'anni",
+   "orig": "I migliori album indie rock del 1977 che compiono mezzo secolo nel 2027 secondo il magazine Radio X",
+   "lead": "Nel 2027 compiono mezzo secolo numerosi album storici, e OndaRock riprende la selezione del magazine Radio X dedicata ai migliori dischi indie rock del 1977. Fu l'anno in cui il punk irruppe nella musica britannica con gli esordi di Damned, Clash e Sex Pistols. Nello stesso periodo lasciarono il segno anche le chitarre dei Television, l'elettronica dei Kraftwerk e gli esperimenti industriali dei Throbbing Gristle. Lo riferisce OndaRock.",
+   "more": [
+    "Il punk nacque a metà degli anni Settanta tra Stati Uniti e Regno Unito, con brani brevi, veloci ed essenziali e un'etica del «fai da te» che influenzò poi la scena indipendente."
+   ],
+   "fonti": [
+    {
+     "n": "OndaRock",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ondarock.it/news/migliori-album-indie-rock-1977-mezzo-secolo-2027-radio-x/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T13:48+00:00"
+    },
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/spettacoli/cinema/2027/01/01/news/cinema_2027_uscite_cortellesi_marchionne_scorsese-425838552/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T00:00+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z4d83139a",
+   "sez": "economia",
+   "titolo": "Saldi invernali, previsto un giro d'affari da 6 miliardi",
+   "orig": "Italiani a caccia di saldi, giro d'affari da 6 miliardi",
+   "lead": "Gli italiani si preparano alla caccia agli sconti con i saldi invernali, per i quali è indicato un giro d'affari di 6 miliardi di euro. A partire per prima è la Valle d'Aosta, mentre dal 5 gennaio le vendite di fine stagione si estendono a tutta Italia. La stagione degli acquisti scontati apre così il nuovo anno per consumatori e commercianti. Lo riferisce ANSA.",
+   "more": [
+    "I saldi sono vendite di fine stagione con calendari stabiliti dalle Regioni. Conviene confrontare il prezzo iniziale, lo sconto applicato e il prezzo finale e conservare lo scontrino in caso di prodotti difettosi."
+   ],
+   "fonti": [
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/sito/notizie/economia/2027/01/01/italiani-a-caccia-di-saldi-giro-daffari-da-6-miliardi_bb21a234-afe9-4a6c-a348-1debf521fd0c.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T15:06+01:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z14438eac",
+   "sez": "adolescenti",
+   "titolo": "Gratteri critica le serie tv violente: «Spazio a figure positive»",
+   "orig": "“Abbiamo fatto un guaio enorme”, Nicola Gratteri contro le serie TV violente imitate dai ragazzi: “Si dia spazio a figure positive come docenti, poliziotti o sacerdoti”",
+   "lead": "Il procuratore Nicola Gratteri ha criticato le serie televisive violente imitate dai ragazzi, affermando: «Abbiamo fatto un guaio enorme». Nella puntata di «Lezioni private», condotta da Luca Sommi e dedicata al tema della paura, ha parlato del rapporto tra criminalità organizzata e nuove generazioni. Secondo Gratteri occorre dare spazio a figure positive, come docenti, poliziotti o sacerdoti. Lo riferisce Orizzonte Scuola.",
+   "more": [
+    "Il possibile effetto di serie e film sui comportamenti dei giovani è discusso da tempo: c'è chi teme l'emulazione dei personaggi criminali e chi ritiene che contino soprattutto contesto familiare, sociale ed educativo."
+   ],
+   "fonti": [
+    {
+     "n": "Orizzonte Scuola",
+     "p": "IT",
+     "c": "Italia",
+     "u": "https://www.orizzontescuola.it/abbiamo-fatto-un-guaio-enorme-nicola-gratteri-contro-le-serie-tv-violente-imitate-dai-ragazzi-si-dia-spazio-a-figure-positive-come-docenti-poliziotti-o-sacerdoti/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T14:16+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17",
+   "sub": "cinema"
+  },
+  {
+   "id": "z9a298625",
+   "sez": "sport",
+   "titolo": "Porto, oltre 27mila tifosi al Dragão per il primo allenamento dell'anno",
+   "orig": "Milhares de adeptos do Porto foram ao Estádio do Dragão ver o treino da equipa",
+   "lead": "Più di 27mila tifosi del Porto sono andati all'Estádio do Dragão per assistere al tradizionale primo allenamento dell'anno, a ingresso libero. La squadra si prepara alla semifinale della Taça da Liga, la coppa di lega portoghese, contro il Benfica. L'allenatore Francesco Farioli ha promesso impegno e passione per la seconda parte della stagione.",
+   "more": [
+    "La sfida tra Porto e Benfica è una delle rivalità più sentite del calcio portoghese."
+   ],
+   "fonti": [
+    {
+     "n": "RTP",
+     "p": "XX",
+     "c": "Lisbona",
+     "u": "https://www.rtp.pt/noticias/desporto/milhares-de-adeptos-do-porto-foram-ao-estadio-do-dragao-ver-o-treino-da-equipa_v1788918",
+     "angolo": "",
+     "atlas": "Portugal",
+     "t": "2027-01-01T14:29+00:00"
+    },
+    {
+     "n": "Público",
+     "p": "XX",
+     "c": "Lisbona",
+     "u": "https://www.publico.pt/2027/01/01/desporto/noticia/treino-fc-porto-leva-27-mil-adeptos-dragao-2199946",
+     "angolo": "",
+     "atlas": "Portugal",
+     "t": "2027-01-01T14:21+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z13f3b4aa",
+   "sez": "economia",
+   "titolo": "Repubblica Ceca, il presidente chiede un dibattito su debito pubblico e riforme",
+   "orig": "President calls for debate on public debt and support for reforms",
+   "lead": "Il presidente della Repubblica Ceca ha chiesto di aprire un dibattito sul debito pubblico e di sostenere le riforme. L'invito mette al centro dell'attenzione lo stato dei conti dello Stato e i cambiamenti da affrontare. Lo riferisce Radio Prague International.",
+   "more": [
+    "Il debito pubblico è l'insieme delle somme che lo Stato deve restituire per aver speso più di quanto ha incassato negli anni. Se cresce molto, aumenta la spesa per interessi e si riducono i margini per altri interventi."
+   ],
+   "fonti": [
+    {
+     "n": "Radio Prague International",
+     "p": "XX",
+     "c": "Praga",
+     "u": "https://english.radio.cz/president-calls-debate-public-debt-and-support-reforms-8906538",
+     "angolo": "",
+     "atlas": "Czechia",
+     "t": "2027-01-01T13:27+01:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "zfe4de5da",
+   "sez": "adolescenti",
+   "titolo": "Filippo Caccamo: «Il docente di oggi non è più un modello»",
+   "orig": "“Il docente di oggi non è più un modello”, lo sfogo di Filippo Caccamo su stipendi bassi, perdita di autorevolezza e ragazzi che vogliono solo essere ricchi",
+   "lead": "Filippo Caccamo, ex insegnante di lettere e oggi attore comico, ha descritto in modo critico la condizione dei docenti durante un'intervista al podcast Il Caffettino. Secondo lui la categoria ha perso prestigio sociale e autorevolezza, fa i conti con stipendi bassi e precarietà contrattuale ed è sempre più esposta sul piano fisico e legale. Tra i temi toccati anche i ragazzi che, a suo dire, vogliono solo essere ricchi. Lo riferisce Orizzonte Scuola.",
+   "more": [
+    "In Italia il tema degli stipendi dei docenti, spesso inferiori a quelli di altri laureati, e del precariato nella scuola è discusso da molti anni."
+   ],
+   "fonti": [
+    {
+     "n": "Orizzonte Scuola",
+     "p": "IT",
+     "c": "Italia",
+     "u": "https://www.orizzontescuola.it/il-docente-di-oggi-non-e-piu-un-modello-lo-sfogo-di-filippo-caccamo-su-stipendi-bassi-perdita-di-autorevolezza-e-ragazzi-che-vogliono-solo-essere-ricchi/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T13:44+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17",
+   "sub": "cinema"
+  },
+  {
+   "id": "z63dce72b",
+   "sez": "italia",
+   "titolo": "Roma, tornano pioggia e freddo: temperature in calo dopo il weekend",
+   "orig": "Temporale domani a Roma, tornano pioggia e freddo: temperature in picchiata dopo il weekend, cosa succede fino all'Epifania",
+   "lead": "A Roma la tregua dal maltempo sarà breve. Dopo un avvio del 2027 relativamente mite e soleggiato, per la capitale è previsto il ritorno di temporali, pioggia e freddo, con un forte calo delle temperature dopo il fine settimana. Le previsioni guardano ai giorni che portano fino all'Epifania, che si annunciano più instabili e rigidi rispetto all'inizio dell'anno. Lo riferisce Il Messaggero.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Il Messaggero – Roma",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ilmessaggero.it/schede/temporale_domani_roma_dove_e_quando-9981039.html",
+     "angolo": "",
+     "atlas": "Italy"
+    }
+   ],
+   "data": "",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "zefd74a46",
+   "sez": "italia",
+   "titolo": "Polizia locale, accesso più facile alle informazioni sulle persone fermate",
+   "orig": "Per la polizia locale sarà più facile avere informazioni sulle persone fermate",
+   "lead": "Per gli agenti della polizia locale sarà più facile ottenere informazioni sulle persone fermate. Una nuova infrastruttura tecnologica permetterà a chi opera in strada di consultare direttamente alcune banche dati nazionali. La novità riguarda il modo in cui vengono svolti i controlli, consentendo di accedere alle informazioni sul posto. Lo riferisce Il Post.",
+   "more": [
+    "La polizia locale dipende da Comuni ed enti territoriali ed è distinta dalle forze di polizia statali, come Polizia di Stato e Carabinieri. L'accesso alle banche dati è regolato anche da norme sulla protezione dei dati personali."
+   ],
+   "fonti": [
+    {
+     "n": "Il Post",
+     "p": "IT",
+     "c": "Milano",
+     "u": "https://www.ilpost.it/2027/01/01/polizia-locale-accesso-ced-banche-dati/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T15:43+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z5c8c48f3",
+   "sez": "economia",
+   "titolo": "Tunisia, il dinaro recupera sull'euro ma perde quasi il 9% sul dollaro",
+   "orig": "Le dinar tunisien reprend des couleurs face à l’euro, mais perd près de 9 % face au dollar",
+   "lead": "In Tunisia il 2026 si è chiuso con un andamento contrastato dei principali indicatori monetari e finanziari, secondo gli ultimi dati diffusi dalla Banca centrale tunisina. Il dinaro si è apprezzato nei confronti dell'euro, ma ha perso quasi il 9% rispetto al dollaro. Nello stesso quadro risultano in calo il tasso medio del mercato monetario, noto con la sigla TMM, e in contrazione le riserve in valuta estera del Paese. Lo riferisce La Presse de Tunisie.",
+   "more": [
+    "Il tasso del mercato monetario è il riferimento per il costo a cui le banche si prestano denaro e influenza spesso gli interessi sui crediti. Le riserve in valuta estera servono a pagare le importazioni, onorare il debito estero e sostenere la moneta nazionale."
+   ],
+   "fonti": [
+    {
+     "n": "La Presse de Tunisie",
+     "p": "XX",
+     "c": "Tunisi",
+     "u": "https://www.lapresse.tn/2027/01/01/le-dinar-tunisien-reprend-des-couleurs-face-a-leuro-mais-perd-pres-de-9-face-au-dollar/",
+     "angolo": "",
+     "atlas": "Tunisia",
+     "t": "2027-01-01T11:45+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z302bf9a1",
+   "sez": "economia",
+   "titolo": "Diverse banche sospendono l'home banking fino al 4 gennaio contro gli attacchi hacker",
+   "orig": "Stop all'home banking su diverse banche fino al 4 gennaio contro gli attacchi hacker",
+   "lead": "Diverse banche hanno fermato l'home banking fino al 4 gennaio per proteggersi dagli attacchi hacker. La sospensione è stata disposta dal Cse a titolo di precauzione. Durante lo stop i clienti interessati non possono effettuare bonifici né altre operazioni online. La misura riguarda i giorni di inizio anno e ha uno scopo preventivo, legato alla sicurezza informatica dei servizi bancari a distanza. Lo riferisce ANSA.",
+   "more": [
+    "L'home banking permette di gestire il conto via internet. Le banche si appoggiano spesso a fornitori esterni per i servizi informatici: per questo un intervento di sicurezza su una sola piattaforma può coinvolgere contemporaneamente più istituti."
+   ],
+   "fonti": [
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/stop-allhome-banking-su-diverse-banche-fino-al-4-gennaio-contro-gli-attacchi_c0945425-5a6c-48df-8b08-913aa70cf359.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T14:10+01:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "zc05b41cc",
+   "sez": "economia",
+   "titolo": "Manovra, un milione l'anno per tre anni al Consiglio nazionale dei giovani",
+   "orig": "Manovra, un milione l’anno al Consiglio nazionale dei giovani: «Garantita continuità»",
+   "lead": "La legge di Bilancio 2027 destina un milione di euro l'anno, per i prossimi tre anni, al Consiglio nazionale dei giovani (Cng). Si tratta dell'organismo consultivo che in Italia rappresenta le nuove generazioni. Lo stanziamento è previsto dalla manovra e, secondo quanto riportato nel titolo della testata, viene presentato come una garanzia di continuità per l'attività del Consiglio nel prossimo triennio. Lo riferisce Il Sole 24 Ore.",
+   "more": [
+    "La legge di Bilancio è il provvedimento con cui ogni anno il Parlamento definisce entrate e spese dello Stato. Un organismo consultivo non approva leggi: esprime pareri e proposte alle istituzioni sulle materie che riguardano chi rappresenta."
+   ],
+   "fonti": [
+    {
+     "n": "Il Sole 24 Ore",
+     "p": "IT",
+     "c": "Milano",
+     "u": "https://www.ilsole24ore.com/art/manovra-milione-l-anno-consiglio-nazionale-giovani-garantita-continuita-AJTDON2C",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T15:43+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z21087467",
+   "sez": "economia",
+   "titolo": "Libia, procuratore generale e presidente della Camera discutono del contrabbando di carburante",
+   "orig": "Attorney General and HoR Speaker discuss Libya’s growing fuel-smuggling trade and measures against organized crime",
+   "lead": "Il procuratore generale libico ha incontrato il presidente della Camera dei rappresentanti per discutere del crescente traffico illecito di carburante in Libia e delle misure contro la criminalità organizzata. A dare notizia del colloquio è stato l'ufficio del procuratore generale. Il confronto mette allo stesso tavolo la magistratura inquirente e il vertice del ramo legislativo su un fenomeno che le due istituzioni intendono affrontare. Lo riferisce Libya Herald.",
+   "more": [
+    "In Libia il carburante è fortemente sovvenzionato e costa molto meno che nei Paesi vicini: questo divario rende redditizio rivenderlo illegalmente oltre confine o via mare, sottraendo risorse allo Stato."
+   ],
+   "fonti": [
+    {
+     "n": "Libya Herald",
+     "p": "XX",
+     "c": "Tripoli",
+     "u": "https://libyaherald.com/2027/01/attorney-general-and-hor-speaker-discuss-libyas-growing-fuel-smuggling-trade-and-measures-against-organized-crime/",
+     "angolo": "",
+     "atlas": "Libya",
+     "t": "2027-01-01T13:57+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z96ade475",
+   "sez": "ingegneria",
+   "titolo": "Libia, la turca TAV avvierà manutenzione e sviluppo dell'aeroporto di Kufra",
+   "orig": "Turkish construction company TAV to commence Kufra Airport maintenance and development work",
+   "lead": "La società di costruzioni turca TAV si prepara ad avviare lavori di manutenzione e sviluppo all'aeroporto internazionale di Kufra, in Libia. Lo scalo ha reso noto che il suo direttore, Salheen Abhairi Al-Alwani, ha ricevuto Omar Saad Al-Naqrat nell'ambito delle attività legate all'intervento. Il progetto riguarda sia il mantenimento delle strutture esistenti sia il loro potenziamento. Lo riferisce Libya Herald.",
+   "more": [
+    "Kufra è un'oasi nel sud-est della Libia, in pieno Sahara, vicina ai confini con Egitto, Sudan e Ciad. In aree così isolate un aeroporto è un collegamento essenziale per persone, merci e soccorsi."
+   ],
+   "fonti": [
+    {
+     "n": "Libya Herald",
+     "p": "XX",
+     "c": "Tripoli",
+     "u": "https://libyaherald.com/2027/01/turkish-construction-company-tav-to-commence-kufra-airport-maintenance-and-development-work/",
+     "angolo": "",
+     "atlas": "Libya",
+     "t": "2027-01-01T13:24+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z634e28a0",
+   "sez": "economia",
+   "titolo": "Libia, la Banca centrale fornirà valuta estera per le importazioni alimentari del Ramadan",
+   "orig": "CBL to provide necessary foreign currency to ensure essential Ramadan food imports",
+   "lead": "La Banca centrale della Libia ha annunciato che metterà a disposizione la valuta estera necessaria per assicurare le importazioni di generi alimentari essenziali in vista del Ramadan. L'annuncio segue una riunione tenuta lunedì 28 dicembre 2026 tra il governatore dell'istituto e il ministro coinvolto nel dossier. L'obiettivo è garantire che i prodotti di base arrivino nel Paese per il mese di digiuno. Lo riferisce Libya Herald.",
+   "more": [
+    "Durante il Ramadan i consumi alimentari delle famiglie tendono ad aumentare, soprattutto per i pasti serali. La Libia importa gran parte del cibo, e gli importatori hanno bisogno di valuta estera per pagare i fornitori."
+   ],
+   "fonti": [
+    {
+     "n": "Libya Herald",
+     "p": "XX",
+     "c": "Tripoli",
+     "u": "https://libyaherald.com/2027/01/cbl-to-provide-necessary-foreign-currency-to-ensure-essential-ramadan-food-imports/",
+     "angolo": "",
+     "atlas": "Libya",
+     "t": "2027-01-01T13:02+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z3bcfb3b4",
+   "sez": "musica",
+   "titolo": "D'Leesa, la voce R&B di Atlanta tra gli artisti da seguire nel 2027",
+   "orig": "The musicians you need to know in 2027: D’Leesa, the ‘soft sapphic soul’ star breaking out of her bedroom",
+   "lead": "La cantante D'Leesa, 22 anni, di Atlanta, è tra i musicisti da conoscere nel 2027 secondo il Guardian. Il suo è un R&B intimo e orecchiabile, dallo spirito fai da te, che la testata collega all'etichetta «soft sapphic soul». Timida di persona, davanti alla telecamera mostra una presenza magnetica, come nel video del singolo «Healer». In programma c'è il Lovestruck Tour 2027; i riferimenti indicati sono Kelela, Tirzah e Lady Gaga. Lo riferisce The Guardian.",
+   "more": [
+    "L'R&B contemporaneo unisce tradizione soul, pop ed elettronica. Negli ultimi anni molti giovani artisti hanno costruito un pubblico registrando in casa e diffondendo brani e video direttamente online."
+   ],
+   "fonti": [
+    {
+     "n": "The Guardian",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.theguardian.com/culture/2026/dec/31/the-musicians-you-need-to-know-in-2027-dleesa",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-31T10:00+00:00"
+    },
+    {
+     "n": "Gulf News",
+     "p": "XX",
+     "c": "Dubai",
+     "u": "https://gulfnews.com/world/mena/middle-east-war-6-things-uae-residents-need-to-know-this-evening-january-1-2027-1.500802751",
+     "angolo": "",
+     "atlas": "United Arab Emirates",
+     "t": "2027-01-01T19:34+04:00"
+    },
+    {
+     "n": "Gulf News",
+     "p": "XX",
+     "c": "Dubai",
+     "u": "https://gulfnews.com/world/asia/india/india-ends-boarding-pass-stamping-at-immigration-what-uae-travellers-need-to-know-1.500802743",
+     "angolo": "",
+     "atlas": "United Arab Emirates",
+     "t": "2027-01-01T19:27+04:00"
+    },
+    {
+     "n": "The Guardian – Musica",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.theguardian.com/culture/2027/jan/01/the-musicians-you-need-to-know-in-2027-leeds-tronica-duo-kiosk-dance-with-the-ghosts-of-cabaret-voltaire",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2027-01-01T10:00+00:00"
+    },
+    {
+     "n": "Croatia Week",
+     "p": "XX",
+     "c": "Zagabria",
+     "u": "https://www.croatiaweek.com/croatia-uber-bolt-new-rules-2027/",
+     "angolo": "",
+     "atlas": "Croatia",
+     "t": "2026-12-31T11:57+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z2f399697",
+   "sez": "economia",
+   "titolo": "Libia, colloqui con la cinese Nantong per completare progetti residenziali",
+   "orig": "National Housing & Real Estate Development Programme discusses with China’s Nantong Co. completing residential projects",
+   "lead": "Il Programma nazionale libico per l'edilizia abitativa e lo sviluppo immobiliare ha annunciato di aver incontrato la società cinese Nantong. Al centro dei colloqui c'è il completamento di progetti residenziali in Libia. L'ente ha reso noto il confronto, che riguarda la possibilità di portare a termine interventi di edilizia abitativa con il coinvolgimento dell'impresa cinese. Lo riferisce Libya Herald.",
+   "more": [
+    "In Libia diversi grandi cantieri affidati a imprese straniere si sono fermati dopo il 2011, con la caduta di Gheddafi e gli anni di conflitto. La ripresa dei lavori richiede spesso di ridiscutere contratti, costi e condizioni di sicurezza."
+   ],
+   "fonti": [
+    {
+     "n": "Libya Herald",
+     "p": "XX",
+     "c": "Tripoli",
+     "u": "https://libyaherald.com/2027/01/national-housing-real-estate-development-programme-discusses-with-chinas-nantong-co-completing-residential-projects/",
+     "angolo": "",
+     "atlas": "Libya",
+     "t": "2027-01-01T14:29+00:00"
+    },
+    {
+     "n": "El Observador",
+     "p": "XX",
+     "c": "Montevideo",
+     "u": "https://www.elobservador.com.uy/cafe-y-negocios/crece-el-interes-brasileno-propiedades-uruguay-y-empresas-preparan-encuentros-atraer-inversores-creemos-que-el-futuro-punta-del-este-es-brasil-n6068713",
+     "angolo": "",
+     "atlas": "Uruguay",
+     "t": "2027-01-01T05:00-03:00"
+    },
+    {
+     "n": "ABC Color",
+     "p": "XX",
+     "c": "Asunción",
+     "u": "https://www.abc.com.py/economia/2027/01/01/empresarios-esperan-recuperar-dinamismo-de-la-construccion-e-inversiones-para-nuevos-proyectos-en-este-2027/",
+     "angolo": "",
+     "atlas": "Paraguay",
+     "t": "2027-01-01T15:41+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "zea1305b6",
+   "sez": "economia",
+   "titolo": "Bolivia, il dollaro ufficiale sale a 11,90 boliviani, cala la vendita sul mercato parallelo",
+   "orig": "Dólar: el tipo de cambio oficial sube a Bs 11,90, pero la cotización paralela baja en la venta",
+   "lead": "In Bolivia il dollaro statunitense inizia il 2027 con andamenti diversi sui due mercati. Il tasso di cambio ufficiale è salito a 11,90 boliviani, mentre sul mercato parallelo il prezzo di vendita è diminuito di sei centesimi. Le due quotazioni si muovono quindi in direzioni opposte nel primo giorno dell'anno, confermando la distinzione tra il cambio fissato nei canali ufficiali e quello praticato al di fuori di essi. Lo riferisce Brújula Digital.",
+   "more": [
+    "Il mercato parallelo nasce di solito quando la valuta estera disponibile al cambio ufficiale non basta a soddisfare la domanda. La distanza tra le due quotazioni è spesso osservata come indicatore delle tensioni sulla moneta nazionale."
+   ],
+   "fonti": [
+    {
+     "n": "Brújula Digital",
+     "p": "XX",
+     "c": "La Paz",
+     "u": "https://brujuladigital.net/economia/dolar-el-tipo-de-cambio-oficial-sube-a-bs-1190-pero-la-cotizacion-paralela-baja-en-la-venta",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2027-01-01T10:17-04:00"
+    },
+    {
+     "n": "La Nación",
+     "p": "XX",
+     "c": "Buenos Aires",
+     "u": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid01012027/",
+     "angolo": "",
+     "atlas": "Argentina",
+     "t": "2027-01-01T15:56+00:00"
+    },
+    {
+     "n": "La Nación",
+     "p": "XX",
+     "c": "Buenos Aires",
+     "u": "https://www.lanacion.com.ar/sociedad/nuevo-aumento-de-transporte-publico-en-el-amba-de-enero-2027-cuanto-sale-viajar-en-colectivo-y-subte-nid01012027/",
+     "angolo": "",
+     "atlas": "Argentina",
+     "t": "2027-01-01T15:25+00:00"
+    },
+    {
+     "n": "El Comercio",
+     "p": "XX",
+     "c": "Lima",
+     "u": "https://elcomercio.pe/economia/mercados/precio-del-dolar-hoy-en-peru-2027-y-a-cuanto-esta-el-tipo-de-cambio-el-viernes-1-de-enero-segun-el-bcrp-sunat-ocona-compra-y-venta-dolares-sbs-cotizacion-noticia/",
+     "angolo": "",
+     "atlas": "Peru",
+     "t": "2027-01-01T14:56+00:00"
+    },
+    {
+     "n": "El Comercio",
+     "p": "XX",
+     "c": "Lima",
+     "u": "https://elcomercio.pe/respuestas/venezuela/temblor-en-venezuela-hoy-en-vivo-ultimo-sismo-1-y-2-enero-2027-registrado-por-el-funvisis-cual-fue-la-magnitud-epicentro-y-hora-proteccion-civil-caracas-la-guaira-lbposting-noticia/",
+     "angolo": "",
+     "atlas": "Peru",
+     "t": "2027-01-01T14:53+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "zef3b9b54",
+   "sez": "ambiente",
+   "titolo": "California, milioni di persone in allerta per temporali e inondazioni",
+   "orig": "Alerta en California por tormenta eléctrica severa: estas zonas de Los Ángeles están bajo aviso este 1 de enero",
+   "lead": "Più di 6 milioni di persone in California sono sotto allerta il 1° gennaio per temporali severi, con forti venti, grandine e possibili inondazioni improvvise. L'avviso interessa anche alcune zone di Los Angeles. Anche ABC Color segnala milioni di persone in stato di massima allerta per le piogge intense e il rischio di allagamenti nello Stato. Il maltempo colpisce proprio nel primo giorno del 2027.",
+   "more": [
+    "Le inondazioni improvvise si verificano quando piogge molto intense superano in poco tempo la capacità del terreno e degli scarichi di assorbire l'acqua. Il rischio è maggiore nelle aree urbane e sui suoli percorsi da incendi."
+   ],
+   "fonti": [
+    {
+     "n": "El Comercio",
+     "p": "XX",
+     "c": "Lima",
+     "u": "https://elcomercio.pe/mag/usa/california/alerta-en-california-por-tormenta-electrica-severa-estas-zonas-de-los-angeles-estan-bajo-advertencia-este-1-de-enero-nnda-nnni-noticia/",
+     "angolo": "",
+     "atlas": "Peru",
+     "t": "2027-01-01T14:57+00:00"
+    },
+    {
+     "n": "ABC Color",
+     "p": "XX",
+     "c": "Asunción",
+     "u": "https://www.abc.com.py/internacionales/2027/01/01/millones-de-personas-en-alerta-maxima-por-fuertes-lluvias-e-inundaciones-en-california/",
+     "angolo": "",
+     "atlas": "Paraguay",
+     "t": "2027-01-01T15:55+00:00"
+    },
+    {
+     "n": "Diario Libre",
+     "p": "XX",
+     "c": "Santo Domingo",
+     "u": "https://www.diariolibre.com/planeta/clima/2027/01/01/lluvias-intensas-y-alerta-meteorologica-en-el-pais/3763576",
+     "angolo": "",
+     "atlas": "Dominican Rep.",
+     "t": "2027-01-01T08:46+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z9e5c504a",
+   "sez": "salute",
+   "titolo": "Ebola a Isiro, gli operatori del centro di trattamento chiedono tre mesi di indennità di rischio",
+   "orig": "Ebola à Isiro : les prestataires du centre de traitement réclament trois mois de primes de risque",
+   "lead": "A Isiro, nella Repubblica Democratica del Congo, il personale del centro di trattamento dell'Ebola reclama il pagamento di tre mesi di indennità di rischio. La richiesta viene da chi lavora nella struttura dedicata alla cura dei malati e riguarda il compenso previsto per l'esposizione legata a questo tipo di attività. Lo riferisce Radio Okapi.",
+   "more": [
+    "L'Ebola è una malattia virale grave che si trasmette con il contatto diretto con i fluidi corporei delle persone infette. Gli operatori sanitari sono tra i più esposti e devono lavorare con dispositivi di protezione e procedure rigorose."
+   ],
+   "fonti": [
+    {
+     "n": "Radio Okapi",
+     "p": "XX",
+     "c": "Kinshasa",
+     "u": "https://www.radiookapi.net/2027/01/01/actualite/sante/ebola-isiro-les-prestataires-du-centre-de-traitement-reclament-trois-mois",
+     "angolo": "",
+     "atlas": "Dem. Rep. Congo",
+     "t": "2027-01-01T07:42+01:00"
+    },
+    {
+     "n": "2424.mg",
+     "p": "XX",
+     "c": "Antananarivo",
+     "u": "https://www.2424.mg/carnet-rose-andrea-heriniaina-ramananjanahary-premier-bebe-ne-a-befelatanana-en-2027-nait-trois-minutes-apres-minuit",
+     "angolo": "",
+     "atlas": "Madagascar",
+     "t": "2027-01-01T07:06+00:00"
+    },
+    {
+     "n": "Defimedia",
+     "p": "XX",
+     "c": "Port Louis",
+     "u": "https://defimedia.info/camp-de-masque-un-bebe-de-trois-mois-aurait-ete-accidentellement-ecrase-par-son-pere-durant-son",
+     "angolo": "",
+     "atlas": "Mauritius",
+     "t": "2027-01-01T16:15+04:00"
+    },
+    {
+     "n": "Defimedia",
+     "p": "XX",
+     "c": "Port Louis",
+     "u": "https://defimedia.info/camp-de-masque-un-bebe-de-trois-mois-perd-la-vie-la-piste-accidentelle-privilegiee",
+     "angolo": "",
+     "atlas": "Mauritius",
+     "t": "2027-01-01T15:46+04:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "zf33c2213",
+   "sez": "mondo",
+   "titolo": "ONU, Guterres si congeda dopo dieci anni alla guida dell'organizzazione",
+   "orig": "UN chief lays wreath in honour of fallen UN personnel and bids farewell to staff at the close of his tenure",
+   "lead": "António Guterres ha concluso il suo mandato di segretario generale delle Nazioni Unite dopo un decennio. Prima di lasciare l'incarico ha deposto una corona in memoria del personale dell'ONU caduto in servizio e ha salutato i dipendenti. Era entrato in carica nel gennaio 2017, dopo la nomina per acclamazione dell'Assemblea generale nell'ottobre 2016. La sua uscita avviene in un periodo di crescenti tensioni geopolitiche, conflitti e disuguaglianze, come ricorda Premium Times.",
+   "more": [
+    "Il segretario generale è il più alto funzionario dell'ONU. Viene nominato dall'Assemblea generale su raccomandazione del Consiglio di Sicurezza, dove i cinque membri permanenti hanno diritto di veto. Il mandato dura cinque anni ed è rinnovabile."
+   ],
+   "fonti": [
+    {
+     "n": "Nazioni Unite (UN News)",
+     "p": "XX",
+     "c": "New York",
+     "u": "https://news.un.org/feed/view/en/story/2026/12/1169091",
+     "angolo": "",
+     "atlas": "",
+     "t": "2026-12-30T12:00+00:00"
+    },
+    {
+     "n": "RTP",
+     "p": "XX",
+     "c": "Lisbona",
+     "u": "https://www.rtp.pt/noticias/mundo/portugal-e-a-partir-de-hoje-membro-nao-permanente-do-conselho-de-seguranca-das-nacoes-unidas_v1788914",
+     "angolo": "",
+     "atlas": "Portugal",
+     "t": "2027-01-01T14:11+00:00"
+    },
+    {
+     "n": "allAfrica",
+     "p": "XX",
+     "c": "Washington",
+     "u": "https://allafrica.com/stories/202701010024.html",
+     "angolo": "",
+     "atlas": "",
+     "t": "2027-01-01T07:20+00:00"
+    },
+    {
+     "n": "Expresso das Ilhas",
+     "p": "XX",
+     "c": "Praia",
+     "u": "https://expressodasilhas.cv/mundo/2026/12/31/antonio-guterres-encerra-decada-no-comando-das-nacoes-unidas/106193",
+     "angolo": "",
+     "atlas": "Cabo Verde",
+     "t": "2026-12-31T12:47+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z8783462d",
+   "sez": "ambiente",
+   "titolo": "La tempesta Eric investe la Francia: 400.000 case senza elettricità",
+   "orig": "Tempête Éric : 52.000 foyers sont privés d'électricité, selon Enedis",
+   "lead": "La tempesta Eric ha attraversato la Francia venerdì 1° gennaio con venti violenti, soprattutto sulle coste di Bretagna e Normandia. Alle 15, secondo il gestore della rete Enedis, erano senza elettricità 400.000 utenze domestiche, dopo un primo dato di 52.000. Sessanta dipartimenti sono stati posti in allerta arancione o rossa, quest'ultima per Landes e Gironda. Il governo ha invitato a limitare gli spostamenti, mentre la perturbazione si dirigeva verso est.",
+   "more": [
+    "Le tempeste invernali dell'Europa occidentale si formano sull'Atlantico dal contrasto tra masse d'aria a temperature diverse. In Francia il sistema di vigilanza meteo usa colori crescenti: verde, giallo, arancione e rosso, il livello massimo."
+   ],
+   "fonti": [
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/vid%C3%A9o/20270101-temp%C3%AAte-%C3%A9ric-52-000-foyers-sont-priv%C3%A9s-d-%C3%A9lectricit%C3%A9-selon-enedis",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2027-01-01T13:24+00:00"
+    },
+    {
+     "n": "Le Monde",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-la-prefecture-de-gironde-appelle-a-la-plus-grande-vigilance-face-aux-risques-de-pluie-inondations-mais-aussi-de-vent-de-crues-et-de-vagues-submersion_6827295_3244.html",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2027-01-01T14:40+01:00"
+    },
+    {
+     "n": "Libération",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.liberation.fr/environnement/climat/en-direct-tempete-eric-la-france-balayee-par-des-vents-violents-63-departements-en-vigilance-orange-20270101_TNEGPWYGIRBS7AGXCLPGTWGPJA/",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2027-01-01T15:34+00:00"
+    },
+    {
+     "n": "Libération",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.liberation.fr/environnement/climat/les-tempetes-comme-eric-qui-traverse-la-france-pour-le-nouvel-an-sont-elles-dopees-par-le-rechauffement-20270101_JGNH5QCZOJEEVCQMSBPGTDG6MU/",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2027-01-01T05:15+00:00"
+    },
+    {
+     "n": "La Presse de Tunisie",
+     "p": "XX",
+     "c": "Tunisi",
+     "u": "https://www.lapresse.tn/2027/01/01/la-tempete-eric-frappe-leurope-la-tunisie-est-elle-concernee/",
+     "angolo": "",
+     "atlas": "Tunisia",
+     "t": "2027-01-01T11:45+00:00"
+    },
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2027-01-01T15:42+00:00"
+    },
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2027-01-01T12:47+00:00"
+    },
+    {
+     "n": "Hespress English",
+     "p": "XX",
+     "c": "Rabat",
+     "u": "https://en.hespress.com/152091-storm-eric-puts-68-french-departments-on-alert-as-winds-could-reach-130-km-h.html",
+     "angolo": "",
+     "atlas": "Morocco",
+     "t": "2027-01-01T13:25+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z06fe50a0",
+   "sez": "mondo",
+   "titolo": "Haiti, arrivati oltre 300 militari ivoriani contro le bande armate",
+   "orig": "Haïti : plus de 300 militaires ivoiriens arrivés pour lutter contre les gangs",
+   "lead": "Un primo contingente di oltre 300 militari della Costa d'Avorio è arrivato ad Haiti giovedì 31 dicembre 2026 per unirsi alla Forza di repressione delle bande, sostenuta dall'ONU. Secondo Haïti Libre, il gruppo, guidato dal colonnello Koupé Silué, è atterrato a Port-au-Prince intorno alle 2 del mattino. L'arrivo è stato annunciato dall'Ufficio di sostegno delle Nazioni Unite ad Haiti. La missione punta a contrastare le gang attive nel Paese.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/vid%C3%A9o/20270101-ha%C3%AFti-plus-de-300-militaires-ivoiriens-arriv%C3%A9s-pour-lutter-contre-les-gangs",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2027-01-01T13:12+00:00"
+    },
+    {
+     "n": "Haïti Libre",
+     "p": "XX",
+     "c": "Port-au-Prince",
+     "u": "https://www.haitilibre.com/article-49239-haiti-securite-plus-de-300-militaires-ivoiriens-sont-arrives.html",
+     "angolo": "",
+     "atlas": "Haiti",
+     "t": "2027-01-01T08:24-05:00"
+    },
+    {
+     "n": "Le Nouvelliste",
+     "p": "XX",
+     "c": "Port-au-Prince",
+     "u": "https://lenouvelliste.com/en/article/275422/haiti-arrival-of-a-first-ivorian-contingent-to-join-the-force-against-gangs",
+     "angolo": "",
+     "atlas": "Haiti",
+     "t": "2026-12-31T15:50+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z0f4ef2a0",
+   "sez": "prima",
+   "titolo": "Washington, la commissione urbanistica fa avanzare i progetti edilizi di Trump",
+   "orig": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
+   "lead": "La National Capital Planning Commission ha fatto avanzare il programma di costruzioni voluto da Donald Trump in una lunga riunione la vigilia di Capodanno. Il via libera è arrivato nonostante ore di obiezioni da parte del pubblico e pochi giorni prima che i Democratici ottengano nuovi seggi nella commissione e la maggioranza al Congresso. La tempistica è quindi rilevante per gli equilibri che si stanno per modificare. Lo riferisce NPR.",
+   "more": [
+    "La National Capital Planning Commission è l'organismo federale che esamina i progetti urbanistici ed edilizi su proprietà federali nell'area di Washington. Ne fanno parte membri nominati e rappresentanti di istituzioni federali e locali."
+   ],
+   "fonti": [
+    {
+     "n": "NPR",
+     "p": "US",
+     "c": "Washington",
+     "u": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2027-01-01T04:17-05:00"
+    },
+    {
+     "n": "Antara",
+     "p": "XX",
+     "c": "Giacarta",
+     "u": "https://en.antaranews.com/news/452351/indonesia-advances-four-mining-projects-to-cut-raw-material-imports",
+     "angolo": "",
+     "atlas": "Indonesia",
+     "t": "2027-01-01T19:00+07:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17",
+   "sez_prima": "mondo",
+   "riempimento": true
+  },
+  {
+   "id": "z85a200c6",
+   "sez": "mondo",
+   "titolo": "Turchia, la comunità LGBTQ+ teme un 2027 ancora più difficile",
+   "orig": "Turkey: LGBTQ+ community under pressure expects worse in 2027",
+   "lead": "In Turchia la comunità LGBTQ+, già sotto pressione, guarda con preoccupazione al 2027. Il 2026 è stato un anno duro per le persone LGBTQ+ del Paese e gli attivisti temono che nei prossimi mesi la situazione possa peggiorare. Allo stesso tempo si dicono pronti a resistere. Il quadro che emerge è quello di un movimento che si prepara a un periodo difficile senza rinunciare alla mobilitazione. Lo riferisce Deutsche Welle.",
+   "more": [
+    "In Turchia l'omosessualità non è un reato. Le organizzazioni per i diritti umani segnalano però da anni restrizioni, tra cui il divieto del Pride di Istanbul dal 2015, e un linguaggio ostile da parte di esponenti politici."
+   ],
+   "fonti": [
+    {
+     "n": "Deutsche Welle",
+     "p": "DE",
+     "c": "Bonn",
+     "u": "https://www.dw.com/en/turkey-lgbtq-community-under-pressure-expects-worse-in-2027/a-80066324",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2027-01-01T06:00+00:00"
+    },
+    {
+     "n": "Turkish Minute",
+     "p": "XX",
+     "c": "Istanbul",
+     "u": "https://www.turkishminute.com/2027/01/01/iran-expects-turkey-at-regional-talks-as-us-weighs-new-strikes/",
+     "angolo": "",
+     "atlas": "Turkey",
+     "t": "2027-01-01T11:55+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z5a5a99b8",
+   "sez": "mondo",
+   "titolo": "Libano, 24 tra soldati e agenti feriti nelle proteste di Hezbollah",
+   "orig": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
+   "lead": "L'esercito libanese ha reso noto che 24 tra soldati e membri delle forze di sicurezza sono rimasti feriti, due dei quali gravemente, in attacchi avvenuti durante le proteste di Hezbollah a Beirut e dintorni la sera di giovedì 31 dicembre. Due persone sono state arrestate. Gli episodi si inseriscono nella crescente tensione tra il governo libanese e Hezbollah, movimento sostenuto dall'Iran. Le informazioni disponibili non precisano il motivo specifico della protesta.",
+   "more": [
+    "Hezbollah è un movimento sciita libanese con un partito rappresentato in Parlamento e un'ala armata. Il tema del suo disarmo, con la richiesta che le armi siano in mano solo allo Stato, è da tempo al centro della politica libanese."
+   ],
+   "fonti": [
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2027-01-01T14:47+00:00"
+    },
+    {
+     "n": "The Straits Times",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.straitstimes.com/world/middle-east/lebanon-says-24-security-personnel-were-wounded-in-new-years-eve-protests",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2027-01-01T20:45+08:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "zd537812f",
+   "sez": "ambiente",
+   "titolo": "Indonesia, almeno 4 morti per un'alluvione lampo a Sulawesi",
+   "orig": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
+   "lead": "Almeno quattro persone sono morte in un'alluvione improvvisa sull'isola di Sulawesi, in Indonesia. Le squadre di ricerca e soccorso stanno ancora cercando 13 residenti dispersi, secondo quanto indicato da un funzionario. Anche l'agenzia Trend riferisce di quattro vittime a causa dell'inondazione. Il bilancio è provvisorio, con le operazioni di ricerca ancora in corso nelle zone colpite.",
+   "more": [
+    "L'Indonesia è un arcipelago tropicale dove la stagione delle piogge provoca spesso alluvioni e frane. La deforestazione e l'urbanizzazione in aree fragili possono aumentare la vulnerabilità del territorio."
+   ],
+   "fonti": [
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2027-01-01T11:50+00:00"
+    },
+    {
+     "n": "Trend",
+     "p": "XX",
+     "c": "Baku",
+     "u": "https://www.trend.az/world/4263381.html",
+     "angolo": "",
+     "atlas": "Azerbaijan",
+     "t": "2027-01-01T18:40+04:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "zecc31950",
+   "sez": "mondo",
+   "titolo": "Manica, nel 2026 arrivi di migranti nel Regno Unito ai minimi da sei anni",
+   "orig": "Number of migrants arriving in UK after crossing English Channel fell to 6-year low in 2026",
+   "lead": "Il numero di migranti arrivati nel Regno Unito attraversando il canale della Manica è sceso nel 2026 al livello più basso degli ultimi sei anni. Il totale è il minore dal 2020, un anno in cui i dati erano stati alterati dalla pandemia di COVID-19. La rotta riguarda le traversate dalle coste europee verso quelle britanniche, un tema ricorrente nel dibattito politico del Paese. Lo riferisce PBS NewsHour.",
+   "more": [
+    "Molte traversate della Manica avvengono su piccole imbarcazioni partite dal nord della Francia, spesso gestite da trafficanti. È un tratto di mare molto trafficato e pericoloso. Londra e Parigi collaborano da anni per limitare le partenze."
+   ],
+   "fonti": [
+    {
+     "n": "PBS NewsHour",
+     "p": "US",
+     "c": "Arlington",
+     "u": "https://www.pbs.org/newshour/world/number-of-migrants-arriving-in-uk-after-crossing-english-channel-fell-to-6-year-low-in-2026",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2027-01-01T10:34-05:00"
+    },
+    {
+     "n": "Moscow Times",
+     "p": "XX",
+     "c": "Amsterdam (in esilio)",
+     "u": "https://www.themoscowtimes.com/2026/12/30/2026-expected-to-be-russias-hottest-year-on-record-meteorologist-says-a812640",
+     "angolo": "",
+     "atlas": "Russia",
+     "t": "2026-12-30T09:53+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z74d00769",
+   "sez": "mondo",
+   "titolo": "Mozambico, il Papa chiede di proteggere le comunità cristiane del nord",
+   "orig": "Pope appeals for safeguarding of Christian communities in northern Mozambique",
+   "lead": "Dopo l'Angelus di Capodanno, Leone XIV ha espresso dolore per i recenti attacchi contro le comunità cristiane nel nord del Mozambico. Il Pontefice ha chiesto alle autorità di tutelare il diritto alla vita e la libertà religiosa. Anche i vescovi del Paese domandano la fine immediata delle violenze. L'appello si inserisce nel più ampio richiamo alla pace con cui il Papa ha aperto il nuovo anno, di fronte ai conflitti nel mondo.",
+   "more": [
+    "Nel nord del Mozambico, in particolare nella provincia di Cabo Delgado, è in corso dal 2017 un'insurrezione di gruppi armati jihadisti. Le violenze hanno colpito civili di diverse fedi e costretto centinaia di migliaia di persone a lasciare le proprie case."
+   ],
+   "fonti": [
+    {
+     "n": "Vatican News (inglese)",
+     "p": "XX",
+     "c": "Città del Vaticano",
+     "u": "https://www.vaticannews.va/en/pope/news/2027-01/pope-appeals-for-protection-of-christian-communities-mozambique.html",
+     "angolo": "",
+     "atlas": "Vatican",
+     "t": "2027-01-01T12:53+01:00"
+    },
+    {
+     "n": "The New York Times",
+     "p": "US",
+     "c": "New York",
+     "u": "https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2027-01-01T12:17+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z9f58d93a",
+   "sez": "musica",
+   "titolo": "Myanmar, critiche al cantante sudcoreano Rain per il concerto di Capodanno",
+   "orig": "K-Pop Star Rain Faces Backlash Over Myanmar Show",
+   "lead": "Il cantante sudcoreano Rain è al centro di critiche per essersi esibito a Yangon la sera di Capodanno, nonostante gli appelli ad annullare lo spettacolo. L'evento sarebbe collegato, secondo quanto riportato, alla famiglia di Min Aung Hlaing. Venerdì la sua società, Rain Company, ha risposto riconoscendo le preoccupazioni del pubblico: l'artista difende la scelta definendo il concerto un evento culturale privato, senza finalità politiche.",
+   "more": [
+    "Min Aung Hlaing è il capo militare che ha guidato il colpo di Stato del febbraio 2021 in Myanmar. Da allora il Paese è segnato dalla repressione e da un conflitto armato tra l'esercito e diverse forze di opposizione."
+   ],
+   "fonti": [
+    {
+     "n": "The Irrawaddy",
+     "p": "XX",
+     "c": "Yangon (in esilio)",
+     "u": "https://www.irrawaddy.com/news/burma/k-pop-star-rain-faces-backlash-over-myanmar-show.html",
+     "angolo": "",
+     "atlas": "Myanmar",
+     "t": "2026-12-30T04:31+00:00"
+    },
+    {
+     "n": "The Korea Herald",
+     "p": "XX",
+     "c": "Seul",
+     "u": "https://www.koreaherald.com/article/10985982",
+     "angolo": "",
+     "atlas": "South Korea",
+     "t": "2027-01-01T13:45+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z000b0eef",
+   "sez": "mondo",
+   "titolo": "Nigeria, Lagos saluta il 2027 guardando alle elezioni del 16 gennaio",
+   "orig": "Nigéria : Lagos accueille 2027 entre festivités et enjeux électoraux",
+   "lead": "A Lagos, in Nigeria, gli abitanti hanno accolto il 2027 con i fuochi d'artificio. Il nuovo anno si apre però con un appuntamento politico ravvicinato: le elezioni presidenziali e legislative sono previste per il 16 gennaio. Dopo anni difficili, i nigeriani esprimono la speranza di un futuro migliore. Festeggiamenti e attesa per il voto si intrecciano così nei primi giorni di gennaio. Lo riferisce France 24.",
+   "more": [
+    "La Nigeria è il Paese più popoloso dell'Africa e Lagos è la sua principale città economica. È una repubblica federale presidenziale: il capo dello Stato, eletto direttamente, guida anche il governo."
+   ],
+   "fonti": [
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/vid%C3%A9o/20270101-nig%C3%A9ria-lagos-accueille-2027-entre-festivit%C3%A9s-et-enjeux-%C3%A9lectoraux",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2027-01-01T13:54+00:00"
+    },
+    {
+     "n": "The Sierra Leone Telegraph",
+     "p": "XX",
+     "c": "Freetown",
+     "u": "https://www.thesierraleonetelegraph.com/four-crew-members-killed-in-a-plane-crash-near-lagos-nigeria/",
+     "angolo": "",
+     "atlas": "Sierra Leone",
+     "t": "2026-12-29T12:28+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z5851eeae",
+   "sez": "sport",
+   "titolo": "Coppa d'Africa 2027, gennaio decisivo per sciogliere i dubbi sull'organizzazione",
+   "orig": "CAN 2027 : pourquoi le mois de janvier s'annonce décisif pour la CAF et Patrice Motsepe",
+   "lead": "Gennaio sarà un mese decisivo per la Coppa d'Africa 2027, in programma in Kenya, Tanzania e Uganda dal 19 giugno al 17 luglio. A meno di sei mesi dall'avvio della 36ª edizione, sono attese inaugurazioni e una nuova ispezione della CAF, la confederazione calcistica africana, mentre la mappa degli stadi resta incerta. La fase chiama in causa la CAF e il suo presidente Patrice Motsepe, chiamati a chiarire i dubbi sullo svolgimento del torneo. Lo riferisce France 24.",
+   "more": [
+    "La Coppa d'Africa è il principale torneo di calcio per nazionali del continente. Per ospitarla servono stadi, campi di allenamento, alberghi e trasporti conformi ai requisiti della CAF, verificati con ispezioni periodiche."
+   ],
+   "fonti": [
+    {
+     "n": "France 24",
+     "p": "XX",
+     "c": "Parigi",
+     "u": "https://www.france24.com/fr/sports/20270101-can-2027-pourquoi-janvier-decisif-caf-motsepe",
+     "angolo": "",
+     "atlas": "France",
+     "t": "2027-01-01T12:40+00:00"
+    },
+    {
+     "n": "Actu Cameroun",
+     "p": "XX",
+     "c": "Yaoundé",
+     "u": "https://actucameroun.com/2027/01/01/cameroun-jean-patrice-etonde-etonde-annonce-un-plan-de-modernisation-pour-2027/",
+     "angolo": "",
+     "atlas": "Cameroon",
+     "t": "2027-01-01T11:31+01:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z811a84e7",
+   "sez": "mondo",
+   "titolo": "Senegal, sindacati Sonatel contro la sanzione dell'Artp",
+   "orig": "Sanction infligée par l’Artp à la Sonatel : Les syndicats des travailleurs s’expliquent",
+   "lead": "I sindacati e le associazioni dei lavoratori della società Sonatel hanno espresso preoccupazione per la sanzione inflitta dall'Artp nel caso «24 gigas à 3000». Durante una conferenza stampa del 30 dicembre non contestano la regolazione, ma chiedono che sia basata su indipendenza, imparzialità e tutela dei consumatori. Lo riferisce Le Soleil.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Le Soleil",
+     "p": "XX",
+     "c": "Dakar",
+     "u": "https://lesoleil.sn/actualites/sanction-infligee-par-lartp-a-la-sonatel-les-syndicats-des-travailleurs-sexpliquent/",
+     "angolo": "",
+     "atlas": "Senegal",
+     "t": "2027-01-01T08:17+00:00"
+    },
+    {
+     "n": "Radio Ndeke Luka",
+     "p": "XX",
+     "c": "Bangui",
+     "u": "https://www.radiondekeluka.org/110556-dialogue-national-les-syndicats-entendent-porter-les-revendications-des-travailleurs",
+     "angolo": "",
+     "atlas": "Central African Rep.",
+     "t": "2027-01-01T12:01+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z3e041ad5",
+   "sez": "mondo",
+   "titolo": "McCarthy allenatore dell'Al-Merrikh dopo l'addio al Kenya",
+   "orig": "McCarthy takes Al Merrikh reins one month after Harambee Stars departure",
+   "lead": "Il sudafricano Benni McCarthy, 49 anni, è il nuovo allenatore del club sudanese Al-Merrikh. Il contratto annuale, con opzione di rinnovo, è stato annunciato dalla società il primo gennaio. McCarthy sostituisce il serbo Darko Novic, a un mese dall'addio alla guida della nazionale keniota Harambee Stars.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Citizen Digital",
+     "p": "XX",
+     "c": "Nairobi",
+     "u": "https://citizen.digital/article/mccarthy-takes-al-merrikh-reins-one-month-after-harambee-stars-departure-n396409",
+     "angolo": "",
+     "atlas": "Kenya",
+     "t": "2027-01-01T09:10+00:00"
+    },
+    {
+     "n": "Cyprus Mail",
+     "p": "XX",
+     "c": "Nicosia",
+     "u": "https://cyprus-mail.com/2027/01/01/mccarthy-lands-al-merrikh-job-after-turbulent-kenya-exit",
+     "angolo": "",
+     "atlas": "Cyprus",
+     "t": "2027-01-01T15:37+02:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "zb3c15622",
+   "sez": "mondo",
+   "titolo": "Andhra Pradesh, vendite di alcolici su del 58% a Capodanno",
+   "orig": "New Year celebrations push up liquor sales in Andhra Pradesh by 58% on Zero Night",
+   "lead": "Le celebrazioni di Capodanno hanno fatto salire del 58% le vendite di alcolici nello Stato indiano dell'Andhra Pradesh. Il 31 dicembre 2026 sono stati registrati incassi per 272,20 crore di rupie in un solo giorno. Il totale annuale sale a 33.983 crore. Visakhapatnam guida la classifica dei distretti. Lo riferisce The Hindu.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "The Hindu",
+     "p": "XX",
+     "c": "Chennai",
+     "u": "https://www.thehindu.com/news/national/andhra-pradesh/new-year-celebrations-push-up-liquor-sales-in-andhra-pradesh-by-58-per-cent-on-zero-night/article71880010.ece",
+     "angolo": "",
+     "atlas": "India",
+     "t": "2027-01-01T21:28+05:30"
+    },
+    {
+     "n": "Billboard",
+     "p": "US",
+     "c": "Los Angeles",
+     "u": "https://www.billboard.com/music/country/lainey-wilson-ride-all-night-golden-west-album-release-date-1236415841/",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2027-01-01T02:11+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z4363b333",
+   "sez": "mondo",
+   "titolo": "Kazakistan, 105 anni dalla nascita di Roza Baglanova",
+   "orig": "Kazakhstan Marks 105th Anniversary of Legendary Singer Roza Baglanova",
+   "lead": "Il Kazakistan ricorda il 105° anniversario della nascita della cantante Roza Baglanova, nata il primo gennaio 1922 a Kazalinsk, nell'attuale regione di Kyzylorda. Definita «usignolo del popolo kazako», artista del popolo, ha dedicato settant'anni alla musica. Lo riferisce The Astana Times.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "The Astana Times",
+     "p": "XX",
+     "c": "Astana",
+     "u": "https://astanatimes.com/2027/01/kazakhstan-marks-105th-anniversary-of-legendary-singer-roza-baglanova/",
+     "angolo": "",
+     "atlas": "Kazakhstan",
+     "t": "2027-01-01T07:00+00:00"
+    },
+    {
+     "n": "Antigua Observer",
+     "p": "XX",
+     "c": "St. John's",
+     "u": "https://antiguaobserver.com/cuba-marks-68th-anniversary-of-revolution-amid-regional-tensions/",
+     "angolo": "",
+     "atlas": "Antigua and Barb.",
+     "t": "2027-01-01T11:56+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
+   "id": "z79c2daf3",
+   "sez": "mondo",
+   "titolo": "Sud Sudan, Bol Mel escluso dalla grazia presidenziale",
+   "orig": "Ateny clarifies Benjamin Bol Mel was not included in presidential pardon",
+   "lead": "Il ministro dell'Informazione ad interim del Sud Sudan, Ateny Wek Ateny, ha chiarito che l'ex vicepresidente e imprenditore Benjamin Bol Mel non è tra i 40 detenuti graziati dal presidente. Il suo caso, ha spiegato, non è ancora arrivato in tribunale. Ateny ha smentito notizie false in circolazione. Lo riferisce Eye Radio.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Eye Radio",
+     "p": "XX",
+     "c": "Juba",
+     "u": "https://eyeradio.org/ateny-clarifies-benjamin-bol-mel-was-not-included-in-presidential-pardon/?utm_source=rss&utm_medium=rss&utm_campaign=ateny-clarifies-benjamin-bol-mel-was-not-included-in-presidential-pardon",
+     "angolo": "",
+     "atlas": "S. Sudan",
+     "t": "2027-01-01T11:35+00:00"
+    },
+    {
+     "n": "The Sierra Leone Telegraph",
+     "p": "XX",
+     "c": "Freetown",
+     "u": "https://www.thesierraleonetelegraph.com/zainab-sheriff-reportedly-set-for-presidential-pardon-on-january-1-as-calls-grow-for-national-reconciliation/",
+     "angolo": "",
+     "atlas": "Sierra Leone",
+     "t": "2026-12-26T19:48+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "17:03",
+   "uscita": "17"
+  },
+  {
    "id": "ze7a911f0",
    "sez": "prima",
    "titolo": "Cuba, Raúl Castro rompe il silenzio: «Supereremo ogni ostacolo»",
@@ -585,6 +3044,24 @@ window.EDIZIONI["2027-01-01-sera"] = {
      "u": "https://tg24.sky.it/cronaca/2027/01/01/botti-feriti-napoli-italia-news",
      "angolo": "",
      "atlas": "Italy"
+    },
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/trecento-i-feriti-nella-notte-di-capodanno.-boom-di-armi-da-sparo-sequestrate_04db9ebf-42a9-42cb-9514-2fbe500033f4.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T14:00+01:00"
+    },
+    {
+     "n": "Rai News",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.rainews.it/articoli/ultimora/-capodanno-feriti-gravi-molti-minori-5e0e90f7-f04c-4e33-b221-3452b8c22923.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T12:14+00:00"
     }
    ],
    "data": "1 gen",
@@ -779,29 +3256,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
    "ora": "12:32",
    "uscita": "13",
    "sub": "scuola"
-  },
-  {
-   "id": "z16eb4639",
-   "sez": "salute",
-   "titolo": "The Lancet: la cybersicurezza è parte della sicurezza dei pazienti",
-   "orig": "[Editorial] Cybersecurity: a dimension of patient safety",
-   "lead": "La protezione informatica riguarda direttamente la sicurezza dei pazienti: è il tema di un editoriale di The Lancet. Secondo il repertorio europeo degli incidenti informatici, nel 2026 quasi un attacco su sette nel mondo ha colpito il settore sanitario, dagli ospedali alle assicurazioni. La crescente dipendenza dei sistemi sanitari dal digitale espone servizi clinici, dati e pazienti, mentre la rapida diffusione dell'intelligenza artificiale aggiunge una nuova dimensione al problema. Lo riferisce The Lancet.",
-   "more": [
-    "Un attacco informatico a un ospedale può bloccare cartelle cliniche, prenotazioni o apparecchiature, con rinvii di esami e interventi. Tra le minacce più diffuse ci sono i ransomware, programmi che rendono inaccessibili i dati e chiedono un riscatto per sbloccarli."
-   ],
-   "fonti": [
-    {
-     "n": "The Lancet",
-     "p": "UK",
-     "c": "Londra",
-     "u": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02639-5/fulltext?rss=yes",
-     "angolo": "",
-     "atlas": "United Kingdom"
-    }
-   ],
-   "data": "",
-   "ora": "12:32",
-   "uscita": "13"
   },
   {
    "id": "zb9e47c4a",
@@ -1800,7 +4254,7 @@ window.EDIZIONI["2027-01-01-sera"] = {
   },
   {
    "id": "z589adf7c",
-   "sez": "mondo",
+   "sez": "prima",
    "titolo": "Liberia, l'ex vicepresidente deve tornare in carcere per accuse di droga",
    "orig": "Former Liberia vice-president ordered back to prison over drug charges",
    "lead": "In Liberia un ex vicepresidente ha ricevuto l'ordine di tornare in carcere nell'ambito di un procedimento per accuse legate alla droga. La vicenda si inserisce nel giro di vite che il Paese ha intensificato contro il traffico di cocaina dopo i grandi sequestri di stupefacenti avvenuti nel 2026. Le informazioni disponibili non precisano i dettagli delle contestazioni né le motivazioni del nuovo provvedimento di detenzione. Lo riferisce BBC News.",
@@ -1847,7 +4301,9 @@ window.EDIZIONI["2027-01-01-sera"] = {
    ],
    "data": "1 gen",
    "ora": "12:32",
-   "uscita": "13"
+   "uscita": "13",
+   "sez_prima": "mondo",
+   "riempimento": true
   },
   {
    "id": "z7cdc2a4b",
@@ -1969,6 +4425,24 @@ window.EDIZIONI["2027-01-01-sera"] = {
      "angolo": "",
      "atlas": "Cyprus",
      "t": "2027-01-01T12:10+02:00"
+    },
+    {
+     "n": "Rappler",
+     "p": "XX",
+     "c": "Manila",
+     "u": "https://www.rappler.com/world/europe/britain-first-country-enforce-generational-tobacco-sales-ban/",
+     "angolo": "",
+     "atlas": "Philippines",
+     "t": "2027-01-01T20:00+08:00"
+    },
+    {
+     "n": "The Globe and Mail",
+     "p": "XX",
+     "c": "Toronto",
+     "u": "https://www.theglobeandmail.com/world/article-britian-generational-tobacco-sales-ban/",
+     "angolo": "",
+     "atlas": "Canada",
+     "t": "2027-01-01T15:24+00:00"
     }
    ],
    "data": "1 gen",
@@ -2417,7 +4891,7 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "z428fe263": "Bangkok Post evidenzia lo snellimento delle procedure e i controlli contro l'illegalità.",
   "z89c37500": "Gambero Rosso valorizza la tradizione del piatto e il ristorante che la conserva.",
   "z5feef865": "Orizzonte Scuola mette in primo piano il ruolo delle emozioni e dell'errore nell'apprendimento.",
-  "z16eb4639": "The Lancet presenta la cybersicurezza come questione di salute, non solo tecnica.",
+  "z16eb4639": "The Lancet lega la protezione informatica alla tutela dei pazienti.",
   "zb9e47c4a": "RNZ mette in evidenza il fascino e le difficoltà dei campi da cricket neozelandesi.",
   "zb5d06db0": "NK News si concentra sulle accuse e sulle cifre, il New York Times sulla rarità di un simile arresto.",
   "z702b4e90": "Times of India evidenzia che il debito va restituito ma può ancora essere cancellato con il fallimento.",
@@ -2467,7 +4941,78 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "z65f9ee56": "La Repubblica risale alle radici bibliche e romane del rito.",
   "z3a19ce59": "Il Globe and Mail punta sulla denuncia delle Nazioni Unite e sulla violazione dell'accordo di pace voluto da Trump.",
   "z77d03279": "La SCMP inquadra la legge come nuova fonte di tensione tra Pechino e Washington sulle forniture militari a Taiwan.",
-  "z07355e78": "La SCMP usa il caso per sollevare il tema del trattamento dei lavoratori in prima linea negli aeroporti."
+  "z07355e78": "La SCMP usa il caso per sollevare il tema del trattamento dei lavoratori in prima linea negli aeroporti.",
+  "zd8291905": "Al Jazeera mette in risalto l'ampiezza della partecipazione e la richiesta di fermare la guerra a Gaza.",
+  "zd0fdc475": "La Repubblica ricostruisce la serata della giovane e le circostanze dell'episodio denunciato.",
+  "ze59282f5": "La Repubblica evidenzia il grazie ai negoziatori e a Mattarella, ANSA il richiamo alle guerre dimenticate.",
+  "z82eeddb4": "NPR sottolinea i dubbi sulla capacità della diplomazia di evitare una nuova escalation.",
+  "z33a3cd11": "Lefaso.net presenta la testimonianza del perito a oltre vent'anni dal processo.",
+  "zad51f546": "BBC News evidenzia che il film uscirà nonostante l'anteprima annullata.",
+  "zc922717c": "PBS NewsHour affianca l'apertura diplomatica all'aumento dei militari all'Avana.",
+  "zd4663147": "BBC News punta sullo spettacolo delle «palle di fuoco» di inizio anno, il Guardian sulle buone condizioni di osservazione.",
+  "z7cc93948": "Turkish Minute sottolinea che le importazioni sono cresciute più delle esportazioni.",
+  "z9d308ce9": "Sky News mette in evidenza l'assenza di una minaccia imminente, Fox News il rafforzamento cubano nel settore dei droni.",
+  "z6b34a7a2": "La testata evidenzia l'avvio della rotta diretta e il modello a basso costo.",
+  "zfb93283a": "The Guardian evidenzia le disparità territoriali ammesse dalla ministra e la carenza di specialisti segnalata dagli enti locali.",
+  "z5b4f95c0": "Gabonreview si concentra sui problemi logistici del rifornimento delle stazioni di servizio.",
+  "zbe7d2a92": "Good News Network valorizza l'iniziativa e l'apprendimento autonomo del ragazzo.",
+  "za0b98380": "Pitchfork ricorda i premi vinti da Keys, Billboard il primato che raggiungerà come conduttrice.",
+  "ze5034c24": "Al Jazeera mette in primo piano la critica della presidente di MSF.",
+  "z0b6bf79c": "Il South China Morning Post evidenzia le mancate presenze e le violazioni rilevate.",
+  "z3c0c7280": "La Repubblica mette in primo piano la richiesta di eutanasia come appello degli agricoltori al governo.",
+  "z14dca99a": "Rolling Stone Italia sottolinea la durezza del film, El Comercio la doppia natura del protagonista.",
+  "zf983b04b": "Le testate evidenziano la quantità di rifiuti rimossi dopo i festeggiamenti.",
+  "z5cf23b7c": "La Nouvelle Tribune mette in evidenza il costo elevato della terapia.",
+  "z4966e8ec": "Rai News evidenzia il record di spettatori.",
+  "z30063765": "The Kyiv Independent si concentra sul possibile impatto del sistema sugli attacchi russi.",
+  "zf5775831": "Good News Network racconta il ritrovamento come esito felice di un progetto scolastico.",
+  "z76ee6008": "The Punch evidenzia il rafforzamento degli organici nella sanità di base.",
+  "zd78cfbff": "Wallpaper* presenta i locali come nuovi punti di ritrovo di tendenza.",
+  "z463fd93a": "The Guardian evidenzia l'assenza di insegnanti tradizionali e il costo delle rette.",
+  "za0274f49": "El País propone una lettura critica della direzione di Sokhiev e ricorda la protesta ucraina.",
+  "z61728ae5": "Le testate segnalano i rischi legati a ghiaccio e scarsa visibilità.",
+  "za8be27ea": "Le testate sottolineano il recupero del giocatore in vista del derby.",
+  "zaf8495bc": "Rai News evidenzia i disservizi in Toscana; Il Sole 24 Ore e la Repubblica la violazione dei dati A2A e l'uso dell'IA.",
+  "z7e48ff6c": "ANSA guarda alle mostre delle festività, la Repubblica e Il Fatto Quotidiano al calendario del 2027.",
+  "z073d0c7e": "ANSA evidenzia il valore unificante dell'euro in un momento delicato per l'Ue.",
+  "z43d3b759": "Orizzonte Scuola evidenzia la diffusione del rischio di povertà tra i minori.",
+  "z274d8bc1": "Domus guarda ai progetti architettonici attesi nel nuovo anno.",
+  "z3985ac54": "OndaRock celebra gli anniversari dei dischi del 1977.",
+  "z4d83139a": "ANSA evidenzia il valore economico atteso dei saldi.",
+  "z14438eac": "Orizzonte Scuola mette in risalto l'appello di Gratteri a proporre modelli positivi.",
+  "z9a298625": "RTP e Público sottolineano la grande partecipazione dei tifosi.",
+  "z13f3b4aa": "Radio Prague International evidenzia l'appello del presidente su debito e riforme.",
+  "zfe4de5da": "Orizzonte Scuola riporta lo sfogo di Caccamo sulla perdita di prestigio degli insegnanti.",
+  "z63dce72b": "Il Messaggero evidenzia il peggioramento in arrivo sulla capitale.",
+  "zefd74a46": "Il Post spiega la novità tecnologica per gli agenti in strada.",
+  "z5c8c48f3": "La Presse de Tunisie evidenzia l'andamento opposto del dinaro rispetto a euro e dollaro.",
+  "z302bf9a1": "ANSA mette in evidenza le conseguenze per i clienti, che non possono operare online.",
+  "zc05b41cc": "Il Sole 24 Ore sottolinea la continuità garantita al Consiglio dal finanziamento triennale.",
+  "z21087467": "Libya Herald evidenzia il coinvolgimento di magistratura e Parlamento contro il contrabbando.",
+  "z96ade475": "Libya Herald mette in evidenza il prossimo avvio dei lavori affidati a un'impresa turca.",
+  "z634e28a0": "Libya Herald sottolinea l'impegno della Banca centrale sugli approvvigionamenti per il Ramadan.",
+  "z3bcfb3b4": "The Guardian punta sul contrasto tra la timidezza dell'artista e la sua presenza in video.",
+  "z2f399697": "Libya Herald mette in evidenza il dialogo con un'impresa cinese per completare alloggi.",
+  "zea1305b6": "Brújula Digital sottolinea il movimento opposto tra cambio ufficiale e parallelo.",
+  "zef3b9b54": "El Comercio si concentra sulle zone di Los Angeles interessate dall'allerta.",
+  "z9e5c504a": "Radio Okapi dà voce alla richiesta del personale del centro di trattamento.",
+  "zf33c2213": "UN News mette in primo piano l'omaggio ai caduti e il saluto al personale.",
+  "z8783462d": "Le Monde e Libération seguono in diretta i blackout; Libération si interroga anche sul ruolo del clima.",
+  "z06fe50a0": "France 24 inquadra l'arrivo nel sostegno dell'ONU e lo commenta con un politologo haitiano.",
+  "z0f4ef2a0": "NPR sottolinea le proteste del pubblico e la vicinanza del cambio di equilibri politici.",
+  "z85a200c6": "Deutsche Welle mette in risalto i timori degli attivisti e la loro volontà di resistere.",
+  "z5a5a99b8": "Al Jazeera mette in evidenza il bilancio dei feriti comunicato dall'esercito.",
+  "zd537812f": "Al Jazeera evidenzia le ricerche ancora in corso per i dispersi.",
+  "zecc31950": "PBS NewsHour sottolinea il minimo da sei anni e il confronto con il 2020.",
+  "z74d00769": "Vatican News mette in primo piano la richiesta di protezione e l'appello dei vescovi.",
+  "z9f58d93a": "The Irrawaddy mette in rilievo il presunto legame dell'evento con la famiglia di Min Aung Hlaing.",
+  "z000b0eef": "France 24 lega i festeggiamenti alle attese per il voto imminente.",
+  "z5851eeae": "France 24 mette l'accento sugli stadi ancora da definire e sulle scadenze di gennaio.",
+  "z811a84e7": "Angolatura della testata: voce dei lavoratori nel dibattito sulla sanzione regolatoria.",
+  "z3e041ad5": "Angolatura della testata: notizia di mercato sportivo con focus sul passaggio del tecnico dal Kenya.",
+  "zb3c15622": "Angolatura della testata: dato economico statale sulle vendite durante le feste.",
+  "z4363b333": "Angolatura della testata: ricorrenza celebrativa sulla figura artistica e nazionale della cantante.",
+  "z79c2daf3": "Angolatura della testata: precisazione ufficiale del governo su un caso politico-giudiziario."
  },
  "contesti": {
   "z7f481416": "Nel 2026, secondo le mappe citate da La Nación, la Russia ha guadagnato poco terreno rispetto al 2025, in un anno segnato dalla controffensiva ucraina e da alcune tregue. Alla vigilia del cessate il fuoco di Capodanno Mosca e Kiev si sono accusate di bombardamenti mortali. La nuova pausa di 48 ore è stata mediata dagli Stati Uniti.",
@@ -2475,7 +5020,15 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "z04964e0b": "Il mondo si lascia alle spalle un anno segnato da forti tensioni. All'inizio del 2026 gli Stati Uniti hanno catturato Maduro; da fine febbraio la guerra con l'Iran e la crisi nello Stretto di Hormuz hanno scosso i mercati energetici. A questi si sono aggiunti, ricorda The Hindu, i timori legati all'intelligenza artificiale e i disastri climatici. Ora le piazze salutano il 2027.",
   "zd3b8baf8": "Al potere dal colpo di Stato del settembre 2022, il capitano Ibrahim Traoré ha fatto della sovranità politica ed economica il tratto distintivo del suo governo. Il Burkina Faso ha rotto con la Francia sul piano militare, si è unito a Mali e Niger nell'Alleanza degli Stati del Sahel ed è uscito dalla CEDEAO. Nel messaggio di fine anno Traoré guarda a energia e materiali locali.",
   "z73758f02": "Anche quest'anno i festeggiamenti di San Silvestro hanno lasciato a Napoli e provincia un pesante bilancio, tra botti e colpi d'arma da fuoco. Una diciottenne è rimasta gravemente ustionata dai petardi e una dodicenne è stata colpita da un proiettile vagante: nessuna delle due è in pericolo di vita. La Questura conta 56 feriti tra città e provincia, mentre risultano in aumento gli interventi dei vigili del fuoco.",
-  "z5926f0b8": "Nella notte di Capodanno del 2026 un incendio nel bar Le Constellation di Crans-Montana, in Svizzera, causò 41 morti e oltre cento feriti, molti giovanissimi; tra le vittime anche sei italiani. L'inchiesta ha coinvolto i gestori del locale e si è estesa ai controlli di sicurezza, con forti tensioni tra Roma e Berna. A un anno dalla strage, le famiglie chiedono piena verità."
+  "z5926f0b8": "Nella notte di Capodanno del 2026 un incendio nel bar Le Constellation di Crans-Montana, in Svizzera, causò 41 morti e oltre cento feriti, molti giovanissimi; tra le vittime anche sei italiani. L'inchiesta ha coinvolto i gestori del locale e si è estesa ai controlli di sicurezza, con forti tensioni tra Roma e Berna. A un anno dalla strage, le famiglie chiedono piena verità.",
+  "z33a3cd11": "Nel 2003 emerse il progetto di colpo di Stato attribuito a Luther D. Ouali. L'anno seguente il giudice istruttore affidò a Zouré una perizia. Più di vent'anni dopo il processo, il medico ripercorre il caso in un libro dedicato alla psicologia dei presunti autori.",
+  "zad51f546": "La controversia è nata da un'intervista in cui il costumista avrebbe indicato il Dalai Lama come fonte di ispirazione per un abito. L'anteprima cinese del 21 dicembre è stata poi annullata, ma il film è uscito regolarmente nelle sale giovedì.",
+  "zc922717c": "Gli Stati Uniti hanno aumentato la pressione su Cuba fino ai raid aerei di lunedì contro un cantiere navale dell'Avana, ordinati da Trump. Nei giorni successivi la capitale ha visto crescere la presenza militare, mentre il governo cubano ha indicato la possibilità di un dialogo.",
+  "zd8291905": "La guerra a Gaza è iniziata dopo l'attacco di Hamas contro Israele del 7 ottobre 2023. Nell'ottobre 2025 è entrato in vigore un cessate il fuoco, segnato però da violazioni e da una grave situazione umanitaria. In Turchia il primo giorno dell'anno è diventato un appuntamento di mobilitazione per la Palestina: quello di oggi a Istanbul è il quarto.",
+  "zd0fdc475": "La denuncia riguarda la notte di San Silvestro, durante i festeggiamenti vicino a piazza Duomo. La giovane ha raccontato di essere stata avvicinata tra la folla da tre uomini, uno dei quali l'avrebbe palpeggiata. Il tema della sicurezza in piazza a Capodanno era già emerso a Milano due anni fa, con le denunce di violenze di gruppo nella notte tra il 2024 e il 2025.",
+  "ze59282f5": "Eletto l'8 maggio 2025, Leone XIV ha posto fin dall'inizio la pace e il dialogo al centro del pontificato, invocando una pace «disarmata e disarmante». Ha inoltre dedicato particolare attenzione ai rischi dell'intelligenza artificiale, anche in campo militare, tema affrontato nell'enciclica «Magnifica humanitas». Il 1° gennaio la Chiesa celebra la Giornata mondiale della pace.",
+  "z0f4ef2a0": "Nel suo secondo mandato Trump ha avviato un vasto programma di interventi edilizi a Washington, a partire dalla nuova sala da ballo della Casa Bianca, per la quale nell'ottobre 2025 è stata demolita l'Ala Est. I progetti hanno suscitato critiche e contenziosi. Dopo le elezioni di metà mandato di novembre, i Democratici si preparano a ottenere la maggioranza al Congresso e nuovi seggi nella commissione.",
+  "z589adf7c": "Nel corso del 2026 grandi sequestri di stupefacenti hanno spinto la Liberia a intensificare il contrasto al traffico di cocaina. In questo contesto si inserisce il procedimento per accuse legate alla droga che coinvolge un ex vicepresidente, ora destinatario di un ordine di ritorno in carcere. Le informazioni disponibili non precisano i dettagli delle contestazioni né le ragioni del nuovo provvedimento."
  },
  "cronologie": {
   "z7f481416": [
@@ -2564,6 +5117,114 @@ window.EDIZIONI["2027-01-01-sera"] = {
    [
     "1° gennaio 2027",
     "Commemorazioni ufficiali e lettera delle famiglie italiane alle autorità svizzere"
+   ]
+  ],
+  "z33a3cd11": [
+   [
+    "2003",
+    "Progetto di colpo di Stato attribuito a Luther D. Ouali"
+   ],
+   [
+    "2004",
+    "Il giudice istruttore richiede la perizia di Dominique Zouré"
+   ]
+  ],
+  "zad51f546": [
+   [
+    "21 dicembre 2026",
+    "Data dell'anteprima poi annullata"
+   ],
+   [
+    "31 dicembre 2026",
+    "Il film esce nelle sale cinesi"
+   ]
+  ],
+  "zc922717c": [
+   [
+    "28 dicembre 2026",
+    "Raid aerei statunitensi contro un cantiere navale all'Avana"
+   ],
+   [
+    "31 dicembre 2026",
+    "Il viceministro Fernández de Cossío parla di un possibile dialogo"
+   ]
+  ],
+  "zd8291905": [
+   [
+    "7 ottobre 2023",
+    "L'attacco di Hamas contro Israele è seguito dall'offensiva israeliana nella Striscia di Gaza"
+   ],
+   [
+    "1 gennaio 2024",
+    "A Istanbul il primo dei cortei di Capodanno per la Palestina"
+   ],
+   [
+    "10 ottobre 2025",
+    "Entra in vigore il cessate il fuoco a Gaza"
+   ],
+   [
+    "1 gennaio 2027",
+    "Quarta mobilitazione di Capodanno a Istanbul"
+   ]
+  ],
+  "zd0fdc475": [
+   [
+    "Capodanno 2025",
+    "Denunce di violenze di gruppo in piazza Duomo portano all'apertura di un'indagine"
+   ],
+   [
+    "31 dicembre 2026",
+    "La ragazza si dirige con un'amica verso il concerto in piazza e, secondo il suo racconto, viene molestata"
+   ],
+   [
+    "1 gennaio 2027",
+    "La notizia della denuncia viene riportata dai media"
+   ]
+  ],
+  "ze59282f5": [
+   [
+    "8 maggio 2025",
+    "Robert Francis Prevost è eletto papa e saluta il mondo invocando la pace"
+   ],
+   [
+    "1 gennaio 2026",
+    "Leone XIV celebra la sua prima Giornata mondiale della pace da pontefice"
+   ],
+   [
+    "25 maggio 2026",
+    "Viene presentata l'enciclica «Magnifica humanitas», sull'intelligenza artificiale"
+   ],
+   [
+    "1 gennaio 2027",
+    "Primo Angelus dell'anno con l'appello al dialogo e ai negoziati"
+   ]
+  ],
+  "z0f4ef2a0": [
+   [
+    "Ottobre 2025",
+    "Demolita l'Ala Est della Casa Bianca per far posto alla nuova sala da ballo"
+   ],
+   [
+    "3 novembre 2026",
+    "Si tengono le elezioni di metà mandato"
+   ],
+   [
+    "31 dicembre 2026",
+    "La National Capital Planning Commission fa avanzare il programma edilizio nonostante le obiezioni del pubblico"
+   ]
+  ],
+  "z589adf7c": [
+   [
+    "2026",
+    "Grandi sequestri di stupefacenti in Liberia"
+   ],
+   [
+    "Dopo i sequestri",
+    "Il Paese intensifica il giro di vite contro il traffico di cocaina"
+   ],
+   [
+    "Ultimi sviluppi",
+    "L'ex vicepresidente riceve l'ordine di tornare in carcere"
    ]
   ]
  },
@@ -2673,6 +5334,112 @@ window.EDIZIONI["2027-01-01-sera"] = {
     }
    ],
    "divergono": "Sul messaggio di Traoré, Lefaso.net mette in evidenza nell'occhiello gli investitori nell'energia, mentre La Nouvelle Tribune si concentra sul programma edilizio «terra rossa» e sulla riduzione delle importazioni, senza menzionare quegli investitori. Il confronto è parziale, perché di Lefaso.net sono disponibili solo titolo e occhiello. Actu Cameroun, Gabonactu e L'Express de Madagascar non offrono, nel materiale disponibile, un racconto di questa notizia."
+  },
+  "zd8291905": {
+   "voci": [
+    {
+     "n": "Al Jazeera",
+     "c": "Doha",
+     "p": "QA",
+     "t": "Parla di decine di migliaia in corteo, riportando i 670.000 dichiarati dalla fondazione filogovernativa TUGVA. Cita Bilal Erdogan, il ministro Fidan e le autorità sanitarie palestinesi (oltre 75.000 morti). Indica Israele come responsabile di una «guerra genocida».",
+     "b": "t"
+    },
+    {
+     "n": "NOS",
+     "c": "Hilversum",
+     "p": "XX",
+     "t": "Racconta la marcia attraverso le voci dei partecipanti e il sostegno dei club calcistici. Riporta i 670.000 degli organizzatori e le decine di migliaia stimate da AFP, cita Bilal Erdogan e segnala la critica dell'opposizione, che dice di non aver ottenuto il permesso l'anno scorso.",
+     "b": "a"
+    },
+    {
+     "n": "VRT NWS",
+     "c": "Bruxelles",
+     "p": "XX",
+     "t": "Titolo e occhiello non riguardano il corteo di Istanbul: parlano di neve nelle Ardenne e dell'apertura della pista per slittini a Ovifat. Il giudizio è parziale, perché il testo intero non era leggibile.",
+     "b": "t"
+    },
+    {
+     "n": "Al Jazeera",
+     "c": "Doha",
+     "p": "QA",
+     "t": "Di questo secondo articolo sono disponibili solo titolo e occhiello, quindi il giudizio è parziale. Parla di centinaia di migliaia di persone riunite a Istanbul a Capodanno per chiedere la fine della «guerra di Israele» a Gaza.",
+     "b": "t"
+    }
+   ],
+   "divergono": "Sulla partecipazione, un articolo di Al Jazeera parla di decine di migliaia, l'altro di centinaia di migliaia. NOS e il primo riportano i 670.000 degli organizzatori accanto a stime inferiori. Al Jazeera definisce TUGVA filogovernativa e riferisce di quattro ministri presenti e delle parole di Fidan. NOS parla di organizzazioni soprattutto religiose e conservatrici e aggiunge la critica dell'opposizione e il sostegno dei club calcistici."
+  },
+  "ze59282f5": {
+   "voci": [
+    {
+     "n": "la Repubblica",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Solo titolo e occhiello, quindi giudizio parziale. Mette in primo piano la gratitudine del Papa a chi lavora per i negoziati, il ringraziamento a Mattarella e il monito contro l'uso dell'IA nelle guerre.",
+     "b": "t"
+    },
+    {
+     "n": "Vatican News (italiano)",
+     "c": "Città del Vaticano",
+     "p": "XX",
+     "t": "Al centro c'è il messaggio di Mattarella al Papa per la Giornata della Pace, riportato con ampie citazioni: dignità umana, rischi dell'intelligenza artificiale nei conflitti, minacce nucleari, cooperazione multilaterale. Riferisce che il Papa lo ha ringraziato all'Angelus.",
+     "b": "a"
+    },
+    {
+     "n": "Vatican News (italiano)",
+     "c": "Città del Vaticano",
+     "p": "XX",
+     "t": "Si concentra sulla catechesi dell'Angelus, in chiave religiosa: la pace come «dono di Dio», la figura di Maria, la responsabilità dei «sì» e l'invito alla concordia. Il tono è espositivo, con ampie citazioni di Leone XIV.",
+     "b": "a"
+    },
+    {
+     "n": "San Marino RTV",
+     "c": "San Marino",
+     "p": "XX",
+     "t": "Apre con gli attacchi contro comunità cristiane in Mozambico, con decine di morti e sfollati, e l'appello alla libertà religiosa. Riporta poi il grazie a diplomatici, ONG e Sant'Egidio e il tema «disarmare la tecnica».",
+     "b": "a"
+    },
+    {
+     "n": "ANSA",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Resoconto informativo centrato sulle guerre dimenticate e sui negoziati. Riporta il saluto a Sant'Egidio, la marcia di Cuneo, il grazie a diplomatici e organizzazioni internazionali, il ringraziamento a Mattarella e un messaggio del Papa su X.",
+     "b": "a"
+    }
+   ],
+   "divergono": "San Marino RTV apre con gli attacchi in Mozambico, assenti negli altri testi disponibili. ANSA cita la marcia di Cuneo e il post su X. Dei due articoli di Vatican News, uno mette al centro il messaggio di Mattarella, l'altro la catechesi su pace e Maria, senza riferimenti a negoziati o guerre specifiche. La Repubblica, nell'occhiello, evidenzia l'IA nelle guerre."
+  },
+  "z73758f02": {
+   "voci": [
+    {
+     "n": "la Repubblica",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Apre sul bilancio del Dipartimento della Pubblica Sicurezza: 294 feriti contro 283, ma meno casi “gravi” e meno giovani coinvolti. Poi un lungo elenco di episodi locali: il 17enne colpito da arma da fuoco nel Barese, la 18enne ustionata e la bambina ferita a Napoli.",
+     "b": "a"
+    },
+    {
+     "n": "Sky TG24",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Mette in primo piano Napoli, citando la Questura: 56 feriti tra città e provincia, con la 12enne colpita da un “proiettile vagante” e la 18enne ustionata. Riporta i dati nazionali della Pubblica Sicurezza e una rassegna di episodi locali, in tono informativo.",
+     "b": "a"
+    },
+    {
+     "n": "ANSA",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Riporta circa 300 feriti (dati della Pubblica Sicurezza) e, per Napoli, Questura e ospedale CTO: 18enne ustionata, 12enne ferita, 24 intossicati da un incendio. Nel titolo dà risalto al “boom” di armi sequestrate a dicembre: 449 contro 15. Tono informativo.",
+     "b": "a"
+    },
+    {
+     "n": "Rai News",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Giudizio parziale, basato solo su titolo e occhiello. Il titolo mette al centro i feriti “gravi” di Capodanno e segnala “molti minori”; l'occhiello parla di “decine di ustionati”. Non compaiono cifre, luoghi o fonti.",
+     "b": "t"
+    }
+   ],
+   "divergono": "Sull'età della bambina ferita a Napoli, la Repubblica scrive 11 anni, Sky TG24 e ANSA 12. La Repubblica indica 294 feriti e sottolinea il calo dei casi più gravi e dei giovani coinvolti; Rai News titola sui feriti gravi e sui “molti minori”. ANSA porta nel titolo il forte aumento delle armi sequestrate, assente nei testi di la Repubblica e Sky TG24. Sull'incendio di Napoli, ANSA parla di 24 intossicati e di cause ancora da accertare; Sky TG24 cita cinque altre persone portate in ospedale, oltre al 17enne e al 40enne."
   }
  },
  "luoghi": {
@@ -3147,6 +5914,514 @@ window.EDIZIONI["2027-01-01-sera"] = {
     "Singapore"
    ],
    "pt": []
+  },
+  "zd8291905": {
+   "n": "Istanbul",
+   "p": [
+    "Turkey"
+   ],
+   "pt": []
+  },
+  "zd0fdc475": {
+   "n": "Milano",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "ze59282f5": {
+   "n": "Città del Vaticano",
+   "p": [
+    "Vatican"
+   ],
+   "pt": []
+  },
+  "z82eeddb4": {
+   "n": "Iran",
+   "p": [
+    "Iran",
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z33a3cd11": {
+   "n": "Ouagadougou",
+   "p": [
+    "Burkina Faso"
+   ],
+   "pt": []
+  },
+  "zad51f546": {
+   "n": "Cina",
+   "p": [
+    "China"
+   ],
+   "pt": []
+  },
+  "zc922717c": {
+   "n": "L'Avana",
+   "p": [
+    "Cuba",
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "zd4663147": {
+   "n": "Emisfero nord",
+   "p": [
+    "United Kingdom",
+    "Morocco"
+   ],
+   "pt": []
+  },
+  "z7cc93948": {
+   "n": "Turchia",
+   "p": [
+    "Turkey"
+   ],
+   "pt": []
+  },
+  "z9d308ce9": {
+   "n": "Cuba",
+   "p": [
+    "Cuba",
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z6b34a7a2": {
+   "n": "Dammam",
+   "p": [
+    "Saudi Arabia",
+    "Egypt"
+   ],
+   "pt": []
+  },
+  "zfb93283a": {
+   "n": "Inghilterra",
+   "p": [
+    "United Kingdom"
+   ],
+   "pt": []
+  },
+  "z5b4f95c0": {
+   "n": "Gabon",
+   "p": [
+    "Gabon"
+   ],
+   "pt": []
+  },
+  "zbe7d2a92": {
+   "n": "Bell Buckle, Tennessee",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "za0b98380": {
+   "n": "Stati Uniti",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "ze5034c24": {
+   "n": "New York",
+   "p": [
+    "United States of America",
+    "Israel"
+   ],
+   "pt": []
+  },
+  "z0b6bf79c": {
+   "n": "Sai Kung, Hong Kong",
+   "p": [
+    "China"
+   ],
+   "pt": []
+  },
+  "z3c0c7280": {
+   "n": "India",
+   "p": [
+    "India"
+   ],
+   "pt": []
+  },
+  "z14dca99a": {
+   "n": "Mondo",
+   "p": [],
+   "pt": []
+  },
+  "zf983b04b": {
+   "n": "Erbil e Bishkek",
+   "p": [
+    "Iraq",
+    "Kyrgyzstan"
+   ],
+   "pt": []
+  },
+  "z5cf23b7c": {
+   "n": "Stati Uniti",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z4966e8ec": {
+   "n": "Roma",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z30063765": {
+   "n": "Ucraina",
+   "p": [
+    "Ukraine"
+   ],
+   "pt": []
+  },
+  "zf5775831": {
+   "n": "Cornovaglia",
+   "p": [
+    "United Kingdom"
+   ],
+   "pt": []
+  },
+  "z76ee6008": {
+   "n": "Kano",
+   "p": [
+    "Nigeria"
+   ],
+   "pt": []
+  },
+  "zd78cfbff": {
+   "n": "Los Angeles",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z463fd93a": {
+   "n": "Londra",
+   "p": [
+    "United Kingdom"
+   ],
+   "pt": []
+  },
+  "za0274f49": {
+   "n": "Vienna",
+   "p": [
+    "Austria"
+   ],
+   "pt": []
+  },
+  "z61728ae5": {
+   "n": "Irlanda del Nord e Moldavia",
+   "p": [
+    "United Kingdom",
+    "Moldova"
+   ],
+   "pt": []
+  },
+  "za8be27ea": {
+   "n": "Barcellona",
+   "p": [
+    "Spain"
+   ],
+   "pt": []
+  },
+  "zaf8495bc": {
+   "n": "Italia",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z7e48ff6c": {
+   "n": "Italia",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z073d0c7e": {
+   "n": "Unione europea",
+   "p": [
+    "Italy",
+    "France",
+    "Germany",
+    "Spain"
+   ],
+   "pt": []
+  },
+  "z43d3b759": {
+   "n": "Italia",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z274d8bc1": {
+   "n": "Mondo",
+   "p": [],
+   "pt": []
+  },
+  "z3985ac54": {
+   "n": "Regno Unito",
+   "p": [
+    "United Kingdom"
+   ],
+   "pt": []
+  },
+  "z4d83139a": {
+   "n": "Italia",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z14438eac": {
+   "n": "Italia",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z9a298625": {
+   "n": "Porto",
+   "p": [
+    "Portugal"
+   ],
+   "pt": []
+  },
+  "z13f3b4aa": {
+   "n": "Repubblica Ceca",
+   "p": [
+    "Czechia"
+   ],
+   "pt": []
+  },
+  "zfe4de5da": {
+   "n": "Italia",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z63dce72b": {
+   "n": "Roma",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "zefd74a46": {
+   "n": "Italia",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z5c8c48f3": {
+   "n": "Tunisi",
+   "p": [
+    "Tunisia"
+   ],
+   "pt": []
+  },
+  "z302bf9a1": {
+   "n": "Italia",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "zc05b41cc": {
+   "n": "Roma",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z21087467": {
+   "n": "Libia",
+   "p": [
+    "Libya"
+   ],
+   "pt": []
+  },
+  "z96ade475": {
+   "n": "Kufra",
+   "p": [
+    "Libya"
+   ],
+   "pt": []
+  },
+  "z634e28a0": {
+   "n": "Tripoli",
+   "p": [
+    "Libya"
+   ],
+   "pt": []
+  },
+  "z3bcfb3b4": {
+   "n": "Atlanta",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z2f399697": {
+   "n": "Libia",
+   "p": [
+    "Libya"
+   ],
+   "pt": []
+  },
+  "zea1305b6": {
+   "n": "La Paz",
+   "p": [
+    "Bolivia"
+   ],
+   "pt": []
+  },
+  "zef3b9b54": {
+   "n": "Los Angeles",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z9e5c504a": {
+   "n": "Isiro",
+   "p": [
+    "Dem. Rep. Congo"
+   ],
+   "pt": []
+  },
+  "zf33c2213": {
+   "n": "New York",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z8783462d": {
+   "n": "Francia",
+   "p": [
+    "France"
+   ],
+   "pt": []
+  },
+  "z06fe50a0": {
+   "n": "Port-au-Prince",
+   "p": [
+    "Haiti",
+    "Côte d'Ivoire"
+   ],
+   "pt": []
+  },
+  "z0f4ef2a0": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z85a200c6": {
+   "n": "Turchia",
+   "p": [
+    "Turkey"
+   ],
+   "pt": []
+  },
+  "z5a5a99b8": {
+   "n": "Beirut",
+   "p": [
+    "Lebanon"
+   ],
+   "pt": []
+  },
+  "zd537812f": {
+   "n": "Sulawesi",
+   "p": [
+    "Indonesia"
+   ],
+   "pt": []
+  },
+  "zecc31950": {
+   "n": "Canale della Manica",
+   "p": [
+    "United Kingdom",
+    "France"
+   ],
+   "pt": []
+  },
+  "z74d00769": {
+   "n": "Nord del Mozambico",
+   "p": [
+    "Mozambique"
+   ],
+   "pt": []
+  },
+  "z9f58d93a": {
+   "n": "Yangon",
+   "p": [
+    "Myanmar"
+   ],
+   "pt": []
+  },
+  "z000b0eef": {
+   "n": "Lagos",
+   "p": [
+    "Nigeria"
+   ],
+   "pt": []
+  },
+  "z5851eeae": {
+   "n": "Africa orientale",
+   "p": [
+    "Kenya",
+    "Tanzania",
+    "Uganda"
+   ],
+   "pt": []
+  },
+  "z811a84e7": {
+   "n": "Senegal",
+   "p": [
+    "Senegal"
+   ],
+   "pt": []
+  },
+  "z3e041ad5": {
+   "n": "Sudan",
+   "p": [
+    "Sudan"
+   ],
+   "pt": []
+  },
+  "zb3c15622": {
+   "n": "Andhra Pradesh, India",
+   "p": [
+    "India"
+   ],
+   "pt": []
+  },
+  "z4363b333": {
+   "n": "Kazakistan",
+   "p": [
+    "Kazakhstan"
+   ],
+   "pt": []
+  },
+  "z79c2daf3": {
+   "n": "Sud Sudan",
+   "p": [
+    "S. Sudan"
+   ],
+   "pt": []
   }
  },
  "rilievo": {
@@ -3207,7 +6482,7 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "z8b66b7ec": 1,
   "z0ebc7dc3": 2,
   "zca041f92": 2,
-  "z589adf7c": 1,
+  "z589adf7c": 2,
   "z7cdc2a4b": 1,
   "z4d255db5": 1,
   "za11ad284": 2,
@@ -3222,7 +6497,78 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "z65f9ee56": 1,
   "z3a19ce59": 1,
   "z77d03279": 1,
-  "z07355e78": 1
+  "z07355e78": 1,
+  "zd8291905": 2,
+  "zd0fdc475": 2,
+  "ze59282f5": 2,
+  "z82eeddb4": 2,
+  "z33a3cd11": 1,
+  "zad51f546": 2,
+  "zc922717c": 1,
+  "zd4663147": 2,
+  "z7cc93948": 1,
+  "z9d308ce9": 2,
+  "z6b34a7a2": 1,
+  "zfb93283a": 1,
+  "z5b4f95c0": 1,
+  "zbe7d2a92": 1,
+  "za0b98380": 1,
+  "ze5034c24": 1,
+  "z0b6bf79c": 1,
+  "z3c0c7280": 2,
+  "z14dca99a": 1,
+  "zf983b04b": 1,
+  "z5cf23b7c": 2,
+  "z4966e8ec": 1,
+  "z30063765": 1,
+  "zf5775831": 1,
+  "z76ee6008": 1,
+  "zd78cfbff": 1,
+  "z463fd93a": 1,
+  "za0274f49": 1,
+  "z61728ae5": 1,
+  "za8be27ea": 1,
+  "zaf8495bc": 2,
+  "z7e48ff6c": 1,
+  "z073d0c7e": 2,
+  "z43d3b759": 2,
+  "z274d8bc1": 1,
+  "z3985ac54": 1,
+  "z4d83139a": 1,
+  "z14438eac": 1,
+  "z9a298625": 1,
+  "z13f3b4aa": 1,
+  "zfe4de5da": 1,
+  "z63dce72b": 1,
+  "zefd74a46": 1,
+  "z5c8c48f3": 1,
+  "z302bf9a1": 2,
+  "zc05b41cc": 1,
+  "z21087467": 1,
+  "z96ade475": 1,
+  "z634e28a0": 1,
+  "z3bcfb3b4": 1,
+  "z2f399697": 1,
+  "zea1305b6": 1,
+  "zef3b9b54": 2,
+  "z9e5c504a": 1,
+  "zf33c2213": 2,
+  "z8783462d": 2,
+  "z06fe50a0": 2,
+  "z0f4ef2a0": 2,
+  "z85a200c6": 1,
+  "z5a5a99b8": 2,
+  "zd537812f": 1,
+  "zecc31950": 1,
+  "z74d00769": 2,
+  "z9f58d93a": 1,
+  "z000b0eef": 1,
+  "z5851eeae": 1,
+  "z811a84e7": 1,
+  "z3e041ad5": 1,
+  "zb3c15622": 1,
+  "z4363b333": 1,
+  "z79c2daf3": 1
  },
  "video": {},
  "pillole": []
