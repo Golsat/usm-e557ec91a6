@@ -3,6 +3,620 @@ window.EDIZIONI["2027-01-01-sera"] = {
  "tipo": "sera",
  "news": [
   {
+   "id": "z03e78972",
+   "sez": "mondo",
+   "titolo": "Addio al neuroscienziato António Damásio: rivoluzionò gli studi su cervello ed emozioni",
+   "orig": "Luís Portela recorda António Damásio: \"Uma mente brilhante, um ser humano excecional\"",
+   "lead": "Insignito in passato del premio Principe delle Asturie, lo scienziato è stato ricordato con commozione da istituzioni accademiche e fondazioni di ricerca internazionali.",
+   "more": [
+    "Nato a Lisbona nel 1944, Damásio ha segnato le neuroscienze contemporanee dimostrando il ruolo centrale degli stati emotivi nella razionalità umana, confutando il tradizionale dualismo cartesiano attraverso opere divulgative e studi clinici ampiamente riconosciuti in tutto il mondo accademico."
+   ],
+   "fonti": [
+    {
+     "n": "RTP",
+     "p": "XX",
+     "c": "Lisbona",
+     "u": "https://www.rtp.pt/noticias/pais/luis-portela-recorda-antonio-damasio-uma-mente-brilhante-um-ser-humano-excecional_n1788928",
+     "angolo": "",
+     "atlas": "Portugal",
+     "t": "2027-01-01T17:51+00:00"
+    },
+    {
+     "n": "Clarín",
+     "p": "XX",
+     "c": "Buenos Aires",
+     "u": "https://www.clarin.com/internacional/murio-antonio-damasio-neurocientifico-portugues-premio-principe-asturias-82-anos-revoluciono-comprension-emociones-cerebro_0_g3yJM7z321.html",
+     "angolo": "",
+     "atlas": "Argentina",
+     "t": "2027-01-01T16:49+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z1d411f5c",
+   "sez": "mondo",
+   "titolo": "Simons assume la guida del Caricom: Caraibi zona di pace e rispetto del diritto",
+   "orig": "New Caricom chair, President Simons of Suriname, sets 2027 agenda",
+   "lead": "La presidente del Suriname Jennifer Geerlings-Simons ha assunto la guida di turno della Comunità Caraibica, definendo la regione una zona di pace fondata sul rispetto della sovranità e del diritto internazionale. Nel messaggio per il nuovo mandato, ha ribadito l'impegno per una risoluzione esclusivamente pacifica di ogni disputa territoriale.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "NOW Grenada",
+     "p": "XX",
+     "c": "St. George's",
+     "u": "https://nowgrenada.com/2027/01/new-caricom-chair-president-simons-of-suriname-sets-2027-agenda/?utm_source=rss&utm_medium=rss&utm_campaign=new-caricom-chair-president-simons-of-suriname-sets-2027-agenda",
+     "angolo": "",
+     "atlas": "Grenada",
+     "t": "2027-01-01T16:54+00:00"
+    },
+    {
+     "n": "De Ware Tijd",
+     "p": "XX",
+     "c": "Paramaribo",
+     "u": "https://dwtonline.com/nieuwjaarsboodschap-president-jennifer-geerlings-simons/",
+     "angolo": "",
+     "atlas": "Suriname",
+     "t": "2027-01-01T05:00+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z4160184d",
+   "sez": "prima",
+   "titolo": "Cuba celebra l'anniversario della Rivoluzione tra tensioni e timori di escalation con Washington",
+   "orig": "Cuba celebra 68 años de Revolución bajo la amenaza de Trump y llena de incertidumbre: “¡Merecemos vivir mejor!”",
+   "lead": "La ricorrenza dei 68 anni dalla Rivoluzione cubana si è svolta all'Avana in un clima di forte incertezza e mobilitazione militare, dopo i recenti raid aerei ordinati da Washington. Tra la popolazione residente cresce l'apprensione per le minacce dell'amministrazione Trump, che si sommano a prolungate difficoltà economiche interne.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "El País",
+     "p": "XX",
+     "c": "Madrid",
+     "u": "https://elpais.com/america/2027-01-01/cuba-celebra-68-anos-de-revolucion-blindada-bajo-la-amenaza-de-trump-y-llena-de-incertidumbre-merecemos-vivir-mejor.html",
+     "angolo": "",
+     "atlas": "Spain",
+     "t": "2027-01-01T17:44+00:00"
+    },
+    {
+     "n": "La Jornada",
+     "p": "XX",
+     "c": "Città del Messico",
+     "u": "https://www.jornada.com.mx/2026/12/31/politica/010a2pol?partner=rss",
+     "angolo": "",
+     "atlas": "Mexico",
+     "t": "2026-12-31T09:44+00:00"
+    },
+    {
+     "n": "NPR",
+     "p": "US",
+     "c": "Washington",
+     "u": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2027-01-01T07:23-05:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:17",
+   "uscita": "sera",
+   "sez_prima": "mondo",
+   "riempimento": true
+  },
+  {
+   "id": "zbb55ba30",
+   "sez": "mondo",
+   "titolo": "Guinea-Bissau: rimpasto di governo per il presidente N'Tam, confermato il premier Té",
+   "orig": "AFRIQUE DE L’OUEST – Horta N’Tam remanie le gouvernement bissau-guinéen sans changer de Premier ministre",
+   "lead": "Il presidente della transizione della Guinea-Bissau, generale Horta N'Tam, ha varato un rimpasto parziale dell'esecutivo confermando Ilídio Vieira Té alla guida del governo con la delega alle Finanze. La nuova squadra ministeriale è composta da 35 membri, suddivisi tra 24 ministri e 11 segretari di Stato. Lo riferisce 2424.mg.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "2424.mg",
+     "p": "XX",
+     "c": "Antananarivo",
+     "u": "https://www.2424.mg/afrique-de-louest-horta-ntam-remanie-le-gouvernement-bissau-guineen-sans-changer-de-premier-ministre",
+     "angolo": "",
+     "atlas": "Madagascar",
+     "t": "2026-12-31T16:23+00:00"
+    },
+    {
+     "n": "Defimedia",
+     "p": "XX",
+     "c": "Port Louis",
+     "u": "https://defimedia.info/message-du-nouvel-suivez-le-discours-du-premier-ministre-0",
+     "angolo": "",
+     "atlas": "Mauritius",
+     "t": "2027-01-01T20:25+04:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z5496689c",
+   "sez": "ambiente",
+   "titolo": "Francia nella morsa della tempesta Eric: blackout diffusi e trasporti bloccati",
+   "orig": "Sturm in Frankreich: 400.000 Haushalte ohne Strom",
+   "lead": "Le raffiche della tempesta Eric hanno colpito vaste zone della Francia, provocando l'interruzione della corrente elettrica in 400mila abitazioni e pesanti cancellazioni nel traffico ferroviario. Le forti intemperie hanno spinto le autorità a disporre restrizioni preventive alla circolazione e chiusure per ragioni di sicurezza in diversi siti di interesse.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "ORF",
+     "p": "XX",
+     "c": "Vienna",
+     "u": "https://orf.at/stories/3452572/",
+     "angolo": "",
+     "atlas": "Austria",
+     "t": "2027-01-01T17:50+01:00"
+    },
+    {
+     "n": "NZZ",
+     "p": "XX",
+     "c": "Zurigo",
+     "u": "https://www.nzz.ch/panorama/sturm-in-frankreich-400-000-haushalte-ohne-strom-ld.10105858",
+     "angolo": "",
+     "atlas": "Switzerland",
+     "t": "2027-01-01T16:56+00:00"
+    },
+    {
+     "n": "NOS",
+     "p": "XX",
+     "c": "Hilversum",
+     "u": "https://nos.nl/l/2646111",
+     "angolo": "",
+     "atlas": "Netherlands",
+     "t": "2027-01-01T17:53+01:00"
+    },
+    {
+     "n": "VRT NWS",
+     "p": "XX",
+     "c": "Bruxelles",
+     "u": "https://www.vrt.be/vrtnws/nl/2027/01/01/frankrijk-storm-eric.rss.xml",
+     "angolo": "",
+     "atlas": "Belgium",
+     "t": "2027-01-01T14:44+00:00"
+    },
+    {
+     "n": "Rai News",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.rainews.it/articoli/ultimora/francia-400000-famiglie-senza-luce-2e7627fe-13f1-4ecb-80f0-afbd4884326e.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T17:02+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "zcd02f295",
+   "sez": "prima",
+   "titolo": "Pressioni sui media a Kiev: le denunce della stampa ucraina sulle reti di potere",
+   "orig": "Chi comanda davvero a Kiev: le ombre sul “gruppo Monaco” e le pressioni sulla stampa ucraina",
+   "lead": "La testata Ukrainska Pravda ha denunciato minacce e intimidazioni in seguito a inchieste giornalistiche incentrate sul parlamentare David Arakhamia e su influenti circoli di imprenditori e politici ucraini. Le rivelazioni accendono il dibattito a Kiev sulle crescenti pressioni rivolte all'informazione indipendente da parte di soggetti vicini alla maggioranza di governo.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/esteri/2027/01/01/news/chi_comanda_davvero_kiev_gruppo_monaco_pressioni_ukrainska_pravda_inchieste-425839394/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T10:39+00:00"
+    },
+    {
+     "n": "Il Fatto Quotidiano",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ilfattoquotidiano.it/2027/01/01/ucraina-soldati-avvelenati-minorenni-notizie/8617418/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T17:54+00:00"
+    },
+    {
+     "n": "la Repubblica – Esteri",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/esteri/2027/01/01/news/chi_comanda_davvero_kiev_gruppo_monaco_pressioni_ukrainska_pravda_inchieste-425839394/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T12:16+01:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:17",
+   "uscita": "sera",
+   "sez_prima": "mondo",
+   "riempimento": true
+  },
+  {
+   "id": "z4c1e04ae",
+   "sez": "prima",
+   "titolo": "Carri armati israeliani avanzano nel sud della Siria nella zona di Daraa",
+   "orig": "Israeli tanks advance in southern Syria on first day of 2027",
+   "lead": "I mezzi corazzati israeliani sono avanzati nell'area di Wadi al-Raqad, nella provincia meridionale siriana di Daraa, secondo quanto riferito da fonti regionali. Parallelamente sono stati registrati spari delle truppe di Tel Aviv verso la periferia di al-Mushayrifah e vicino alla diga di Al-Mantara, nel confinante governatorato di Quneitra.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2027-01-01T16:47+00:00"
+    },
+    {
+     "n": "Middle East Eye",
+     "p": "XX",
+     "c": "Londra",
+     "u": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-open-fire-southern-syrias-quneitra",
+     "angolo": "",
+     "atlas": "",
+     "t": "2027-01-01T15:59+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:17",
+   "uscita": "sera",
+   "sez_prima": "mondo",
+   "riempimento": true
+  },
+  {
+   "id": "z77df3843",
+   "sez": "economia",
+   "titolo": "Portogallo, record storico per il consumo e l'importazione di energia elettrica",
+   "orig": "Portugal bate recorde de consumo de eletricidade em 2026",
+   "lead": "I dati ufficiali del gestore di rete REN rivelano che il Portogallo ha raggiunto un picco record nei consumi di elettricità, saliti a 54,5 terawattora. L'anno si è chiuso anche con il livello massimo di energia importata nella storia del Paese, pari a circa il 24% del fabbisogno energetico complessivo.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "RTP",
+     "p": "XX",
+     "c": "Lisbona",
+     "u": "https://www.rtp.pt/noticias/economia/portugal-bate-recorde-de-consumo-de-eletricidade-em-2026_n1788930",
+     "angolo": "",
+     "atlas": "Portugal",
+     "t": "2027-01-01T17:56+00:00"
+    },
+    {
+     "n": "Público",
+     "p": "XX",
+     "c": "Lisbona",
+     "u": "https://www.publico.pt/2027/01/01/economia/noticia/portugal-bateu-recorde-consumo-electricidade-2026-2199951",
+     "angolo": "",
+     "atlas": "Portugal",
+     "t": "2027-01-01T16:00+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z43eb1ad8",
+   "sez": "mondo",
+   "titolo": "Austria, il discorso di Van der Bellen per il nuovo anno: dialogo e coesione tra generazioni",
+   "orig": "„Offen füreinander bleiben“",
+   "lead": "Nel tradizionale messaggio di Capodanno trasmesso dalla televisione pubblica, il presidente austriaco Alexander Van der Bellen ha invitato i cittadini a preservare l'apertura reciproca e la correttezza nel confronto. Il capo dello Stato ha richiamato in particolare l'attenzione sulla solidarietà generazionale, chiedendo comprensione verso le preoccupazioni del mondo giovanile.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "ORF",
+     "p": "XX",
+     "c": "Vienna",
+     "u": "https://orf.at/stories/3452544/",
+     "angolo": "",
+     "atlas": "Austria",
+     "t": "2027-01-01T19:49+01:00"
+    },
+    {
+     "n": "Der Standard",
+     "p": "XX",
+     "c": "Vienna",
+     "u": "https://www.derstandard.at/story/3000000356437/van-der-bellen-wir-sollten-offen-fuereinander-bleiben?ref=rss",
+     "angolo": "",
+     "atlas": "Austria",
+     "t": "2027-01-01T16:00+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "ze86aa548",
+   "sez": "mondo",
+   "titolo": "Cuba accoglie l'anno nuovo tra cerimoniali militari e la paura per i raid statunitensi",
+   "orig": "Cuba, il capodanno triste dell’Avana: tra veglioni nostalgici, cannonate e reggaeton",
+   "lead": "Le celebrazioni per il nuovo anno all'Avana sono state scandite dai tradizionali ventuno colpi di cannone cerimoniali, ma si sono svolte in un clima di forte inquietudine collettiva. Dopo le recenti incursioni aeree ordinate dagli Stati Uniti, la popolazione cubana esprime timore per possibili nuove azioni militari promosse da Donald Trump.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/esteri/2027/01/01/news/cuba_capodanno_2027_avana_reportage-425839961/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T16:41+00:00"
+    },
+    {
+     "n": "la Repubblica – Esteri",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/esteri/2027/01/01/news/cuba_capodanno_2027_avana_reportage-425839961/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T18:01+01:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z238f32dd",
+   "sez": "mondo",
+   "titolo": "Regno Unito, entra in vigore la stretta sul fumo: stop alle sigarette per i nati dal 2009",
+   "orig": "Regno Unito, è guerra totale al fumo: da oggi i nati dal 2009 non potranno più acquistare sigarette",
+   "lead": "Nel Regno Unito è scattato il divieto assoluto di acquisto di tabacco per tutti i nati a partire dal 2009, una misura finalizzata a creare la prima generazione libera dal fumo. Il provvedimento governativo punta a salvare centinaia di migliaia di vite, sebbene l'esclusione delle sigarette elettroniche continui ad alimentare controversie.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "la Repubblica – Esteri",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/esteri/2027/01/01/news/regno_unito_divieto_fumo_nati_2009_sigarette-425839913/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T18:39+01:00"
+    },
+    {
+     "n": "Geopop",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.geopop.it/il-regno-unito-puo-rientrare-nellunione-europea-cosa-dovrebbe-fare-e-quanto-ci-vorrebbe/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T14:30+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z884aca9b",
+   "sez": "italia",
+   "titolo": "Sbarco di migranti a Lampedusa, rintracciati tredici cittadini eritrei",
+   "orig": "Sbarco di migranti a Lampedusa",
+   "lead": "Tredici migranti di nazionalità eritrea sono stati intercettati a Lampedusa dopo essere approdati sulle coste dell'isola siciliana. Le autorità competenti hanno avviato le consuete procedure di identificazione e i primi controlli sanitari previsti per le persone giunte attraverso le rotte del Mediterraneo. Lo riferisce Rai News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Rai News",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.rainews.it/articoli/ultimora/sbarco-di-migranti-a-lampedusa-41150df7-609d-4569-96d2-5c43723714a0.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T16:40+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z51b361fe",
+   "sez": "mondo",
+   "titolo": "Lituania, una nuova scuola a Vilnius per i figli dei militari tedeschi",
+   "orig": "Vokietijos brigados karių vaikams – nauja mokykla",
+   "lead": "Il governo lituano costruirà a Vilnius entro il 2031 una nuova scuola destinata ai figli dei militari della brigata tedesca di stanza nel Paese baltico. Il ministero dell'Istruzione prevede l'arrivo di circa cinquecento nuovi studenti entro il prossimo anno per sostenere le famiglie del contingente. Lo riferisce LRT.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "LRT",
+     "p": "XX",
+     "c": "Vilnius",
+     "u": "https://www.lrt.lt/naujienos/svietimas/45/3162102/vokietijos-brigados-kariu-vaikams-nauja-mokykla",
+     "angolo": "",
+     "atlas": "Lithuania",
+     "t": "2027-01-01T19:43+02:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z48a100bc",
+   "sez": "mondo",
+   "titolo": "Droni d'attacco russi, componenti ed esperti segnalano motori di fabbricazione cinese",
+   "orig": "Ειδικοί λένε ότι κινέζικοι κινητήρες τροφοδοτούν νέες γενιές ρωσικών επιθετικών drones",
+   "lead": "Diversi esperti militari stimano che la nuova generazione di droni d'attacco russi, capaci di toccare i seicento chilometri orari, utilizzi propulsori di fabbricazione cinese. Questa tecnologia consente alle forze di Mosca di eludere più facilmente le difese aeree ucraine, aggirando le restrizioni internazionali imposte sulle esportazioni strategiche verso Pechino. Lo riferisce ERT News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "ERT News",
+     "p": "XX",
+     "c": "Atene",
+     "u": "https://www.ertnews.gr/eidiseis/diethni/eidikoi-lene-oti-kinezikoi-kinitires-trofodotoun-nees-genies-rosikon-epithetikon-drones/",
+     "angolo": "",
+     "atlas": "Greece",
+     "t": "2027-01-01T18:36+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "zdcd58e3b",
+   "sez": "mondo",
+   "titolo": "Il Regno Unito rientra ufficialmente nel programma europeo Erasmus+",
+   "orig": "Η Βρετανία επιστρέφει στο Erasmus+ έξι χρόνια μετά το Brexit",
+   "lead": "A sei anni dall'uscita legata alla Brexit, il Regno Unito è rientrato ufficialmente nel programma europeo di mobilità accademica Erasmus+. L'accordo segna un nuovo passo di avvicinamento tra Londra e Bruxelles, consentendo nuovamente agli studenti universitari continentali e britannici di accedere reciprocamente a periodi di studio all'estero. Lo riferisce ERT News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "ERT News",
+     "p": "XX",
+     "c": "Atene",
+     "u": "https://www.ertnews.gr/eidiseis/i-vretania-epistrefei-sto-erasmus-eksi-xronia-meta-to-brexit/",
+     "angolo": "",
+     "atlas": "Greece",
+     "t": "2027-01-01T18:21+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "zcc49b4ed",
+   "sez": "economia",
+   "titolo": "Difetti di sicurezza, BMW e Mercedes richiamano oltre 770 mila veicoli in Cina",
+   "orig": "БМВ и Мерцедес повлекуваат 772.283 возила во Кина",
+   "lead": "I costruttori automobilistici tedeschi BMW e Mercedes-Benz hanno disposto il richiamo di oltre 772 mila veicoli sul mercato cinese a causa di potenziali difetti legati alla sicurezza. La misura preventiva è stata decisa per scongiurare rischi operativi sulle vetture commercializzate nel Paese asiatico, importante polo commerciale per entrambi i marchi. Lo riferisce MIA.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "MIA (inglese)",
+     "p": "XX",
+     "c": "Skopje",
+     "u": "https://mia.mk/story/%D0%B1%D0%BC%D0%B2-%D0%B8-%D0%BC%D0%B5%D1%80%D1%86%D0%B5%D0%B4%D0%B5%D1%81-%D0%BF%D0%BE%D0%B2%D0%BB%D0%B5%D0%BA%D1%83%D0%B2%D0%B0%D0%B0%D1%82-772.283-%D0%B2%D0%BE%D0%B7%D0%B8%D0%BB%D0%B0-%D0%B2%D0%BE-%D0%BA%D0%B8%D0%BD%D0%B0",
+     "angolo": "",
+     "atlas": "Macedonia",
+     "t": "2027-01-01T17:57+01:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "zde167bec",
+   "sez": "mondo",
+   "titolo": "Nel mondo attivi 53 processi di dialogo per ristabilire la pace",
+   "orig": "Nel mondo 53 processi di dialogo per ristabilire la pace",
+   "lead": "Sono cinquantatré i processi di dialogo attualmente aperti a livello globale per favorire la risoluzione dei conflitti armati. Lo rileva uno studio condotto da un centro di ricerca catalano, impegnato nell'analisi delle cause delle guerre e nello sviluppo di strategie diplomatiche per prevenire ulteriori ondate di violenza. Lo riferisce Vatican News.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Vatican News (italiano)",
+     "p": "XX",
+     "c": "Città del Vaticano",
+     "u": "https://www.vaticannews.va/it/mondo/news/2027-01/53-processi-di-dialogo-per-ristabilire-la-pace-nel-mondo.html",
+     "angolo": "",
+     "atlas": "Vatican",
+     "t": "2027-01-01T18:00+01:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z6e66cbf7",
+   "sez": "mondo",
+   "titolo": "Iran, dura repressione e confische contro i manifestanti a Qom",
+   "orig": "سرکوب قم؛ پاشیدن آب داغ روی معترضان، مصادره اموال با پیگیری رییس کل دادگستری استان",
+   "lead": "Le autorità iraniane hanno represso con durezza le manifestazioni a Qom, ricorrendo al lancio di acqua bollente sui dimostranti, a percosse nei centri di detenzione e a estese confische di beni. Il presidente della magistratura provinciale Kazem Mousavi ha coordinato le misure punitive e le espropriazioni. Lo riferisce Iran International.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Iran International",
+     "p": "XX",
+     "c": "Londra (in esilio)",
+     "u": "https://www.iranintl.com/202612251013",
+     "angolo": "",
+     "atlas": "Iran",
+     "t": "2027-01-01T18:50+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z4b7e9910",
+   "sez": "mondo",
+   "titolo": "Hong Kong e le metropoli cinesi accolgono il nuovo anno con spettacoli di droni",
+   "orig": "A tűzijáték után a drónok vitték el a show-t Hongkongban",
+   "lead": "A Hong Kong e in diverse città della Cina imponenti spettacoli di droni hanno rubato la scena ai tradizionali spettacoli pirotecnici per accogliere il nuovo anno. Le formazioni aeree hanno composto figure luminose giganti nei cieli urbani, intrattenendo il pubblico radunato per le celebrazioni festive. Lo riferisce Telex English.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "Telex English",
+     "p": "XX",
+     "c": "Budapest",
+     "u": "https://telex.hu/kulfold/2027/01/01/hongkong-dron-tuzijatek-helyett-ujevi-show",
+     "angolo": "",
+     "atlas": "Hungary",
+     "t": "2027-01-01T18:16+01:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z33baa605",
+   "sez": "mondo",
+   "titolo": "Il senatore Jon Ossoff al centro del dibattito democratico per la Casa Bianca",
+   "orig": "Fața nevăzută a lui Jon Ossoff, „noul Obama” pe care democrații îl visează în locul lui Trump la Casa Albă. Criticile care i se aduc",
+   "lead": "Il senatore democratico della Georgia Jon Ossoff viene indicato tra i possibili favoriti per la corsa alla Casa Bianca del 2028. Forte di un profilo moderato e inclusivo emerso dopo le ultime elezioni, Ossoff suscita grande entusiasmo tra i sostenitori, pur attirando anche riserve e obiezioni interne. Lo riferisce HotNews.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "HotNews",
+     "p": "XX",
+     "c": "Bucarest",
+     "u": "https://hotnews.ro/fata-nevazuta-a-lui-jon-ossoff-noul-obama-pe-care-democratii-il-viseaza-in-locul-lui-trump-la-casa-alba-criticile-care-i-se-aduc-2447262",
+     "angolo": "",
+     "atlas": "Romania",
+     "t": "2027-01-01T18:47+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
+   "id": "z2e350ba9",
+   "sez": "mondo",
+   "titolo": "Ucraina, gli scenari del conflitto e l'ipotesi di una guerra a bassa intensità",
+   "orig": "De ce Ucraina nu se poate aștepta la pace în 2027. Cel mai bun scenariu realist. „Ar fi totuși un mare pas înainte”",
+   "lead": "Le prospettive di una fine del conflitto in Ucraina restano legate alla presenza dell'attuale regime a Mosca. Lo scenario più realistico per i prossimi anni individua una transizione verso una guerra a bassa intensità, condizionata dalla tenuta delle linee ucraine e dalle crescenti difficoltà interne russe. Lo riferisce HotNews.",
+   "more": [],
+   "fonti": [
+    {
+     "n": "HotNews",
+     "p": "XX",
+     "c": "Bucarest",
+     "u": "https://hotnews.ro/de-ce-ucraina-nu-se-poate-astepta-la-pace-in-2027-cel-mai-bun-scenariu-realist-ar-fi-totusi-un-mare-pas-inainte-2446255",
+     "angolo": "",
+     "atlas": "Romania",
+     "t": "2027-01-01T18:32+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:17",
+   "uscita": "sera"
+  },
+  {
    "id": "z20926e35",
    "sez": "mondo",
    "titolo": "Dentro il cantiere navale dell'Avana colpito dai raid statunitensi",
@@ -123,30 +737,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
    "uscita": "sera"
   },
   {
-   "id": "z82eeddb4",
-   "sez": "mondo",
-   "titolo": "Trump valuta nuovi attacchi contro l'Iran tra timori di escalation",
-   "orig": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
-   "lead": "Il presidente degli Stati Uniti Donald Trump sta prendendo in considerazione nuovi attacchi contro l'Iran, alimentando il timore che il confronto diplomatico non sia sufficiente a scongiurare un'ulteriore escalation militare tra Washington e Teheran. I corrispondenti internazionali segnalano una crescente incertezza sulla capacità dei negoziati di stabilizzare la regione, mentre si delineano i principali fattori di crisi che segneranno le relazioni globali nei prossimi dodici mesi. L'eventuale ricorso a nuovi raid armati rischia di compromettere la sicurezza marittima e gli equilibri dell'intero Medio Oriente. Lo riferisce NPR.",
-   "more": [
-    "I rapporti tra Washington e Teheran sono segnati da profonde divergenze sul programma nucleare iraniano, sul sostegno a milizie regionali e sul controllo delle rotte petrolifere strategiche nello stretto di Hormuz. Negli ultimi anni l'alternanza tra sanzioni economiche e ritorsioni militari ha impedito una normalizzazione dei contatti, lasciando la diplomazia internazionale in costante allarme per il rischio di un conflitto allargato."
-   ],
-   "fonti": [
-    {
-     "n": "NPR",
-     "p": "US",
-     "c": "Washington",
-     "u": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
-     "angolo": "",
-     "atlas": "United States of America",
-     "t": "2027-01-01T07:23-05:00"
-    }
-   ],
-   "data": "1 gen",
-   "ora": "20:10",
-   "uscita": "sera"
-  },
-  {
    "id": "z5f254f98",
    "sez": "prima",
    "titolo": "Cuba ammette la produzione di droni nell'impianto colpito dagli Stati Uniti",
@@ -236,6 +826,24 @@ window.EDIZIONI["2027-01-01-sera"] = {
      "angolo": "",
      "atlas": "Qatar",
      "t": "2027-01-01T17:42+00:00"
+    },
+    {
+     "n": "Dawn",
+     "p": "XX",
+     "c": "Karachi",
+     "u": "https://www.dawn.com/news/2055239/cuba-says-drones-built-at-military-site-bombed-by-us-were-strictly-for-defence",
+     "angolo": "",
+     "atlas": "Pakistan",
+     "t": "2027-01-01T21:29+05:00"
+    },
+    {
+     "n": "The Straits Times",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.straitstimes.com/world/cuba-says-drones-built-at-bombed-military-site-were-strictly-for-defense",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2027-01-02T00:20+08:00"
     }
    ],
    "data": "1 gen",
@@ -296,6 +904,23 @@ window.EDIZIONI["2027-01-01-sera"] = {
      "angolo": "",
      "atlas": "Singapore",
      "t": "2027-01-02T00:45+08:00"
+    },
+    {
+     "n": "Rai News",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.rainews.it/articoli/ultimora/meteo-allerta-arancione-in-10-regioni--43a70c59-b370-401a-b0c5-7ea9eb6ed31c.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T16:10+00:00"
+    },
+    {
+     "n": "Il Messaggero",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ilmessaggero.it/schede/tempesta_eric_in_arrivo_quando_allerta_meteo_domani_dove-9981053.html",
+     "angolo": "",
+     "atlas": "Italy"
     }
    ],
    "data": "1 gen",
@@ -1958,7 +2583,7 @@ window.EDIZIONI["2027-01-01-sera"] = {
   },
   {
    "id": "z1f0db6cd",
-   "sez": "prima",
+   "sez": "mondo",
    "titolo": "In Nuova Zelanda rimborsati milioni di dollari per sanzioni pagate in eccesso",
    "orig": "Overpaid fines in the millions of dollars",
    "lead": "In Nuova Zelanda, il ministero della Giustizia raccoglie e successivamente rimborsa ogni anno milioni di dollari versati per errore dai cittadini sotto forma di multe pagate in eccesso. Lo rivelano i dati ufficiali dell'amministrazione giudiziaria, che evidenziano come una quota rilevante delle somme riscosse per contravvenzioni pecuniarie superi gli importi dovuti, costringendo gli uffici competenti a gestire continuativamente complesse procedure di restituzione ai contribuenti. La situazione ha sollevato interrogativi sulla precisione delle notifiche e dei sistemi di pagamento telematico.",
@@ -2005,9 +2630,7 @@ window.EDIZIONI["2027-01-01-sera"] = {
    ],
    "data": "1 gen",
    "ora": "20:10",
-   "uscita": "sera",
-   "sez_prima": "mondo",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "z705c3755",
@@ -2384,7 +3007,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "za06dcb73": "Il quotidiano sottolinea l'importanza della tregua per frenare l'avanzata dell'Ebola nelle zone di guerra.",
   "ze3ce86ed": "La testata segnala l'ampiezza delle aree colpite e il pesante bilancio umano dell'ondata di maltempo.",
   "z1a5e164f": "L'emittente esamina l'impatto che l'eventuale affermazione della destra radicale avrà sul futuro dell'Unione Europea.",
-  "z82eeddb4": "L'emittente pone l'accento sulle opzioni militari al vaglio della Casa Bianca e sulle incognite per l'anno a venire.",
   "z5f254f98": "La stampa evidenzia l'ammissione ufficiale di Cuba sulla produzione di droni aerei e marittimi nell'impianto bombardato dagli Usa.",
   "z75fd8a12": "I media internazionali sottolineano l'eccezionale intensità delle piogge e delle nevicate provocate da El Niño in California.",
   "z2edf8bcf": "I quotidiani sportivi mondiali dedicano grande commozione alla scomparsa del giovane centravanti brasiliano in Sudafrica.",
@@ -2457,14 +3079,38 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "z1a479613": "I progressi rivendicati da Pyongyang nello sviluppo della difesa antimissile.",
   "zc6d81c82": "Il bilancio politico della maggioranza di governo croata e i rapporti con i Paesi vicini.",
   "z85e41a70": "L'analisi delle prospettive di riscatto e democrazia per il futuro del Myanmar.",
-  "z6fef7fcd": "L'evacuazione degli studenti caraibici da Cuba dopo gli attacchi statunitensi."
+  "z6fef7fcd": "L'evacuazione degli studenti caraibici da Cuba dopo gli attacchi statunitensi.",
+  "z03e78972": "La stampa portoghese e argentina evidenzia la caratura scientifica e l'eredità intellettuale dello studioso.",
+  "z1d411f5c": "I media dell'area caraibica evidenziano la cooperazione regionale e il richiamo alla stabilità geopolitica.",
+  "z4160184d": "Le testate in lingua spagnola sottolineano il peso psicologico dell'allerta bellica sulla popolazione civile cubana.",
+  "zbb55ba30": "La testata analizza la composizione dei vertici istituzionali nel quadro della fase di transizione politica bissau-guineana.",
+  "z5496689c": "I media di lingua tedesca pongono l'accento sui disservizi energetici e sulla paralisi della rete ferroviaria.",
+  "zcd02f295": "Il quotidiano romano mette a fuoco i rischi per la libertà di stampa e gli equilibri politici interni a Kiev.",
+  "z4c1e04ae": "Le testate arabe e mediorientali seguono con allarme i movimenti militari israeliani a ridosso della linea di confine siriana.",
+  "z77df3843": "La stampa di Lisbona si concentra sul saldo energetico nazionale e sulla forte dipendenza dalle forniture estere.",
+  "z43eb1ad8": "I media austriaci mettono in luce il messaggio di moderazione e ascolto rivolto dal presidente alla società civile.",
+  "ze86aa548": "Il reportage italiano evidenzia il contrasto tra le liturgie ufficiali e l'angoscia diffusa tra la cittadinanza per la minaccia bellica.",
+  "z238f32dd": "La stampa estera analizza una delle normative antifumo più rigide a livello internazionale e le relative eccezioni.",
+  "z884aca9b": "L'emittente pubblica italiana documenta i continui arrivi via mare sulla rotta del Mediterraneo centrale verso le coste siciliane.",
+  "z51b361fe": "L'emittente pubblica lituana pone l'accento sull'adeguamento delle infrastrutture civili per accogliere la presenza militare della Germania nel quadro della sicurezza NATO.",
+  "z48a100bc": "L'emittente greca sottolinea il ruolo delle forniture tecnologiche orientali nel potenziare le capacità offensive della Russia contro l'Ucraina.",
+  "zdcd58e3b": "La testata di Atene analizza la riapertura dei canali universitari verso la Gran Bretagna e il riavvicinamento diplomatico con l'Unione Europea.",
+  "zcc49b4ed": "L'agenzia macedone riporta i dettagli della vasta campagna di richiamo che coinvolge due dei principali gruppi automobilistici premium europei.",
+  "zde167bec": "L'organo vaticano valorizza l'impegno scientifico e negoziale volto a trovare vie di mediazione pacifiche nelle aree di crisi internazionali.",
+  "z6e66cbf7": "La testata d'opposizione all'estero denuncia le violazioni dei diritti umani e l'uso sproporzionato della forza giudiziaria e poliziesca nella città santa.",
+  "z4b7e9910": "Telex English si concentra sull'impatto visivo e sulle nuove tecnologie adottate nelle celebrazioni di Capodanno in Asia.",
+  "z33baa605": "HotNews mette in luce le speranze del Partito Democratico e le perplessità che accompagnano la figura del senatore statunitense.",
+  "z2e350ba9": "HotNews analizza gli scenari militari ed economici che allontanano una soluzione rapida e delineano un potenziale stallo strategico."
  },
  "contesti": {
   "z5f254f98": "Negli ultimi giorni gli Stati Uniti hanno sferrato raid aerei contro un cantiere navale e installazioni militari all'Avana, sostenendo di voler distruggere un arsenale offensivo. Cuba ha denunciato l'attacco come un'aggressione alla propria sovranità, aprendo successivamente il sito alla stampa internazionale per respingere le accuse e mostrare i danni materiali provocati dai missili americani.",
   "z75fd8a12": "Nei giorni precedenti Capodanno una serie di perturbazioni umide di origine pacifica ha iniziato a colpire la costa occidentale statunitense. Le abbondanti precipitazioni hanno progressivamente saturato i terreni della California, preparando il terreno per le diffuse inondazioni e per il blocco della viabilità montana verificatosi con l'intensificarsi del maltempo tra la vigilia e l'inizio del nuovo anno.",
   "z2edf8bcf": "Il calciatore brasiliano era sceso in campo con i Mamelodi Sundowns nella finale della Coppa Intercontinentale persa in Qatar contro il Paris Saint-Germain. Quattro giorni più tardi, durante una normale seduta di allenamento, aveva subito un fortissimo impatto alla testa che aveva reso necessario il ricovero d'urgenza in ospedale in condizioni critiche fino al decesso.",
   "z89a9baf4": "Nelle scorse settimane Donald Trump ha rinnovato l’offensiva protezionistica, minacciando tariffe generalizzate contro i principali partner commerciali degli Stati Uniti. Dopo le prime sanzioni doganali legate alle dispute sui flussi migratori e sul fentanyl al confine con Ottawa, Washington ha intensificato il confronto con Pechino sul settore automobilistico ed elettrico. I tentativi di mediazione con Canada e Cina non hanno evitato la rottura, sfociata ora nell’annuncio dei nuovi massimali tariffari.",
-  "z1f0db6cd": "Negli ultimi anni il sistema giudiziario neozelandese ha registrato una crescente serie di anomalie amministrative nei pagamenti telematici delle contravvenzioni. Molti cittadini hanno versato importi doppi o superiori al dovuto a causa di automatismi bancari e ritardi nell’aggiornamento delle pratiche. Le crescenti lamentele pubbliche hanno infine indotto le autorità a quantificare il fenomeno, rivelando flussi continui di milioni di dollari gestiti dagli uffici per effettuare i necessari rimborsi."
+  "z1f0db6cd": "Negli ultimi anni il sistema giudiziario neozelandese ha registrato una crescente serie di anomalie amministrative nei pagamenti telematici delle contravvenzioni. Molti cittadini hanno versato importi doppi o superiori al dovuto a causa di automatismi bancari e ritardi nell’aggiornamento delle pratiche. Le crescenti lamentele pubbliche hanno infine indotto le autorità a quantificare il fenomeno, rivelando flussi continui di milioni di dollari gestiti dagli uffici per effettuare i necessari rimborsi.",
+  "z4160184d": "Nelle ultime settimane i rapporti tra L'Avana e Washington sono precipitati a livelli di massima allerta. Il ritorno di Donald Trump alla Casa Bianca e la sua linea dura verso il governo caraibico, accompagnata da recenti azioni militari mirate statunitensi nella regione, hanno alimentato il timore di un'escalation diretta. Cuba, già provata da un grave collasso energetico e da una crisi economica cronica, ha risposto innalzando le difese e mobilitando le forze armate.",
+  "zcd02f295": "La tensione tra la stampa indipendente ucraina e le istituzioni si è intensificata dopo la pubblicazione di diverse inchieste su corruzione e influenze opache attorno alla cerchia presidenziale. Giornalisti investigativi di testate di primo piano, in particolare di Ukrainska Pravda, hanno denunciato pedinamenti, campagne diffamatorie online e pressioni da parte dei servizi di sicurezza e di figure vicine al partito di governo, sollevando forti preoccupazioni tra le organizzazioni internazionali a tutela della libertà di stampa.",
+  "z4c1e04ae": "A seguito del collasso del regime di Bashar al-Assad all'inizio di dicembre, Israele ha avviato ampie operazioni militari oltre la linea di demarcazione del 1974 sulle alture del Golan. Le forze di difesa israeliane hanno progressivamente occupato la zona cuscinetto e aree contigue nelle province di Quneitra e Daraa con l'obiettivo dichiarato di prevenire minacce ai propri confini, distruggendo depositi militari abbandonati dall'esercito siriano e consolidando nuove postazioni strategiche sul terreno."
  },
  "cronologie": {
   "z5f254f98": [
@@ -2535,6 +3181,48 @@ window.EDIZIONI["2027-01-01-sera"] = {
    [
     "Inizio 2025",
     "Verifiche contabili del ministero della Giustizia sui volumi effettivi dei rimborsi erogati"
+   ]
+  ],
+  "z4160184d": [
+   [
+    "Novembre - Dicembre",
+    "Inasprimento delle dichiarazioni di Trump contro il governo cubano"
+   ],
+   [
+    "Fine dicembre",
+    "Aumento della presenza militare e raid aerei statunitensi nell'area caraibica e mediorientale"
+   ],
+   [
+    "1 gennaio",
+    "Mobilitazione delle truppe cubane in occasione dell'anniversario della Rivoluzione"
+   ]
+  ],
+  "zcd02f295": [
+   [
+    "Ottobre - Novembre",
+    "Inchieste di Ukrainska Pravda sulle reti d'affari legate a figure della maggioranza parlamentare"
+   ],
+   [
+    "Dicembre",
+    "Denunce pubbliche di intimidazioni e pedinamenti ai danni dei reporter investigativi"
+   ],
+   [
+    "Inizio gennaio",
+    "Appelli della società civile e dei media indipendenti per la tutela dei giornalisti a Kiev"
+   ]
+  ],
+  "z4c1e04ae": [
+   [
+    "8 dicembre",
+    "Caduta del regime di Assad; le truppe israeliane avanzano nella zona cuscinetto del Golan"
+   ],
+   [
+    "Metà dicembre",
+    "Raid aerei e smantellamento di postazioni militari siriane nei governatorati meridionali"
+   ],
+   [
+    "Primi di gennaio",
+    "Incursione di mezzi corazzati israeliani nell'area di Wadi al-Raqad e verso Daraa"
    ]
   ]
  },
@@ -2644,6 +3332,58 @@ window.EDIZIONI["2027-01-01-sera"] = {
     }
    ],
    "divergono": "ANSA inserisce il provvedimento sui dazi nel contesto del mercato delle materie prime, menzionando le tariffe sul rame, il controllo cinese sulle terre rare e il caso Nvidia. Al contrario, la Repubblica e la Repubblica – Economia omettono questi temi e si concentrano sulla violazione delle norme dell'Organizzazione mondiale del commercio, citando la portavoce cinese Mao Ning. Inoltre, mentre ANSA accenna alla mancata firma di Trump sulla stretta ai chip, le due edizioni de la Repubblica specificano che la misura è stata voluta dal Congresso contro il volere del presidente, attribuendogli l'allarme sul rischio di una «terza guerra mondiale»."
+  },
+  "z4160184d": {
+   "voci": [
+    {
+     "n": "El País",
+     "c": "Madrid",
+     "p": "XX",
+     "t": "Il giudizio è parziale vista l'assenza del testo completo. La testata pone al centro i sessantotto anni della Rivoluzione cubana vissuti tra paura, incertezza e dispiegamento militare a L'Avana dopo i raid statunitensi. Evidenzia lo sfinimento popolare sintetizzato dal grido «meritiamo di vivere meglio».",
+     "b": "t"
+    },
+    {
+     "n": "La Jornada",
+     "c": "Città del Messico",
+     "p": "XX",
+     "t": "Il giudizio è parziale per mancanza del testo. L'intervento inquadra la minaccia militare contro Cuba come un atto di «guerra psicologica» condotto dall'«imperialismo statunitense». Denuncia l'azione estera come illegittima e ingiusta, rivendicando il diritto alla pace e richiamando un parallelo storico con il Vietnam.",
+     "b": "t"
+    },
+    {
+     "n": "NPR",
+     "c": "Washington",
+     "p": "US",
+     "t": "L'articolo offre una panoramica neutra e prettamente informativa sui principali scenari internazionali e interni per il nuovo anno. Menziona brevemente i raid statunitensi su Cuba definendoli interventi di fine 2026 ordinati da Trump, inserendoli accanto a questioni sull'Iran, dazi al Canada e appuntamenti culturali.",
+     "b": "a"
+    }
+   ],
+   "divergono": "El País focalizza l'attenzione sulla popolazione cubana, descrivendo il clima di sfinimento e le misure di sicurezza a L'Avana dopo i bombardamenti statunitensi. La Jornada propone invece una lettura ideologicamente orientata e critica verso Washington, denunciando una «guerra psicologica» imperialista e difendendo la sovranità dell'isola. All'opposto, NPR adotta un approccio informativo e distaccato, relegando l'attacco a Cuba a semplice fatto di cronaca militare americana recente, senza approfondire l'impatto interno o le accuse politiche avanzate dalle altre testate."
+  },
+  "zcd02f295": {
+   "voci": [
+    {
+     "n": "la Repubblica",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Il giudizio è parziale data l'assenza del testo integrale. Il quotidiano mette a fuoco le denunce di intimidazione sollevate da Ukrainska Pravda. L'attenzione è rivolta alle inchieste sul capogruppo parlamentare David Arakhamia e sulle reti di influenza politica ed economica riconducibili al cosiddetto «gruppo Monaco».",
+     "b": "t"
+    },
+    {
+     "n": "Il Fatto Quotidiano",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Con tono informativo, la testata descrive le indagini di Polizia e Sbu su minorenni reclutate online per avvelenare soldati ucraini nelle retrovie. Riporta le cifre ufficiali di settantasette procedimenti e sessanta vittime decedute per metadone, indicando come mandanti soggetti legati ai servizi segreti di Mosca.",
+     "b": "a"
+    },
+    {
+     "n": "la Repubblica – Esteri",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Il giudizio è parziale a causa dell'assenza del testo. La testata si concentra sulle intimidazioni subite dai giornalisti di Ukrainska Pravda dopo inchieste sul potere interno a Kiev. I soggetti indicati sono David Arakhamia e il «gruppo Monaco», accusati di esercitare crescenti pressioni sul tessuto economico e politico.",
+     "b": "t"
+    }
+   ],
+   "divergono": "la Repubblica e la Repubblica – Esteri dedicano la narrazione alle pressioni politiche e alle intimidazioni denunciate dalla stampa ucraina contro il cerchio di potere di David Arakhamia e del «gruppo Monaco». Al contrario, Il Fatto Quotidiano si discosta completamente dal tema della libertà di informazione, trattando una vicenda di spionaggio e avvelenamenti ai danni dell'esercito ucraino. In quest'ultimo resoconto, Ukrainska Pravda non compare come vittima di censure interne, bensì unicamente come fonte secondaria a cui la polizia nazionale ha comunicato il bilancio delle vittime."
   }
  },
  "luoghi": {
@@ -2679,14 +3419,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "z1a5e164f": {
    "n": "Europa",
    "p": [],
-   "pt": []
-  },
-  "z82eeddb4": {
-   "n": "Washington",
-   "p": [
-    "United States of America",
-    "Iran"
-   ],
    "pt": []
   },
   "z5f254f98": {
@@ -3202,6 +3934,154 @@ window.EDIZIONI["2027-01-01-sera"] = {
     "Cuba"
    ],
    "pt": []
+  },
+  "z03e78972": {
+   "n": "Lisbona",
+   "p": [
+    "Portugal"
+   ],
+   "pt": []
+  },
+  "z1d411f5c": {
+   "n": "Paramaribo",
+   "p": [
+    "Suriname"
+   ],
+   "pt": []
+  },
+  "z4160184d": {
+   "n": "L'Avana",
+   "p": [
+    "Cuba"
+   ],
+   "pt": []
+  },
+  "zbb55ba30": {
+   "n": "Bissau",
+   "p": [
+    "Guinea-Bissau"
+   ],
+   "pt": []
+  },
+  "z5496689c": {
+   "n": "Parigi",
+   "p": [
+    "France"
+   ],
+   "pt": []
+  },
+  "zcd02f295": {
+   "n": "Kiev",
+   "p": [
+    "Ukraine"
+   ],
+   "pt": []
+  },
+  "z4c1e04ae": {
+   "n": "Daraa",
+   "p": [
+    "Syria"
+   ],
+   "pt": []
+  },
+  "z77df3843": {
+   "n": "Lisbona",
+   "p": [
+    "Portugal"
+   ],
+   "pt": []
+  },
+  "z43eb1ad8": {
+   "n": "Vienna",
+   "p": [
+    "Austria"
+   ],
+   "pt": []
+  },
+  "ze86aa548": {
+   "n": "L'Avana",
+   "p": [
+    "Cuba"
+   ],
+   "pt": []
+  },
+  "z238f32dd": {
+   "n": "Londra",
+   "p": [
+    "United Kingdom"
+   ],
+   "pt": []
+  },
+  "z884aca9b": {
+   "n": "Lampedusa",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z51b361fe": {
+   "n": "Vilnius",
+   "p": [
+    "Lithuania"
+   ],
+   "pt": []
+  },
+  "z48a100bc": {
+   "n": "Mosca",
+   "p": [
+    "Russia"
+   ],
+   "pt": []
+  },
+  "zdcd58e3b": {
+   "n": "Londra",
+   "p": [
+    "United Kingdom"
+   ],
+   "pt": []
+  },
+  "zcc49b4ed": {
+   "n": "Pechino",
+   "p": [
+    "China"
+   ],
+   "pt": []
+  },
+  "zde167bec": {
+   "n": "Barcellona",
+   "p": [
+    "Spain"
+   ],
+   "pt": []
+  },
+  "z6e66cbf7": {
+   "n": "Qom",
+   "p": [
+    "Iran"
+   ],
+   "pt": []
+  },
+  "z4b7e9910": {
+   "n": "Hong Kong",
+   "p": [
+    "China"
+   ],
+   "pt": []
+  },
+  "z33baa605": {
+   "n": "Washington",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z2e350ba9": {
+   "n": "Kiev",
+   "p": [
+    "Ukraine",
+    "Russia"
+   ],
+   "pt": []
   }
  },
  "rilievo": {
@@ -3210,7 +4090,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "za06dcb73": 1,
   "ze3ce86ed": 1,
   "z1a5e164f": 1,
-  "z82eeddb4": 1,
   "z5f254f98": 3,
   "z75fd8a12": 2,
   "z2edf8bcf": 1,
@@ -3283,7 +4162,28 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "z1a479613": 1,
   "zc6d81c82": 1,
   "z85e41a70": 1,
-  "z6fef7fcd": 1
+  "z6fef7fcd": 1,
+  "z03e78972": 1,
+  "z1d411f5c": 1,
+  "z4160184d": 2,
+  "zbb55ba30": 1,
+  "z5496689c": 2,
+  "zcd02f295": 2,
+  "z4c1e04ae": 2,
+  "z77df3843": 1,
+  "z43eb1ad8": 1,
+  "ze86aa548": 1,
+  "z238f32dd": 1,
+  "z884aca9b": 1,
+  "z51b361fe": 1,
+  "z48a100bc": 1,
+  "zdcd58e3b": 1,
+  "zcc49b4ed": 1,
+  "zde167bec": 1,
+  "z6e66cbf7": 1,
+  "z4b7e9910": 1,
+  "z33baa605": 1,
+  "z2e350ba9": 1
  },
  "video": {},
  "pillole": []
