@@ -790,6 +790,15 @@ window.EDIZIONI["2027-01-01-sera"] = {
      "angolo": "",
      "atlas": "Italy",
      "t": "2027-01-01T18:01+01:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2027-01-01T08:12+00:00"
     }
    ],
    "data": "1 gen",
@@ -821,64 +830,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
      "angolo": "",
      "atlas": "Mauritius",
      "t": "2027-01-01T20:25+04:00"
-    }
-   ],
-   "data": "1 gen",
-   "ora": "20:17",
-   "uscita": "sera"
-  },
-  {
-   "id": "z5496689c",
-   "sez": "ambiente",
-   "titolo": "Francia nella morsa della tempesta Eric: blackout diffusi e trasporti bloccati",
-   "orig": "Sturm in Frankreich: 400.000 Haushalte ohne Strom",
-   "lead": "Le raffiche della tempesta Eric hanno colpito vaste zone della Francia, provocando l'interruzione della corrente elettrica in 400mila abitazioni e pesanti cancellazioni nel traffico ferroviario. Le forti intemperie hanno spinto le autorità a disporre restrizioni preventive alla circolazione e chiusure per ragioni di sicurezza in diversi siti di interesse.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "ORF",
-     "p": "XX",
-     "c": "Vienna",
-     "u": "https://orf.at/stories/3452572/",
-     "angolo": "",
-     "atlas": "Austria",
-     "t": "2027-01-01T17:50+01:00"
-    },
-    {
-     "n": "NZZ",
-     "p": "XX",
-     "c": "Zurigo",
-     "u": "https://www.nzz.ch/panorama/sturm-in-frankreich-400-000-haushalte-ohne-strom-ld.10105858",
-     "angolo": "",
-     "atlas": "Switzerland",
-     "t": "2027-01-01T16:56+00:00"
-    },
-    {
-     "n": "NOS",
-     "p": "XX",
-     "c": "Hilversum",
-     "u": "https://nos.nl/l/2646111",
-     "angolo": "",
-     "atlas": "Netherlands",
-     "t": "2027-01-01T17:53+01:00"
-    },
-    {
-     "n": "VRT NWS",
-     "p": "XX",
-     "c": "Bruxelles",
-     "u": "https://www.vrt.be/vrtnws/nl/2027/01/01/frankrijk-storm-eric.rss.xml",
-     "angolo": "",
-     "atlas": "Belgium",
-     "t": "2027-01-01T14:44+00:00"
-    },
-    {
-     "n": "Rai News",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.rainews.it/articoli/ultimora/francia-400000-famiglie-senza-luce-2e7627fe-13f1-4ecb-80f0-afbd4884326e.html",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2027-01-01T17:02+00:00"
     }
    ],
    "data": "1 gen",
@@ -1582,7 +1533,7 @@ window.EDIZIONI["2027-01-01-sera"] = {
   },
   {
    "id": "zd53b75db",
-   "sez": "tech",
+   "sez": "ambiente",
    "titolo": "Un segnale sotterraneo negli Stati Uniti riapre l'ipotesi di una quinta forza della natura",
    "orig": "Could there be a fifth force of nature? New research offers a clue",
    "lead": "Un misterioso segnale rilevato nelle profondità del sottosuolo negli Stati Uniti ha spinto un fisico italiano a formulare l'ipotesi dell'esistenza di una forza della natura fino a oggi del tutto sconosciuta. La ricerca scientifica offre nuovi indizi teorici che potrebbero mettere in discussione i modelli della fisica classica, suggerendo la presenza di un'ulteriore interazione fondamentale accanto a gravità, elettromagnetismo e forze nucleari. I dati continuano a essere esaminati dai ricercatori per confermare se le anomalie registrate possano aprire nuovi scenari teorici. Lo riferisce Euronews.",
@@ -1652,48 +1603,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
    "ora": "20:10",
    "uscita": "sera",
    "sub": "giochi"
-  },
-  {
-   "id": "z90a07ab6",
-   "sez": "sport",
-   "titolo": "Il calendario dello sport nel 2027: dagli Australian Open ai Mondiali femminili",
-   "orig": "27 for 2027: unmissable sporting events over the next 12 months",
-   "lead": "Il mondo dello sport si prepara a vivere dodici mesi ricchi di appuntamenti di massimo rilievo per il 2027, con un calendario che include la Coppa del Mondo femminile di calcio in Brasile e il Mondiale di rugby maschile in Australia, oltre alla Ryder Cup di golf in Europa. La stagione tennistica si apre invece con l'assenza annunciata di Jannik Sinner agli Australian Open per un problema al ginocchio, lasciando a Carlos Alcaraz il ruolo di favorito contro Novak Djokovic.",
-   "more": [
-    "Il calendario sportivo quadriennale distribuisce regolarmente le grandi rassegne mondiali per evitare sovrapposizioni e massimizzare l'interesse globale degli appassionati. Il 2027 si preannuncia come un anno cruciale per consolidare il crescente seguito delle competizioni femminili d'élite, garantendo palcoscenici prestigiosi e nuove opportunità economiche al movimento sportivo professionistico nelle diverse discipline olimpiche."
-   ],
-   "fonti": [
-    {
-     "n": "The Guardian",
-     "p": "UK",
-     "c": "Londra",
-     "u": "https://www.theguardian.com/sport/2027/jan/01/27-for-2027-unmissable-sporting-events-over-the-next-12-months",
-     "angolo": "",
-     "atlas": "United Kingdom",
-     "t": "2027-01-01T00:01+00:00"
-    },
-    {
-     "n": "EarthSky",
-     "p": "US",
-     "c": "Austin",
-     "u": "https://earthsky.org/tonight/best-stargazing-of-2027-top-events/",
-     "angolo": "",
-     "atlas": "United States of America",
-     "t": "2027-01-01T18:00+00:00"
-    },
-    {
-     "n": "The New York Times – Viaggi",
-     "p": "US",
-     "c": "New York",
-     "u": "https://www.nytimes.com/2026/12/28/travel/womens-sports-events-2027.html",
-     "angolo": "",
-     "atlas": "United States of America",
-     "t": "2026-12-28T10:00+00:00"
-    }
-   ],
-   "data": "1 gen",
-   "ora": "20:10",
-   "uscita": "sera"
   },
   {
    "id": "zbe248868",
@@ -2419,6 +2328,15 @@ window.EDIZIONI["2027-01-01-sera"] = {
      "angolo": "",
      "atlas": "Italy",
      "t": "2027-01-01T16:04+00:00"
+    },
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/sito/notizie/economia/2027/01/01/venticinque-anni-con-leuro-cemento-dellintegrazione-europea-e-faro-per-lue_cf70fcdb-82f0-4344-b48a-2f93f31904ec.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T13:49+01:00"
     }
    ],
    "data": "1 gen",
@@ -2780,29 +2698,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
      "p": "IT",
      "c": "Roma",
      "u": "https://www.ilmessaggero.it/economia/schede/attacchi_cyber_come_proteggere_dispositivi_conti_dati_personali-9978846.html",
-     "angolo": "",
-     "atlas": "Italy"
-    }
-   ],
-   "data": "",
-   "ora": "20:10",
-   "uscita": "sera"
-  },
-  {
-   "id": "z2315a907",
-   "sez": "viaggi",
-   "titolo": "Autostrade: scattano i rincari del 2,1% sui pedaggi in Italia con tratte esentate",
-   "orig": "Pedaggi autostradali, rincari da oggi: +2,1%. Quali tratte sono esentate (e dove invece aumentano di più)",
-   "lead": "A partire dal primo gennaio sono entrati in vigore gli aumenti delle tariffe dei pedaggi sulla rete autostradale italiana, stabiliti dal ministero delle Infrastrutture e dei Trasporti d'intesa con il ministero dell'Economia e delle Finanze. L'adeguamento tariffario medio prevede un incremento pari al 2,1 percento, sebbene l'applicazione non sia omogenea su tutto il territorio nazionale: mentre alcune tratte autostradali beneficiano di un'esenzione totale dai rincari, in altri tratti della penisola si registrano aumenti percentuali più consistenti a carico dei viaggiatori. Lo riferisce Il Messaggero – Economia.",
-   "more": [
-    "I pedaggi autostradali in Italia sono soggetti ad aggiornamenti periodici calcolati sulla base delle convenzioni tra lo Stato e le società concessionarie che gestiscono la rete. Le formule di adeguamento tengono conto del tasso d'inflazione programmato, del recupero della produttività e degli investimenti sostenuti per la manutenzione e l'ammodernamento delle infrastrutture viarie, con variazioni specifiche a seconda delle singole concessioni."
-   ],
-   "fonti": [
-    {
-     "n": "Il Messaggero – Economia",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.ilmessaggero.it/economia/schede/pedaggi_autostradali_aumenti_oggi_tratte_quali_sono-9980862.html",
      "angolo": "",
      "atlas": "Italy"
     }
@@ -4421,30 +4316,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
    "uscita": "17"
   },
   {
-   "id": "z073d0c7e",
-   "sez": "economia",
-   "titolo": "L'euro compie venticinque anni, «cemento» dell'integrazione europea",
-   "orig": "Venticinque anni con l'euro, cemento dell'integrazione europea e faro per l'Ue",
-   "lead": "L'euro raggiunge il quarto di secolo. ANSA lo presenta come il cemento dell'integrazione europea e un faro per l'Unione. L'anniversario cade in quello che l'agenzia definisce l'anno più pericoloso per il futuro comune dei Ventisette Paesi membri. La ricorrenza diventa così l'occasione per riflettere sul ruolo della moneta unica e sulle prospettive dell'Europa. Lo riferisce ANSA.",
-   "more": [
-    "Le banconote e le monete in euro entrarono in circolazione il 1° gennaio 2002; la moneta esisteva già dal 1999 per le transazioni non in contanti. Non tutti i 27 Stati dell'Unione l'hanno adottata."
-   ],
-   "fonti": [
-    {
-     "n": "ANSA",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.ansa.it/sito/notizie/economia/2027/01/01/venticinque-anni-con-leuro-cemento-dellintegrazione-europea-e-faro-per-lue_cf70fcdb-82f0-4344-b48a-2f93f31904ec.html",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2027-01-01T13:49+01:00"
-    }
-   ],
-   "data": "1 gen",
-   "ora": "17:03",
-   "uscita": "17"
-  },
-  {
    "id": "z43d3b759",
    "sez": "adolescenti",
    "titolo": "Unicef: in Italia oltre un minore su quattro a rischio povertà o esclusione",
@@ -5189,6 +5060,51 @@ window.EDIZIONI["2027-01-01-sera"] = {
      "angolo": "",
      "atlas": "Morocco",
      "t": "2027-01-01T13:25+00:00"
+    },
+    {
+     "n": "ORF",
+     "p": "XX",
+     "c": "Vienna",
+     "u": "https://orf.at/stories/3452572/",
+     "angolo": "",
+     "atlas": "Austria",
+     "t": "2027-01-01T17:50+01:00"
+    },
+    {
+     "n": "NZZ",
+     "p": "XX",
+     "c": "Zurigo",
+     "u": "https://www.nzz.ch/panorama/sturm-in-frankreich-400-000-haushalte-ohne-strom-ld.10105858",
+     "angolo": "",
+     "atlas": "Switzerland",
+     "t": "2027-01-01T16:56+00:00"
+    },
+    {
+     "n": "NOS",
+     "p": "XX",
+     "c": "Hilversum",
+     "u": "https://nos.nl/l/2646111",
+     "angolo": "",
+     "atlas": "Netherlands",
+     "t": "2027-01-01T17:53+01:00"
+    },
+    {
+     "n": "VRT NWS",
+     "p": "XX",
+     "c": "Bruxelles",
+     "u": "https://www.vrt.be/vrtnws/nl/2027/01/01/frankrijk-storm-eric.rss.xml",
+     "angolo": "",
+     "atlas": "Belgium",
+     "t": "2027-01-01T14:44+00:00"
+    },
+    {
+     "n": "Rai News",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.rainews.it/articoli/ultimora/francia-400000-famiglie-senza-luce-2e7627fe-13f1-4ecb-80f0-afbd4884326e.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T17:02+00:00"
     }
    ],
    "data": "1 gen",
@@ -5723,30 +5639,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
    "uscita": "13"
   },
   {
-   "id": "z0fd447df",
-   "sez": "mondo",
-   "titolo": "L'Avana, Cuba in ansia per il timore di un nuovo attacco americano",
-   "orig": "From Havana: Cuba on edge amid fears of another US attack",
-   "lead": "A Cuba regnano incertezza e tensione dopo l'attacco degli Stati Uniti contro L'Avana. La popolazione teme che l'azione militare possa ripetersi, mentre circolano notizie non confermate su possibili nuovi raid. Il racconto arriva direttamente dalla capitale e descrive un Paese in allerta, senza che al momento ci siano certezze sulle prossime mosse di Washington. Le voci di ulteriori attacchi vanno quindi considerate con cautela. Lo riferisce Al Jazeera.",
-   "more": [
-    "Cuba si trova a circa 150 chilometri dalle coste della Florida. I rapporti con gli Stati Uniti sono conflittuali dalla rivoluzione del 1959, con momenti di massima tensione come la crisi dei missili del 1962, e un embargo economico in vigore da decenni."
-   ],
-   "fonti": [
-    {
-     "n": "Al Jazeera",
-     "p": "QA",
-     "c": "Doha",
-     "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana",
-     "angolo": "",
-     "atlas": "Qatar",
-     "t": "2027-01-01T08:12+00:00"
-    }
-   ],
-   "data": "1 gen",
-   "ora": "12:32",
-   "uscita": "13"
-  },
-  {
    "id": "z7321a7e2",
    "sez": "italia",
    "titolo": "Autostrade, da oggi pedaggi in aumento del 2,1%",
@@ -5764,6 +5656,14 @@ window.EDIZIONI["2027-01-01-sera"] = {
      "angolo": "",
      "atlas": "Italy",
      "t": "2027-01-01T11:36+01:00"
+    },
+    {
+     "n": "Il Messaggero – Economia",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ilmessaggero.it/economia/schede/pedaggi_autostradali_aumenti_oggi_tratte_quali_sono-9980862.html",
+     "angolo": "",
+     "atlas": "Italy"
     }
    ],
    "data": "1 gen",
@@ -8026,7 +7926,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "za06dcb73": "Il quotidiano sottolinea l'importanza della tregua per frenare l'avanzata dell'Ebola nelle zone di guerra.",
   "zd88bd773": "Al Jazeera mette in evidenza le truffe e le estorsioni subite dagli sfollati.",
   "z6dd62bad": "Al Jazeera evidenzia le proteste di Capodanno legate allo sgombero.",
-  "z0fd447df": "Al Jazeera si concentra sul clima di paura tra i cubani.",
   "z7321a7e2": "L'ANSA evidenzia i rincari di inizio anno su autostrade e sigarette.",
   "zb46a2067": "Rai News mette in primo piano il richiamo del Papa contro la sopraffazione.",
   "z04964e0b": "Al Jazeera mette in risalto il primo spettacolo ufficiale di fuochi ad Abuja.",
@@ -8123,7 +8022,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "z61728ae5": "Le testate segnalano i rischi legati a ghiaccio e scarsa visibilità.",
   "zaf8495bc": "Rai News evidenzia i disservizi in Toscana; Il Sole 24 Ore e la Repubblica la violazione dei dati A2A e l'uso dell'IA.",
   "z7e48ff6c": "ANSA guarda alle mostre delle festività, la Repubblica e Il Fatto Quotidiano al calendario del 2027.",
-  "z073d0c7e": "ANSA evidenzia il valore unificante dell'euro in un momento delicato per l'Ue.",
   "z43d3b759": "Orizzonte Scuola evidenzia la diffusione del rischio di povertà tra i minori.",
   "z274d8bc1": "Domus guarda ai progetti architettonici attesi nel nuovo anno.",
   "z3985ac54": "OndaRock celebra gli anniversari dei dischi del 1977.",
@@ -8171,7 +8069,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "zd53b75db": "Il canale d'informazione mette a fuoco le implicazioni scientifiche dell'anomalia sotterranea teorizzata dal fisico italiano.",
   "z8d7cedd9": "La rivista specializzata approfondisce il dilemma identitario di Matera tra autorappresentazione e progettazione urbana.",
   "ze8f6d69d": "La testata approfondisce le indicazioni pedagogiche dell'esperto sull'importanza formativa della lettura ai figli.",
-  "z90a07ab6": "Le testate delineano i principali avvenimenti sportivi e l'impatto delle assenze annunciate per i tornei del 2027.",
   "zbe248868": "Il giornale economico britannico analizza le difficoltà e le strategie di riconversione dei fornitori automobilistici americani.",
   "ze79aaa93": "CBC News pone l'accento sull'appello alla cooperazione scientifica lanciato dall'astronauta Joshua Kutryk dall'orbita terrestre.",
   "zd96947e8": "NOS sottolinea l'eccezionalità del ritrovamento di fotografie a colori su un evento storico finora documentato in bianco e nero.",
@@ -8210,7 +8107,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "zcdb5fcd0": "Il Messaggero – Economia chiarisce che la misura riguarda esclusivamente lo sblocco delle pratiche arretrate e non costituisce una nuova sanatoria.",
   "z100f5ff6": "Il Messaggero – Economia evidenzia il richiamo dell'Acer all'Arera sul calcolo dei costi marginali nei mercati energetici.",
   "zf8cdfeb6": "Il Messaggero – Economia sottolinea il netto incremento degli incidenti informatici confermati registrato dalla presidenza del Consiglio.",
-  "z2315a907": "Il Messaggero – Economia illustra la mappa degli aumenti dei pedaggi stabiliti dai ministeri, segnalando le tratte escluse dagli aumenti.",
   "zf48b87cb": "L'espansione del gruppo baltico negli Stati Uniti tramite acquisizioni.",
   "z3852bbf9": "Il passaggio della vigilanza sul credito al consumo alla banca centrale lettone.",
   "z6b504914": "L'impatto delle nuove regole europee sul prezzo del carbonio per l'industria marocchina.",
@@ -8234,7 +8130,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "z1d411f5c": "I media dell'area caraibica evidenziano la cooperazione regionale e il richiamo alla stabilità geopolitica.",
   "z4160184d": "Le testate in lingua spagnola sottolineano il peso psicologico dell'allerta bellica sulla popolazione civile cubana.",
   "zbb55ba30": "La testata analizza la composizione dei vertici istituzionali nel quadro della fase di transizione politica bissau-guineana.",
-  "z5496689c": "I media di lingua tedesca pongono l'accento sui disservizi energetici e sulla paralisi della rete ferroviaria.",
   "zcd02f295": "Il quotidiano romano mette a fuoco i rischi per la libertà di stampa e gli equilibri politici interni a Kiev.",
   "z4c1e04ae": "Le testate arabe e mediorientali seguono con allarme i movimenti militari israeliani a ridosso della linea di confine siriana.",
   "z43eb1ad8": "I media austriaci mettono in luce il messaggio di moderazione e ascolto rivolto dal presidente alla società civile.",
@@ -9020,13 +8915,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
    ],
    "pt": []
   },
-  "z0fd447df": {
-   "n": "L'Avana",
-   "p": [
-    "Cuba"
-   ],
-   "pt": []
-  },
   "z7321a7e2": {
    "n": "Italia",
    "p": [
@@ -9665,16 +9553,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
    ],
    "pt": []
   },
-  "z073d0c7e": {
-   "n": "Unione europea",
-   "p": [
-    "Italy",
-    "France",
-    "Germany",
-    "Spain"
-   ],
-   "pt": []
-  },
   "z43d3b759": {
    "n": "Italia",
    "p": [
@@ -10006,13 +9884,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
    ],
    "pt": []
   },
-  "z90a07ab6": {
-   "n": "Melbourne",
-   "p": [
-    "Australia"
-   ],
-   "pt": []
-  },
   "zbe248868": {
    "n": "Washington",
    "p": [
@@ -10286,13 +10157,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
    ],
    "pt": []
   },
-  "z2315a907": {
-   "n": "Roma",
-   "p": [
-    "Italy"
-   ],
-   "pt": []
-  },
   "zf48b87cb": {
    "n": "Texas",
    "p": [
@@ -10453,13 +10317,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
    "n": "Bissau",
    "p": [
     "Guinea-Bissau"
-   ],
-   "pt": []
-  },
-  "z5496689c": {
-   "n": "Parigi",
-   "p": [
-    "France"
    ],
    "pt": []
   },
@@ -10686,7 +10543,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "za06dcb73": 1,
   "zd88bd773": 1,
   "z6dd62bad": 1,
-  "z0fd447df": 2,
   "z7321a7e2": 2,
   "zb46a2067": 2,
   "z04964e0b": 3,
@@ -10783,7 +10639,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "z61728ae5": 1,
   "zaf8495bc": 2,
   "z7e48ff6c": 1,
-  "z073d0c7e": 2,
   "z43d3b759": 2,
   "z274d8bc1": 1,
   "z3985ac54": 1,
@@ -10831,7 +10686,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "zd53b75db": 1,
   "z8d7cedd9": 1,
   "ze8f6d69d": 1,
-  "z90a07ab6": 2,
   "zbe248868": 1,
   "ze79aaa93": 2,
   "zd96947e8": 1,
@@ -10870,7 +10724,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "zcdb5fcd0": 1,
   "z100f5ff6": 1,
   "zf8cdfeb6": 1,
-  "z2315a907": 1,
   "zf48b87cb": 1,
   "z3852bbf9": 1,
   "z6b504914": 1,
@@ -10894,7 +10747,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "z1d411f5c": 1,
   "z4160184d": 2,
   "zbb55ba30": 1,
-  "z5496689c": 2,
   "zcd02f295": 2,
   "z4c1e04ae": 2,
   "z43eb1ad8": 1,
