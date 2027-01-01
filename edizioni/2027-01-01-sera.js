@@ -3,6 +3,678 @@ window.EDIZIONI["2027-01-01-sera"] = {
  "tipo": "sera",
  "news": [
   {
+   "id": "z570e8dd2",
+   "sez": "mondo",
+   "titolo": "New York, esplode un camion nell'East Village: almeno tre feriti",
+   "orig": "Truck explosion in New York City injures at least three",
+   "lead": "Un camion è esploso a mezzogiorno nell'East Village, quartiere di New York, provocando il ferimento di almeno tre persone. La deflagrazione è stata così forte da essere udita a diversi isolati di distanza. Le informazioni disponibili non indicano le cause dello scoppio, né precisano le condizioni dei feriti o l'entità degli eventuali danni agli edifici e alla strada circostanti. Il bilancio di almeno tre persone ferite è quello riportato finora. Lo riferisce BBC News.",
+   "more": [
+    "L'East Village si trova nella parte sud-orientale di Manhattan ed è una zona densamente abitata, con molti locali, negozi e palazzi residenziali."
+   ],
+   "fonti": [
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2027-01-01T17:52+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:29",
+   "uscita": "sera"
+  },
+  {
+   "id": "z1bafbe21",
+   "sez": "mondo",
+   "titolo": "Cisgiordania, due bambini palestinesi feriti in un attacco di coloni israeliani",
+   "orig": "Two Palestinian children injured during Israeli settler attack in West Bank",
+   "lead": "Due bambini palestinesi sono rimasti feriti durante un attacco di coloni israeliani in Cisgiordania. Secondo la Mezzaluna Rossa Palestinese, l'organizzazione di soccorso che ha dato notizia delle lesioni, i piccoli sono stati colpiti con spray al peperoncino dai coloni. Le informazioni disponibili non precisano la località esatta dell'episodio, l'età dei bambini, la gravità delle loro condizioni né le circostanze che hanno preceduto l'aggressione. Non sono riportate nemmeno reazioni da parte israeliana. Lo riferisce Al Jazeera.",
+   "more": [
+    "La Cisgiordania è un territorio occupato da Israele dal 1967. Vi sorgono insediamenti israeliani considerati illegali dalla gran parte della comunità internazionale, posizione che Israele contesta. Gli episodi di violenza che coinvolgono coloni sono da tempo fonte di tensione."
+   ],
+   "fonti": [
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2027-01-01T17:06+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:29",
+   "uscita": "sera"
+  },
+  {
+   "id": "z481962a2",
+   "sez": "mondo",
+   "titolo": "Iran, il Regno Unito ritira il personale dell'ambasciata per motivi di sicurezza",
+   "orig": "++ Gb, 'ritirato il personale dell'ambasciata in Iran per motivi di sicurezza' ++",
+   "lead": "Il personale dell'ambasciata britannica in Iran è stato ritirato per motivi di sicurezza. La sede diplomatica, secondo quanto comunicato, non interrompe la propria attività ma continuerà a operare da remoto. Le informazioni disponibili non specificano quali rischi abbiano portato alla decisione, quante persone siano coinvolte, quando sia avvenuta la partenza né per quanto tempo durerà questa modalità di lavoro. Non risultano riportate, al momento, reazioni da parte delle autorità iraniane. Lo riferisce ANSA.",
+   "more": [
+    "Il ritiro del personale diplomatico è una misura precauzionale che gli Stati adottano quando ritengono a rischio la sicurezza dei propri funzionari. Non equivale di per sé alla rottura delle relazioni diplomatiche."
+   ],
+   "fonti": [
+    {
+     "n": "ANSA",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ansa.it/sito/notizie/flash/2027/01/01/gb-ritirato-il-personale-dellambasciata-in-iran-per-motivi-di-sicurezza_772c35f0-186a-4ca0-841b-a38018a71a40.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T19:37+01:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:29",
+   "uscita": "sera"
+  },
+  {
+   "id": "z75fd8a12",
+   "sez": "prima",
+   "titolo": "California, tempesta di Capodanno: strade allagate, frane e bufere di neve",
+   "orig": "Powerful storm pummels California, flooding streets and submerging vehicles",
+   "lead": "Una nuova e potente tempesta invernale ha investito la California nel giorno di Capodanno. Piogge intense hanno allagato le strade, sommerso veicoli e provocato colate di fango nel sud dello Stato, mentre in montagna una bufera ha scaricato tanta neve da misurarla in piedi anziché in pollici. I meteorologi avvertono che pioggia, vento forte e neve in quota potrebbero proseguire nel nuovo anno, con disagi per viaggi e festeggiamenti. Secondo gli esperti citati da The Straits Times, un El Niño particolarmente forte contribuisce al maltempo negli Stati Uniti.",
+   "more": [
+    "El Niño è un riscaldamento periodico delle acque superficiali del Pacifico equatoriale che modifica la circolazione atmosferica. Nei suoi episodi più intensi tende a favorire inverni più piovosi in California, in particolare nella parte meridionale."
+   ],
+   "fonti": [
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2026-12-30T21:31+00:00"
+    },
+    {
+     "n": "NPR",
+     "p": "US",
+     "c": "Washington",
+     "u": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2027-01-01T12:24-05:00"
+    },
+    {
+     "n": "PBS NewsHour",
+     "p": "US",
+     "c": "Arlington",
+     "u": "https://www.pbs.org/newshour/nation/new-years-storm-batters-california-with-more-drenching-rains-and-a-blizzard-in-the-mountains",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2027-01-01T12:31-05:00"
+    },
+    {
+     "n": "CBC News",
+     "p": "XX",
+     "c": "Toronto",
+     "u": "https://www.cbc.ca/news/world/storms-california-tornado-9.7478860?cmp=rss",
+     "angolo": "",
+     "atlas": "Canada",
+     "t": "2027-01-01T04:49-05:00"
+    },
+    {
+     "n": "The Straits Times",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.straitstimes.com/world/united-states/new-year-storm-batters-california-unleashing-floods-mudslides-and-a-mountain-blizzard",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2027-01-02T00:45+08:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:29",
+   "uscita": "sera"
+  },
+  {
+   "id": "z71989b11",
+   "sez": "mondo",
+   "titolo": "Yemen, il governo accusa gli Houthi di aver bombardato una moschea a Taiz",
+   "orig": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+   "lead": "Il governo dello Yemen accusa gli Houthi di aver colpito con l'artiglieria una moschea a Taiz. L'esercito yemenita afferma inoltre di aver lanciato un contrattacco a Mashraa e Hadnan, sulle montagne che dominano la città. Le accuse provengono dalle parti coinvolte.",
+   "more": [
+    "In Yemen è in corso dal 2014 un conflitto tra il movimento Houthi, che controlla la capitale Sana'a, e il governo riconosciuto a livello internazionale, sostenuto da una coalizione guidata dall'Arabia Saudita. Taiz è una delle città più contese."
+   ],
+   "fonti": [
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2027-01-01T18:19+00:00"
+    },
+    {
+     "n": "TASS",
+     "p": "XX",
+     "c": "Mosca",
+     "u": "https://tass.com/world/2244115",
+     "angolo": "",
+     "atlas": "Russia",
+     "t": "2027-01-01T19:07+03:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:29",
+   "uscita": "sera"
+  },
+  {
+   "id": "zd7a40643",
+   "sez": "mondo",
+   "titolo": "Bhutan, si studiano soluzioni durature per la frana di Aieslip",
+   "orig": "GMC plans long-term solutions for Aieslip landslide",
+   "lead": "La strada stretta, dissestata e soggetta a frane di Aieslip, lungo l'asse tra Gelephu e Trongsa, in Bhutan, potrebbe presto migliorare. L'autorità della Gelephu Mindfulness City prevede di condurre un'indagine dettagliata sul sito per individuare soluzioni di lungo periodo alla ricorrente instabilità del versante. Il punto critico si trova a circa otto chilometri da Gelephu e continua a registrare cedimenti frequenti, nonostante le diverse misure di contenimento adottate in passato. Lo riferisce Bhutan Broadcasting Service.",
+   "more": [
+    "Il Bhutan è un Paese himalayano dal territorio in gran parte montuoso, dove piogge monsoniche e pendii ripidi rendono le strade vulnerabili alle frane. La Gelephu Mindfulness City è un grande progetto di sviluppo nel sud del Paese."
+   ],
+   "fonti": [
+    {
+     "n": "Bhutan Broadcasting Service",
+     "p": "XX",
+     "c": "Thimphu",
+     "u": "https://www.bbs.bt/250671/",
+     "angolo": "",
+     "atlas": "Bhutan",
+     "t": "2027-01-01T11:48+00:00"
+    },
+    {
+     "n": "Citizen Digital",
+     "p": "XX",
+     "c": "Nairobi",
+     "u": "https://citizen.digital/article/pochettino-targets-long-term-signings-at-struggling-man-utd-n396426",
+     "angolo": "",
+     "atlas": "Kenya",
+     "t": "2027-01-01T17:20+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:29",
+   "uscita": "sera"
+  },
+  {
+   "id": "zace5c58e",
+   "sez": "sport",
+   "titolo": "Espérance di Tunisi, sei partite in programma a gennaio",
+   "orig": "L’Espérance de Tunis : un mois de janvier à six rendez-vous",
+   "lead": "L'Espérance Sportive de Tunis si prepara a un mese di gennaio particolarmente fitto, con sei incontri tra campionato e competizione continentale. La squadra, soprannominata «Sang et Or», aprirà l'anno il 2 gennaio contro il CAB allo stadio di Radès. Volerà poi in Angola per affrontare il Petro Atlético il 9 gennaio e successivamente il Wiliete, in calendario il 17. Il programma richiederà quindi di alternare gli impegni in patria alle trasferte africane. Lo riferisce La Presse de Tunisie.",
+   "more": [
+    "L'Espérance di Tunisi è uno dei club più titolati della Tunisia e del calcio africano, con diversi successi nella Champions League della confederazione africana."
+   ],
+   "fonti": [
+    {
+     "n": "La Presse de Tunisie",
+     "p": "XX",
+     "c": "Tunisi",
+     "u": "https://www.lapresse.tn/2027/01/01/lesperance-de-tunis-un-mois-de-janvier-a-six-rendez-vous/",
+     "angolo": "",
+     "atlas": "Tunisia",
+     "t": "2027-01-01T17:26+00:00"
+    },
+    {
+     "n": "L'Express de Madagascar",
+     "p": "XX",
+     "c": "Antananarivo",
+     "u": "https://www.lexpress.mg/feeds/2625333192850330711/comments/default",
+     "angolo": "",
+     "atlas": "Madagascar",
+     "t": "2026-12-31T05:40+03:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:29",
+   "uscita": "sera"
+  },
+  {
+   "id": "z20d53b4c",
+   "sez": "mondo",
+   "titolo": "Brasile, naufragio di Búzios: il pilota attribuisce il ribaltamento ai movimenti a bordo",
+   "orig": "“È colpa della madre e della tata, si sono alzate perché il bambino piangeva”: l’assurda versione del pilota accusato della morte di Diógenes",
+   "lead": "Il comandante della barca coinvolta nella tragedia di Armação dos Búzios, in Brasile, in cui sono morte quattro persone, ha fornito alla polizia la sua versione: l'imbarcazione si sarebbe capovolta perché la moglie del portiere Diógenes e la tata del figlio si erano alzate per calmare il bambino che piangeva. Il pilota è accusato per la morte del calciatore. Folha de S.Paulo riporta che dalle deposizioni emergono anche il mare agitato e la presenza di un solo giubbotto di salvataggio.",
+   "more": [
+    "Armação dos Búzios è una località balneare dello Stato di Rio de Janeiro. Nelle indagini sui naufragi si verificano di norma le condizioni del mare, il numero di passeggeri e la disponibilità delle dotazioni di sicurezza."
+   ],
+   "fonti": [
+    {
+     "n": "Il Fatto Quotidiano",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ilfattoquotidiano.it/2027/01/01/morte-diogenes-buzios-pilota-barca-versione-colpa-moglie-tata/8617505/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T17:58+00:00"
+    },
+    {
+     "n": "Folha de S.Paulo",
+     "p": "XX",
+     "c": "San Paolo",
+     "u": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2027/01/sentenca-de-morte-mar-agitado-e-um-so-colete-o-que-dizem-depoimentos-do-caso-diogenes.shtml",
+     "angolo": "",
+     "atlas": "Brazil",
+     "t": "2027-01-01T15:52-03:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:29",
+   "uscita": "sera"
+  },
+  {
+   "id": "z0e8af92a",
+   "sez": "musica",
+   "titolo": "Musica 2027, i tour e gli album più attesi",
+   "orig": "Music in 2027: The tours and albums we’re most looking forward to",
+   "lead": "Il 2027 si annuncia come un altro anno ricco per gli appassionati di musica. Il quotidiano australiano passa in rassegna i tour e gli album che attende con maggiore interesse nei prossimi mesi, in una panoramica che va dai BTS, gruppo sudcoreano, al cantautore statunitense Zach Bryan, passando per molti altri artisti. La selezione guarda sia alle esibizioni dal vivo sia alle nuove pubblicazioni discografiche previste nel corso dell'anno appena iniziato. Lo riferisce Sydney Morning Herald.",
+   "more": [
+    "I BTS sono tra i gruppi di K-pop più popolari al mondo. Zach Bryan è un cantautore statunitense legato ai generi country e folk."
+   ],
+   "fonti": [
+    {
+     "n": "Sydney Morning Herald",
+     "p": "XX",
+     "c": "Sydney",
+     "u": "https://www.smh.com.au/culture/music/music-in-2027-the-tours-and-albums-we-re-most-looking-forward-to-20270102-p61oza.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+     "angolo": "",
+     "atlas": "Australia",
+     "t": "2027-01-02T05:30+11:00"
+    },
+    {
+     "n": "South China Morning Post – Sport",
+     "p": "XX",
+     "c": "Hong Kong",
+     "u": "https://www.scmp.com/sport/racing/article/3380081/lor-and-badel-looking-forward-classic-mile-after-solid-state-lands-first-group-win",
+     "angolo": "",
+     "atlas": "China",
+     "t": "2027-01-01T11:23+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:29",
+   "uscita": "sera"
+  },
+  {
+   "id": "zd9224da0",
+   "sez": "mondo",
+   "titolo": "Uganda, i residenti di Ibanda contestano il servizio idrico",
+   "orig": "Ibanda Residents Question NWSC Water Service Delivery",
+   "lead": "A Ibanda, in Uganda, il forum dei cittadini critica l'inaffidabilità della fornitura di acqua corrente e indica la NWSC, la società che gestisce il servizio, come il peggior fornitore di servizi del 2026. Le contestazioni arrivano mentre un progetto infrastrutturale da 2,5 miliardi di scellini alimenta le speranze di un migliore accesso all'acqua. Il confronto riguarda quindi i disservizi lamentati dai residenti e i benefici attesi dal nuovo investimento. Lo riferisce Nile Post.",
+   "more": [
+    "La NWSC (National Water and Sewerage Corporation) è l'azienda pubblica ugandese responsabile dei servizi idrici e fognari in molti centri del Paese. L'accesso continuo all'acqua potabile è importante per la salute e le attività economiche."
+   ],
+   "fonti": [
+    {
+     "n": "Nile Post",
+     "p": "XX",
+     "c": "Kampala",
+     "u": "https://nilepost.co.ug/news/397738/ibanda-residents-question-nwsc-water-service-delivery",
+     "angolo": "",
+     "atlas": "Uganda",
+     "t": "2027-01-01T17:02+03:00"
+    },
+    {
+     "n": "Sierraloaded",
+     "p": "XX",
+     "c": "Freetown",
+     "u": "https://sierraloaded.sl/local/lungi-residents-water-bursts-underground/",
+     "angolo": "",
+     "atlas": "Sierra Leone",
+     "t": "2027-01-01T18:49+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:29",
+   "uscita": "sera"
+  },
+  {
+   "id": "z8f7b775a",
+   "sez": "mondo",
+   "titolo": "Bangui, la Corte d'appello giudica soddisfacente il bilancio delle sessioni penali 2026",
+   "orig": "Sessions criminelles 2026 : un bilan jugé satisfaisant selon la Cour d’Appel",
+   "lead": "La Corte d'appello di Bangui, nella Repubblica Centrafricana, considera soddisfacente il bilancio delle sessioni penali del 2026. La sessione straordinaria si è chiusa il 29 dicembre, dopo tre settimane di udienze. In occasione della chiusura, la procura generale presso la Corte ha tracciato un resoconto delle tre sessioni organizzate nel corso dell'anno. Le informazioni disponibili non riportano il numero dei processi celebrati né l'esito delle sentenze pronunciate. Lo riferisce Radio Ndeke Luka.",
+   "more": [
+    "Le sessioni criminali sono cicli di udienze dedicati ai reati più gravi. Nella Repubblica Centrafricana, segnata da anni di conflitto, il funzionamento della giustizia è un elemento importante per la stabilità."
+   ],
+   "fonti": [
+    {
+     "n": "Radio Ndeke Luka",
+     "p": "XX",
+     "c": "Bangui",
+     "u": "https://www.radiondekeluka.org/110525-sessions-criminelles-2026-un-bilan-juge-satisfaisant-selon-la-cour-dappel",
+     "angolo": "",
+     "atlas": "Central African Rep.",
+     "t": "2026-12-31T14:13+00:00"
+    },
+    {
+     "n": "Mosaïque Guinée",
+     "p": "XX",
+     "c": "Conakry",
+     "u": "https://mosaiqueguinee.com/2027/01/crief-756-personnes-poursuivies-34-decisions-rendues-plusieurs-milliards-gnf-et-2-000-parcelles-recuperes-bilan-2026/",
+     "angolo": "",
+     "atlas": "Guinea",
+     "t": "2027-01-01T18:00+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:29",
+   "uscita": "sera"
+  },
+  {
+   "id": "zed4d965a",
+   "sez": "salute",
+   "titolo": "Uruguay, un nuovo modello di cure per anziani con molte malattie croniche",
+   "orig": "Pacientes que toman hasta 25 medicamentos por día: el cambio que Uruguay ensaya en su sistema de salud ante el envejecimiento",
+   "lead": "L'Uruguay sperimenta un cambiamento nel sistema sanitario per rispondere all'invecchiamento della popolazione, con pazienti che arrivano ad assumere fino a 25 farmaci al giorno. Tra gli anziani studiati, uno su quattro soffre di almeno cinque malattie croniche. L'ente dei servizi sanitari statali ASSE e il prestatore Cosem stanno provando un diverso modello di assistenza che il Ministero della Salute Pubblica, con il sostegno della Banca Mondiale, intende estendere. Lo riferisce El Observador.",
+   "more": [
+    "L'assunzione contemporanea di molti medicinali, detta politerapia, aumenta il rischio di interazioni ed effetti indesiderati. Per i pazienti con più malattie croniche è utile coordinare le cure e rivedere periodicamente le prescrizioni."
+   ],
+   "fonti": [
+    {
+     "n": "El Observador",
+     "p": "XX",
+     "c": "Montevideo",
+     "u": "https://www.elobservador.com.uy/nacional/pacientes-que-toman-25-medicamentos-dia-el-cambio-que-uruguay-ensaya-su-sistema-salud-el-envejecimiento-n6067455",
+     "angolo": "",
+     "atlas": "Uruguay",
+     "t": "2027-01-01T05:00-03:00"
+    },
+    {
+     "n": "El Deber",
+     "p": "XX",
+     "c": "Santa Cruz",
+     "u": "https://eldeber.com.bo/santa-cruz/alcalde-inspecciona-hospitales-publicos-anuncia-control-total-sistema-salud-municipal_1798828776",
+     "angolo": "",
+     "atlas": "Bolivia",
+     "t": "2027-01-01T18:39+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:29",
+   "uscita": "sera"
+  },
+  {
+   "id": "z847f51f0",
+   "sez": "ambiente",
+   "titolo": "El Niño, la Costa Rica verso una delle stagioni secche peggiori nel 2027",
+   "orig": "El Niño en 2027: Costa Rica se encamina hacia una de sus peores temporadas secas y un posible giro en las condiciones del clima. Temperaturas podrían alcanzar los 44 °C",
+   "lead": "La Costa Rica si avvia nel 2027 verso una delle sue peggiori stagioni secche, sotto l'influenza di El Niño, con temperature che potrebbero raggiungere i 44 gradi. Le previsioni riguardano l'evoluzione del fenomeno nel corso dell'anno e i suoi effetti su caldo e precipitazioni nel Paese centroamericano. Si prospetta inoltre un possibile cambiamento delle condizioni climatiche, con attenzione a ciò che potrebbe accadere dopo l'esaurimento di El Niño. Lo riferisce La Nación CR.",
+   "more": [
+    "El Niño è un riscaldamento periodico del Pacifico equatoriale che altera il clima in molte regioni. In parte dell'America Centrale, soprattutto sul versante pacifico, è spesso associato a meno piogge e temperature più alte."
+   ],
+   "fonti": [
+    {
+     "n": "La Nación CR",
+     "p": "XX",
+     "c": "San José",
+     "u": "https://www.nacion.com/sucesos/el-nino-en-2027-costa-rica-se-encamina-hacia-una/PVKUMO5XEND7BACUNVBRNH563M/story/",
+     "angolo": "",
+     "atlas": "Costa Rica",
+     "t": "2027-01-01T16:38+00:00"
+    },
+    {
+     "n": "La Nación CR",
+     "p": "XX",
+     "c": "San José",
+     "u": "https://www.nacion.com/viva/conciertos-2027-en-costa-rica-estos-son-los-shows/7PFGQCXP5BFMJFY2RZQDBUFCDM/story/",
+     "angolo": "",
+     "atlas": "Costa Rica",
+     "t": "2027-01-01T16:21+00:00"
+    },
+    {
+     "n": "La Nación CR",
+     "p": "XX",
+     "c": "San José",
+     "u": "https://www.nacion.com/viva/gal-gadot-actriz-de-la-mujer-maravilla-y-rapidos-y/BSJMN4E74JDJFOBVT4DPN3FTUE/story/",
+     "angolo": "",
+     "atlas": "Costa Rica",
+     "t": "2027-01-01T16:17+00:00"
+    },
+    {
+     "n": "Panamá América",
+     "p": "XX",
+     "c": "Città di Panama",
+     "u": "https://www.panamaamerica.com.pa/mundo/costa-rica-detecta-dos-casos-de-viruela-del-mono-y-activa-protocolos-de-vigilancia-1263769",
+     "angolo": "",
+     "atlas": "Panama"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:29",
+   "uscita": "sera"
+  },
+  {
+   "id": "z01cd8d84",
+   "sez": "prima",
+   "titolo": "Maltempo, in arrivo piogge e temporali: scatta l'allerta",
+   "orig": "Meteo, allerta arancione in 10 regioni",
+   "lead": "Una perturbazione porta piogge e maltempo, con un'allerta arancione in dieci regioni secondo Rai News. Il Messaggero segnala l'arrivo della tempesta Eric e un'allerta meteo per il giorno successivo, con temporali intensi e rischio di frane in cinque regioni. La tempesta sta attraversando la Francia da ovest verso est, dove il bollettino di Météo-France delle 6 pone 64 dipartimenti in allerta arancione. Le informazioni disponibili non elencano le regioni interessate.",
+   "more": [
+    "L'allerta arancione indica una criticità moderata, intermedia tra quella gialla e quella rossa. In questi casi è consigliabile seguire gli avvisi della Protezione civile e dei Comuni ed evitare sottopassi e corsi d'acqua."
+   ],
+   "fonti": [
+    {
+     "n": "Rai News",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.rainews.it/articoli/ultimora/meteo-allerta-arancione-in-10-regioni--43a70c59-b370-401a-b0c5-7ea9eb6ed31c.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T16:10+00:00"
+    },
+    {
+     "n": "Il Messaggero",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.ilmessaggero.it/schede/tempesta_eric_in_arrivo_quando_allerta_meteo_domani_dove-9981053.html",
+     "angolo": "",
+     "atlas": "Italy"
+    },
+    {
+     "n": "El Comercio",
+     "p": "XX",
+     "c": "Lima",
+     "u": "https://elcomercio.pe/mag/usa/california/alerta-en-california-por-tormenta-electrica-severa-estas-zonas-de-los-angeles-estan-bajo-advertencia-este-1-de-enero-nnda-nnni-noticia/",
+     "angolo": "",
+     "atlas": "Peru",
+     "t": "2027-01-01T14:57+00:00"
+    },
+    {
+     "n": "ABC Color",
+     "p": "XX",
+     "c": "Asunción",
+     "u": "https://www.abc.com.py/internacionales/2027/01/01/millones-de-personas-en-alerta-maxima-por-fuertes-lluvias-e-inundaciones-en-california/",
+     "angolo": "",
+     "atlas": "Paraguay",
+     "t": "2027-01-01T15:55+00:00"
+    },
+    {
+     "n": "Diario Libre",
+     "p": "XX",
+     "c": "Santo Domingo",
+     "u": "https://www.diariolibre.com/planeta/clima/2027/01/01/lluvias-intensas-y-alerta-meteorologica-en-el-pais/3763576",
+     "angolo": "",
+     "atlas": "Dominican Rep.",
+     "t": "2027-01-01T08:46+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:29",
+   "uscita": "sera",
+   "sez_prima": "italia",
+   "riempimento": true
+  },
+  {
+   "id": "zdeaaa232",
+   "sez": "mondo",
+   "titolo": "Samoa Americane, indagine sull'uso delle armi da parte della polizia dopo un episodio mortale in carcere",
+   "orig": "Police use of firearms under spotlight after fatal incident at American Samoa prison",
+   "lead": "L'uso delle armi da fuoco da parte della polizia delle Samoa Americane è oggetto di un'indagine dopo un episodio con esito mortale avvenuto il giorno di Natale nel carcere di Tafuna. La vicenda ha portato l'attenzione sulle modalità di intervento degli agenti all'interno della struttura. Le informazioni disponibili non precisano chi sia morto, come si siano svolti i fatti né quali responsabilità siano eventualmente ipotizzate. Lo riferisce RNZ Pacific.",
+   "more": [
+    "Le Samoa Americane sono un territorio degli Stati Uniti nel Pacifico meridionale. Quando l'intervento armato delle forze dell'ordine provoca una vittima, le indagini servono di norma a verificare se l'uso della forza fosse giustificato."
+   ],
+   "fonti": [
+    {
+     "n": "RNZ Pacific",
+     "p": "XX",
+     "c": "Wellington",
+     "u": "https://www.rnz.co.nz/news/pacific/3388707/police-use-of-firearms-under-spotlight-after-fatal-incident-at-american-samoa-prison",
+     "angolo": "",
+     "atlas": "Papua New Guinea",
+     "t": "2026-12-31T12:25+13:00"
+    },
+    {
+     "n": "Middle East Eye",
+     "p": "XX",
+     "c": "Londra",
+     "u": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-american-held-notorious-ofer-prison-begins-hunger-strike",
+     "angolo": "",
+     "atlas": "",
+     "t": "2027-01-01T18:58+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:29",
+   "uscita": "sera"
+  },
+  {
+   "id": "z21866689",
+   "sez": "mondo",
+   "titolo": "Il mondo festeggia l'inizio del 2027, tra celebrazioni e tuffi di Capodanno",
+   "orig": "Menschen auf der ganzen Welt feiern den Jahresbeginn",
+   "lead": "Persone di tutto il mondo hanno celebrato l'inizio del nuovo anno. Tra le tradizioni che accompagnano l'arrivo del 2027 c'è anche il bagno di Capodanno: in diversi Paesi gruppi di coraggiosi si sono ritrovati per il primo tuffo dell'anno, alcuni con indosso costumi stravaganti. Der Spiegel dedica a questi appuntamenti una raccolta di fotografie, mentre Tagesschau segnala i festeggiamenti che hanno salutato il Capodanno nelle varie parti del pianeta.",
+   "more": [
+    "Per effetto dei fusi orari il nuovo anno arriva in momenti diversi: tra i primi a festeggiarlo ci sono alcuni arcipelaghi del Pacifico. I bagni invernali di Capodanno sono una tradizione diffusa in vari Paesi europei."
+   ],
+   "fonti": [
+    {
+     "n": "Tagesschau",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.tagesschau.de/video/video-1709258.html",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2027-01-01T12:44+01:00"
+    },
+    {
+     "n": "Der Spiegel",
+     "p": "DE",
+     "c": "Amburgo",
+     "u": "https://www.spiegel.de/panorama/gesellschaft/neujahrsschwimmen-fotos-aus-der-ganzen-welt-a-a0be2355-9cde-4d7c-a006-d288fbdc04f1#ref=rss",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2027-01-01T18:52+01:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:29",
+   "uscita": "sera"
+  },
+  {
+   "id": "z6264cb04",
+   "sez": "economia",
+   "titolo": "Gucci, l'ex manager Rotondaro: «Voglio svelare il volto nascosto del lusso»",
+   "orig": "Gucci, parla il grande accusatore Carmine Rotondaro: “Voglio svelare il volto nascosto del lusso”",
+   "lead": "Carmine Rotondaro, ex manager in causa con Gucci, torna ad attaccare e dichiara di voler svelare il volto nascosto del settore del lusso. In precedenza aveva diffuso un video in cui l'amministratore delegato indicava i clienti come «mucche da mungere». Parlando con il quotidiano tedesco Bild, Rotondaro sostiene che la sua iniziativa non sia il frutto di un'amarezza personale. Le informazioni disponibili non riportano la replica dell'azienda. Lo riferisce la Repubblica.",
+   "more": [
+    "Gucci è uno dei principali marchi italiani della moda e appartiene al gruppo francese Kering. Nel settore del lusso l'immagine e il rapporto di fiducia con la clientela hanno un peso economico rilevante."
+   ],
+   "fonti": [
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/economia/2027/01/01/news/gucci_accusatore_carmine_rotondaro_lusso_ad_luca_de_meo_bild-425839976/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T16:57+00:00"
+    },
+    {
+     "n": "la Repubblica – Economia",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/economia/2027/01/01/news/gucci_accusatore_carmine_rotondaro_lusso_ad_luca_de_meo_bild-425839976/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T17:57+01:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:29",
+   "uscita": "sera"
+  },
+  {
+   "id": "z8b2067fd",
+   "sez": "mondo",
+   "titolo": "Nigeria, il governatore Otti: «Il 2027 segnerà il futuro del Paese»",
+   "orig": "2027 will shape Nigeria’s future, says Otti",
+   "lead": "Il 2027 sarà un anno determinante per la Nigeria: lo afferma Alex Otti, governatore dello Stato di Abia, nel messaggio di Capodanno trasmesso alla popolazione. Nel suo intervento Otti ha illustrato le priorità del bilancio e si è impegnato a garantire elezioni regolari. Le informazioni disponibili non entrano nel dettaglio delle singole voci di spesa né delle misure previste per assicurare il corretto svolgimento del voto. Lo riferisce The Punch.",
+   "more": [
+    "La Nigeria è il Paese più popoloso dell'Africa ed è una repubblica federale, in cui i governatori dei singoli Stati hanno ampi poteri. Il 2027 è un anno elettorale per il Paese."
+   ],
+   "fonti": [
+    {
+     "n": "The Punch",
+     "p": "XX",
+     "c": "Lagos",
+     "u": "https://punchng.com/2027-will-shape-nigerias-future-says-otti/?utm_source=rss.punchng.com&utm_medium=web",
+     "angolo": "",
+     "atlas": "Nigeria",
+     "t": "2027-01-01T18:46+00:00"
+    },
+    {
+     "n": "allAfrica",
+     "p": "XX",
+     "c": "Washington",
+     "u": "https://allafrica.com/stories/202701010014.html",
+     "angolo": "",
+     "atlas": "",
+     "t": "2027-01-01T07:12+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:29",
+   "uscita": "sera"
+  },
+  {
+   "id": "zeae6bfc8",
+   "sez": "viaggi",
+   "titolo": "Mar del Plata, Capodanno in spiaggia e prenotazioni all'86%",
+   "orig": "Mar del Plata recibió el Año Nuevo con brindis en la playa y buen pronóstico para la temporada 2027",
+   "lead": "Mar del Plata, località balneare argentina, ha accolto il 2027 con brindisi in spiaggia e buone prospettive per la stagione turistica. Le prenotazioni hanno raggiunto l'86%, undici punti in più rispetto all'avvio dell'estate precedente. Nonostante i numeri positivi, il settore alberghiero resta cauto: l'incognita riguarda il livello di occupazione che si registrerà nel resto delle vacanze, dopo l'inizio favorevole legato alle festività di fine anno. Lo riferisce Clarín.",
+   "more": [
+    "Mar del Plata, sulla costa atlantica della provincia di Buenos Aires, è una delle principali mete estive dell'Argentina. Nell'emisfero australe l'estate coincide con i mesi di dicembre, gennaio e febbraio."
+   ],
+   "fonti": [
+    {
+     "n": "Clarín",
+     "p": "XX",
+     "c": "Buenos Aires",
+     "u": "https://www.clarin.com/sociedad/mar-plata-recibio-ano-nuevo-brindis-playa-buen-pronostico-temporada-2027_0_5kx8vMRFNg.html",
+     "angolo": "",
+     "atlas": "Argentina",
+     "t": "2027-01-01T15:55+00:00"
+    },
+    {
+     "n": "La Nación",
+     "p": "XX",
+     "c": "Buenos Aires",
+     "u": "https://www.lanacion.com.ar/espectaculos/personajes/mirtha-recibio-el-ano-en-mar-del-plata-de-la-sugestiva-visita-de-suar-a-las-condiciones-de-la-diva-nid01012027/",
+     "angolo": "",
+     "atlas": "Argentina",
+     "t": "2027-01-01T18:41+00:00"
+    }
+   ],
+   "data": "1 gen",
+   "ora": "20:29",
+   "uscita": "sera"
+  },
+  {
    "id": "z03e78972",
    "sez": "mondo",
    "titolo": "Addio al neuroscienziato António Damásio: rivoluzionò gli studi su cervello ed emozioni",
@@ -122,9 +794,7 @@ window.EDIZIONI["2027-01-01-sera"] = {
    ],
    "data": "1 gen",
    "ora": "20:17",
-   "uscita": "sera",
-   "sez_prima": "mondo",
-   "riempimento": true
+   "uscita": "sera"
   },
   {
    "id": "zbb55ba30",
@@ -259,7 +929,7 @@ window.EDIZIONI["2027-01-01-sera"] = {
   },
   {
    "id": "z4c1e04ae",
-   "sez": "prima",
+   "sez": "mondo",
    "titolo": "Carri armati israeliani avanzano nel sud della Siria nella zona di Daraa",
    "orig": "Israeli tanks advance in southern Syria on first day of 2027",
    "lead": "I mezzi corazzati israeliani sono avanzati nell'area di Wadi al-Raqad, nella provincia meridionale siriana di Daraa, secondo quanto riferito da fonti regionali. Parallelamente sono stati registrati spari delle truppe di Tel Aviv verso la periferia di al-Mushayrifah e vicino alla diga di Al-Mantara, nel confinante governatorato di Quneitra.",
@@ -282,39 +952,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
      "angolo": "",
      "atlas": "",
      "t": "2027-01-01T15:59+00:00"
-    }
-   ],
-   "data": "1 gen",
-   "ora": "20:17",
-   "uscita": "sera",
-   "sez_prima": "mondo",
-   "riempimento": true
-  },
-  {
-   "id": "z77df3843",
-   "sez": "economia",
-   "titolo": "Portogallo, record storico per il consumo e l'importazione di energia elettrica",
-   "orig": "Portugal bate recorde de consumo de eletricidade em 2026",
-   "lead": "I dati ufficiali del gestore di rete REN rivelano che il Portogallo ha raggiunto un picco record nei consumi di elettricità, saliti a 54,5 terawattora. L'anno si è chiuso anche con il livello massimo di energia importata nella storia del Paese, pari a circa il 24% del fabbisogno energetico complessivo.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "RTP",
-     "p": "XX",
-     "c": "Lisbona",
-     "u": "https://www.rtp.pt/noticias/economia/portugal-bate-recorde-de-consumo-de-eletricidade-em-2026_n1788930",
-     "angolo": "",
-     "atlas": "Portugal",
-     "t": "2027-01-01T17:56+00:00"
-    },
-    {
-     "n": "Público",
-     "p": "XX",
-     "c": "Lisbona",
-     "u": "https://www.publico.pt/2027/01/01/economia/noticia/portugal-bateu-recorde-consumo-electricidade-2026-2199951",
-     "angolo": "",
-     "atlas": "Portugal",
-     "t": "2027-01-01T16:00+00:00"
     }
    ],
    "data": "1 gen",
@@ -346,37 +983,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
      "angolo": "",
      "atlas": "Austria",
      "t": "2027-01-01T16:00+00:00"
-    }
-   ],
-   "data": "1 gen",
-   "ora": "20:17",
-   "uscita": "sera"
-  },
-  {
-   "id": "z238f32dd",
-   "sez": "mondo",
-   "titolo": "Regno Unito, entra in vigore la stretta sul fumo: stop alle sigarette per i nati dal 2009",
-   "orig": "Regno Unito, è guerra totale al fumo: da oggi i nati dal 2009 non potranno più acquistare sigarette",
-   "lead": "Nel Regno Unito è scattato il divieto assoluto di acquisto di tabacco per tutti i nati a partire dal 2009, una misura finalizzata a creare la prima generazione libera dal fumo. Il provvedimento governativo punta a salvare centinaia di migliaia di vite, sebbene l'esclusione delle sigarette elettroniche continui ad alimentare controversie.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "la Repubblica – Esteri",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.repubblica.it/esteri/2027/01/01/news/regno_unito_divieto_fumo_nati_2009_sigarette-425839913/?rss",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2027-01-01T18:39+01:00"
-    },
-    {
-     "n": "Geopop",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.geopop.it/il-regno-unito-puo-rientrare-nellunione-europea-cosa-dovrebbe-fare-e-quanto-ci-vorrebbe/",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2027-01-01T14:30+00:00"
     }
    ],
    "data": "1 gen",
@@ -421,28 +1027,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
      "angolo": "",
      "atlas": "Lithuania",
      "t": "2027-01-01T19:43+02:00"
-    }
-   ],
-   "data": "1 gen",
-   "ora": "20:17",
-   "uscita": "sera"
-  },
-  {
-   "id": "z48a100bc",
-   "sez": "mondo",
-   "titolo": "Droni d'attacco russi, componenti ed esperti segnalano motori di fabbricazione cinese",
-   "orig": "Ειδικοί λένε ότι κινέζικοι κινητήρες τροφοδοτούν νέες γενιές ρωσικών επιθετικών drones",
-   "lead": "Diversi esperti militari stimano che la nuova generazione di droni d'attacco russi, capaci di toccare i seicento chilometri orari, utilizzi propulsori di fabbricazione cinese. Questa tecnologia consente alle forze di Mosca di eludere più facilmente le difese aeree ucraine, aggirando le restrizioni internazionali imposte sulle esportazioni strategiche verso Pechino. Lo riferisce ERT News.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "ERT News",
-     "p": "XX",
-     "c": "Atene",
-     "u": "https://www.ertnews.gr/eidiseis/diethni/eidikoi-lene-oti-kinezikoi-kinitires-trofodotoun-nees-genies-rosikon-epithetikon-drones/",
-     "angolo": "",
-     "atlas": "Greece",
-     "t": "2027-01-01T18:36+00:00"
     }
    ],
    "data": "1 gen",
@@ -669,30 +1253,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
      "angolo": "",
      "atlas": "United Kingdom",
      "t": "2027-01-01T15:49+00:00"
-    }
-   ],
-   "data": "1 gen",
-   "ora": "20:10",
-   "uscita": "sera"
-  },
-  {
-   "id": "ze3ce86ed",
-   "sez": "ambiente",
-   "titolo": "Inondazioni e frane in Indonesia a Capodanno: almeno cinque vittime",
-   "orig": "New Year floods and landslides hit Indonesia",
-   "lead": "Gravi inondazioni e frane provocate dalle piogge hanno colpito almeno sei province dell'Indonesia all'inizio del nuovo anno, provocando la morte di almeno cinque persone. I dissesti e gli allagamenti hanno sommerso diversi centri abitati, costretto centinaia di residenti a lasciare le proprie abitazioni e creato ingenti disagi alle infrastrutture stradali e ai servizi essenziali. Le autorità di soccorso locali sono impegnate nell'assistenza alle comunità isolate e nel monitoraggio delle aree montuose a rischio frana. Lo riferisce Al Jazeera.",
-   "more": [
-    "L'Indonesia, il più grande arcipelago al mondo, è soggetta regolarmente a fenomeni meteorologici estremi durante la stagione dei monsoni. La combinazione tra forti precipitazioni stagionali, deforestazione e rapida urbanizzazione accresce la vulnerabilità del suolo a smottamenti e improvvise piene dei fiumi, rendendo la prevenzione e la gestione dei disastri naturali una sfida complessa per le amministrazioni locali."
-   ],
-   "fonti": [
-    {
-     "n": "Al Jazeera",
-     "p": "QA",
-     "c": "Doha",
-     "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia",
-     "angolo": "",
-     "atlas": "Qatar",
-     "t": "2027-01-01T17:11+00:00"
     }
    ],
    "data": "1 gen",
@@ -1683,6 +2243,23 @@ window.EDIZIONI["2027-01-01-sera"] = {
      "angolo": "",
      "atlas": "Morocco",
      "t": "2027-01-01T18:47+00:00"
+    },
+    {
+     "n": "CNA",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.channelnewsasia.com/sport/barcelonas-lamine-yamal-available-espanyol-derby-after-month-out-6745886",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2027-01-01T22:17+08:00"
+    },
+    {
+     "n": "The Punch",
+     "p": "XX",
+     "c": "Lagos",
+     "u": "https://punchng.com/la-liga-yamal-set-for-barcelona-return-against-espanyol/?utm_source=rss.punchng.com&utm_medium=web",
+     "angolo": "",
+     "atlas": "Nigeria"
     }
    ],
    "data": "1 gen",
@@ -3592,6 +4169,15 @@ window.EDIZIONI["2027-01-01-sera"] = {
      "angolo": "",
      "atlas": "Ukraine",
      "t": "2027-01-01T14:55+00:00"
+    },
+    {
+     "n": "ERT News",
+     "p": "XX",
+     "c": "Atene",
+     "u": "https://www.ertnews.gr/eidiseis/diethni/eidikoi-lene-oti-kinezikoi-kinitires-trofodotoun-nees-genies-rosikon-epithetikon-drones/",
+     "angolo": "",
+     "atlas": "Greece",
+     "t": "2027-01-01T18:36+00:00"
     }
    ],
    "data": "1 gen",
@@ -3744,36 +4330,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
      "angolo": "",
      "atlas": "Moldova",
      "t": "2027-01-01T12:33+00:00"
-    }
-   ],
-   "data": "1 gen",
-   "ora": "17:03",
-   "uscita": "17"
-  },
-  {
-   "id": "za8be27ea",
-   "sez": "sport",
-   "titolo": "Barcellona, Yamal torna disponibile per il derby con l'Espanyol",
-   "orig": "Barcelona's Lamine Yamal available for Espanyol derby after month out",
-   "lead": "Lamine Yamal torna a disposizione del Barcellona per il derby di Liga contro l'Espanyol, in programma sabato. L'attaccante era rimasto fermo per circa un mese a causa di un infortunio alla coscia. Secondo l'allenatore Hansi Flick, il giocatore ha recuperato ed è in condizioni sufficienti per scendere in campo fin dal primo minuto. Il suo rientro arriva quindi in occasione della sfida tra le due squadre della città catalana.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "CNA",
-     "p": "XX",
-     "c": "Singapore",
-     "u": "https://www.channelnewsasia.com/sport/barcelonas-lamine-yamal-available-espanyol-derby-after-month-out-6745886",
-     "angolo": "",
-     "atlas": "Singapore",
-     "t": "2027-01-01T22:17+08:00"
-    },
-    {
-     "n": "The Punch",
-     "p": "XX",
-     "c": "Lagos",
-     "u": "https://punchng.com/la-liga-yamal-set-for-barcelona-return-against-espanyol/?utm_source=rss.punchng.com&utm_medium=web",
-     "angolo": "",
-     "atlas": "Nigeria"
     }
    ],
    "data": "1 gen",
@@ -4451,48 +5007,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
    "uscita": "17"
   },
   {
-   "id": "zef3b9b54",
-   "sez": "ambiente",
-   "titolo": "California, milioni di persone in allerta per temporali e inondazioni",
-   "orig": "Alerta en California por tormenta eléctrica severa: estas zonas de Los Ángeles están bajo aviso este 1 de enero",
-   "lead": "Più di 6 milioni di persone in California sono sotto allerta il 1° gennaio per temporali severi, con forti venti, grandine e possibili inondazioni improvvise. L'avviso interessa anche alcune zone di Los Angeles. Anche ABC Color segnala milioni di persone in stato di massima allerta per le piogge intense e il rischio di allagamenti nello Stato. Il maltempo colpisce proprio nel primo giorno del 2027.",
-   "more": [
-    "Le inondazioni improvvise si verificano quando piogge molto intense superano in poco tempo la capacità del terreno e degli scarichi di assorbire l'acqua. Il rischio è maggiore nelle aree urbane e sui suoli percorsi da incendi."
-   ],
-   "fonti": [
-    {
-     "n": "El Comercio",
-     "p": "XX",
-     "c": "Lima",
-     "u": "https://elcomercio.pe/mag/usa/california/alerta-en-california-por-tormenta-electrica-severa-estas-zonas-de-los-angeles-estan-bajo-advertencia-este-1-de-enero-nnda-nnni-noticia/",
-     "angolo": "",
-     "atlas": "Peru",
-     "t": "2027-01-01T14:57+00:00"
-    },
-    {
-     "n": "ABC Color",
-     "p": "XX",
-     "c": "Asunción",
-     "u": "https://www.abc.com.py/internacionales/2027/01/01/millones-de-personas-en-alerta-maxima-por-fuertes-lluvias-e-inundaciones-en-california/",
-     "angolo": "",
-     "atlas": "Paraguay",
-     "t": "2027-01-01T15:55+00:00"
-    },
-    {
-     "n": "Diario Libre",
-     "p": "XX",
-     "c": "Santo Domingo",
-     "u": "https://www.diariolibre.com/planeta/clima/2027/01/01/lluvias-intensas-y-alerta-meteorologica-en-el-pais/3763576",
-     "angolo": "",
-     "atlas": "Dominican Rep.",
-     "t": "2027-01-01T08:46+00:00"
-    }
-   ],
-   "data": "1 gen",
-   "ora": "17:03",
-   "uscita": "17"
-  },
-  {
    "id": "z9e5c504a",
    "sez": "salute",
    "titolo": "Ebola a Isiro, gli operatori del centro di trattamento chiedono tre mesi di indennità di rischio",
@@ -4781,6 +5295,15 @@ window.EDIZIONI["2027-01-01-sera"] = {
      "angolo": "",
      "atlas": "Azerbaijan",
      "t": "2027-01-01T18:40+04:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2027-01-01T17:11+00:00"
     }
    ],
    "data": "1 gen",
@@ -6917,6 +7440,24 @@ window.EDIZIONI["2027-01-01-sera"] = {
      "angolo": "",
      "atlas": "Kyrgyzstan",
      "t": "2027-01-01T13:24+06:00"
+    },
+    {
+     "n": "RTP",
+     "p": "XX",
+     "c": "Lisbona",
+     "u": "https://www.rtp.pt/noticias/economia/portugal-bate-recorde-de-consumo-de-eletricidade-em-2026_n1788930",
+     "angolo": "",
+     "atlas": "Portugal",
+     "t": "2027-01-01T17:56+00:00"
+    },
+    {
+     "n": "Público",
+     "p": "XX",
+     "c": "Lisbona",
+     "u": "https://www.publico.pt/2027/01/01/economia/noticia/portugal-bateu-recorde-consumo-electricidade-2026-2199951",
+     "angolo": "",
+     "atlas": "Portugal",
+     "t": "2027-01-01T16:00+00:00"
     }
    ],
    "data": "1 gen",
@@ -6967,7 +7508,7 @@ window.EDIZIONI["2027-01-01-sera"] = {
   },
   {
    "id": "za11ad284",
-   "sez": "mondo",
+   "sez": "prima",
    "titolo": "Regno Unito, scatta il divieto di vendere tabacco ai nati dal 2009",
    "orig": "Britain becomes first in Europe to enforce generational tobacco sales ban",
    "lead": "Da venerdì nel Regno Unito è vietato vendere tabacco a chi è nato dal 1° gennaio 2009 in poi. È il primo Paese europeo ad applicare una misura di questo tipo, pensata per impedire che le generazioni successive possano comprare legalmente sigarette. Il Tobacco and Vapes Act, approvato dal Parlamento lo scorso aprile, alza di fatto ogni anno di un anno l'età minima per l'acquisto. Prima del Regno Unito le Maldive avevano introdotto restrizioni simili.",
@@ -7019,6 +7560,24 @@ window.EDIZIONI["2027-01-01-sera"] = {
      "angolo": "",
      "atlas": "Canada",
      "t": "2027-01-01T15:24+00:00"
+    },
+    {
+     "n": "la Repubblica – Esteri",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/esteri/2027/01/01/news/regno_unito_divieto_fumo_nati_2009_sigarette-425839913/?rss",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T18:39+01:00"
+    },
+    {
+     "n": "Geopop",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.geopop.it/il-regno-unito-puo-rientrare-nellunione-europea-cosa-dovrebbe-fare-e-quanto-ci-vorrebbe/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-01T14:30+00:00"
     }
    ],
    "data": "1 gen",
@@ -7562,7 +8121,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "z463fd93a": "The Guardian evidenzia l'assenza di insegnanti tradizionali e il costo delle rette.",
   "za0274f49": "El País propone una lettura critica della direzione di Sokhiev e ricorda la protesta ucraina.",
   "z61728ae5": "Le testate segnalano i rischi legati a ghiaccio e scarsa visibilità.",
-  "za8be27ea": "Le testate sottolineano il recupero del giocatore in vista del derby.",
   "zaf8495bc": "Rai News evidenzia i disservizi in Toscana; Il Sole 24 Ore e la Repubblica la violazione dei dati A2A e l'uso dell'IA.",
   "z7e48ff6c": "ANSA guarda alle mostre delle festività, la Repubblica e Il Fatto Quotidiano al calendario del 2027.",
   "z073d0c7e": "ANSA evidenzia il valore unificante dell'euro in un momento delicato per l'Ue.",
@@ -7585,7 +8143,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "z3bcfb3b4": "The Guardian punta sul contrasto tra la timidezza dell'artista e la sua presenza in video.",
   "z2f399697": "Libya Herald mette in evidenza il dialogo con un'impresa cinese per completare alloggi.",
   "zea1305b6": "Brújula Digital sottolinea il movimento opposto tra cambio ufficiale e parallelo.",
-  "zef3b9b54": "El Comercio si concentra sulle zone di Los Angeles interessate dall'allerta.",
   "z9e5c504a": "Radio Okapi dà voce alla richiesta del personale del centro di trattamento.",
   "zf33c2213": "UN News mette in primo piano l'omaggio ai caduti e il saluto al personale.",
   "z8783462d": "Le Monde e Libération seguono in diretta i blackout; Libération si interroga anche sul ruolo del clima.",
@@ -7604,7 +8161,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "z79c2daf3": "Angolatura della testata: precisazione ufficiale del governo su un caso politico-giudiziario.",
   "z20926e35": "L'inviato della testata mostra in prima persona gli effetti della distruzione all'interno del sito militare cubano.",
   "z82e606ba": "La testata mette in luce il bilancio delle vittime causate dai continui attacchi sotto il nuovo esecutivo israeliano.",
-  "ze3ce86ed": "La testata segnala l'ampiezza delle aree colpite e il pesante bilancio umano dell'ondata di maltempo.",
   "z1a5e164f": "L'emittente esamina l'impatto che l'eventuale affermazione della destra radicale avrà sul futuro dell'Unione Europea.",
   "z5f254f98": "La stampa evidenzia l'ammissione ufficiale di Cuba sulla produzione di droni aerei e marittimi nell'impianto bombardato dagli Usa.",
   "z2edf8bcf": "I quotidiani sportivi mondiali dedicano grande commozione alla scomparsa del giovane centravanti brasiliano in Sudafrica.",
@@ -7681,19 +8237,35 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "z5496689c": "I media di lingua tedesca pongono l'accento sui disservizi energetici e sulla paralisi della rete ferroviaria.",
   "zcd02f295": "Il quotidiano romano mette a fuoco i rischi per la libertà di stampa e gli equilibri politici interni a Kiev.",
   "z4c1e04ae": "Le testate arabe e mediorientali seguono con allarme i movimenti militari israeliani a ridosso della linea di confine siriana.",
-  "z77df3843": "La stampa di Lisbona si concentra sul saldo energetico nazionale e sulla forte dipendenza dalle forniture estere.",
   "z43eb1ad8": "I media austriaci mettono in luce il messaggio di moderazione e ascolto rivolto dal presidente alla società civile.",
-  "z238f32dd": "La stampa estera analizza una delle normative antifumo più rigide a livello internazionale e le relative eccezioni.",
   "z884aca9b": "L'emittente pubblica italiana documenta i continui arrivi via mare sulla rotta del Mediterraneo centrale verso le coste siciliane.",
   "z51b361fe": "L'emittente pubblica lituana pone l'accento sull'adeguamento delle infrastrutture civili per accogliere la presenza militare della Germania nel quadro della sicurezza NATO.",
-  "z48a100bc": "L'emittente greca sottolinea il ruolo delle forniture tecnologiche orientali nel potenziare le capacità offensive della Russia contro l'Ucraina.",
   "zdcd58e3b": "La testata di Atene analizza la riapertura dei canali universitari verso la Gran Bretagna e il riavvicinamento diplomatico con l'Unione Europea.",
   "zcc49b4ed": "L'agenzia macedone riporta i dettagli della vasta campagna di richiamo che coinvolge due dei principali gruppi automobilistici premium europei.",
   "zde167bec": "L'organo vaticano valorizza l'impegno scientifico e negoziale volto a trovare vie di mediazione pacifiche nelle aree di crisi internazionali.",
   "z6e66cbf7": "La testata d'opposizione all'estero denuncia le violazioni dei diritti umani e l'uso sproporzionato della forza giudiziaria e poliziesca nella città santa.",
   "z4b7e9910": "Telex English si concentra sull'impatto visivo e sulle nuove tecnologie adottate nelle celebrazioni di Capodanno in Asia.",
   "z33baa605": "HotNews mette in luce le speranze del Partito Democratico e le perplessità che accompagnano la figura del senatore statunitense.",
-  "z2e350ba9": "HotNews analizza gli scenari militari ed economici che allontanano una soluzione rapida e delineano un potenziale stallo strategico."
+  "z2e350ba9": "HotNews analizza gli scenari militari ed economici che allontanano una soluzione rapida e delineano un potenziale stallo strategico.",
+  "z570e8dd2": "BBC News mette in evidenza il numero dei feriti e la forza dell'esplosione, udita a isolati di distanza.",
+  "z1bafbe21": "Al Jazeera evidenzia il ferimento di due bambini e cita la Mezzaluna Rossa Palestinese.",
+  "z481962a2": "ANSA mette in rilievo il ritiro del personale e la prosecuzione delle attività da remoto.",
+  "z75fd8a12": "Le testate evidenziano allagamenti, frane e neve abbondante; The Straits Times richiama il ruolo di El Niño.",
+  "z71989b11": "Al Jazeera riporta le accuse del governo yemenita; TASS quelle degli Houthi contro l'Arabia Saudita.",
+  "zd7a40643": "Bhutan Broadcasting Service evidenzia la ricerca di una soluzione stabile dopo vari interventi.",
+  "zace5c58e": "La Presse de Tunisie evidenzia la densità del calendario di gennaio.",
+  "z20d53b4c": "Il Fatto Quotidiano si concentra sulla versione del pilota; Folha de S.Paulo sulle testimonianze dei sopravvissuti.",
+  "z0e8af92a": "Sydney Morning Herald presenta il 2027 come un anno promettente per concerti e nuovi dischi.",
+  "zd9224da0": "Nile Post accosta le lamentele dei residenti all'investimento previsto per la rete idrica.",
+  "z8f7b775a": "Radio Ndeke Luka mette in evidenza il giudizio positivo sull'attività giudiziaria dell'anno.",
+  "zed4d965a": "El Observador evidenzia il peso delle malattie croniche e la sperimentazione di un nuovo modello assistenziale.",
+  "z847f51f0": "La Nación CR sottolinea il rischio di siccità e temperature molto elevate.",
+  "z01cd8d84": "Rai News evidenzia l'allerta in dieci regioni; Il Messaggero la tempesta Eric e il rischio di frane.",
+  "zdeaaa232": "RNZ Pacific mette in evidenza l'indagine sull'uso delle armi da parte degli agenti.",
+  "z21866689": "Tagesschau sottolinea la dimensione mondiale della festa; Der Spiegel i bagni di Capodanno.",
+  "z6264cb04": "la Repubblica evidenzia le accuse dell'ex manager e la sua spiegazione delle proprie motivazioni.",
+  "z8b2067fd": "The Punch mette in risalto il peso del 2027, le priorità di bilancio e l'impegno per elezioni regolari.",
+  "zeae6bfc8": "Clarín evidenzia la crescita delle prenotazioni e la prudenza degli albergatori."
  },
  "contesti": {
   "z7f481416": "Nel 2026, secondo le mappe citate da La Nación, la Russia ha guadagnato poco terreno rispetto al 2025, in un anno segnato dalla controffensiva ucraina e da alcune tregue. Alla vigilia del cessate il fuoco di Capodanno Mosca e Kiev si sono accusate di bombardamenti mortali. La nuova pausa di 48 ore è stata mediata dagli Stati Uniti.",
@@ -7713,7 +8285,10 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "z1f0db6cd": "Negli ultimi anni il sistema giudiziario neozelandese ha registrato una crescente serie di anomalie amministrative nei pagamenti telematici delle contravvenzioni. Molti cittadini hanno versato importi doppi o superiori al dovuto a causa di automatismi bancari e ritardi nell’aggiornamento delle pratiche. Le crescenti lamentele pubbliche hanno infine indotto le autorità a quantificare il fenomeno, rivelando flussi continui di milioni di dollari gestiti dagli uffici per effettuare i necessari rimborsi.",
   "z4160184d": "Nelle ultime settimane i rapporti tra L'Avana e Washington sono precipitati a livelli di massima allerta. Il ritorno di Donald Trump alla Casa Bianca e la sua linea dura verso il governo caraibico, accompagnata da recenti azioni militari mirate statunitensi nella regione, hanno alimentato il timore di un'escalation diretta. Cuba, già provata da un grave collasso energetico e da una crisi economica cronica, ha risposto innalzando le difese e mobilitando le forze armate.",
   "zcd02f295": "La tensione tra la stampa indipendente ucraina e le istituzioni si è intensificata dopo la pubblicazione di diverse inchieste su corruzione e influenze opache attorno alla cerchia presidenziale. Giornalisti investigativi di testate di primo piano, in particolare di Ukrainska Pravda, hanno denunciato pedinamenti, campagne diffamatorie online e pressioni da parte dei servizi di sicurezza e di figure vicine al partito di governo, sollevando forti preoccupazioni tra le organizzazioni internazionali a tutela della libertà di stampa.",
-  "z4c1e04ae": "A seguito del collasso del regime di Bashar al-Assad all'inizio di dicembre, Israele ha avviato ampie operazioni militari oltre la linea di demarcazione del 1974 sulle alture del Golan. Le forze di difesa israeliane hanno progressivamente occupato la zona cuscinetto e aree contigue nelle province di Quneitra e Daraa con l'obiettivo dichiarato di prevenire minacce ai propri confini, distruggendo depositi militari abbandonati dall'esercito siriano e consolidando nuove postazioni strategiche sul terreno."
+  "z4c1e04ae": "A seguito del collasso del regime di Bashar al-Assad all'inizio di dicembre, Israele ha avviato ampie operazioni militari oltre la linea di demarcazione del 1974 sulle alture del Golan. Le forze di difesa israeliane hanno progressivamente occupato la zona cuscinetto e aree contigue nelle province di Quneitra e Daraa con l'obiettivo dichiarato di prevenire minacce ai propri confini, distruggendo depositi militari abbandonati dall'esercito siriano e consolidando nuove postazioni strategiche sul terreno.",
+  "z75fd8a12": "Nel giugno 2026 l'agenzia statunitense NOAA ha annunciato il ritorno di El Niño, fenomeno legato al riscaldamento delle acque del Pacifico equatoriale che può influenzare le precipitazioni invernali in California. Secondo gli esperti citati da The Straits Times, un episodio particolarmente forte sta ora contribuendo al maltempo negli Stati Uniti. A Capodanno una potente tempesta ha portato allagamenti, colate di fango e abbondanti nevicate in montagna.",
+  "z01cd8d84": "Una perturbazione sta portando piogge e temporali, facendo scattare le allerte. In Francia la tempesta attraversa il Paese da ovest verso est e il bollettino di Météo-France delle 6 pone 64 dipartimenti in allerta arancione. Rai News segnala un'allerta arancione in dieci regioni, mentre Il Messaggero riferisce dell'arrivo della tempesta Eric, con temporali intensi e rischio frane in cinque regioni per il giorno successivo.",
+  "za11ad284": "La misura era stata proposta dal governo conservatore di Rishi Sunak, ma il primo disegno di legge era decaduto con lo scioglimento del Parlamento per le elezioni del 2024. Il governo laburista ha poi ripresentato il Tobacco and Vapes Bill, ampliandone le disposizioni. Approvato definitivamente nell'aprile 2026, il provvedimento vieta di vendere tabacco a chiunque sia nato dal 1° gennaio 2009."
  },
  "cronologie": {
   "z7f481416": [
@@ -7970,6 +8545,44 @@ window.EDIZIONI["2027-01-01-sera"] = {
    [
     "Primi di gennaio",
     "Incursione di mezzi corazzati israeliani nell'area di Wadi al-Raqad e verso Daraa"
+   ]
+  ],
+  "z75fd8a12": [
+   [
+    "Giugno 2026",
+    "La NOAA annuncia l'arrivo di condizioni di El Niño"
+   ],
+   [
+    "1° gennaio 2027",
+    "Una potente tempesta investe la California: strade allagate, colate di fango e bufere di neve"
+   ]
+  ],
+  "z01cd8d84": [
+   [
+    "Oggi, ore 6",
+    "Météo-France pone 64 dipartimenti in allerta arancione"
+   ],
+   [
+    "Giorno successivo",
+    "Secondo Il Messaggero, allerta per temporali intensi e rischio frane in cinque regioni"
+   ]
+  ],
+  "za11ad284": [
+   [
+    "Marzo 2024",
+    "Il governo Sunak presenta il primo disegno di legge"
+   ],
+   [
+    "Novembre 2024",
+    "Il governo laburista ripresenta il Tobacco and Vapes Bill"
+   ],
+   [
+    "Aprile 2026",
+    "La legge viene approvata in via definitiva"
+   ],
+   [
+    "1° gennaio 2027",
+    "Scatta il divieto di vendita ai nati dal 2009"
    ]
   ]
  },
@@ -8277,6 +8890,105 @@ window.EDIZIONI["2027-01-01-sera"] = {
     }
    ],
    "divergono": "la Repubblica e la Repubblica – Esteri dedicano la narrazione alle pressioni politiche e alle intimidazioni denunciate dalla stampa ucraina contro il cerchio di potere di David Arakhamia e del «gruppo Monaco». Al contrario, Il Fatto Quotidiano si discosta completamente dal tema della libertà di informazione, trattando una vicenda di spionaggio e avvelenamenti ai danni dell'esercito ucraino. In quest'ultimo resoconto, Ukrainska Pravda non compare come vittima di censure interne, bensì unicamente come fonte secondaria a cui la polizia nazionale ha comunicato il bilancio delle vittime."
+  },
+  "z75fd8a12": {
+   "voci": [
+    {
+     "n": "BBC News",
+     "c": "Londra",
+     "p": "UK",
+     "t": "Giudizio parziale, basato su titolo e occhiello: mette al centro la tempesta che «martella» la California, con strade allagate e veicoli sommersi. Riporta l'avvertimento dei meteorologi su pioggia, vento e neve fino al nuovo anno, con disagi per viaggi e festeggiamenti.",
+     "b": "t"
+    },
+    {
+     "n": "NPR",
+     "c": "Washington",
+     "p": "US",
+     "t": "Cronaca informativa su allagamenti, frane e bufera in montagna. Cita il servizio meteo, autorità locali e un residente: fino a 41 cm di pioggia in quota, un tornado ad Altadena, Rose Parade rinviata. Segnala il contributo di El Niño, secondo esperti.",
+     "b": "a"
+    },
+    {
+     "n": "CBC News",
+     "c": "Toronto",
+     "p": "XX",
+     "t": "Cronaca informativa con misure metriche: piogge, frane, neve, tornado ad Altadena e soccorsi a Topanga Canyon. Cita servizio meteo e autorità. Dà rilievo al rinvio a sabato sia della Rose Parade sia, per la prima volta, del Rose Bowl.",
+     "b": "a"
+    },
+    {
+     "n": "The Straits Times",
+     "c": "Singapore",
+     "p": "XX",
+     "t": "Giudizio parziale, basato su titolo e occhiello: la tempesta di Capodanno porta allagamenti, frane e una bufera in montagna. L'occhiello richiama gli esperti, secondo cui un El Niño particolarmente forte contribuisce al maltempo negli Stati Uniti.",
+     "b": "t"
+    },
+    {
+     "n": "PBS NewsHour",
+     "c": "Arlington",
+     "p": "US",
+     "t": "Riporta un testo AP, informativo: allagamenti, frane, bufera, tornado e soccorsi, con fonti meteo, autorità e un residente. Indica fino a 10 pollici di pioggia in città, neve fino a 12 piedi in montagna e il rinvio della Rose Parade.",
+     "b": "a"
+    }
+   ],
+   "divergono": "Sul Rose Bowl i testi si contraddicono: per NPR e PBS NewsHour la partita resta in programma venerdì sera, mentre CBC News scrive che è stata spostata a sabato, per la prima volta. Sulla pioggia, CBC News riferisce l'attesa dei rovesci più forti da mezzanotte e per gran parte di venerdì; NPR e PBS NewsHour scrivono che le precipitazioni più intense stavano cadendo per gran parte di venerdì."
+  },
+  "z589adf7c": {
+   "voci": [
+    {
+     "n": "BBC News",
+     "c": "Londra",
+     "p": "UK",
+     "t": "Al centro l'ordine di ritorno in carcere per Jewel Howard-Taylor, accusata di narcotraffico e riciclaggio, che si dichiara non colpevole. Riporta le tesi di procura e difesa, che con l'opposizione parla di caso «motivato politicamente», e inserisce la vicenda nel traffico di cocaina in Africa occidentale.",
+     "b": "a"
+    },
+    {
+     "n": "FrontPage Africa",
+     "c": "Monrovia",
+     "p": "XX",
+     "t": "L'articolo non tratta il caso Howard-Taylor. Riferisce il messaggio di Capodanno dell'arcivescovo di Monrovia, Gabriel Jubwe, che chiede responsabilità e unità contro povertà, disoccupazione e abuso di droga, e annuncia iniziative della Chiesa per formazione e recupero dei giovani.",
+     "b": "a"
+    },
+    {
+     "n": "FrontPage Africa",
+     "c": "Monrovia",
+     "p": "XX",
+     "t": "L'articolo non tratta il caso Howard-Taylor. Riferisce che il vicepresidente in carica, Jeremiah Koung, respinge le accuse di un presunto accordo politico con Edward Karfiah a favore del senatore Prince Moye, in vista delle elezioni del 2029.",
+     "b": "a"
+    }
+   ],
+   "divergono": ""
+  },
+  "za11ad284": {
+   "voci": [
+    {
+     "n": "Rappler",
+     "c": "Manila",
+     "p": "XX",
+     "t": "Presenta il Regno Unito come primo in Europa, dopo le Maldive, a vietare il tabacco ai nati dal 2009. Riporta governo, Cancer Research UK, produttori e negozianti: 75.000 morti annue, fino a 30 milioni di sterline contro il commercio illegale, multe. Tono informativo.",
+     "b": "a"
+    },
+    {
+     "n": "The Globe and Mail",
+     "c": "Toronto",
+     "p": "XX",
+     "t": "Cronaca informativa sul primato europeo del divieto. Cita la ministra Yvette Cooper, che parla di fermare la dipendenza «prima che inizi», Cancer Research UK e i timori di commercio illecito. Riporta 75.000 morti annue, controlli finanziati e sanzioni.",
+     "b": "a"
+    },
+    {
+     "n": "la Repubblica – Esteri",
+     "c": "Roma",
+     "p": "IT",
+     "t": "Giudizio parziale, su titolo e occhiello: parla di «guerra totale al fumo» e della legge più severa al mondo dopo le Maldive. Riporta la previsione del governo di oltre 150mila vite salvate e segnala le polemiche sull'esclusione delle sigarette elettroniche.",
+     "b": "t"
+    },
+    {
+     "n": "Geopop",
+     "c": "Roma",
+     "p": "IT",
+     "t": "L'articolo non tratta il divieto sul tabacco: spiega se e come il Regno Unito potrebbe rientrare nell'Unione Europea, con procedura, tempi di adesione, possibile perdita delle esenzioni e un sondaggio YouGov.",
+     "b": "a"
+    }
+   ],
+   "divergono": "Rappler e The Globe and Mail hanno testi sostanzialmente identici. La Repubblica, valutabile solo da titolo e occhiello, mette in primo piano le oltre 150mila vite che il governo prevede di salvare; le altre due riportano invece circa 75.000 morti annue per fumo, un dato di natura diversa. La Repubblica sottolinea che le sigarette elettroniche sono escluse dal divieto, con polemiche; Rappler e The Globe and Mail aggiungono che la legge inasprisce comunque le restrizioni su svapo e nicotina."
   }
  },
  "luoghi": {
@@ -8939,13 +9651,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
    ],
    "pt": []
   },
-  "za8be27ea": {
-   "n": "Barcellona",
-   "p": [
-    "Spain"
-   ],
-   "pt": []
-  },
   "zaf8495bc": {
    "n": "Italia",
    "p": [
@@ -9101,13 +9806,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
    ],
    "pt": []
   },
-  "zef3b9b54": {
-   "n": "Los Angeles",
-   "p": [
-    "United States of America"
-   ],
-   "pt": []
-  },
   "z9e5c504a": {
    "n": "Isiro",
    "p": [
@@ -9236,13 +9934,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
    "p": [
     "Palestine",
     "Israel"
-   ],
-   "pt": []
-  },
-  "ze3ce86ed": {
-   "n": "Giacarta",
-   "p": [
-    "Indonesia"
    ],
    "pt": []
   },
@@ -9786,24 +10477,10 @@ window.EDIZIONI["2027-01-01-sera"] = {
    ],
    "pt": []
   },
-  "z77df3843": {
-   "n": "Lisbona",
-   "p": [
-    "Portugal"
-   ],
-   "pt": []
-  },
   "z43eb1ad8": {
    "n": "Vienna",
    "p": [
     "Austria"
-   ],
-   "pt": []
-  },
-  "z238f32dd": {
-   "n": "Londra",
-   "p": [
-    "United Kingdom"
    ],
    "pt": []
   },
@@ -9818,13 +10495,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
    "n": "Vilnius",
    "p": [
     "Lithuania"
-   ],
-   "pt": []
-  },
-  "z48a100bc": {
-   "n": "Mosca",
-   "p": [
-    "Russia"
    ],
    "pt": []
   },
@@ -9875,6 +10545,138 @@ window.EDIZIONI["2027-01-01-sera"] = {
    "p": [
     "Ukraine",
     "Russia"
+   ],
+   "pt": []
+  },
+  "z570e8dd2": {
+   "n": "New York",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z1bafbe21": {
+   "n": "Cisgiordania",
+   "p": [
+    "Palestine"
+   ],
+   "pt": []
+  },
+  "z481962a2": {
+   "n": "Teheran",
+   "p": [
+    "Iran"
+   ],
+   "pt": []
+  },
+  "z75fd8a12": {
+   "n": "California",
+   "p": [
+    "United States of America"
+   ],
+   "pt": []
+  },
+  "z71989b11": {
+   "n": "Taiz",
+   "p": [
+    "Yemen"
+   ],
+   "pt": []
+  },
+  "zd7a40643": {
+   "n": "Aieslip",
+   "p": [
+    "Bhutan"
+   ],
+   "pt": []
+  },
+  "zace5c58e": {
+   "n": "Tunisi",
+   "p": [
+    "Tunisia"
+   ],
+   "pt": []
+  },
+  "z20d53b4c": {
+   "n": "Armação dos Búzios",
+   "p": [
+    "Brazil"
+   ],
+   "pt": []
+  },
+  "z0e8af92a": {
+   "n": "Australia",
+   "p": [
+    "Australia"
+   ],
+   "pt": []
+  },
+  "zd9224da0": {
+   "n": "Ibanda",
+   "p": [
+    "Uganda"
+   ],
+   "pt": []
+  },
+  "z8f7b775a": {
+   "n": "Bangui",
+   "p": [
+    "Central African Rep."
+   ],
+   "pt": []
+  },
+  "zed4d965a": {
+   "n": "Uruguay",
+   "p": [
+    "Uruguay"
+   ],
+   "pt": []
+  },
+  "z847f51f0": {
+   "n": "Costa Rica",
+   "p": [
+    "Costa Rica"
+   ],
+   "pt": []
+  },
+  "z01cd8d84": {
+   "n": "Italia",
+   "p": [
+    "Italy",
+    "France"
+   ],
+   "pt": []
+  },
+  "zdeaaa232": {
+   "n": "Tafuna",
+   "p": [
+    "American Samoa"
+   ],
+   "pt": []
+  },
+  "z21866689": {
+   "n": "Mondo",
+   "p": [],
+   "pt": []
+  },
+  "z6264cb04": {
+   "n": "Italia",
+   "p": [
+    "Italy"
+   ],
+   "pt": []
+  },
+  "z8b2067fd": {
+   "n": "Stato di Abia",
+   "p": [
+    "Nigeria"
+   ],
+   "pt": []
+  },
+  "zeae6bfc8": {
+   "n": "Mar del Plata",
+   "p": [
+    "Argentina"
    ],
    "pt": []
   }
@@ -9938,7 +10740,7 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "z0ebc7dc3": 2,
   "zca041f92": 2,
   "z589adf7c": 2,
-  "z7cdc2a4b": 1,
+  "z7cdc2a4b": 2,
   "z4d255db5": 1,
   "za11ad284": 2,
   "zc2773fdf": 2,
@@ -9972,14 +10774,13 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "zf983b04b": 1,
   "z5cf23b7c": 2,
   "z4966e8ec": 1,
-  "z30063765": 1,
+  "z30063765": 2,
   "zf5775831": 1,
   "z76ee6008": 1,
   "zd78cfbff": 1,
   "z463fd93a": 1,
   "za0274f49": 1,
   "z61728ae5": 1,
-  "za8be27ea": 1,
   "zaf8495bc": 2,
   "z7e48ff6c": 1,
   "z073d0c7e": 2,
@@ -10002,13 +10803,12 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "z3bcfb3b4": 1,
   "z2f399697": 1,
   "zea1305b6": 1,
-  "zef3b9b54": 2,
   "z9e5c504a": 1,
   "zf33c2213": 2,
   "z8783462d": 2,
   "z06fe50a0": 2,
   "z85a200c6": 1,
-  "zd537812f": 1,
+  "zd537812f": 2,
   "zecc31950": 1,
   "z74d00769": 2,
   "z9f58d93a": 1,
@@ -10021,7 +10821,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "z79c2daf3": 1,
   "z20926e35": 1,
   "z82e606ba": 1,
-  "ze3ce86ed": 1,
   "z1a5e164f": 1,
   "z5f254f98": 3,
   "z2edf8bcf": 1,
@@ -10098,19 +10897,35 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "z5496689c": 2,
   "zcd02f295": 2,
   "z4c1e04ae": 2,
-  "z77df3843": 1,
   "z43eb1ad8": 1,
-  "z238f32dd": 1,
   "z884aca9b": 1,
   "z51b361fe": 1,
-  "z48a100bc": 1,
   "zdcd58e3b": 1,
   "zcc49b4ed": 1,
   "zde167bec": 1,
   "z6e66cbf7": 1,
   "z4b7e9910": 1,
   "z33baa605": 1,
-  "z2e350ba9": 1
+  "z2e350ba9": 1,
+  "z570e8dd2": 1,
+  "z1bafbe21": 1,
+  "z481962a2": 2,
+  "z75fd8a12": 2,
+  "z71989b11": 2,
+  "zd7a40643": 1,
+  "zace5c58e": 1,
+  "z20d53b4c": 1,
+  "z0e8af92a": 1,
+  "zd9224da0": 1,
+  "z8f7b775a": 1,
+  "zed4d965a": 1,
+  "z847f51f0": 1,
+  "z01cd8d84": 2,
+  "zdeaaa232": 1,
+  "z21866689": 1,
+  "z6264cb04": 1,
+  "z8b2067fd": 1,
+  "zeae6bfc8": 1
  },
  "video": {},
  "pillole": []
