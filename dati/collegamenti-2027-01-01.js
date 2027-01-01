@@ -1,1 +1,1 @@
-window.COLLEGAMENTI = Object.assign(window.COLLEGAMENTI||{}, {});
+window.COLLEGAMENTI = Object.assign(window.COLLEGAMENTI||{}, {"zbf14cb5b":[["2026-12-22-sera","z3fb0ea9a","22 dic","Blocco da interrogazione: strategie per aiutare gli studenti e gestire l'ansia"]]});
