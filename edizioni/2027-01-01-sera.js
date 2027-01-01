@@ -169,30 +169,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
    "uscita": "17"
   },
   {
-   "id": "z82eeddb4",
-   "sez": "mondo",
-   "titolo": "Iran, Trump valuta nuovi attacchi",
-   "orig": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
-   "lead": "Il presidente degli Stati Uniti Donald Trump sta valutando nuovi attacchi contro l'Iran. Cresce intanto l'incertezza sulla possibilità che i colloqui diplomatici riescano a evitare un'altra escalation tra Washington e Teheran. Il tema è affrontato dall'emittente statunitense all'inizio del nuovo anno, insieme a una rassegna in cui i suoi corrispondenti internazionali indicano le questioni da seguire nei prossimi mesi. Non risultano, dagli elementi disponibili, decisioni già prese sull'eventuale azione militare. Lo riferisce NPR.",
-   "more": [
-    "I rapporti tra Stati Uniti e Iran sono ostili dal 1979. Al centro delle tensioni c'è soprattutto il programma nucleare iraniano: nel giugno 2025 gli Stati Uniti hanno bombardato alcuni impianti nucleari dell'Iran, nel contesto del conflitto tra Teheran e Israele."
-   ],
-   "fonti": [
-    {
-     "n": "NPR",
-     "p": "US",
-     "c": "Washington",
-     "u": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
-     "angolo": "",
-     "atlas": "United States of America",
-     "t": "2027-01-01T07:23-05:00"
-    }
-   ],
-   "data": "1 gen",
-   "ora": "17:03",
-   "uscita": "17"
-  },
-  {
    "id": "z33a3cd11",
    "sez": "cultura",
    "titolo": "Burkina Faso, un libro torna sul progetto di golpe del 2003",
@@ -303,108 +279,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
      "u": "https://en.prothomalo.com/entertainment/movies/3nhyt3l8r2",
      "angolo": "",
      "atlas": "Bangladesh",
-     "t": "2027-01-01T12:25+00:00"
-    }
-   ],
-   "data": "1 gen",
-   "ora": "17:03",
-   "uscita": "17"
-  },
-  {
-   "id": "zc922717c",
-   "sez": "mondo",
-   "titolo": "Cuba apre a un possibile dialogo dopo i raid statunitensi",
-   "orig": "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence",
-   "lead": "Cuba si dice disponibile a un possibile confronto con Washington dopo gli attacchi ordinati dal presidente Donald Trump contro l'isola. Giovedì il viceministro degli Esteri Carlos Fernández de Cossío ha parlato della «possibilità di un dialogo strutturato, serio e responsabile». Nello stesso tempo all'Avana si osserva un aumento della presenza militare. Secondo The Globe and Mail, lunedì gli Stati Uniti hanno intensificato la pressione sul Paese lanciando raid aerei contro un cantiere navale nella capitale cubana.",
-   "more": [
-    "I rapporti tra Stati Uniti e Cuba sono tesi dalla rivoluzione del 1959 guidata da Fidel Castro. Dagli anni Sessanta Washington applica un embargo economico contro l'isola. Un riavvicinamento, con la ripresa delle relazioni diplomatiche, fu avviato nel 2014-2015 sotto la presidenza Obama."
-   ],
-   "fonti": [
-    {
-     "n": "PBS NewsHour",
-     "p": "US",
-     "c": "Arlington",
-     "u": "https://www.pbs.org/newshour/nation/cuba-signals-potential-for-dialogue-after-u-s-strikes-as-havana-sees-increased-military-presence",
-     "angolo": "",
-     "atlas": "United States of America",
-     "t": "2027-01-01T09:05-05:00"
-    },
-    {
-     "n": "The Globe and Mail",
-     "p": "XX",
-     "c": "Toronto",
-     "u": "https://www.theglobeandmail.com/world/article-cuban-military-presence-havana-days-after-us-strikes/",
-     "angolo": "",
-     "atlas": "Canada",
-     "t": "2026-12-31T22:05+00:00"
-    },
-    {
-     "n": "Philippine Daily Inquirer",
-     "p": "XX",
-     "c": "Manila",
-     "u": "https://cebudailynews.inquirer.net/799057/cuba-signals-potential-for-dialogue-after-us-strikes",
-     "angolo": "",
-     "atlas": "Philippines",
-     "t": "2027-01-01T21:30+08:00"
-    },
-    {
-     "n": "NOW Grenada",
-     "p": "XX",
-     "c": "St. George's",
-     "u": "https://nowgrenada.com/2026/12/caribbean-overseas-territories-seek-increased-british-naval-presence/?utm_source=rss&utm_medium=rss&utm_campaign=caribbean-overseas-territories-seek-increased-british-naval-presence",
-     "angolo": "",
-     "atlas": "Grenada",
-     "t": "2027-01-01T00:35+00:00"
-    }
-   ],
-   "data": "1 gen",
-   "ora": "17:03",
-   "uscita": "17"
-  },
-  {
-   "id": "zd4663147",
-   "sez": "spazio",
-   "titolo": "Quadrantidi, il primo grande sciame di meteore del 2027",
-   "orig": "Meteor shower to light up sky",
-   "lead": "Il nuovo anno si apre con le Quadrantidi, lo sciame di meteore che dovrebbe raggiungere il picco tra il 3 e il 4 gennaio. Secondo l'Organizzazione meteorica internazionale, citata da Hespress, il massimo è atteso nelle prime ore di lunedì 4, con condizioni particolarmente favorevoli in Marocco e nel resto del Nord Africa. Il Guardian segnala che anche nel Regno Unito lo spettacolo potrebbe essere notevole, grazie alla scarsa interferenza della luce lunare.",
-   "more": [
-    "Gli sciami meteorici si verificano quando la Terra attraversa una scia di detriti lasciata da un asteroide o da una cometa: i frammenti, entrando nell'atmosfera, si incendiano e producono scie luminose. Le Quadrantidi prendono il nome da una costellazione oggi non più in uso, il Quadrante Murale."
-   ],
-   "fonti": [
-    {
-     "n": "BBC News",
-     "p": "UK",
-     "c": "Londra",
-     "u": "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o",
-     "angolo": "",
-     "atlas": "United Kingdom",
-     "t": "2027-01-01T06:39+00:00"
-    },
-    {
-     "n": "BBC News",
-     "p": "UK",
-     "c": "Londra",
-     "u": "https://www.bbc.co.uk/news/videos/c6qxx005l8xlo",
-     "angolo": "",
-     "atlas": "United Kingdom",
-     "t": "2026-12-29T07:06+00:00"
-    },
-    {
-     "n": "The Guardian",
-     "p": "UK",
-     "c": "Londra",
-     "u": "https://www.theguardian.com/science/2027/jan/01/a-hidden-gem-quadrantid-meteor-shower-set-to-peak-on-sunday-night",
-     "angolo": "",
-     "atlas": "United Kingdom",
-     "t": "2027-01-01T15:28+00:00"
-    },
-    {
-     "n": "Hespress English",
-     "p": "XX",
-     "c": "Rabat",
-     "u": "https://en.hespress.com/152089-morocco-among-best-places-to-observe-2027s-first-major-meteor-shower.html",
-     "angolo": "",
-     "atlas": "Morocco",
      "t": "2027-01-01T12:25+00:00"
     }
    ],
@@ -2008,41 +1882,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
    "uscita": "17"
   },
   {
-   "id": "z0f4ef2a0",
-   "sez": "prima",
-   "titolo": "Washington, la commissione urbanistica fa avanzare i progetti edilizi di Trump",
-   "orig": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
-   "lead": "La National Capital Planning Commission ha fatto avanzare il programma di costruzioni voluto da Donald Trump in una lunga riunione la vigilia di Capodanno. Il via libera è arrivato nonostante ore di obiezioni da parte del pubblico e pochi giorni prima che i Democratici ottengano nuovi seggi nella commissione e la maggioranza al Congresso. La tempistica è quindi rilevante per gli equilibri che si stanno per modificare. Lo riferisce NPR.",
-   "more": [
-    "La National Capital Planning Commission è l'organismo federale che esamina i progetti urbanistici ed edilizi su proprietà federali nell'area di Washington. Ne fanno parte membri nominati e rappresentanti di istituzioni federali e locali."
-   ],
-   "fonti": [
-    {
-     "n": "NPR",
-     "p": "US",
-     "c": "Washington",
-     "u": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
-     "angolo": "",
-     "atlas": "United States of America",
-     "t": "2027-01-01T04:17-05:00"
-    },
-    {
-     "n": "Antara",
-     "p": "XX",
-     "c": "Giacarta",
-     "u": "https://en.antaranews.com/news/452351/indonesia-advances-four-mining-projects-to-cut-raw-material-imports",
-     "angolo": "",
-     "atlas": "Indonesia",
-     "t": "2027-01-01T19:00+07:00"
-    }
-   ],
-   "data": "1 gen",
-   "ora": "17:03",
-   "uscita": "17",
-   "sez_prima": "mondo",
-   "riempimento": true
-  },
-  {
    "id": "z85a200c6",
    "sez": "mondo",
    "titolo": "Turchia, la comunità LGBTQ+ teme un 2027 ancora più difficile",
@@ -2069,39 +1908,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
      "angolo": "",
      "atlas": "Turkey",
      "t": "2027-01-01T11:55+00:00"
-    }
-   ],
-   "data": "1 gen",
-   "ora": "17:03",
-   "uscita": "17"
-  },
-  {
-   "id": "z5a5a99b8",
-   "sez": "mondo",
-   "titolo": "Libano, 24 tra soldati e agenti feriti nelle proteste di Hezbollah",
-   "orig": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
-   "lead": "L'esercito libanese ha reso noto che 24 tra soldati e membri delle forze di sicurezza sono rimasti feriti, due dei quali gravemente, in attacchi avvenuti durante le proteste di Hezbollah a Beirut e dintorni la sera di giovedì 31 dicembre. Due persone sono state arrestate. Gli episodi si inseriscono nella crescente tensione tra il governo libanese e Hezbollah, movimento sostenuto dall'Iran. Le informazioni disponibili non precisano il motivo specifico della protesta.",
-   "more": [
-    "Hezbollah è un movimento sciita libanese con un partito rappresentato in Parlamento e un'ala armata. Il tema del suo disarmo, con la richiesta che le armi siano in mano solo allo Stato, è da tempo al centro della politica libanese."
-   ],
-   "fonti": [
-    {
-     "n": "Al Jazeera",
-     "p": "QA",
-     "c": "Doha",
-     "u": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters",
-     "angolo": "",
-     "atlas": "Qatar",
-     "t": "2027-01-01T14:47+00:00"
-    },
-    {
-     "n": "The Straits Times",
-     "p": "XX",
-     "c": "Singapore",
-     "u": "https://www.straitstimes.com/world/middle-east/lebanon-says-24-security-personnel-were-wounded-in-new-years-eve-protests",
-     "angolo": "",
-     "atlas": "Singapore",
-     "t": "2027-01-01T20:45+08:00"
     }
    ],
    "data": "1 gen",
@@ -4527,6 +4333,24 @@ window.EDIZIONI["2027-01-01-sera"] = {
      "angolo": "",
      "atlas": "Lebanon",
      "t": "2026-12-31T12:37+02:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2027-01-01T14:47+00:00"
+    },
+    {
+     "n": "The Straits Times",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.straitstimes.com/world/middle-east/lebanon-says-24-security-personnel-were-wounded-in-new-years-eve-protests",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2027-01-01T20:45+08:00"
     }
    ],
    "data": "1 gen",
@@ -4945,11 +4769,8 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "zd8291905": "Al Jazeera mette in risalto l'ampiezza della partecipazione e la richiesta di fermare la guerra a Gaza.",
   "zd0fdc475": "La Repubblica ricostruisce la serata della giovane e le circostanze dell'episodio denunciato.",
   "ze59282f5": "La Repubblica evidenzia il grazie ai negoziatori e a Mattarella, ANSA il richiamo alle guerre dimenticate.",
-  "z82eeddb4": "NPR sottolinea i dubbi sulla capacità della diplomazia di evitare una nuova escalation.",
   "z33a3cd11": "Lefaso.net presenta la testimonianza del perito a oltre vent'anni dal processo.",
   "zad51f546": "BBC News evidenzia che il film uscirà nonostante l'anteprima annullata.",
-  "zc922717c": "PBS NewsHour affianca l'apertura diplomatica all'aumento dei militari all'Avana.",
-  "zd4663147": "BBC News punta sullo spettacolo delle «palle di fuoco» di inizio anno, il Guardian sulle buone condizioni di osservazione.",
   "z7cc93948": "Turkish Minute sottolinea che le importazioni sono cresciute più delle esportazioni.",
   "z9d308ce9": "Sky News mette in evidenza l'assenza di una minaccia imminente, Fox News il rafforzamento cubano nel settore dei droni.",
   "z6b34a7a2": "La testata evidenzia l'avvio della rotta diretta e il modello a basso costo.",
@@ -4999,9 +4820,7 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "zf33c2213": "UN News mette in primo piano l'omaggio ai caduti e il saluto al personale.",
   "z8783462d": "Le Monde e Libération seguono in diretta i blackout; Libération si interroga anche sul ruolo del clima.",
   "z06fe50a0": "France 24 inquadra l'arrivo nel sostegno dell'ONU e lo commenta con un politologo haitiano.",
-  "z0f4ef2a0": "NPR sottolinea le proteste del pubblico e la vicinanza del cambio di equilibri politici.",
   "z85a200c6": "Deutsche Welle mette in risalto i timori degli attivisti e la loro volontà di resistere.",
-  "z5a5a99b8": "Al Jazeera mette in evidenza il bilancio dei feriti comunicato dall'esercito.",
   "zd537812f": "Al Jazeera evidenzia le ricerche ancora in corso per i dispersi.",
   "zecc31950": "PBS NewsHour sottolinea il minimo da sei anni e il confronto con il 2020.",
   "z74d00769": "Vatican News mette in primo piano la richiesta di protezione e l'appello dei vescovi.",
@@ -5023,11 +4842,9 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "z5926f0b8": "Nella notte di Capodanno del 2026 un incendio nel bar Le Constellation di Crans-Montana, in Svizzera, causò 41 morti e oltre cento feriti, molti giovanissimi; tra le vittime anche sei italiani. L'inchiesta ha coinvolto i gestori del locale e si è estesa ai controlli di sicurezza, con forti tensioni tra Roma e Berna. A un anno dalla strage, le famiglie chiedono piena verità.",
   "z33a3cd11": "Nel 2003 emerse il progetto di colpo di Stato attribuito a Luther D. Ouali. L'anno seguente il giudice istruttore affidò a Zouré una perizia. Più di vent'anni dopo il processo, il medico ripercorre il caso in un libro dedicato alla psicologia dei presunti autori.",
   "zad51f546": "La controversia è nata da un'intervista in cui il costumista avrebbe indicato il Dalai Lama come fonte di ispirazione per un abito. L'anteprima cinese del 21 dicembre è stata poi annullata, ma il film è uscito regolarmente nelle sale giovedì.",
-  "zc922717c": "Gli Stati Uniti hanno aumentato la pressione su Cuba fino ai raid aerei di lunedì contro un cantiere navale dell'Avana, ordinati da Trump. Nei giorni successivi la capitale ha visto crescere la presenza militare, mentre il governo cubano ha indicato la possibilità di un dialogo.",
   "zd8291905": "La guerra a Gaza è iniziata dopo l'attacco di Hamas contro Israele del 7 ottobre 2023. Nell'ottobre 2025 è entrato in vigore un cessate il fuoco, segnato però da violazioni e da una grave situazione umanitaria. In Turchia il primo giorno dell'anno è diventato un appuntamento di mobilitazione per la Palestina: quello di oggi a Istanbul è il quarto.",
   "zd0fdc475": "La denuncia riguarda la notte di San Silvestro, durante i festeggiamenti vicino a piazza Duomo. La giovane ha raccontato di essere stata avvicinata tra la folla da tre uomini, uno dei quali l'avrebbe palpeggiata. Il tema della sicurezza in piazza a Capodanno era già emerso a Milano due anni fa, con le denunce di violenze di gruppo nella notte tra il 2024 e il 2025.",
   "ze59282f5": "Eletto l'8 maggio 2025, Leone XIV ha posto fin dall'inizio la pace e il dialogo al centro del pontificato, invocando una pace «disarmata e disarmante». Ha inoltre dedicato particolare attenzione ai rischi dell'intelligenza artificiale, anche in campo militare, tema affrontato nell'enciclica «Magnifica humanitas». Il 1° gennaio la Chiesa celebra la Giornata mondiale della pace.",
-  "z0f4ef2a0": "Nel suo secondo mandato Trump ha avviato un vasto programma di interventi edilizi a Washington, a partire dalla nuova sala da ballo della Casa Bianca, per la quale nell'ottobre 2025 è stata demolita l'Ala Est. I progetti hanno suscitato critiche e contenziosi. Dopo le elezioni di metà mandato di novembre, i Democratici si preparano a ottenere la maggioranza al Congresso e nuovi seggi nella commissione.",
   "z589adf7c": "Nel corso del 2026 grandi sequestri di stupefacenti hanno spinto la Liberia a intensificare il contrasto al traffico di cocaina. In questo contesto si inserisce il procedimento per accuse legate alla droga che coinvolge un ex vicepresidente, ora destinatario di un ordine di ritorno in carcere. Le informazioni disponibili non precisano i dettagli delle contestazioni né le ragioni del nuovo provvedimento."
  },
  "cronologie": {
@@ -5139,16 +4956,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
     "Il film esce nelle sale cinesi"
    ]
   ],
-  "zc922717c": [
-   [
-    "28 dicembre 2026",
-    "Raid aerei statunitensi contro un cantiere navale all'Avana"
-   ],
-   [
-    "31 dicembre 2026",
-    "Il viceministro Fernández de Cossío parla di un possibile dialogo"
-   ]
-  ],
   "zd8291905": [
    [
     "7 ottobre 2023",
@@ -5197,20 +5004,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
    [
     "1 gennaio 2027",
     "Primo Angelus dell'anno con l'appello al dialogo e ai negoziati"
-   ]
-  ],
-  "z0f4ef2a0": [
-   [
-    "Ottobre 2025",
-    "Demolita l'Ala Est della Casa Bianca per far posto alla nuova sala da ballo"
-   ],
-   [
-    "3 novembre 2026",
-    "Si tengono le elezioni di metà mandato"
-   ],
-   [
-    "31 dicembre 2026",
-    "La National Capital Planning Commission fa avanzare il programma edilizio nonostante le obiezioni del pubblico"
    ]
   ],
   "z589adf7c": [
@@ -5936,14 +5729,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
    ],
    "pt": []
   },
-  "z82eeddb4": {
-   "n": "Iran",
-   "p": [
-    "Iran",
-    "United States of America"
-   ],
-   "pt": []
-  },
   "z33a3cd11": {
    "n": "Ouagadougou",
    "p": [
@@ -5955,22 +5740,6 @@ window.EDIZIONI["2027-01-01-sera"] = {
    "n": "Cina",
    "p": [
     "China"
-   ],
-   "pt": []
-  },
-  "zc922717c": {
-   "n": "L'Avana",
-   "p": [
-    "Cuba",
-    "United States of America"
-   ],
-   "pt": []
-  },
-  "zd4663147": {
-   "n": "Emisfero nord",
-   "p": [
-    "United Kingdom",
-    "Morocco"
    ],
    "pt": []
   },
@@ -6322,24 +6091,10 @@ window.EDIZIONI["2027-01-01-sera"] = {
    ],
    "pt": []
   },
-  "z0f4ef2a0": {
-   "n": "Washington",
-   "p": [
-    "United States of America"
-   ],
-   "pt": []
-  },
   "z85a200c6": {
    "n": "Turchia",
    "p": [
     "Turkey"
-   ],
-   "pt": []
-  },
-  "z5a5a99b8": {
-   "n": "Beirut",
-   "p": [
-    "Lebanon"
    ],
    "pt": []
   },
@@ -6501,11 +6256,8 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "zd8291905": 2,
   "zd0fdc475": 2,
   "ze59282f5": 2,
-  "z82eeddb4": 2,
   "z33a3cd11": 1,
   "zad51f546": 2,
-  "zc922717c": 1,
-  "zd4663147": 2,
   "z7cc93948": 1,
   "z9d308ce9": 2,
   "z6b34a7a2": 1,
@@ -6555,9 +6307,7 @@ window.EDIZIONI["2027-01-01-sera"] = {
   "zf33c2213": 2,
   "z8783462d": 2,
   "z06fe50a0": 2,
-  "z0f4ef2a0": 2,
   "z85a200c6": 1,
-  "z5a5a99b8": 2,
   "zd537812f": 1,
   "zecc31950": 1,
   "z74d00769": 2,
