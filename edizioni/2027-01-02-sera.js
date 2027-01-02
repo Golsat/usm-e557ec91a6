@@ -4,7 +4,7 @@ window.EDIZIONI["2027-01-02-sera"] = {
  "news": [
   {
    "id": "zc7dd7f54",
-   "sez": "cultura",
+   "sez": "mondo",
    "titolo": "Myanmar, il concerto di Rain accende la polemica politica",
    "orig": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
    "lead": "Il cantante Rain si è esibito in Myanmar per celebrare l'inizio dell'anno nuovo, segnando la prima performance di una celebrità di spicco del K-pop nel Paese dal colpo di Stato militare. L'evento ha suscitato vivaci controversie a livello internazionale, poiché la giunta al potere a Naypyidaw resta ampiamente isolata e sanzionata dalla comunità estera a causa delle violazioni dei diritti umani e della repressione delle opposizioni interne. Lo riferisce BBC News.",
@@ -1134,39 +1134,6 @@ window.EDIZIONI["2027-01-02-sera"] = {
    "uscita": "13"
   },
   {
-   "id": "z2b5898ee",
-   "sez": "mondo",
-   "titolo": "Raid notturni di Stati Uniti e Israele contro l'Iran e reazione militare",
-   "orig": "US and Israel launch new attacks on Iran",
-   "lead": "Durante le ore notturne gli eserciti di Stati Uniti e Israele hanno coordinato una vasta ondata di bombardamenti contro installazioni all'interno dei confini dell'Iran. In risposta all'aggressione subita sul proprio suolo, le forze armate di Teheran hanno avviato una decisa rappresaglia, indirizzando missili e attacchi aerei verso diverse nazioni dell'area mediorientale considerate complici o alleate delle potenze occidentali. Il nuovo picco di violenza desta forte allarme nella comunità internazionale per le conseguenze sulla popolazione civile e per il pericolo di una guerra generalizzata. Lo riferisce BBC Newsround.",
-   "more": [
-    "Il Medio Oriente è attraversato da una rete di alleanze contrapposte che coinvolge governi e gruppi armati. Quando si verificano scontri diretti tra grandi potenze regionali, i Paesi vicini si trovano spesso esposti al lancio di missili intercettati e alla chiusura improvvisa dello spazio aereo civile."
-   ],
-   "fonti": [
-    {
-     "n": "BBC Newsround",
-     "p": "UK",
-     "c": "Londra",
-     "u": "https://www.bbc.co.uk/newsround/articles/cq5yy2gzw79eo",
-     "angolo": "",
-     "atlas": "United Kingdom",
-     "t": "2027-01-02T11:11+00:00"
-    },
-    {
-     "n": "Deutsche Welle",
-     "p": "DE",
-     "c": "Bonn",
-     "u": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran-as-tehran-retaliates/live-80333504",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2027-01-02T10:40+00:00"
-    }
-   ],
-   "data": "2 gen",
-   "ora": "12:45",
-   "uscita": "13"
-  },
-  {
    "id": "z5b1541f0",
    "sez": "organizzazioni",
    "titolo": "Nazioni Unite: l'Assemblea generale approva il bilancio per il 2027",
@@ -1273,7 +1240,7 @@ window.EDIZIONI["2027-01-02-sera"] = {
   },
   {
    "id": "zada5be69",
-   "sez": "mondo",
+   "sez": "economia",
    "titolo": "Kenya: la magistratura dispone l'ispezione dei conti del gruppo Mediheal",
    "orig": "Sh155m debt and why court wants Mediheal boss Mishra, co-directors to open financial books",
    "lead": "I giudici in Kenya hanno ordinato all'imprenditore Swarup Mishra, a capo del gruppo ospedaliero Mediheal, e agli altri amministratori della società di aprire i libri contabili aziendali a causa di un debito insoluto pari a 155 milioni di scellini. La decisione della magistratura si inserisce in un quadro di gravi difficoltà per l'azienda sanitaria, già finita sotto inchiesta per una serie di accuse parallele riguardanti il presunto commercio illecito di reni per trapianti a pagamento. L'ordinanza punta ad accertare la reale situazione patrimoniale e la trasparenza finanziaria della catena ospedaliera. Lo riferisce Daily Nation.",
@@ -1436,7 +1403,6 @@ window.EDIZIONI["2027-01-02-sera"] = {
   "zb74bddb3": "Il media locale segnala il contrasto tra le scadenze del governo per l'ammodernamento informatico e i rilievi critici sollevati dai sindacati del comparto.",
   "z23292c6b": "Viene evidenziato il connubio tra iniziative promozionali sportive promosse da Trump e l'uso della forza militare nell'isola caraibica.",
   "z22fddbf4": "Le testate asiatiche pongono in risalto le minacce alla stabilità energetica e i rischi per l'eredità politica della presidenza americana.",
-  "z2b5898ee": "Viene dato rilievo alla dinamica dell'attacco congiunto e alla ritorsione iraniana estesa agli altri paesi dell'area.",
   "z5b1541f0": "La testata dell'ONU pone l'accento sulla riduzione delle risorse concordata dopo notti di discussioni serrate tra i paesi delegati.",
   "z194c6b94": "L'emittente evidenzia le promesse del candidato presidenziale incentrate sulla pacificazione e sull'uscita dalla profonda crisi sociale.",
   "z548c04e7": "La fonte locale valorizza la svolta programmatica dell'esecutivo nel collegare la contabilità di Stato a parametri di uguaglianza sociale.",
@@ -1812,15 +1778,6 @@ window.EDIZIONI["2027-01-02-sera"] = {
    ],
    "pt": []
   },
-  "z2b5898ee": {
-   "n": "Teheran",
-   "p": [
-    "Iran",
-    "Israel",
-    "United States of America"
-   ],
-   "pt": []
-  },
   "z5b1541f0": {
    "n": "New York",
    "p": [
@@ -1915,7 +1872,6 @@ window.EDIZIONI["2027-01-02-sera"] = {
   "zb74bddb3": 1,
   "z23292c6b": 2,
   "z22fddbf4": 2,
-  "z2b5898ee": 2,
   "z5b1541f0": 2,
   "z194c6b94": 1,
   "z548c04e7": 1,
