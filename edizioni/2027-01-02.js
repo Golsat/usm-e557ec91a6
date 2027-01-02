@@ -75,30 +75,6 @@ window.EDIZIONI["2027-01-02"] = {
    "uscita": "mattino"
   },
   {
-   "id": "z5b5bd82b",
-   "sez": "mondo",
-   "titolo": "La reazione dell'Iran: allarme a Tel Aviv, esplosioni nel Golfo",
-   "orig": "L'Iran reagisce, allarme a Tel Aviv",
-   "lead": "L'Iran reagisce e a Tel Aviv, in Israele, scatta l'allarme. Esplosioni vengono segnalate anche nei Paesi del Golfo, segno che la risposta di Teheran non riguarda soltanto il territorio israeliano. La notizia si inserisce nella crisi militare aperta dagli attacchi contro l'Iran. Le informazioni disponibili non precisano quali Paesi del Golfo siano interessati dalle esplosioni, quali obiettivi siano stati presi di mira, né se vi siano vittime o danni. Lo riferisce Rai News.",
-   "more": [
-    "I Paesi del Golfo Persico, di fronte all'Iran, ospitano diverse basi militari statunitensi e importanti impianti per la produzione e l'esportazione di petrolio e gas. Per questo un allargamento del conflitto nell'area può avere conseguenze anche sui mercati energetici."
-   ],
-   "fonti": [
-    {
-     "n": "Rai News",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.rainews.it/articoli/ultimora/liran-reagisce-allarme-a-tel-aviv-d9c12f0d-c03b-4b90-8a4e-bbeb71f146dc.html",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2027-01-02T05:06+00:00"
-    }
-   ],
-   "data": "2 gen",
-   "ora": "07:37",
-   "uscita": "mattino"
-  },
-  {
    "id": "z1c66361d",
    "sez": "ambiente",
    "titolo": "California, tempesta travolge il Capodanno: rinviato il Rose Bowl",
@@ -427,7 +403,7 @@ window.EDIZIONI["2027-01-02"] = {
   },
   {
    "id": "zba4733c1",
-   "sez": "cultura",
+   "sez": "viaggi",
    "titolo": "Giappone, quattro santuari da visitare nell'Anno della Pecora",
    "orig": "Woolly Worship? Four Shrines to Visit in 2027, the Year of the Sheep",
    "lead": "Per il 2027, Anno della Pecora, Nippon.com va alla ricerca di quattro santuari shintoisti legati a questo animale. In Giappone molti luoghi di culto sono associati a diversi animali, soprattutto a quelli che compaiono nello zodiaco tradizionale asiatico. Quelli con un collegamento alle pecore, però, sono relativamente rari. La selezione propone quindi un itinerario insolito per chi vuole avvicinarsi a queste tradizioni all'inizio del nuovo anno, che nel calendario zodiacale è dedicato proprio all'animale. Lo riferisce Nippon.com.",
@@ -1543,6 +1519,247 @@ window.EDIZIONI["2027-01-02"] = {
      "angolo": "",
      "atlas": "Ireland",
      "t": "2027-01-01T22:52+00:00"
+    },
+    {
+     "n": "NOS",
+     "p": "XX",
+     "c": "Hilversum",
+     "u": "https://nos.nl/l/2646137",
+     "angolo": "",
+     "atlas": "Netherlands",
+     "t": "2027-01-02T00:08+01:00"
+    },
+    {
+     "n": "De Ware Tijd",
+     "p": "XX",
+     "c": "Paramaribo",
+     "u": "https://dwtonline.com/vs-en-israel-hervatten-aanvallen-op-iran/",
+     "angolo": "",
+     "atlas": "Suriname",
+     "t": "2027-01-02T00:04+00:00"
+    },
+    {
+     "n": "Hespress English",
+     "p": "XX",
+     "c": "Rabat",
+     "u": "https://en.hespress.com/152128-explosions-heard-in-tehran-mashhad.html",
+     "angolo": "",
+     "atlas": "Morocco",
+     "t": "2027-01-01T22:51+00:00"
+    },
+    {
+     "n": "Kurdistan24",
+     "p": "XX",
+     "c": "Baghdad",
+     "u": "https://www.kurdistan24.net/en/story/964423/breaking-three-explosions-heard-in-the-sky-over-erbil",
+     "angolo": "",
+     "atlas": "Iraq",
+     "t": "2027-01-02T08:40+03:00"
+    },
+    {
+     "n": "Daily Nation",
+     "p": "XX",
+     "c": "Nairobi",
+     "u": "https://nation.africa/kenya/news/world/us-israel-launch-airstrikes-against-iran-in-major-escalation-of-conflict-11266958",
+     "angolo": "",
+     "atlas": "Kenya",
+     "t": "2027-01-02T03:30+00:00"
+    },
+    {
+     "n": "The Kathmandu Post",
+     "p": "XX",
+     "c": "Kathmandu",
+     "u": "https://kathmandupost.com/world/2027/01/02/us-israel-launch-airstrikes-against-iran-in-major-escalation-of-conflict",
+     "angolo": "",
+     "atlas": "Nepal"
+    },
+    {
+     "n": "Cyprus Mail",
+     "p": "XX",
+     "c": "Nicosia",
+     "u": "https://cyprus-mail.com/2027/01/02/us-israel-strike-iran-in-major-escalation-of-10-month-old-war",
+     "angolo": "",
+     "atlas": "Cyprus",
+     "t": "2027-01-02T08:10+02:00"
+    },
+    {
+     "n": "AKIpress",
+     "p": "XX",
+     "c": "Bishkek",
+     "u": "https://akipress.com/news:939585",
+     "angolo": "",
+     "atlas": "Kyrgyzstan",
+     "t": "2027-01-02T11:41+06:00"
+    },
+    {
+     "n": "The Globe and Mail",
+     "p": "XX",
+     "c": "Toronto",
+     "u": "https://www.theglobeandmail.com/world/article-iran-threats-global-economy-us-strikes-january-1/",
+     "angolo": "",
+     "atlas": "Canada",
+     "t": "2027-01-01T22:44+00:00"
+    },
+    {
+     "n": "The Kathmandu Post",
+     "p": "XX",
+     "c": "Kathmandu",
+     "u": "https://kathmandupost.com/world/2027/01/02/us-israel-renew-strikes-on-iran-as-tehran-threatens-retaliation-across-middle-east",
+     "angolo": "",
+     "atlas": "Nepal"
+    },
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2027-01-02T06:21+00:00"
+    },
+    {
+     "n": "BBC News",
+     "p": "UK",
+     "c": "Londra",
+     "u": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o",
+     "angolo": "",
+     "atlas": "United Kingdom",
+     "t": "2027-01-01T23:42+00:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2027-01-02T06:01+00:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2027-01-02T04:35+00:00"
+    },
+    {
+     "n": "Al Jazeera",
+     "p": "QA",
+     "c": "Doha",
+     "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran",
+     "angolo": "",
+     "atlas": "Qatar",
+     "t": "2027-01-02T04:03+00:00"
+    },
+    {
+     "n": "Rai News",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.rainews.it/articoli/ultimora/attacco-di-usa-e-israele-contro-liran--8a071983-75d4-40b0-a43a-f667a1f463f5.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-02T04:16+00:00"
+    },
+    {
+     "n": "Deutsche Welle",
+     "p": "DE",
+     "c": "Bonn",
+     "u": "https://www.dw.com/en/india-news-us-israel-strikes-on-iran-raise-concerns-for-india/live-80334337",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2027-01-02T05:35+00:00"
+    },
+    {
+     "n": "Deutsche Welle",
+     "p": "DE",
+     "c": "Bonn",
+     "u": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2027-01-01T23:52+00:00"
+    },
+    {
+     "n": "NPR",
+     "p": "US",
+     "c": "Washington",
+     "u": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+     "angolo": "",
+     "atlas": "United States of America",
+     "t": "2027-01-01T18:48-05:00"
+    },
+    {
+     "n": "CNA",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.channelnewsasia.com/world/us-iran-war-mother-all-bombs-gbu-43-massive-ordnance-6746551",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2027-01-02T14:13+08:00"
+    },
+    {
+     "n": "The Straits Times",
+     "p": "XX",
+     "c": "Singapore",
+     "u": "https://www.straitstimes.com/world/middle-east/us-use-of-mother-of-all-bombs-risks-another-sort-of-moab-mother-of-all-blunders",
+     "angolo": "",
+     "atlas": "Singapore",
+     "t": "2027-01-02T13:20+08:00"
+    },
+    {
+     "n": "Sydney Morning Herald",
+     "p": "XX",
+     "c": "Sydney",
+     "u": "https://www.smh.com.au/world/middle-east/a-look-at-the-mother-of-all-bombs-that-the-us-military-says-it-used-against-iran-20270102-p61prg.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+     "angolo": "",
+     "atlas": "Australia",
+     "t": "2027-01-02T16:19+11:00"
+    },
+    {
+     "n": "Süddeutsche Zeitung",
+     "p": "DE",
+     "c": "Monaco",
+     "u": "https://www.sueddeutsche.de/politik/liveblog-nahost-gaza-tote-israel-luftangriffe-hamas-teheran-gbu-43-li.3600447",
+     "angolo": "",
+     "atlas": "Germany",
+     "t": "2027-01-02T02:21+00:00"
+    },
+    {
+     "n": "NZZ",
+     "p": "XX",
+     "c": "Zurigo",
+     "u": "https://www.nzz.ch/international/iran-krieg-aktuelle-news-und-entwicklungen-im-live-ticker-ld.10021246",
+     "angolo": "",
+     "atlas": "Switzerland",
+     "t": "2027-01-02T04:55+00:00"
+    },
+    {
+     "n": "la Repubblica",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.repubblica.it/esteri/2027/01/02/news/attacco_iran_stati_uniti_moab_madre_tutte_bombe_armi_nucleare-425840725/",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-02T02:54+00:00"
+    },
+    {
+     "n": "Rai News",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.rainews.it/articoli/ultimora/attacco-alliran-colpito-sito-nucleare-52919ffa-bc5d-4233-b39d-a8ab294cf137.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-02T05:21+00:00"
+    },
+    {
+     "n": "Rai News",
+     "p": "IT",
+     "c": "Roma",
+     "u": "https://www.rainews.it/articoli/ultimora/liran-reagisce-allarme-a-tel-aviv-d9c12f0d-c03b-4b90-8a4e-bbeb71f146dc.html",
+     "angolo": "",
+     "atlas": "Italy",
+     "t": "2027-01-02T05:06+00:00"
     }
    ],
    "data": "2 gen",
@@ -1892,67 +2109,6 @@ window.EDIZIONI["2027-01-02"] = {
    "uscita": "mattino"
   },
   {
-   "id": "ze7b38154",
-   "sez": "mondo",
-   "titolo": "USA e Israele attaccano di nuovo l'Iran, esplosioni in più località",
-   "orig": "VS en Israël vallen opnieuw Iran aan, explosies op meerdere plekken",
-   "lead": "Stati Uniti e Israele hanno condotto nuovi attacchi contro l'Iran, ha riferito il presidente Trump. Esplosioni sono state udite in diverse località, tra cui Teheran, nel sud e a Mashhad, la seconda città del Paese.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "NOS",
-     "p": "XX",
-     "c": "Hilversum",
-     "u": "https://nos.nl/l/2646137",
-     "angolo": "",
-     "atlas": "Netherlands",
-     "t": "2027-01-02T00:08+01:00"
-    },
-    {
-     "n": "De Ware Tijd",
-     "p": "XX",
-     "c": "Paramaribo",
-     "u": "https://dwtonline.com/vs-en-israel-hervatten-aanvallen-op-iran/",
-     "angolo": "",
-     "atlas": "Suriname",
-     "t": "2027-01-02T00:04+00:00"
-    }
-   ],
-   "data": "2 gen",
-   "ora": "07:37",
-   "uscita": "mattino"
-  },
-  {
-   "id": "zf5db76c2",
-   "sez": "mondo",
-   "titolo": "Stati Uniti e Israele colpiscono l'Iran, nel mirino leader chiave e siti nucleari",
-   "orig": "U.S. and Israel strike Iran, targeting key leaders, nuclear sites",
-   "lead": "Stati Uniti e Israele hanno lanciato nuovi attacchi contro l'Iran, colpendo leader di rilievo e siti nucleari. Secondo quanto riferito, anche la Guida Suprema iraniana sarebbe stata presa di mira. Teheran ha risposto con attacchi in tutto il Medio Oriente.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "The Globe and Mail",
-     "p": "XX",
-     "c": "Toronto",
-     "u": "https://www.theglobeandmail.com/world/article-iran-threats-global-economy-us-strikes-january-1/",
-     "angolo": "",
-     "atlas": "Canada",
-     "t": "2027-01-01T22:44+00:00"
-    },
-    {
-     "n": "The Kathmandu Post",
-     "p": "XX",
-     "c": "Kathmandu",
-     "u": "https://kathmandupost.com/world/2027/01/02/us-israel-renew-strikes-on-iran-as-tehran-threatens-retaliation-across-middle-east",
-     "angolo": "",
-     "atlas": "Nepal"
-    }
-   ],
-   "data": "1 gen",
-   "ora": "07:37",
-   "uscita": "mattino"
-  },
-  {
    "id": "z44a1acc8",
    "sez": "mondo",
    "titolo": "Ogni attacco dal Libano sarà accolto con una «risposta severa»: funzionario militare israeliano",
@@ -2015,37 +2171,6 @@ window.EDIZIONI["2027-01-02"] = {
    "uscita": "mattino"
   },
   {
-   "id": "z70c73a6a",
-   "sez": "mondo",
-   "titolo": "Esplosioni udite a Teheran e Mashhad",
-   "orig": "Explosions heard in Tehran, Mashhad",
-   "lead": "Diverse esplosioni sono state udite sabato nel centro di Teheran, secondo un giornalista dell'AFP, con vetri di edifici scossi dalle deflagrazioni. Poco prima, secondo i media statali, almeno tre esplosioni avevano già scosso Mashhad, la seconda città iraniana, nel nord-est del Paese.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "Hespress English",
-     "p": "XX",
-     "c": "Rabat",
-     "u": "https://en.hespress.com/152128-explosions-heard-in-tehran-mashhad.html",
-     "angolo": "",
-     "atlas": "Morocco",
-     "t": "2027-01-01T22:51+00:00"
-    },
-    {
-     "n": "Kurdistan24",
-     "p": "XX",
-     "c": "Baghdad",
-     "u": "https://www.kurdistan24.net/en/story/964423/breaking-three-explosions-heard-in-the-sky-over-erbil",
-     "angolo": "",
-     "atlas": "Iraq",
-     "t": "2027-01-02T08:40+03:00"
-    }
-   ],
-   "data": "2 gen",
-   "ora": "07:37",
-   "uscita": "mattino"
-  },
-  {
    "id": "z5f4493aa",
    "sez": "mondo",
    "titolo": "«Diabolico, malvagio»: Nkombo attacca il piano per abolire i limiti di mandato",
@@ -2070,37 +2195,6 @@ window.EDIZIONI["2027-01-02"] = {
      "angolo": "",
      "atlas": "Belize",
      "t": "2027-01-01T20:58+00:00"
-    }
-   ],
-   "data": "2 gen",
-   "ora": "07:37",
-   "uscita": "mattino"
-  },
-  {
-   "id": "z3a3d56f7",
-   "sez": "mondo",
-   "titolo": "Guerra in Medio Oriente: attacco all'Iran, gli USA usano la bomba convenzionale più grande",
-   "orig": "Krieg in Nahost: Angriff auf Iran – USA setzen größte konventionelle Bombe ein",
-   "lead": "Gli Stati Uniti hanno impiegato la più grande bomba convenzionale nell'attacco contro l'Iran. Il presidente Trump aveva già usato l'ordigno, noto come «madre di tutte le bombe» (GBU-43), durante il primo mandato. Il governo israeliano giustifica i raid con il programma militare e nucleare iraniano.",
-   "more": [],
-   "fonti": [
-    {
-     "n": "Süddeutsche Zeitung",
-     "p": "DE",
-     "c": "Monaco",
-     "u": "https://www.sueddeutsche.de/politik/liveblog-nahost-gaza-tote-israel-luftangriffe-hamas-teheran-gbu-43-li.3600447",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2027-01-02T02:21+00:00"
-    },
-    {
-     "n": "NZZ",
-     "p": "XX",
-     "c": "Zurigo",
-     "u": "https://www.nzz.ch/international/iran-krieg-aktuelle-news-und-entwicklungen-im-live-ticker-ld.10021246",
-     "angolo": "",
-     "atlas": "Switzerland",
-     "t": "2027-01-02T04:55+00:00"
     }
    ],
    "data": "2 gen",
@@ -2376,188 +2470,6 @@ window.EDIZIONI["2027-01-02"] = {
    "riempimento": true
   },
   {
-   "id": "zb25f3ca5",
-   "sez": "mondo",
-   "titolo": "Nel mirino dei raid la Guida suprema iraniana Mojtaba Khamenei",
-   "orig": "US, Israel launch airstrikes against Iran in major escalation of conflict",
-   "lead": "La Guida suprema dell'Iran, l'ayatollah Mojtaba Khamenei, è stata tra gli obiettivi dei raid aerei lanciati venerdì 1 gennaio da Stati Uniti e Israele. Gli attacchi hanno preso di mira anche siti militari e nucleari in varie parti del Paese, in una forte escalation della guerra in corso da dieci mesi. Teheran ha minacciato ritorsioni e lanciato ondate di attacchi aerei nella regione, dove sono scattati allarmi missilistici.",
-   "more": [
-    "La Guida suprema è la massima autorità politica e religiosa della Repubblica islamica: comanda le forze armate e ha l'ultima parola sulle grandi scelte strategiche. Mojtaba Khamenei è succeduto nel 2026 al padre Ali Khamenei."
-   ],
-   "fonti": [
-    {
-     "n": "Daily Nation",
-     "p": "XX",
-     "c": "Nairobi",
-     "u": "https://nation.africa/kenya/news/world/us-israel-launch-airstrikes-against-iran-in-major-escalation-of-conflict-11266958",
-     "angolo": "",
-     "atlas": "Kenya",
-     "t": "2027-01-02T03:30+00:00"
-    },
-    {
-     "n": "The Kathmandu Post",
-     "p": "XX",
-     "c": "Kathmandu",
-     "u": "https://kathmandupost.com/world/2027/01/02/us-israel-launch-airstrikes-against-iran-in-major-escalation-of-conflict",
-     "angolo": "",
-     "atlas": "Nepal"
-    },
-    {
-     "n": "Cyprus Mail",
-     "p": "XX",
-     "c": "Nicosia",
-     "u": "https://cyprus-mail.com/2027/01/02/us-israel-strike-iran-in-major-escalation-of-10-month-old-war",
-     "angolo": "",
-     "atlas": "Cyprus",
-     "t": "2027-01-02T08:10+02:00"
-    },
-    {
-     "n": "AKIpress",
-     "p": "XX",
-     "c": "Bishkek",
-     "u": "https://akipress.com/news:939585",
-     "angolo": "",
-     "atlas": "Kyrgyzstan",
-     "t": "2027-01-02T11:41+06:00"
-    }
-   ],
-   "data": "2 gen",
-   "ora": "07:32",
-   "uscita": "mattino"
-  },
-  {
-   "id": "z63b2fb92",
-   "sez": "prima",
-   "titolo": "Raid in Iran: la «Madre di tutte le bombe» e le reazioni nel mondo",
-   "orig": "What we know about US and Israel's latest strikes on Iran",
-   "lead": "Gli Stati Uniti affermano di aver sganciato sull'Iran la «Madre di tutte le bombe», ritenuta il loro più potente ordigno non nucleare, nei raid condotti con Israele venerdì 1 gennaio. Teheran ha reagito lanciando missili contro Israele e Paesi del Golfo. A Londra, Downing Street riferisce che il premier Burnham aveva sollecitato a Trump un'alternativa agli attacchi. Negli Stati Uniti esponenti democratici annunciano iniziative al Congresso per contrastare la nuova offensiva.",
-   "more": [
-    "La GBU-43/B, soprannominata «Mother of All Bombs», è una bomba convenzionale statunitense di circa dieci tonnellate, impiegata per la prima volta in combattimento in Afghanistan nel 2017. Negli Stati Uniti la Costituzione attribuisce al Congresso il potere di dichiarare guerra."
-   ],
-   "fonti": [
-    {
-     "n": "BBC News",
-     "p": "UK",
-     "c": "Londra",
-     "u": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
-     "angolo": "",
-     "atlas": "United Kingdom",
-     "t": "2027-01-02T06:21+00:00"
-    },
-    {
-     "n": "BBC News",
-     "p": "UK",
-     "c": "Londra",
-     "u": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o",
-     "angolo": "",
-     "atlas": "United Kingdom",
-     "t": "2027-01-01T23:42+00:00"
-    },
-    {
-     "n": "Al Jazeera",
-     "p": "QA",
-     "c": "Doha",
-     "u": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran",
-     "angolo": "",
-     "atlas": "Qatar",
-     "t": "2027-01-02T06:01+00:00"
-    },
-    {
-     "n": "Al Jazeera",
-     "p": "QA",
-     "c": "Doha",
-     "u": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
-     "angolo": "",
-     "atlas": "Qatar",
-     "t": "2027-01-02T04:35+00:00"
-    },
-    {
-     "n": "Al Jazeera",
-     "p": "QA",
-     "c": "Doha",
-     "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran",
-     "angolo": "",
-     "atlas": "Qatar",
-     "t": "2027-01-02T04:03+00:00"
-    },
-    {
-     "n": "Rai News",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.rainews.it/articoli/ultimora/attacco-di-usa-e-israele-contro-liran--8a071983-75d4-40b0-a43a-f667a1f463f5.html",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2027-01-02T04:16+00:00"
-    },
-    {
-     "n": "Deutsche Welle",
-     "p": "DE",
-     "c": "Bonn",
-     "u": "https://www.dw.com/en/india-news-us-israel-strikes-on-iran-raise-concerns-for-india/live-80334337",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2027-01-02T05:35+00:00"
-    },
-    {
-     "n": "Deutsche Welle",
-     "p": "DE",
-     "c": "Bonn",
-     "u": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2027-01-01T23:52+00:00"
-    },
-    {
-     "n": "Deutsche Welle",
-     "p": "DE",
-     "c": "Bonn",
-     "u": "https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203",
-     "angolo": "",
-     "atlas": "Germany",
-     "t": "2027-01-01T22:46+00:00"
-    },
-    {
-     "n": "NPR",
-     "p": "US",
-     "c": "Washington",
-     "u": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
-     "angolo": "",
-     "atlas": "United States of America",
-     "t": "2027-01-01T18:48-05:00"
-    },
-    {
-     "n": "CNA",
-     "p": "XX",
-     "c": "Singapore",
-     "u": "https://www.channelnewsasia.com/world/us-iran-war-mother-all-bombs-gbu-43-massive-ordnance-6746551",
-     "angolo": "",
-     "atlas": "Singapore",
-     "t": "2027-01-02T14:13+08:00"
-    },
-    {
-     "n": "The Straits Times",
-     "p": "XX",
-     "c": "Singapore",
-     "u": "https://www.straitstimes.com/world/middle-east/us-use-of-mother-of-all-bombs-risks-another-sort-of-moab-mother-of-all-blunders",
-     "angolo": "",
-     "atlas": "Singapore",
-     "t": "2027-01-02T13:20+08:00"
-    },
-    {
-     "n": "Sydney Morning Herald",
-     "p": "XX",
-     "c": "Sydney",
-     "u": "https://www.smh.com.au/world/middle-east/a-look-at-the-mother-of-all-bombs-that-the-us-military-says-it-used-against-iran-20270102-p61prg.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-     "angolo": "",
-     "atlas": "Australia",
-     "t": "2027-01-02T16:19+11:00"
-    }
-   ],
-   "data": "2 gen",
-   "ora": "07:32",
-   "uscita": "mattino"
-  },
-  {
    "id": "z90a626f9",
    "sez": "prima",
    "titolo": "Trump riapre il fronte iraniano: interrogativi su tempi e ragioni",
@@ -2619,41 +2531,6 @@ window.EDIZIONI["2027-01-02"] = {
      "angolo": "",
      "atlas": "Germany",
      "t": "2027-01-01T20:04+00:00"
-    }
-   ],
-   "data": "2 gen",
-   "ora": "07:32",
-   "uscita": "mattino",
-   "sez_prima": "mondo",
-   "riempimento": true
-  },
-  {
-   "id": "zf18802ac",
-   "sez": "prima",
-   "titolo": "Iran, colpito un sito nucleare: la strategia americana contro la montagna",
-   "orig": "Attacco in Iran, usata la “Madre di tutte le bombe”. Così gli Usa vogliono distruggere la montagna nucleare",
-   "lead": "Nei nuovi attacchi contro l'Iran gli Stati Uniti hanno impiegato la «Madre di tutte le bombe», mentre è stato colpito un sito nucleare già bombardato nel 2025. Secondo la Repubblica, Washington punta a distruggere la montagna che ospita strutture atomiche, ma l'urgenza immediata riguarda gli arsenali missilistici di Teheran: gli americani devono neutralizzarli prima che le rappresaglie raggiungano Israele e le monarchie arabe del Golfo.",
-   "more": [
-    "L'Iran ha collocato parte delle sue infrastrutture nucleari in profondità o sotto rilievi montuosi per proteggerle dagli attacchi aerei. Le monarchie arabe del Golfo, come Arabia Saudita, Emirati e Qatar, ospitano importanti installazioni energetiche e, in diversi casi, basi statunitensi."
-   ],
-   "fonti": [
-    {
-     "n": "la Repubblica",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.repubblica.it/esteri/2027/01/02/news/attacco_iran_stati_uniti_moab_madre_tutte_bombe_armi_nucleare-425840725/",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2027-01-02T02:54+00:00"
-    },
-    {
-     "n": "Rai News",
-     "p": "IT",
-     "c": "Roma",
-     "u": "https://www.rainews.it/articoli/ultimora/attacco-alliran-colpito-sito-nucleare-52919ffa-bc5d-4233-b39d-a8ab294cf137.html",
-     "angolo": "",
-     "atlas": "Italy",
-     "t": "2027-01-02T05:21+00:00"
     }
    ],
    "data": "2 gen",
@@ -2727,17 +2604,13 @@ window.EDIZIONI["2027-01-02"] = {
   "za2e4506a": "The Guardian e NME sottolineano la fine di un'attesa di quattro anni; Rolling Stone Italia parla di album gemelli e segnala il brano del 14 gennaio.",
   "zb4946959": "PBS segue in diretta l'intervento di Trump; Rappler, VnExpress e CNA sottolineano la rottura di una pausa durata mesi.",
   "z3da263ee": "Turkish Minute mette in risalto il nesso che Özel stabilisce tra voto equo e uscita dalla crisi politica ed economica.",
-  "zb25f3ca5": "Daily Nation, The Kathmandu Post e AKIpress parlano di grande escalation; Cyprus Mail aggiunge l'impiego della più grande bomba non nucleare dell'arsenale statunitense.",
-  "z63b2fb92": "La BBC insiste sui fatti accertati e sulla posizione britannica, Al Jazeera sull'opposizione dei democratici e sui timori nel Golfo, Deutsche Welle anche sulle ricadute per l'India.",
   "z90a626f9": "The Guardian offre una lettura fortemente critica, incentrata sulla debolezza interna di Trump; Al Jazeera esamina i possibili motivi della scelta del momento.",
   "zb8332711": "Al Jazeera mette in primo piano l'eccezionalità dell'evento e i feriti; Deutsche Welle i disagi ai viaggi di Capodanno.",
-  "zf18802ac": "La Repubblica analizza gli obiettivi militari, fra montagna nucleare e missili; Rai News sottolinea che il sito era già stato colpito nel 2025.",
   "z9efd8dc1": "Deutsche Welle evidenzia la crescente sete di pace e libertà; NPR la critica a un mondo dominato dal culto del potere.",
   "zd0380d56": "The Guardian accosta la posizione del governo, critica verso la guerra e verso gli attacchi iraniani, alla condanna dei Verdi nei confronti di Stati Uniti e Israele.",
   "z7a29ca47": "Al Jazeera mette in primo piano le immagini del fumo e i suoni di esplosioni e sirene nella Zona Verde.",
   "z30e874f9": "La Repubblica interpreta l'attacco come risposta di Trump alle pressioni del nuovo Congresso.",
   "z89a9baf4": "ANSA sottolinea le reazioni di Canada e Cina alle nuove misure di Trump.",
-  "z5b5bd82b": "Rai News evidenzia l'allarme a Tel Aviv e l'estensione delle esplosioni al Golfo.",
   "z1c66361d": "Deutsche Welle sottolinea il rinvio senza precedenti del Rose Bowl e della parata.",
   "z3ee533f1": "Deutsche Welle accosta l'anniversario della rivoluzione ai dubbi sulle motivazioni dei raid.",
   "zd31de8d2": "NPR evidenzia la cautela dell'intelligence e i limiti delle sue informazioni sul programma cubano.",
@@ -2796,13 +2669,9 @@ window.EDIZIONI["2027-01-02"] = {
   "z6a5d34e6": "ABC privilegia il tono rassicurante delle dichiarazioni del tennista.",
   "z9fdba53d": "Rappler riporta le dichiarazioni di Trump sottolineando l'assenza di prove.",
   "z799a98a7": "France 24 inquadra la tregua dal punto di vista della mediazione internazionale e dell'accesso umanitario.",
-  "ze7b38154": "NOS segue gli sviluppi in ordine cronologico, dando rilievo alle dichiarazioni americane e ai bersagli colpiti.",
-  "zf5db76c2": "Il Globe and Mail privilegia la dimensione dei bersagli e dei leader colpiti.",
   "z44a1acc8": "Lo Straits Times riporta la posizione israeliana, evidenziando il rischio di un allargamento del fronte libanese.",
   "zad2292d3": "The Standard privilegia il richiamo religioso all'unità e alla pace in vista del voto.",
-  "z70c73a6a": "Hespress riprende i resoconti dell'AFP e dei media statali, senza attribuire responsabilità.",
   "z5f4493aa": "Lusaka Times riporta la posizione critica di Nkombo con citazioni dirette, in chiave di denuncia politica.",
-  "z3a3d56f7": "La SZ mette in evidenza l'escalation militare e il precedente dell'uso dell'ordigno.",
   "zae4b70b0": "El Mundo dà voce alle denunce dei docenti, con taglio critico verso il sistema scolastico.",
   "z9907e992": "Le Matin Algérie presenta il libro come riflessione sulla memoria coloniale, con taglio culturale.",
   "za4fef97c": "Lefaso.net riprende il messaggio pontificio concentrandosi sull'appello all'uso militare dell'IA."
@@ -2811,11 +2680,8 @@ window.EDIZIONI["2027-01-02"] = {
   "za2e4506a": "L'ultimo album in studio dell'artista risaliva al 2023. «Stove» era già stato anticipato al pubblico, mentre l'esistenza di un secondo disco, «You've Got a Friend», è emersa con l'annuncio di inizio anno, a lungo atteso dai fan.",
   "zb4946959": "Prima dei nuovi raid, le grandi operazioni militari si erano fermate per mesi. I negoziati sullo Stretto di Hormuz e sul programma nucleare di Teheran erano però rimasti in stallo, senza un'intesa capace di chiudere il conflitto.",
   "z3da263ee": "Le ultime elezioni presidenziali e parlamentari, nel maggio 2023, hanno confermato Recep Tayyip Erdoğan alla presidenza. Con l'inizio del nuovo anno Özel ha rilanciato la richiesta di tornare alle urne, legandola alle difficoltà politiche ed economiche della Turchia.",
-  "zb25f3ca5": "La guerra era cominciata il 28 febbraio 2026 con attacchi di Stati Uniti e Israele, nei quali fu ucciso Ali Khamenei. Il figlio Mojtaba ne ha preso il posto. Dopo mesi senza grandi operazioni, i raid sono ripresi con l'inizio del 2027.",
-  "z63b2fb92": "Il conflitto, avviato nel febbraio 2026, era in stallo da mesi. Prima dei raid, secondo Downing Street, Burnham aveva discusso con Trump di possibili alternative. Le basi britanniche, secondo informazioni raccolte dalla BBC, non sono state usate negli attacchi di venerdì sera.",
   "z90a626f9": "Nei giorni precedenti, secondo The Guardian, gli Stati Uniti hanno condotto un attacco missilistico su Cuba. Con il nuovo Congresso a guida democratica ormai alle porte, Trump ha poi annunciato la ripresa delle operazioni contro l'Iran insieme a Israele.",
   "zb8332711": "I meteorologi avevano previsto per la Francia venti forti, piogge abbondanti e nevicate. Con l'arrivo della tempesta Eric, a ridosso di Capodanno, si sono registrati blackout diffusi, gravi interruzioni del servizio ferroviario e alcuni feriti.",
-  "zf18802ac": "Nel giugno 2025 Stati Uniti e Israele avevano già bombardato i siti nucleari iraniani. La guerra è poi scoppiata nel febbraio 2026 ed è rimasta in stallo per mesi, fino ai nuovi raid di inizio 2027, che hanno nuovamente preso di mira un impianto atomico.",
   "z9efd8dc1": "Il messaggio di Capodanno arriva all'avvio del 2027, in un contesto internazionale segnato da conflitti. Come da tradizione, il primo giorno dell'anno il pontefice dedica il suo intervento al tema della pace, in coincidenza con la Giornata mondiale istituita dalla Chiesa.",
   "zd0380d56": "Il conflitto, iniziato nel febbraio 2026, è riesploso quando Trump ha annunciato un nuovo attacco congiunto con Israele contro l'Iran. Secondo The Guardian, con la sua dichiarazione Albanese ha inasprito i toni critici verso la guerra.",
   "zdfb1a9bf": "Il conflitto si riapre dopo la guerra iniziata il 28 febbraio 2026 con gli attacchi di Stati Uniti e Israele, nei quali fu ucciso Ali Khamenei. A marzo il figlio Mojtaba fu scelto come successore e ad aprile venne concordato un cessate il fuoco. Ora, secondo la NZZ, la guerra aperta è ripresa.",
@@ -2871,34 +2737,6 @@ window.EDIZIONI["2027-01-02"] = {
     "Özel chiede il voto anticipato nel 2027"
    ]
   ],
-  "zb25f3ca5": [
-   [
-    "28 febbraio 2026",
-    "Primi raid: ucciso Ali Khamenei"
-   ],
-   [
-    "Marzo 2026",
-    "Mojtaba Khamenei nominato Guida suprema"
-   ],
-   [
-    "1 gennaio",
-    "Nuovi attacchi, anche contro la Guida"
-   ]
-  ],
-  "z63b2fb92": [
-   [
-    "28 febbraio 2026",
-    "Inizia il conflitto"
-   ],
-   [
-    "Prima dei raid",
-    "Burnham sollecita a Trump un'alternativa"
-   ],
-   [
-    "1 gennaio",
-    "Nuovi attacchi e ritorsione iraniana"
-   ]
-  ],
   "z90a626f9": [
    [
     "Novembre 2026",
@@ -2921,20 +2759,6 @@ window.EDIZIONI["2027-01-02"] = {
    [
     "Capodanno",
     "Blackout, treni in difficoltà e tre feriti"
-   ]
-  ],
-  "zf18802ac": [
-   [
-    "Giugno 2025",
-    "Bombardati i siti nucleari iraniani"
-   ],
-   [
-    "28 febbraio 2026",
-    "Inizia la guerra"
-   ],
-   [
-    "1-2 gennaio",
-    "Nuovi raid, colpito un sito nucleare"
    ]
   ],
   "z9efd8dc1": [
@@ -3134,20 +2958,6 @@ window.EDIZIONI["2027-01-02"] = {
    ],
    "pt": []
   },
-  "zb25f3ca5": {
-   "n": "Iran",
-   "p": [
-    "Iran"
-   ],
-   "pt": []
-  },
-  "z63b2fb92": {
-   "n": "Iran",
-   "p": [
-    "Iran"
-   ],
-   "pt": []
-  },
   "z90a626f9": {
    "n": "Washington",
    "p": [
@@ -3159,13 +2969,6 @@ window.EDIZIONI["2027-01-02"] = {
    "n": "Francia",
    "p": [
     "France"
-   ],
-   "pt": []
-  },
-  "zf18802ac": {
-   "n": "Iran",
-   "p": [
-    "Iran"
    ],
    "pt": []
   },
@@ -3203,14 +3006,6 @@ window.EDIZIONI["2027-01-02"] = {
     "United States of America",
     "Canada",
     "China"
-   ],
-   "pt": []
-  },
-  "z5b5bd82b": {
-   "n": "Tel Aviv",
-   "p": [
-    "Israel",
-    "Iran"
    ],
    "pt": []
   },
@@ -3574,20 +3369,6 @@ window.EDIZIONI["2027-01-02"] = {
    ],
    "pt": []
   },
-  "ze7b38154": {
-   "n": "Iran",
-   "p": [
-    "Iran"
-   ],
-   "pt": []
-  },
-  "zf5db76c2": {
-   "n": "Iran",
-   "p": [
-    "Iran"
-   ],
-   "pt": []
-  },
   "z44a1acc8": {
    "n": "Libano e Israele",
    "p": [
@@ -3603,24 +3384,10 @@ window.EDIZIONI["2027-01-02"] = {
    ],
    "pt": []
   },
-  "z70c73a6a": {
-   "n": "Iran",
-   "p": [
-    "Iran"
-   ],
-   "pt": []
-  },
   "z5f4493aa": {
    "n": "Zambia",
    "p": [
     "Zambia"
-   ],
-   "pt": []
-  },
-  "z3a3d56f7": {
-   "n": "Iran",
-   "p": [
-    "Iran"
    ],
    "pt": []
   },
@@ -3648,17 +3415,13 @@ window.EDIZIONI["2027-01-02"] = {
   "za2e4506a": 2,
   "zb4946959": 3,
   "z3da263ee": 2,
-  "zb25f3ca5": 3,
-  "z63b2fb92": 3,
   "z90a626f9": 2,
   "zb8332711": 2,
-  "zf18802ac": 3,
   "z9efd8dc1": 2,
   "zd0380d56": 2,
   "z7a29ca47": 2,
   "z30e874f9": 1,
   "z89a9baf4": 2,
-  "z5b5bd82b": 2,
   "z1c66361d": 2,
   "z3ee533f1": 2,
   "zd31de8d2": 2,
@@ -3717,13 +3480,9 @@ window.EDIZIONI["2027-01-02"] = {
   "z6a5d34e6": 1,
   "z9fdba53d": 1,
   "z799a98a7": 1,
-  "ze7b38154": 1,
-  "zf5db76c2": 1,
   "z44a1acc8": 1,
   "zad2292d3": 1,
-  "z70c73a6a": 1,
   "z5f4493aa": 1,
-  "z3a3d56f7": 1,
   "zae4b70b0": 1,
   "z9907e992": 1,
   "za4fef97c": 1
